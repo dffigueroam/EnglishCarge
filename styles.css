@@ -1,0 +1,126 @@
+/* styles.css - Estilos para ChargeLearn */
+
+:root {
+  --color-quantifier: #C6FF00;
+  --color-demonstrative: #86d693;
+  --color-noun: #2E86DE;
+  --color-verb: #e03e2c;
+  --color-adjective: #a35768;
+  --color-adverb: #16A085;
+  --color-pronoun: #F39C12;
+  --color-preposition: #34495E;
+  --color-unknown: #81bfc4;
+  --color-article-bg: #d1d4d6;
+  --color-article-text: #34597e;
+  --color-verb-structure: #b07fc4;
+  --color-verb-structure-text: #f0e9e4;
+  --color-phrasal: #39FF14;
+  --color-modal: #b34e0b;
+  --color-interrogative: #FF00AA;
+}
+
+ .academic .quantifier {
+  background: var(--color-quantifier);
+  color: #332c0e;
+  }
+
+.academic .demonstrative {
+  background: var(--color-demonstrative);
+  color: #fff;
+}
+
+.academic .interrogative {
+  background: var(--color-interrogative);
+  color: #fff;
+}
+
+body {
+  font-family: Segoe UI, Roboto;
+  margin: 20px;
+  background: #f7f9fc;
+}
+
+textarea {
+  width: 60%;
+  height: 140px;
+  margin-top: 10px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #1a73e8;
+  color: #fff;
+  cursor: pointer;
+}
+
+.token {
+  display: inline-block;
+  margin: 4px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.academic .noun { background: var(--color-noun); }
+.academic .verb { background: var(--color-verb); }
+.academic .adjective { background: var(--color-adjective); }
+.academic .adverb { background: var(--color-adverb); }
+.academic .pronoun { background: var(--color-pronoun); }
+.academic .preposition { background: var(--color-preposition); }
+.academic .unknown { background: var(--color-unknown); }
+
+.academic .article {
+  background: var(--color-article-bg);
+  color: var(--color-article-text);
+}
+
+.academic .verb-structure {
+  background: var(--color-verb-structure);
+  color: var(--color-verb-structure-text);
+}
+
+.academic .phrasal {
+  background: var(--color-phrasal) !important;
+  border: 2px dashed #222 !important;
+  color: #000 !important;
+}
+
+.academic .modal {
+  background: var(--color-modal);
+}
+
+#preview {
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px dashed #aaa;
+  width: 60%;
+  min-height: 80px;
+}
+
+#legend {
+  position: fixed;
+  right: 20px;
+  top: 40px;
+  width: 260px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.color-box {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  margin-right: 8px;
+}

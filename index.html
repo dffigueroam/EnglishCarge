@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>ChargeLearn – NLP Completo</title>
+
+
+<link rel="stylesheet" href="styles.css">
+
+<body class="academic">
+
+<textarea id="paragraph" placeholder="Escribe aquí..."></textarea>
+<br>
+<button onclick="tokenize()">Tokenizar</button>
+
+<div id="preview"></div>
+
+<div id="legend">
+
+
+
+<h4>Guía de Colores</h4>
+<div class="legend-item"><div class="color-box" style="background:var(--color-interrogative);"></div>Interrogativo</div>
+<div class="legend-item"><div class="color-box" style="background:var(--color-preposition);"></div>Preposición</div>
+<div class="legend-item"><div class="color-box" style="background:var(--color-verb);"></div>Verbo</div>
+<div class="legend-item"><div class="color-box" style="background:var(--color-noun);"></div>Sustantivo</div>
+<div class="legend-item"><div class="color-box" style="background:var(--color-pronoun);"></div>Pronombre</div>
+<div class="legend-item"><div class="color-box" style="background:var(--color-adverb);"></div>Adverbio</div>
+<div class="legend-item"><div class="color-box" style="background:var(--color-adjective);"></div>Adjetivo</div>
+<div class="legend-item"><div class="color-box" style="background:var(--color-article-bg);border:1px solid #ccc;"></div>Artículo</div>
+<div class="legend-item"><div class="color-box" style="background:var(--color-modal);"></div>Modal Verbs</div>
+<div class="legend-item"><div class="color-box" style="background:var(--color-verb-structure);"></div>Estructura verbal</div>
+<div class="legend-item"><div class="color-box" style="background:var(--color-phrasal);"></div>Phrasal verb</div>
+
+<div class="legend-item"><div class="color-box" style="background:var(--color-quantifier);"></div>Cuantificador</div>
+<div class="legend-item"><div class="color-box" style="background:var(--color-demonstrative);"></div>Demostrativo</div>
+
+<hr>
+
+
+
+<details id="filterMenu" open>
+  <summary style="font-weight:bold;cursor:pointer;">Mostrar solo (filtros)</summary>
+  <div id="filterList" style="margin-top:8px;">
+    <label><input type="checkbox" value="verb" checked> Verbos</label><br>
+    <label><input type="checkbox" value="noun" checked> Sustantivos</label><br>
+    <label><input type="checkbox" value="pronoun" checked> Pronombres</label><br>
+    <label><input type="checkbox" value="adverb" checked> Adverbios</label><br>
+    <label><input type="checkbox" value="adjective" checked> Adjetivos</label><br>
+    <label><input type="checkbox" value="preposition" checked> Preposiciones</label><br>
+    <label><input type="checkbox" value="article" checked> Artículos</label><br>
+    <label><input type="checkbox" value="verb-structure" checked> Estructuras</label><br>
+    <label><input type="checkbox" value="phrasal" checked> Phrasal verbs</label><br>
+    <label><input type="checkbox" value="interrogative" checked> Interrogativos</label><br>
+    <label><input type="checkbox" value="modal" checked> Modales</label>
+    <label><input type="checkbox" value="quantifier" checked> Cuantificadores</label><br>
+    <label><input type="checkbox" value="demonstrative" checked> Demostrativos</label>
+  </div>
+</details>
+
+</div>
+
+
+<script src="https://unpkg.com/compromise"></script>
+
+
+<script>
+
+
+
+let phrasalBase = {};
+const modalVerbs = ["can","can not","can't","could","may","might","must","shall","should","will","would","ought"];
+
+
+function buildPhrasalSet(){
+  // Construir un Set con todas las variantes de phrasal verbs
+  phrasalSet = new Set();
+  if(phrasalBase && phrasalBase.phrasal_verbs){
+    for(const entry of phrasalBase.phrasal_verbs){
+      for(const variant of entry.variants){
+        phrasalSet.add(variant.toLowerCase());
+      }
+    }
+  }
+  console.log("PhrasalSet construido", phrasalSet.size, "elementos");
+}
+
+async function loadPhrasalData(){
+  try{
+    const response = await fetch("phrasal-data.json");
+    phrasalBase = await response.json();
+    console.log("Phrasal data cargado correctamente");
+    buildPhrasalSet();
+  }catch(error){
+    console.error("Error cargando phrasal-data.json", error);
+  }
+}
+
+function isEnabled(type){
+  return Array.from(document.querySelectorAll('#legend input:checked'))
+  .map(cb=>cb.value)
+  .includes(type);
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  loadPhrasalData();
+});
+</script>
+<script src="tokenizer.js"></script>
+</body>
