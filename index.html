@@ -64,6 +64,8 @@
           <option value="B1">B1</option>
           <option value="B2">B2</option>
           <option value="C1">C1</option>
+          <option value="C2">C2</option>
+          <option value="C3">C3 (Profesional/Especializado)</option>
         </select>
         <label>Fecha</label>
         <input id="date" type="text" readonly />
@@ -74,7 +76,7 @@
       <div class="section">
         <h2>2. Vocabulario</h2>
         <div style="display:flex;flex-direction:column;gap:8px;max-width:600px;">
-          <input id="v_word" placeholder="Palabra" disabled>
+          <input id="v_word" placeholder="Palabra">
           <div id="vocabStatus" style="min-height:22px;font-size:.98em;color:#0b5fff;margin:2px 0 0 0;"></div>
           <select id="v_type">
             <option>Noun</option>
@@ -83,7 +85,15 @@
             <option>Adverb</option>
             <option>Pronoun</option>
             <option>Preposition</option>
-            <option>Complement</option>
+            <option>Phrasal Verbs</option>
+            <option>Modal</option>
+            <option>Interrogative</option>
+            <option>Quantifier</option>
+            <option>Demonstrative</option>
+            <option>Article</option>
+            <option>Interjection</option>
+            <option>Expressions</option>
+            <option>Other</option>
           </select>
           <textarea id="v_meaning" placeholder="Significado"></textarea>
           <input id="v_origin" placeholder="Origen de la palabra">
@@ -266,6 +276,56 @@ document.addEventListener('DOMContentLoaded', function() {
   // Variables globales
   const phrases = [];
   const vocabItems = [];
+
+  function formatTemplateDate(date) {
+    return new Intl.DateTimeFormat('es-ES', {
+      day: '2-digit',
+      month: 'short',
+      year: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+      hour12: false
+    })
+      .format(date)
+      .replace(',', '')
+      .replace(/\./g, '');
+  }
+
+  const dateInput = document.getElementById('date');
+  if (dateInput) {
+    dateInput.value = formatTemplateDate(new Date());
+  }
+  
+  // Cargar vocabulario y phrasal verbs para el nivel seleccionado (por defecto A1)
+  const levelSelect = document.getElementById('level');
+  const initialLevel = levelSelect ? levelSelect.value : 'A1';
+  window.loadVocabularyData(initialLevel);
+  if (window.loadPhrasalData) {
+    window.loadPhrasalData(initialLevel);
+  }
+  
+  // Listener para recargar vocabulario y phrasal verbs cuando cambia el nivel
+  if (levelSelect) {
+    levelSelect.addEventListener('change', function() {
+      const selectedLevel = this.value;
+      console.log(`Nivel cambiado a: ${selectedLevel}. Recargando datos...`);
+      window.loadVocabularyData(selectedLevel);
+      if (window.loadPhrasalData) {
+        window.loadPhrasalData(selectedLevel);
+      }
+      // Limpiar campos del ítem 2
+      const vWord = document.getElementById('v_word');
+      const vType = document.getElementById('v_type');
+      const vMeaning = document.getElementById('v_meaning');
+      const vOrigin = document.getElementById('v_origin');
+      const vExamples = document.getElementById('v_examples');
+      if (vWord) vWord.value = '';
+      if (vType) vType.value = vType.options[0].value;
+      if (vMeaning) vMeaning.value = '';
+      if (vOrigin) vOrigin.value = '';
+      if (vExamples) vExamples.value = '';
+    });
+  }
   
   // Ocultar/mostrar tokens según los checks de la barra de colores
   document.querySelectorAll('#colorGuideBar input[type="checkbox"]').forEach(function(checkbox) {
@@ -327,19 +387,26 @@ document.addEventListener('DOMContentLoaded', function() {
     }
     const entry = window.findVocabularyEntry(word);
     if (entry) {
-      let type = '';
-      if (entry.meanings && entry.meanings.length > 0 && entry.meanings[0].context) {
-        type = entry.meanings[0].context;
+      // Detectar automáticamente el tipo de palabra
+      const detectedType = window.detectWordType(word, entry);
+      
+      // Establecer el tipo en el dropdown si se detectó
+      if (detectedType) {
+        const hasOption = Array.from(vType.options).some(opt => opt.value === detectedType);
+        if (hasOption) {
+          vType.value = detectedType;
+          vocabStatus.textContent = `✔ Palabra encontrada - Tipo detectado: ${detectedType}`;
+          vocabStatus.style.color = '#0b5fff';
+        }
+      } else {
+        vocabStatus.textContent = `✔ Palabra encontrada en vocabulario-data.json`;
+        vocabStatus.style.color = '#0b5fff';
       }
-      if (type && Array.from(vType.options).some(opt => opt.value.toLowerCase() === type.toLowerCase())) {
-        vType.value = type.charAt(0).toUpperCase() + type.slice(1).toLowerCase();
-      }
+      
       vMeaning.value = entry.meanings && entry.meanings[0] ? (entry.meanings[0].definition_es || "") : "";
       vExamples.value = entry.meanings ? (entry.meanings.map(m => m.definition_en).join("\n")) : "";
       vOrigin.value = entry.origin || "";
       vWord.style.background = '#e6ffe6';
-      vocabStatus.textContent = `✔ Palabra encontrada en vocabulario-data.json`;
-      vocabStatus.style.color = '#0b5fff';
     } else {
       vMeaning.value = "";
       vExamples.value = "";

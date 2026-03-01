@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "version": "2.0-C3",
+    "total_entries": 0,
+    "structure": "Professional scalable architecture",
+    "optimized_for": [
+      "Web tokenization",
+      "Adaptive learning",
+      "Fast lookup"
+    ],
+    "level": "C3"
+  },
+  "taxonomy": {
+    "categories": [
+      "emotional",
+      "work_business",
+      "communication",
+      "movement",
+      "problem_solving",
+      "relationships",
+      "actions"
+    ],
+    "levels": [
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "frequency_scale": {
+      "1": "Very rare",
+      "2": "Uncommon",
+      "3": "Common",
+      "4": "Very common",
+      "5": "High frequency / everyday use"
+    },
+    "fields_explained": {
+      "separable": "Whether object can appear between verb and particle.",
+      "transitivity": "Whether verb requires an object.",
+      "token_key": "Optimized key for fast matching in tokenization engines."
+    }
+  },
+  "detection_engine": {
+    "matching_strategy": "token_key_hash",
+    "case_sensitive": false,
+    "ignore_punctuation": true,
+    "max_ngram": 3,
+    "description": "Uses normalized token_key for O(1) lookup after tokenization."
+  },
+  "adaptive_system": {
+    "progress_tracking": true,
+    "track_by": [
+      "category.primary",
+      "level",
+      "frequency"
+    ],
+    "recommendation_logic": "Prioritize high-frequency and weak categories.",
+    "spaced_repetition": true
+  },
+  "phrasal_verbs": []
+}

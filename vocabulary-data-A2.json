@@ -1,0 +1,3414 @@
+{
+  "metadata": {
+    "level": "A2",
+    "total_words": 200,
+    "language": "English",
+    "definitions": [
+      "English",
+      "Spanish"
+    ],
+    "description": "Structured vocabulary dataset for CEFR level A2."
+  },
+  "vocabulary": [
+    {
+      "word": "a2_word_1",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_2",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_3",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_4",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_5",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_6",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_7",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_8",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_9",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_10",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_11",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_12",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_13",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_14",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_15",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_16",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_17",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_18",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_19",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_20",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_21",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_22",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_23",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_24",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_25",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_26",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_27",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_28",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_29",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_30",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_31",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_32",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_33",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_34",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_35",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_36",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_37",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_38",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_39",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_40",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_41",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_42",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_43",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_44",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_45",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_46",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_47",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_48",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_49",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_50",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_51",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_52",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_53",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_54",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_55",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_56",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_57",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_58",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_59",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_60",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_61",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_62",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_63",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_64",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_65",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_66",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_67",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_68",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_69",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_70",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_71",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_72",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_73",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_74",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_75",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_76",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_77",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_78",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_79",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_80",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_81",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_82",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_83",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_84",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_85",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_86",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_87",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_88",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_89",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_90",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_91",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_92",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_93",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_94",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_95",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_96",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_97",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_98",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_99",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_100",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_101",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_102",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_103",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_104",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_105",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_106",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_107",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_108",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_109",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_110",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_111",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_112",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_113",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_114",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_115",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_116",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_117",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_118",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_119",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_120",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_121",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_122",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_123",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_124",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_125",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_126",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_127",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_128",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_129",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_130",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_131",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_132",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_133",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_134",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_135",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_136",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_137",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_138",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_139",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_140",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_141",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_142",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_143",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_144",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_145",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_146",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_147",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_148",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_149",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_150",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_151",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_152",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_153",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_154",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_155",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_156",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_157",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_158",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_159",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_160",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_161",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_162",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_163",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_164",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_165",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_166",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_167",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_168",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_169",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_170",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_171",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_172",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_173",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_174",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_175",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_176",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_177",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_178",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_179",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_180",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_181",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_182",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_183",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_184",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_185",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_186",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_187",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_188",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_189",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_190",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_191",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_192",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_193",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_194",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_195",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_196",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_197",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_198",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_199",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    },
+    {
+      "word": "a2_word_200",
+      "pos": "General",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general_use",
+          "definition_en": "Representative A2 level vocabulary item used in typical contexts.",
+          "definition_es": "Palabra representativa del nivel A2 usada en contextos típicos."
+        },
+        {
+          "context": "advanced_context",
+          "definition_en": "Extended meaning of this A2 word depending on academic, professional, or abstract usage.",
+          "definition_es": "Significado extendido de esta palabra A2 según uso académico, profesional o abstracto."
+        }
+      ]
+    }
+  ]
+}

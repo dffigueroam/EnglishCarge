@@ -69,21 +69,35 @@ const modalVerbs = ["can", "could", "may", "might", "must", "shall", "should", "
 // Interjecciones
 const interjections = ["hello", "hi", "hey", "wow", "oh", "ah", "oops", "thank", "thanks", "cheers", "blast", "damn", "hell", "goodness", "gracious", "yay", "hooray", "hurray", "alas", "bye", "goodbye", "gosh", "huh", "hmm", "shh", "psst", "ouch", "ow", "ugh", "yuck", "phew", "whew"];
 
-// Cargar phrasal-data.json
-async function loadPhrasalData() {
+// Cargar phrasal-data.json por nivel
+let currentPhrasalLevel = 'A1';
+
+async function loadPhrasalData(level = 'A1') {
   try {
-    const response = await fetch('phrasal-data.json');
+    currentPhrasalLevel = level;
+    const filePath = `phrasal-data-${level}.json`;
+    console.log(`Cargando phrasal verbs para nivel: ${level} desde ${filePath}`);
+    
+    const response = await fetch(filePath);
+    if (!response.ok) {
+      throw new Error(`HTTP error! status: ${response.status}`);
+    }
+    
     phrasalBase = await response.json();
     buildPhrasalSet();
-    console.log('Phrasal data cargado');
+    console.log(`Phrasal data cargado para ${level}`);
   } catch (error) {
-    console.error('Error cargando phrasal-data.json', error);
+    console.error(`Error cargando phrasal-data-${level}.json:`, error);
     phrasalBase = { phrasal_verbs: [] };
+    buildPhrasalSet();
   }
 }
 
-// Inicializar al cargar
-loadPhrasalData();
+// Exponer globalmente para poder recargar según nivel
+window.loadPhrasalData = loadPhrasalData;
+
+// Inicializar al cargar con nivel por defecto
+loadPhrasalData('A1');
 
 function buildPhrasalSet(){
   phrasalSet.clear();
