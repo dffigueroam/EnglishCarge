@@ -1,3 +1,56 @@
+// Tokeniza texto y aplica colores según tipo gramatical
+function tokenizeToPreview(text, previewId) {
+  const preview = document.getElementById(previewId);
+  if (!preview) return;
+  preview.innerHTML = "";
+  if (!text.trim()) return;
+
+  // Procesar por líneas para respetar saltos de línea
+  const lines = text.split(/\r?\n/);
+  lines.forEach((line, idx) => {
+    if (!line.trim()) {
+      // Si la línea está vacía, solo agrega un salto de línea
+      preview.appendChild(document.createElement("br"));
+      return;
+    }
+    const doc = nlp(line);
+    const terms = doc.terms().json();
+    let tokens = [];
+    let i = 0;
+    while (i < terms.length) {
+      const phrasal = detectPhrasal(terms, i);
+      if (phrasal) {
+        tokens.push({ type: "phrasal", text: phrasal.text });
+        i += phrasal.jump;
+        continue;
+      }
+      const current = terms[i];
+      tokens.push({ type: mapTag(current.terms[0].tags, current.text), text: current.text });
+      i++;
+    }
+    tokens.forEach(token => {
+      const word = cleanWord(token.text);
+      const span = document.createElement("span");
+      span.className = "token " + token.type;
+      span.textContent = token.text;
+      let meaning = null;
+      if (typeof getMeaning === 'function') {
+        meaning = getMeaning(word);
+      }
+      if (meaning) {
+        span.title = meaning;
+      } else {
+        span.title = token.type.charAt(0).toUpperCase() + token.type.slice(1);
+      }
+      preview.appendChild(span);
+      preview.appendChild(document.createTextNode(" "));
+    });
+    // Si no es la última línea, agregar salto de línea
+    if (idx < lines.length - 1) {
+      preview.appendChild(document.createElement("br"));
+    }
+  });
+}
 // ==============================
 // TOKENIZER - ChargeLearn
 // Versión estable optimizada
@@ -8,6 +61,29 @@
 // ==============================
 
 let phrasalSet = new Set();
+let phrasalBase = null;
+
+// Verbos modales
+const modalVerbs = ["can", "could", "may", "might", "must", "shall", "should", "will", "would", "ought"];
+
+// Interjecciones
+const interjections = ["hello", "hi", "hey", "wow", "oh", "ah", "oops", "thank", "thanks", "cheers", "blast", "damn", "hell", "goodness", "gracious", "yay", "hooray", "hurray", "alas", "bye", "goodbye", "gosh", "huh", "hmm", "shh", "psst", "ouch", "ow", "ugh", "yuck", "phew", "whew"];
+
+// Cargar phrasal-data.json
+async function loadPhrasalData() {
+  try {
+    const response = await fetch('phrasal-data.json');
+    phrasalBase = await response.json();
+    buildPhrasalSet();
+    console.log('Phrasal data cargado');
+  } catch (error) {
+    console.error('Error cargando phrasal-data.json', error);
+    phrasalBase = { phrasal_verbs: [] };
+  }
+}
+
+// Inicializar al cargar
+loadPhrasalData();
 
 function buildPhrasalSet(){
   phrasalSet.clear();
@@ -90,10 +166,17 @@ function mapTag(tags, word) {
     "myself","yourself","himself","herself","itself","ourselves","yourselves","themselves"
   ];
 
+  // Check high-priority categories FIRST (before NLP tags)
   if(interrogatives.includes(word)){
     return "interrogative";
   }
+  
+  if (interjections.includes(word)) return "interjection";
+  
+  const demonstratives = ["that","these","this","those"];
+  if (demonstratives.includes(word)) return "demonstrative";
 
+  // Then check NLP tags
   if (tags.includes("Verb")) {
     if (modalVerbs && modalVerbs.includes(word)) return "modal";
     return "verb";
@@ -104,11 +187,7 @@ function mapTag(tags, word) {
   if (tags.includes("Adverb")) return "adverb";
   if (tags.includes("Adjective")) return "adjective";
   if (tags.includes("Preposition")) return "preposition";
-
-
-  // Always treat demonstratives as 'demonstrative'
-  const demonstratives = ["that","these","this","those"];
-  if (demonstratives.includes(word)) return "demonstrative";
+  
   if (tags.includes("Determiner")) {
     if (["the","a","an"].includes(word)) return "article";
     // Determinantes cuantificadores
@@ -199,7 +278,22 @@ function tokenize(){
     // RENDER
     // ==============================
 
+
+    window.lastTokens = tokens;
     tokens.forEach(token => {
+      const word = cleanWord(token.text);
+      if (
+        spanishWords.includes(word) &&
+        !spanishExceptions.includes(word)
+      ) {
+        // Mark Spanish words with strikethrough
+        const span = document.createElement("span");
+        span.className = "token strikethrough";
+        span.textContent = token.text;
+        preview.appendChild(span);
+        preview.appendChild(document.createTextNode(" "));
+        return;
+      }
 
       if(!isEnabled || !isEnabled(token.type)){
         preview.appendChild(document.createTextNode(token.text + " "));
@@ -209,6 +303,23 @@ function tokenize(){
       const span = document.createElement("span");
       span.className = "token " + token.type;
       span.textContent = token.text;
+
+
+      // Tooltip: solo si está en vocabulario
+      let meaning = null;
+      if (typeof getMeaning === 'function') {
+        meaning = getMeaning(word);
+      }
+      if (meaning) {
+        span.title = meaning;
+      } else {
+        span.title = token.type.charAt(0).toUpperCase() + token.type.slice(1);
+      }
+
+      // Click: open side panel (future)
+      span.onclick = function() {
+        alert('Tipo: ' + token.type + '\nTexto: ' + token.text);
+      };
 
       preview.appendChild(span);
       preview.appendChild(document.createTextNode(" "));

@@ -1,7 +1,11 @@
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
 /* styles.css - Estilos para ChargeLearn */
 
 :root {
-  --color-quantifier: #C6FF00;
+  --color-quantifier: #a8ca2d;
   --color-demonstrative: #86d693;
   --color-noun: #2E86DE;
   --color-verb: #e03e2c;
@@ -17,12 +21,70 @@
   --color-phrasal: #39FF14;
   --color-modal: #b34e0b;
   --color-interrogative: #FF00AA;
+  --color-number: #e7f157;
+  --color-interjection: #FF6B6B;
+}
+.color-check {
+  display: inline-block;
+  width: auto;
+  height: auto;
+  position: relative;
+  vertical-align: middle;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+/* Colores de fondo para el checkmark */
+.color-check.noun .checkmark { border-color: var(--color-noun); }
+.color-check.verb .checkmark { border-color: var(--color-verb); }
+.color-check.adjective .checkmark { border-color: var(--color-adjective); }
+.color-check.adverb .checkmark { border-color: var(--color-adverb); }
+.color-check.pronoun .checkmark { border-color: var(--color-pronoun); }
+.color-check.preposition .checkmark { border-color: var(--color-preposition); }
+.color-check.phrasal .checkmark { border-color: var(--color-phrasal); }
+.color-check.modal .checkmark { border-color: var(--color-modal); }
+.color-check.interrogative .checkmark { border-color: var(--color-interrogative); }
+.color-check.quantifier .checkmark { border-color: var(--color-quantifier); }
+.color-check.demonstrative .checkmark { border-color: var(--color-demonstrative); }
+.color-check.article .checkmark { border-color: var(--color-article-bg); }
+.color-check.interjection .checkmark { border-color: var(--color-interjection); }
+.color-check input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  position: absolute;
+  left: 0;
+  top: 0;
+  cursor: pointer;
+  z-index: 2;
+  accent-color: transparent;
+  opacity: 1;
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: none;
+}
+.color-check .checkmark {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 6px;
+  height: 10px;
+  border-style: solid;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  z-index: 3;
+  pointer-events: none;
+}
+.color-check input[type="checkbox"]:checked + .checkmark {
+  display: block;
 }
 
  .academic .quantifier {
   background: var(--color-quantifier);
   color: #332c0e;
-  }
+}
 
 .academic .demonstrative {
   background: var(--color-demonstrative);
@@ -35,25 +97,62 @@
 }
 
 body {
-  font-family: Segoe UI, Roboto;
-  margin: 20px;
-  background: #f7f9fc;
+  margin: 0;
+  font-family: Segoe UI, Arial;
+  background: #f4f7fc;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.section {
+  background: #fff;
+  border: 1px solid #dfe6f2;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #1a73e8;
+}
+
+input, textarea, select {
+  width: 100%;
+  margin-top: 6px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccd4ea;
+  box-sizing: border-box;
+  font-size: 1rem;
 }
 
 textarea {
-  width: 60%;
-  height: 140px;
-  margin-top: 10px;
+  min-height: 70px;
+  height: auto;
 }
 
 button {
   margin-top: 10px;
-  padding: 6px 12px;
-  border: 0;
+  padding: 8px 14px;
+  border: none;
   border-radius: 6px;
   background: #1a73e8;
   color: #fff;
   cursor: pointer;
+  font-size: 1rem;
+}
+
+.preview {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px dashed #ccd4ea;
+  border-radius: 6px;
+  min-height: 40px;
+  background: #f8fafd;
 }
 
 .token {
@@ -63,6 +162,14 @@ button {
   border-radius: 6px;
   font-weight: 600;
   color: #fff;
+  background: #e9f1ff;
+}
+
+.item {
+  background: #eef3ff;
+  padding: 6px;
+  margin-top: 6px;
+  border-radius: 6px;
 }
 
 .academic .noun { background: var(--color-noun); }
@@ -72,6 +179,7 @@ button {
 .academic .pronoun { background: var(--color-pronoun); }
 .academic .preposition { background: var(--color-preposition); }
 .academic .unknown { background: var(--color-unknown); }
+.academic .interjection { background: var(--color-interjection); color: #fff; }
 
 .academic .article {
   background: var(--color-article-bg);
@@ -105,22 +213,83 @@ button {
   position: fixed;
   right: 20px;
   top: 40px;
-  width: 260px;
-  background: #fff;
-  padding: 15px;
-  border-radius: 10px;
-  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+  width: 270px;
+  background: #23272f;
+  padding: 18px 16px 16px 16px;
+  border-radius: 12px;
+  border: 2.5px solid #1a73e8;
+  box-shadow: 0 6px 24px rgba(0,0,0,.22);
+  color: #f7fafc;
+  z-index: 1002;
+  font-size: 1rem;
 }
+
 
 .legend-item {
   display: flex;
   align-items: center;
-  margin-bottom: 8px;
+  flex-direction: row;
+  margin-bottom: 10px;
+  background: transparent;
+  border-radius: 4px;
+  padding: 2px 2px 2px 0;
+  color: #111;
+  font-weight: 500;
+  box-shadow: none;
+  letter-spacing: 0.01em;
+  text-shadow: none;
 }
+
+#colorGuideBar .legend-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: row;
+  gap: 6px;
+  margin-bottom: 0;
+  padding: 0;
+  white-space: nowrap;
+  font-size: 0.95rem;
+  color: #333;
+  text-align: left;
+}
+
+  .legend-item input[type="checkbox"] {
+    margin-left: 0;
+    margin-right: 7px;
+    width: 16px;
+    height: 16px;
+    accent-color: #fff;
+    background: #fff;
+    border: 2px solid #1a73e8;
+    border-radius: 3px;
+    box-shadow: 0 0 0 1.5px #23272f;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    outline: none;
+    display: inline-block;
+    vertical-align: middle;
+    position: relative;
+  }
+  .legend-item input[type="checkbox"]:checked::after {
+    content: "";
+    display: block;
+    position: absolute;
+    left: 4px;
+    top: 1.5px;
+    width: 6px;
+    height: 9px;
+    border: solid #1a73e8;
+    border-width: 0 2.5px 2.5px 0;
+    transform: rotate(45deg);
+  }
 
 .color-box {
   width: 18px;
   height: 18px;
-  border-radius: 4px;
+  border-radius: 3px;
   margin-right: 8px;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1.5px #23272f;
 }

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plantilla Estudio Inglés – Completa</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Segoe UI, Arial;
+  background:#f4f7fc;
+}
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:20px;
+}
+.section{
+  background:#fff;
+  border:1px solid #dfe6f2;
+  border-radius:8px;
+  padding:20px;
+  margin-bottom:25px;
+}
+h2{color:#1a73e8;}
+.row{display:flex;gap:20px;}
+.col-left{flex:2;}
+.col-right{flex:1;background:#f0f4ff;padding:10px;border-radius:8px;}
+input, textarea, select{
+  width:100%;
+  margin-top:6px;
+  padding:8px;
+  border-radius:6px;
+  border:1px solid #ccd4ea;
+  box-sizing:border-box;
+}
+textarea{min-height:70px;}
+button{
+  margin-top:10px;
+  padding:8px 14px;
+  border:none;
+  border-radius:6px;
+  background:#1a73e8;
+  color:#fff;
+  cursor:pointer;
+}
+.preview{
+  margin-top:10px;
+  padding:10px;
+  border:1px dashed #ccd4ea;
+  border-radius:6px;
+  min-height:40px;
+}
+.token{
+  display:inline-block;
+  margin:4px;
+  padding:4px 6px;
+  border-radius:6px;
+  background:#e9f1ff;
+}
+.item{
+  background:#eef3ff;
+  padding:6px;
+  margin-top:6px;
+  border-radius:6px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<!-- 1 -->
+<div class="section">
+<h2>1. Información General</h2>
+<label>Autor</label>
+<input id="autor">
+<label>Nivel</label>
+<select id="nivel">
+<option>A1</option><option>A2</option>
+<option>B1</option><option>B2</option>
+<option>C1</option>
+</select>
+</div>
+
+<!-- 2 -->
+<div class="section">
+<h2>2. Vocabulario</h2>
+<input id="v_word" placeholder="Palabra">
+<select id="v_type">
+<option>Noun</option>
+<option>Verb</option>
+<option>Adjective</option>
+<option>Adverb</option>
+<option>Pronoun</option>
+<option>Preposition</option>
+<option>Complement</option>
+</select>
+<textarea id="v_meaning" placeholder="Significado"></textarea>
+<button type="button" id="btnAddVocab">Agregar</button>
+<div id="vocabList"></div>
+</div>
+
+<!-- 3 -->
+<div class="section">
+<h2>3. Phrasal Verbs</h2>
+<input id="p_phrase" placeholder="look for">
+<textarea id="p_example" placeholder="Ejemplo"></textarea>
+<button type="button" id="btnAddPhrase">Agregar</button>
+<div id="phraseList"></div>
+</div>
+
+<!-- 4 -->
+<div class="section">
+<h2>4. Gramática</h2>
+<textarea id="g_sentence" placeholder="Frase"></textarea>
+<textarea id="g_explanation" placeholder="Explicación"></textarea>
+<button type="button" id="btnAddGrammar">Agregar</button>
+<div id="grammarList"></div>
+</div>
+
+<!-- 5 -->
+<div class="section">
+<h2>5. Párrafo Interactivo</h2>
+<textarea id="paragraphInput"></textarea>
+<button type="button" id="btnTokenParagraph">Tokenizar</button>
+<div id="paragraphPreview" class="preview"></div>
+</div>
+
+<!-- 6 -->
+<div class="section">
+<h2>6. Verbos Modales</h2>
+<input id="m_modal" placeholder="must">
+<textarea id="m_example"></textarea>
+<button type="button" id="btnAddModal">Agregar</button>
+<div id="modalList"></div>
+</div>
+
+<!-- 7 -->
+<div class="section">
+<h2>7. Tiempos Verbales</h2>
+<input id="t_present" placeholder="Present">
+<input id="t_past" placeholder="Past">
+<input id="t_participle" placeholder="Participle">
+<button type="button" id="btnAddTense">Agregar</button>
+<div id="tenseList"></div>
+</div>
+
+<!-- 8 -->
+<div class="section">
+<h2>8. Conversación</h2>
+<textarea id="conversationInput"></textarea>
+<button type="button" id="btnTokenConversation">Tokenizar</button>
+<div id="conversationPreview" class="preview"></div>
+</div>
+
+<!-- 9 -->
+<div class="section">
+<h2>9. Word Family</h2>
+<input id="wf_root" placeholder="create">
+<input id="wf_noun" placeholder="creation">
+<input id="wf_verb" placeholder="create">
+<input id="wf_adj" placeholder="creative">
+<input id="wf_adv" placeholder="creatively">
+<button type="button" id="btnAddWF">Agregar</button>
+<div id="wfList"></div>
+</div>
+
+<!-- 10 -->
+<div class="section">
+<h2>10. Exportación</h2>
+<button type="button" id="btnExportJSON">Exportar JSON</button>
+<div id="exportPreview" class="preview"></div>
+</div>
+
+</div>
+
+<script>
+
+let vocab=[],phrases=[],grammar=[],modals=[],tenses=[],wordFamilies=[];
+
+/* ========================= */
+/* TOKENIZADOR GENERAL       */
+/* ========================= */
+function tokenize(text, previewId){
+  const preview=document.getElementById(previewId);
+  preview.innerHTML="";
+  if(!text.trim()) return;
+  const tokens=text.match(/\w+|[.,!?;:]/g);
+  if(!tokens) return;
+  tokens.forEach(t=>{
+    const span=document.createElement("span");
+    span.textContent=t;
+    span.className="token";
+    preview.appendChild(span);
+  });
+}
+
+/* ========================= */
+/* EVENTOS                   */
+/* ========================= */
+
+document.getElementById("btnTokenParagraph")
+.addEventListener("click",()=>{
+  tokenize(
+    document.getElementById("paragraphInput").value,
+    "paragraphPreview"
+  );
+});
+
+document.getElementById("btnTokenConversation")
+.addEventListener("click",()=>{
+  tokenize(
+    document.getElementById("conversationInput").value,
+    "conversationPreview"
+  );
+});
+
+/* AGREGAR VOCAB */
+document.getElementById("btnAddVocab")
+.addEventListener("click",()=>{
+  const word=v_word.value;
+  if(!word) return;
+  vocab.push({
+    word,
+    type:v_type.value,
+    meaning:v_meaning.value
+  });
+  const div=document.createElement("div");
+  div.className="item";
+  div.textContent=word;
+  vocabList.appendChild(div);
+});
+
+/* PHRASAL */
+document.getElementById("btnAddPhrase")
+.addEventListener("click",()=>{
+  phrases.push({
+    phrase:p_phrase.value,
+    example:p_example.value
+  });
+  const div=document.createElement("div");
+  div.className="item";
+  div.textContent=p_phrase.value;
+  phraseList.appendChild(div);
+});
+
+/* GRAMMAR */
+document.getElementById("btnAddGrammar")
+.addEventListener("click",()=>{
+  grammar.push({
+    sentence:g_sentence.value,
+    explanation:g_explanation.value
+  });
+  const div=document.createElement("div");
+  div.className="item";
+  div.textContent=g_sentence.value;
+  grammarList.appendChild(div);
+});
+
+/* MODAL */
+document.getElementById("btnAddModal")
+.addEventListener("click",()=>{
+  modals.push({
+    modal:m_modal.value,
+    example:m_example.value
+  });
+  const div=document.createElement("div");
+  div.className="item";
+  div.textContent=m_modal.value;
+  modalList.appendChild(div);
+});
+
+/* TENSE */
+document.getElementById("btnAddTense")
+.addEventListener("click",()=>{
+  tenses.push({
+    present:t_present.value,
+    past:t_past.value,
+    participle:t_participle.value
+  });
+  const div=document.createElement("div");
+  div.className="item";
+  div.textContent=t_present.value;
+  tenseList.appendChild(div);
+});
+
+/* WORD FAMILY */
+document.getElementById("btnAddWF")
+.addEventListener("click",()=>{
+  wordFamilies.push({
+    root:wf_root.value,
+    noun:wf_noun.value,
+    verb:wf_verb.value,
+    adjective:wf_adj.value,
+    adverb:wf_adv.value
+  });
+  const div=document.createElement("div");
+  div.className="item";
+  div.textContent=wf_root.value;
+  wfList.appendChild(div);
+});
+
+/* EXPORT JSON */
+document.getElementById("btnExportJSON")
+.addEventListener("click",()=>{
+  const data={
+    meta:{
+      autor:autor.value,
+      nivel:nivel.value,
+      fecha:new Date().toISOString()
+    },
+    vocab,
+    phrases,
+    grammar,
+    modals,
+    tenses,
+    wordFamilies
+  };
+  exportPreview.textContent=
+    JSON.stringify(data,null,2);
+});
+
+</script>
+
+</body>
+</html>
