@@ -218,12 +218,20 @@
       </div>
       <!-- Previsualización y ayuda -->
       <div class="section">
-        <h2 style="color:#0b5fff;">Previsualizar JSON</h2>
+        <h2 style="color:#0b5fff;">Exportar Contenido</h2>
+        <div style="display:flex;gap:12px;align-items:flex-end;margin-bottom:15px;">
+          <div>
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Formato de exportación</label>
+            <select id="exportFormat" style="margin-top:0;">
+              <option value="html">Visor Interactivo (HTML)</option>
+              <option value="json">JSON Estructurado</option>
+            </select>
+          </div>
+          <button type="button" id="btnExportJSON">Generar y Guardar</button>
+        </div>
         <div id="exportPreview" class="preview"></div>
-        <button type="button" id="btnExportJSON">Generar y Guardar (XML + JSON)</button>
-        <button type="button" class="secondary">Previsualizar XML</button>
         <div class="mini" style="margin:18px 0 0 0;color:#444">
-          <b>Selecciona la carpeta base antes de guardar.</b>
+          <b>💡 El archivo se descargará automáticamente cuando hagas clic en "Generar y Guardar".</b>
         </div>
         <div id="guideSection" class="section" style="background:#f7f9fc;border:1px solid #e5ebf5;margin-top:18px;">
           <h2 style="color:#0b5fff;font-size:1.1rem;">Guía de uso y recomendaciones</h2>
@@ -293,13 +301,14 @@
 <script src="tokenizer.js?v=8"></script>
 <script src="vocabulario.js?v=8"></script>
 <script src="means.js?v=8"></script>
+<script src="exporter.js"></script>
 <script>
 // ============ TODO EL CÓDIGO DENTRO DE DOMContentLoaded ============
 document.addEventListener('DOMContentLoaded', function() {
   
-  // Variables globales
-  const phrases = [];
-  const vocabItems = [];
+  // Variables globales (accesibles para exporter.js)
+  window.phrases = [];
+  window.vocabItems = [];
 
   function formatTemplateDate(date) {
     return new Intl.DateTimeFormat('es-ES', {
@@ -513,7 +522,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const meaning = document.getElementById("p_meaning").value.trim();
     const context = document.getElementById("p_context").value.trim();
     if (!phrase) return;
-    phrases.push({ phrase, example, meaning, context });
+    window.phrases.push({ phrase, example, meaning, context });
     const div = document.createElement("div");
     div.className = "item";
     div.innerHTML = `<b>${phrase}</b>` +
@@ -954,7 +963,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const origin = vOrigin.value.trim();
     const examples = vExamples.value.trim();
     if (!word) return;
-    vocabItems.push({ word, type, meaning, origin, examples });
+    window.vocabItems.push({ word, type, meaning, origin, examples });
     const div = document.createElement("div");
     div.className = "item";
     div.innerHTML = `<b>${word}</b> <span style='color:#888;font-size:.95em;'>(${type})</span>` +
@@ -1065,75 +1074,11 @@ document.addEventListener('DOMContentLoaded', function() {
 
   updateExportAvailability();
 
+  // Exportar usando el módulo exporter.js
   if (btnExportJSON) {
     btnExportJSON.addEventListener("click", function() {
-      const theme = (document.getElementById("themeTitle")?.value || "").trim();
-      const author = (document.getElementById("author")?.value || "").trim();
-      const level = (document.getElementById("level")?.value || "A1").trim();
-      const dateValue = (document.getElementById("date")?.value || "").trim();
-
-      if (!theme) {
-        const exportPreview = document.getElementById("exportPreview");
-        if (exportPreview) {
-          exportPreview.textContent = "⚠ Debes completar el campo Tema (item 1) antes de guardar.";
-        }
-        if (themeTitleInput) {
-          themeTitleInput.focus();
-          themeTitleInput.style.borderColor = "#b30000";
-        }
-        return;
-      }
-
-      if (themeTitleInput) {
-        themeTitleInput.style.borderColor = "";
-      }
-
-      const slugify = (text) => (text || "")
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, "_")
-        .replace(/^_+|_+$/g, "")
-        .slice(0, 40) || "tema";
-
-      const now = new Date();
-      const stamp = `${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, "0")}${String(now.getDate()).padStart(2, "0")}_${String(now.getHours()).padStart(2, "0")}${String(now.getMinutes()).padStart(2, "0")}${String(now.getSeconds()).padStart(2, "0")}`;
-      const fileBaseName = `contenido_${level}_${slugify(theme)}_${stamp}`;
-      const fileName = `${fileBaseName}.json`;
-
-      const extractItems = (listId) => Array.from(document.querySelectorAll(`#${listId} .item`)).map(el => el.innerText.trim()).filter(Boolean);
-
-      const payload = {
-        metadata: {
-          theme,
-          author,
-          level,
-          date: dateValue,
-          generated_at: now.toISOString(),
-          resumen_nombre: fileBaseName
-        },
-        vocabulary: vocabItems,
-        phrasal_verbs: phrases,
-        modal_verbs: extractItems("modalList"),
-        verb_tenses: extractItems("tenseList"),
-        grammar: extractItems("grammarList"),
-        word_family: extractItems("wfList")
-      };
-
-      const exportPreview = document.getElementById("exportPreview");
-      if (exportPreview) {
-        exportPreview.textContent = JSON.stringify(payload, null, 2);
-      }
-
-      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement("a");
-      link.href = url;
-      link.download = fileName;
-      document.body.appendChild(link);
-      link.click();
-      link.remove();
-      URL.revokeObjectURL(url);
+      const formatType = document.getElementById("exportFormat")?.value || "html";
+      window.exportContent({ formatType });
     });
   }
   
