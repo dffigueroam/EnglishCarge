@@ -324,18 +324,6 @@ function tokenize(){
     window.lastTokens = tokens;
     tokens.forEach(token => {
       const word = cleanWord(token.text);
-      if (
-        spanishWords.includes(word) &&
-        !spanishExceptions.includes(word)
-      ) {
-        // Mark Spanish words with strikethrough
-        const span = document.createElement("span");
-        span.className = "token strikethrough";
-        span.textContent = token.text;
-        preview.appendChild(span);
-        preview.appendChild(document.createTextNode(" "));
-        return;
-      }
 
       if(!isEnabled || !isEnabled(token.type)){
         preview.appendChild(document.createTextNode(token.text + " "));

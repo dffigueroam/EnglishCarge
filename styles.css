@@ -205,13 +205,19 @@ button:hover {
 
 .token {
   display: inline-block;
-  margin: 4px;
-  padding: 4px 8px;
-  border-radius: 6px;
+  margin: 1px 2px;
+  padding: 2px 6px;
+  border-radius: 4px;
   font-weight: 600;
   color: #000;
   background: var(--color-noun);
   opacity: 0.8;
+}
+
+.token.hidden {
+  background: transparent !important;
+  color: var(--text-primary) !important;
+  opacity: 1 !important;
 }
 
 .item {

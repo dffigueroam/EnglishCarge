@@ -11,9 +11,13 @@
   // 1. FUNCIÓN PRINCIPAL DE EXPORTACIÓN
   // ============================================================
   window.exportContent = function(options = {}) {
+    console.log("exportContent llamado", options);
+    
     const theme = (document.getElementById("themeTitle")?.value || "").trim();
     const author = (document.getElementById("author")?.value || "").trim();
     const level = (document.getElementById("level")?.value || "A1").trim();
+
+    console.log("Datos:", { theme, author, level });
 
     if (!theme) {
       alert("⚠ Debes completar el campo Tema (item 1) antes de exportar.");
@@ -22,6 +26,8 @@
     }
 
     const formatType = options.formatType || document.getElementById("exportFormat")?.value || "html";
+
+    console.log("Formato seleccionado:", formatType);
 
     if (formatType === "html") {
       exportAsHTML({ theme, author, level });
@@ -34,24 +40,37 @@
   // 2. EXPORTAR COMO HTML INTERACTIVO
   // ============================================================
   function exportAsHTML({ theme, author, level }) {
+    console.log("exportAsHTML iniciado");
+    
     const now = new Date();
     const ddMmYyyy = `${String(now.getDate()).padStart(2, '0')}_${String(now.getMonth() + 1).padStart(2, '0')}_${now.getFullYear()}`;
     const fileName = `contenido_${slugify(theme)}_${ddMmYyyy}.html`;
 
+    console.log("Nombre de archivo:", fileName);
+
     // Recopilar contenido desde index
     const content = getContentFromIndex();
+    console.log("Contenido recopilado:", content);
 
     // Generar HTML
-    const html = generateInteractiveHTML({
-      theme,
-      author,
-      level,
-      content,
-      generatedAt: now.toISOString()
-    });
+    try {
+      const html = generateInteractiveHTML({
+        theme,
+        author,
+        level,
+        content,
+        generatedAt: now.toISOString()
+      });
 
-    // Descargar
-    downloadFile(html, fileName, "text/html");
+      console.log("HTML generado, longitud:", html.length);
+
+      // Descargar
+      downloadFile(html, fileName, "text/html");
+      console.log("Descarga iniciada");
+    } catch (error) {
+      console.error("Error al generar HTML:", error);
+      alert("Error al generar el archivo: " + error.message);
+    }
   }
 
   // ============================================================
@@ -79,6 +98,7 @@
       verb_tenses: content.verb_tenses,
       grammar: content.grammar,
       word_family: content.word_family,
+      section_titles: content.section_titles || {},
       paragraph: content.paragraph,
       conversation: content.conversation
     };
@@ -88,46 +108,207 @@
   }
 
   // ============================================================
-  // 4. RECOPILAR CONTENIDO DEL INDEX
+  // 4. RECOPILAR CONTENIDO DEL INDEX (DIRECTAMENTE DEL DOM)
   // ============================================================
   function getContentFromIndex() {
     const extractListItems = (listId) => {
       const container = document.getElementById(listId);
       if (!container) return [];
       return Array.from(container.querySelectorAll(".item"))
-        .map(el => el.innerText.trim())
-        .filter(Boolean);
+        .map(el => ({
+          text: el.textContent.trim(),
+          html: el.innerHTML
+        }))
+        .filter(item => item.text);
+    };
+
+    const extractWordFamilyItems = () => {
+      const container = document.getElementById("wfList");
+      if (!container) return [];
+      return Array.from(container.querySelectorAll(".item"))
+        .map(el => ({
+          text: el.textContent.trim(),
+          html: el.outerHTML,
+          preserveLayout: true
+        }))
+        .filter(item => item.text);
     };
 
     // Para párrafo y conversación, buscar primero en preview (tokenizado), luego en input
     const getParagraphContent = () => {
       const preview = document.getElementById("paragraphPreview");
-      if (preview && preview.innerHTML.trim()) return preview.innerHTML;
+      if (preview && preview.innerHTML.trim()) {
+        return {
+          html: preview.innerHTML,
+          text: preview.textContent.trim()
+        };
+      }
       const input = document.getElementById("paragraphInput");
-      return input ? input.value.trim() : "";
+      if (input && input.value.trim()) {
+        return {
+          html: escapeHtml(input.value.trim()),
+          text: input.value.trim()
+        };
+      }
+      return { html: "", text: "" };
     };
 
     const getConversationContent = () => {
       const preview = document.getElementById("conversationPreview");
-      if (preview && preview.innerHTML.trim()) return preview.innerHTML;
+      if (preview && preview.innerHTML.trim()) {
+        return {
+          html: preview.innerHTML,
+          text: preview.textContent.trim()
+        };
+      }
       const input = document.getElementById("conversationInput");
-      return input ? input.value.trim() : "";
+      if (input && input.value.trim()) {
+        return {
+          html: escapeHtml(input.value.trim()),
+          text: input.value.trim()
+        };
+      }
+      return { html: "", text: "" };
     };
 
     return {
-      vocabulary: window.vocabItems || [],
-      phrasal_verbs: window.phrases || [],
+      vocabulary: extractListItems("vocabList"),      // Leer del DOM, no del array
+      phrasal_verbs: extractListItems("phraseList"),  // Leer del DOM, no del array
       modal_verbs: extractListItems("modalList"),
       verb_tenses: extractListItems("tenseList"),
       grammar: extractListItems("grammarList"),
-      word_family: extractListItems("wfList"),
+      word_family: extractWordFamilyItems(),
+      section_titles: {
+        grammar: (document.getElementById("g_title")?.value || "").trim(),
+        paragraph: (document.getElementById("paragraph_title")?.value || "").trim(),
+        conversation: (document.getElementById("conversation_title")?.value || "").trim()
+      },
       paragraph: getParagraphContent(),
       conversation: getConversationContent()
     };
   }
 
   // ============================================================
-  // 5. ESTADO DE LA GUÍA DE COLORES
+  // 5. CREAR ÍNDICE DE REFERENCIAS CON DATA ATTRIBUTES
+  // ============================================================
+  function createRefIndex(content) {
+    const refIndex = [];
+    let refId = 0;
+
+    // Procesar Vocabulario
+    if (content.vocabulary && Array.isArray(content.vocabulary)) {
+      content.vocabulary.forEach(item => {
+        const text = (item.text || item || '').toString().trim();
+        if (text) {
+          refIndex.push({
+            id: `ref-${refId++}`,
+            term: text.split(/[\s,;]+/)[0],
+            text: text,
+            definition: item.definition || item.description || '',
+            example: item.example || item.example_sentence || '',
+            type: 'vocab'
+          });
+        }
+      });
+    }
+
+    // Procesar Phrasal Verbs
+    if (content.phrasal_verbs && Array.isArray(content.phrasal_verbs)) {
+      content.phrasal_verbs.forEach(item => {
+        const text = (item.text || item || '').toString().trim();
+        if (text) {
+          refIndex.push({
+            id: `ref-${refId++}`,
+            term: text.split(/[\s,;]+/)[0],
+            text: text,
+            definition: item.definition || item.description || '',
+            example: item.example || item.example_sentence || '',
+            type: 'phrasal'
+          });
+        }
+      });
+    }
+
+    // Procesar Gramática
+    if (content.grammar && Array.isArray(content.grammar)) {
+      content.grammar.forEach(item => {
+        const text = (item.text || item || '').toString().trim();
+        if (text) {
+          refIndex.push({
+            id: `ref-${refId++}`,
+            term: text.split(/[\s,;]+/)[0],
+            text: text,
+            definition: item.definition || item.description || '',
+            example: item.example || item.example_sentence || '',
+            type: 'grammar'
+          });
+        }
+      });
+    }
+
+    return refIndex;
+  }
+
+  // ============================================================
+  // 6. PROCESAR CONTENIDO PARA AGREGAR REFERENCIAS
+  // ============================================================
+  function processContentWithReferences(content, refIndex) {
+    if (!refIndex || refIndex.length === 0) {
+      return content;
+    }
+
+    // Procesar párrafo
+    if (content.paragraph && content.paragraph.html) {
+      content.paragraph.html = wrapTermsWithReferences(content.paragraph.html, refIndex);
+    }
+
+    // Procesar conversación
+    if (content.conversation && content.conversation.html) {
+      content.conversation.html = wrapTermsWithReferences(content.conversation.html, refIndex);
+    }
+
+    return content;
+  }
+
+  // ============================================================
+  // 7. ENVOLVER TÉRMINOS CON SPANS DE REFERENCIA
+  // ============================================================
+  function wrapTermsWithReferences(html, refIndex) {
+    if (!refIndex || refIndex.length === 0 || !html) {
+      return html;
+    }
+
+    let result = html;
+
+    // Crear mapa de referencias ordenadas por longitud (más largas primero)
+    const sortedRefs = refIndex
+      .filter(ref => ref.term && ref.term.trim())
+      .sort((a, b) => b.term.length - a.term.length);
+
+    sortedRefs.forEach(ref => {
+      // Crear regex para buscar palabras completas (case insensitive)
+      const escapedTerm = ref.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const regex = new RegExp(
+        `\\b${escapedTerm}\\b`,
+        'gi'
+      );
+
+      // Solo reemplazar si el término no está ya dentro de un span de referencia
+      result = result.replace(regex, (match) => {
+        // Verificar que no esté ya dentro de un ref-link
+        const beforeMatch = result.substring(0, result.indexOf(match));
+        if (beforeMatch.lastIndexOf('<span class="ref-link"') > beforeMatch.lastIndexOf('</span>')) {
+          return match; // Ya está wrapped, no hacer nada
+        }
+        return `<span class="ref-link" data-ref-id="${ref.id}" title="${escapeHtml(ref.text)}">${match}</span>`;
+      });
+    });
+
+    return result;
+  }
+
+  // ============================================================
+  // 8. ESTADO DE LA GUÍA DE COLORES
   // ============================================================
   function getColorGuideState() {
     const guide = {};
@@ -147,6 +328,12 @@
   // ============================================================
   function generateInteractiveHTML({ theme, author, level, content, generatedAt }) {
     const colorGuide = getColorGuideState();
+    
+    // Crear índice de referencias
+    const refIndex = createRefIndex(content);
+    
+    // Procesar contenido para agregar referencias
+    const processedContent = processContentWithReferences(content, refIndex);
 
     const colorMap = {
       noun: { bg: "#2E86DE", text: "#ffffff" },
@@ -380,18 +567,18 @@
 
     .token {
       display: inline-block;
-      padding: 2px 6px;
-      border-radius: 3px;
-      margin: 0 2px;
+      padding: 1px 5px;
+      border-radius: 2px;
+      margin: 0 1px;
       font-weight: 500;
       cursor: help;
       transition: opacity 0.3s;
     }
 
     .token.hidden {
-      opacity: 0.3;
-      background-color: #e0e0e0 !important;
-      color: #999 !important;
+      opacity: 1 !important;
+      background-color: transparent !important;
+      color: inherit !important;
     }
 
     ${cssTokens}
@@ -463,6 +650,60 @@
       font-style: italic;
     }
 
+    mark {
+      background-color: #FFD700;
+      color: #000;
+      font-weight: bold;
+      padding: 1px 3px;
+      border-radius: 2px;
+    }
+
+    .ref-link {
+      color: #0b5fff;
+      text-decoration: underline dotted #0b5fff;
+      cursor: pointer;
+      font-weight: 500;
+      transition: background-color 0.2s ease;
+    }
+
+    .ref-link:hover {
+      background-color: #eff3ff;
+      border-radius: 2px;
+    }
+
+    .ref-popup {
+      position: fixed;
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 12px 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      max-width: 300px;
+      z-index: 10000;
+      display: none;
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    .ref-popup.show {
+      display: block;
+    }
+
+    .ref-popup-close {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      background: none;
+      border: none;
+      font-size: 1.2rem;
+      cursor: pointer;
+      color: #999;
+    }
+
+    .ref-popup-close:hover {
+      color: #333;
+    }
+
     @media print {
       body {
         background: white;
@@ -474,6 +715,9 @@
       .token {
         background-color: transparent !important;
         color: black !important;
+      }
+      .ref-popup {
+        display: none !important;
       }
     }
   </style>
@@ -505,85 +749,81 @@
       </div>
 
       <!-- VOCABULARIO -->
-      ${content.vocabulary.length > 0 ? `
-        <div class="section">
-          <h2>📚 Vocabulario</h2>
-          ${content.vocabulary.map((vocab, idx) => `
-            <div class="item">
-              <strong>${escapeHtml(vocab.word || '')}</strong> 
-              ${vocab.type ? `<em>(${vocab.type})</em>` : ''}
-              ${vocab.meaning ? `— ${escapeHtml(vocab.meaning)}` : ''}
-              ${vocab.context ? `<br><small>Contexto: ${escapeHtml(vocab.context)}</small>` : ''}
-            </div>
+      <div class="section">
+        <h2>📚 Vocabulario</h2>
+        ${content.vocabulary && content.vocabulary.length > 0 ? `
+          ${content.vocabulary.map((item) => `
+            <div class="item">${item.html || escapeHtml(item.text || item)}</div>
           `).join('')}
-        </div>
-      ` : ''}
+        ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
+      </div>
 
       <!-- PHRASAL VERBS -->
-      ${content.phrasal_verbs.length > 0 ? `
-        <div class="section">
-          <h2>🔗 Phrasal Verbs</h2>
-          ${content.phrasal_verbs.map(pv => `
-            <div class="item">${escapeHtml(pv)}</div>
+      <div class="section">
+        <h2>🔗 Phrasal Verbs</h2>
+        ${content.phrasal_verbs && content.phrasal_verbs.length > 0 ? `
+          ${content.phrasal_verbs.map(item => `
+            <div class="item">${item.html || escapeHtml(item.text || item)}</div>
           `).join('')}
-        </div>
-      ` : ''}
+        ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
+      </div>
 
       <!-- VERBOS MODALES -->
-      ${content.modal_verbs.length > 0 ? `
-        <div class="section">
-          <h2>🎯 Verbos Modales</h2>
-          ${content.modal_verbs.map(mv => `
-            <div class="item">${escapeHtml(mv)}</div>
+      <div class="section">
+        <h2>🎯 Verbos Modales</h2>
+        ${content.modal_verbs && content.modal_verbs.length > 0 ? `
+          ${content.modal_verbs.map(item => `
+            <div class="item">${item.html || escapeHtml(item.text || item)}</div>
           `).join('')}
-        </div>
-      ` : ''}
+        ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
+      </div>
 
       <!-- TIEMPOS VERBALES -->
-      ${content.verb_tenses.length > 0 ? `
-        <div class="section">
-          <h2>⏰ Tiempos Verbales</h2>
-          ${content.verb_tenses.map(vt => `
-            <div class="item">${escapeHtml(vt)}</div>
+      <div class="section">
+        <h2>⏰ Tiempos Verbales</h2>
+        ${content.verb_tenses && content.verb_tenses.length > 0 ? `
+          ${content.verb_tenses.map(item => `
+            <div class="item">${item.html || escapeHtml(item.text || item)}</div>
           `).join('')}
-        </div>
-      ` : ''}
+        ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
+      </div>
 
       <!-- GRAMÁTICA -->
-      ${content.grammar.length > 0 ? `
-        <div class="section">
-          <h2>✍️ Gramática</h2>
-          ${content.grammar.map(gram => `
-            <div class="item">${escapeHtml(gram)}</div>
+      <div class="section">
+        <h2>✍️ Gramática</h2>
+        ${content.section_titles?.grammar ? `<h3 style="margin:6px 0 12px 0;color:#333;font-size:1.08rem;">${escapeHtml(content.section_titles.grammar)}</h3>` : ''}
+        ${content.grammar && content.grammar.length > 0 ? `
+          ${content.grammar.map(item => `
+            <div class="item">${item.html || escapeHtml(item.text || item)}</div>
           `).join('')}
-        </div>
-      ` : ''}
+        ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
+      </div>
 
       <!-- WORD FAMILY -->
-      ${content.word_family.length > 0 ? `
-        <div class="section">
-          <h2>🌳 Familias de Palabras</h2>
-          ${content.word_family.map(wf => `
-            <div class="item">${escapeHtml(wf)}</div>
+      <div class="section">
+        <h2>🌳 Familias de Palabras</h2>
+        ${content.word_family && content.word_family.length > 0 ? `
+          ${content.word_family.map(item => `
+            ${item.preserveLayout ? (item.html || '') : `<div class="item">${item.html || escapeHtml(item.text || item)}</div>`}
           `).join('')}
-        </div>
-      ` : ''}
+        ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
+      </div>
 
       <!-- PÁRRAFO -->
-      ${content.paragraph ? `
-        <div class="section">
-          <h2>📖 Párrafo</h2>
-          <div class="item">${escapeHtml(content.paragraph)}</div>
-        </div>
-      ` : ''}
+      <div class="section">
+        <h2>${escapeHtml(content.section_titles?.paragraph || '📖 Párrafo')}</h2>
+        ${processedContent.paragraph && processedContent.paragraph.html && processedContent.paragraph.html.trim() ? `
+          <div class="item">${processedContent.paragraph.html}</div>
+        ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
+      </div>
 
       <!-- CONVERSACIÓN -->
-      ${content.conversation ? `
-        <div class="section">
-          <h2>💬 Conversación</h2>
-          <div class="item">${escapeHtml(content.conversation)}</div>
-        </div>
-      ` : ''}
+      <div class="section">
+        <h2>${escapeHtml(content.section_titles?.conversation || '💬 Conversación')}</h2>
+        ${processedContent.conversation && processedContent.conversation.html && processedContent.conversation.html.trim() ? `
+          <div class="item">${processedContent.conversation.html}</div>
+        ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
+      </div>
 
       <!-- RECOMENDACIONES -->
       <div class="recommendations">
@@ -627,6 +867,59 @@
       e.clipboardData.setData("text/plain", selectedText);
       e.clipboardData.setData("text/html", selectedText);
       e.preventDefault();
+    });
+
+    // ============================================================
+    // REFERENCES SYSTEM
+    // ============================================================
+    window.refIndex = ${JSON.stringify(refIndex || [])};
+
+    function displayReference(refId, x, y) {
+      const ref = window.refIndex.find(r => r.id === refId);
+      if (!ref) return;
+
+      let existingPopup = document.querySelector('.ref-popup');
+      if (existingPopup) {
+        existingPopup.remove();
+      }
+
+      const popup = document.createElement('div');
+      popup.className = 'ref-popup show';
+      popup.innerHTML = \`
+        <button class="ref-popup-close" onclick="this.parentElement.remove()">×</button>
+        <div style="padding-right: 20px;">
+          <strong style="color: #0b5fff;">\${ref.term || ref.id}</strong>
+          <div style="margin-top: 8px; color: #555;">
+            \${ref.definition || ref.description || 'No definition available'}
+          </div>
+          \${ref.example ? '<div style="margin-top: 8px; font-style: italic; color: #777;">Example: ' + ref.example + '</div>' : ''}
+        </div>
+      \`;
+
+      popup.style.left = x + 'px';
+      popup.style.top = y + 'px';
+      document.body.appendChild(popup);
+
+      // Auto-cierre al hacer click fuera
+      setTimeout(() => {
+        document.addEventListener('click', function closePopup(e) {
+          if (!popup.contains(e.target) && !e.target.classList.contains('ref-link')) {
+            popup.remove();
+            document.removeEventListener('click', closePopup);
+          }
+        });
+      }, 0);
+    }
+
+    // Event delegation para referencias
+    document.addEventListener('click', function(e) {
+      if (e.target.classList.contains('ref-link')) {
+        const refId = e.target.dataset.refId;
+        const rect = e.target.getBoundingClientRect();
+        const x = rect.left + window.scrollX;
+        const y = rect.bottom + window.scrollY + 5;
+        displayReference(refId, x, y);
+      }
     });
   </script>
 </body>

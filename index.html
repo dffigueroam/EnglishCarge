@@ -140,6 +140,7 @@
       <!-- 4. Gramática -->
       <div class="section">
         <h2>4. Gramática</h2>
+        <input id="g_title" placeholder="Título del ítem 4 (subtítulo relacionado con el tema)">
         <textarea id="g_sentence" placeholder="Frase"></textarea>
         <textarea id="g_explanation" placeholder="Explicación"></textarea>
         <div style="margin-top:8px;display:flex;gap:8px;">
@@ -152,6 +153,7 @@
       <!-- 5. Cuento o parte de historia de un Libros -->
       <div class="section">
         <h2>5. Cuento o parte de historia de un Libros</h2>
+        <input id="paragraph_title" placeholder="Título del ítem 5 (subtítulo relacionado con el tema)">
         <textarea id="paragraphInput"></textarea>
         <button type="button" id="btnTokenParagraph">Tokenizar</button>
         <div id="paragraphPreview" class="preview" data-tokenized="true"></div>
@@ -181,7 +183,8 @@
       </div>
       <!-- 8. Conversación -->
       <div class="section">
-        <h2>8. Dialogos de Peliculas o Canciones</h2>
+        <h2>8. Peliculas - Canciones</h2>
+        <input id="conversation_title" placeholder="Título del ítem 8 (subtítulo relacionado con el tema)">
         <textarea id="conversationInput"></textarea>
         <button type="button" id="btnTokenConversation">Tokenizar</button>
         <div id="conversationPreview" class="preview" data-tokenized="true"></div>
@@ -213,6 +216,7 @@
             <input id="wf_adv_mean" placeholder="Significado adverbio">
           </div>
         </div>
+        <textarea id="wf_example" placeholder="Ejemplo manual (se guarda en el contenido del item 9)" style="margin-bottom:8px;min-height:64px;"></textarea>
         <button type="button" id="btnAddWF">Agregar</button>
         <div id="wfList"></div>
       </div>
@@ -433,6 +437,14 @@ document.addEventListener('DOMContentLoaded', function() {
       if (tPresent) tPresent.style.borderColor = '';
       if (tenseStatus) tenseStatus.textContent = '';
 
+      // Limpiar subtítulos de ítems 4, 5 y 8
+      const gTitle = document.getElementById('g_title');
+      const paragraphTitle = document.getElementById('paragraph_title');
+      const conversationTitle = document.getElementById('conversation_title');
+      if (gTitle) gTitle.value = '';
+      if (paragraphTitle) paragraphTitle.value = '';
+      if (conversationTitle) conversationTitle.value = '';
+
       // Limpiar campos del ítem 9 (Word Family)
       const wfRoot = document.getElementById('wf_root');
       const wfStatus = document.getElementById('wfStatus');
@@ -440,7 +452,8 @@ document.addEventListener('DOMContentLoaded', function() {
         'wf_noun', 'wf_noun_ctx', 'wf_noun_mean',
         'wf_verb', 'wf_verb_ctx', 'wf_verb_mean',
         'wf_adj', 'wf_adj_ctx', 'wf_adj_mean',
-        'wf_adv', 'wf_adv_ctx', 'wf_adv_mean'
+        'wf_adv', 'wf_adv_ctx', 'wf_adv_mean',
+        'wf_example'
       ];
       if (wfRoot) wfRoot.value = '';
       wfIds.forEach((id) => {
@@ -455,16 +468,14 @@ document.addEventListener('DOMContentLoaded', function() {
   document.querySelectorAll('#colorGuideBar input[type="checkbox"]').forEach(function(checkbox) {
     checkbox.addEventListener('change', function() {
       const type = this.getAttribute('data-type');
-      const show = this.checked;
       document.querySelectorAll('.token.' + type).forEach(function(el) {
-        el.style.display = show ? 'inline-block' : 'none';
+        if (checkbox.checked) {
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
       });
     });
-  });
-  
-  // Mostrar todos los tokens por defecto (todos los checkboxes están checked)
-  document.querySelectorAll('.token').forEach(function(token) {
-    token.style.display = 'inline-block';
   });
 
   // 3️⃣ Phrasal Verbs: autocompletar desde phrasal-data-{level}.json
@@ -740,6 +751,7 @@ document.addEventListener('DOMContentLoaded', function() {
   const wfAdv = document.getElementById("wf_adv");
   const wfAdvCtx = document.getElementById("wf_adv_ctx");
   const wfAdvMean = document.getElementById("wf_adv_mean");
+  const wfExample = document.getElementById("wf_example");
   const wfStatus = document.getElementById("wfStatus");
 
   function normalizeOrNull(value) {
@@ -853,6 +865,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const advValue = normalizeOrNull(wfAdv ? wfAdv.value : "");
       const advCtxValue = normalizeOrNull(wfAdvCtx ? wfAdvCtx.value : "");
       const advMeanValue = normalizeOrNull(wfAdvMean ? wfAdvMean.value : "");
+      const exampleValue = (wfExample ? wfExample.value : "").trim();
 
       const formatWordFamilyPart = (value, ctx, mean) => {
         if (value === "null") return "<b>null</b>";
@@ -871,14 +884,54 @@ document.addEventListener('DOMContentLoaded', function() {
         return `<b>${value}</b> (${normalizedCtx} / ${prettyMean})`;
       };
 
+      // Función para resaltar el root dentro de una palabra
+      const highlightRoot = (word, root) => {
+        if (word === "null" || root === "null") return word;
+        const rootLower = root.toLowerCase();
+        const wordLower = word.toLowerCase();
+        
+        // Buscar el root dentro de la palabra
+        const idx = wordLower.indexOf(rootLower);
+        if (idx === -1) return word; // Si no encuentra, devuelve la palabra sin resaltar
+        
+        const before = word.substring(0, idx);
+        const highlighted = word.substring(idx, idx + root.length);
+        const after = word.substring(idx + root.length);
+        
+        return `${before}<mark style="background-color:#FFD700;color:#000;font-weight:bold;padding:1px 3px;border-radius:2px;">${highlighted}</mark>${after}`;
+      };
+
       const div = document.createElement("div");
       div.className = "item";
+      div.style.cssText = "display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr 1fr;gap:12px;align-items:center;padding:15px;background:#f9f9f9;border-radius:8px;overflow-wrap:anywhere;";
+      
+      const createColumnHTML = (label, color, word, ctx, mean, root) => {
+        const highlighted = highlightRoot(word, root);
+        const ctxDisplay = ctx !== "null" ? `<div style="font-size:0.85em;color:#666;margin-top:4px;">${ctx}</div>` : "";
+        const meanDisplay = mean !== "null" ? `<div style="font-size:0.85em;color:#444;margin-top:4px;font-style:italic;">${mean}</div>` : "";
+        
+        return `
+          <div style="border: 2px solid ${color}; padding:10px; border-radius:6px; background:white;">
+            <div style="font-weight:500;color:${color};margin-bottom:6px;font-size:0.95em;">${label}</div>
+            <div style="font-size:1.1em;font-weight:600;">${highlighted}</div>
+            ${ctxDisplay}
+            ${meanDisplay}
+          </div>
+        `;
+      };
+
       div.innerHTML =
-        `<span style='color:#0b5fff;font-weight:500;'>Root:</span> <b>${rootValue}</b>` +
-        ` | <span style='color:#16A085;font-weight:500;'>Noun:</span> ${formatWordFamilyPart(nounValue, nounCtxValue, nounMeanValue)}` +
-        ` | <span style='color:#a35768;font-weight:500;'>Verb:</span> ${formatVerbPart(verbValue, verbCtxValue, verbMeanValue)}` +
-        ` | <span style='color:#F39C12;font-weight:500;'>Adjective:</span> ${formatWordFamilyPart(adjValue, adjCtxValue, adjMeanValue)}` +
-        ` | <span style='color:#34495E;font-weight:500;'>Adverb:</span> ${formatWordFamilyPart(advValue, advCtxValue, advMeanValue)}`;
+        `<div style="display:flex;align-items:center;justify-content:space-between;min-height:100%;padding:15px;border-radius:6px;gap:12px;">
+          <div style="font-size:1.4em;font-weight:bold;color:#333;text-align:center;word-break:break-word;line-height:1.2;">${rootValue}</div>
+          <div style="font-size:2.5em;color:#0b5fff;font-weight:bold;margin-right:auto;">→</div>
+        </div>` +
+        createColumnHTML("Noun", "#2E86DE", nounValue, nounCtxValue, nounMeanValue, rootValue) +
+        createColumnHTML("Verb", "#e03e2c", verbValue, verbCtxValue, verbMeanValue, rootValue) +
+        createColumnHTML("Adjective", "#a35768", adjValue, adjCtxValue, adjMeanValue, rootValue) +
+        createColumnHTML("Adverb", "#34495E", advValue, advCtxValue, advMeanValue, rootValue) +
+        (exampleValue
+          ? `<div style="grid-column:1 / -1;margin-top:4px;padding:10px 12px;border:1px solid #dfe6f2;border-radius:6px;background:#fff;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;"><span style="font-weight:600;color:#0b5fff;">Ejemplo:</span> ${exampleValue}</div>`
+          : "");
 
       const wfList = document.getElementById("wfList");
       if (wfList) wfList.appendChild(div);
@@ -896,6 +949,7 @@ document.addEventListener('DOMContentLoaded', function() {
       if (wfAdv) wfAdv.value = "";
       if (wfAdvCtx) wfAdvCtx.value = "";
       if (wfAdvMean) wfAdvMean.value = "";
+      if (wfExample) wfExample.value = "";
       if (wfStatus) {
         wfStatus.textContent = "✔ Word family agregada correctamente.";
         wfStatus.style.color = '#0b5fff';
