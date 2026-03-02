@@ -74,7 +74,16 @@ function detectWordType(word, entry) {
 window.findVocabularyEntry = findVocabularyEntry;
 window.detectWordType = detectWordType;
 window.loadVocabularyData = loadVocabularyData;
-window.vocabularyMap = vocabWordEntriesMap;
 
-// Llama esto en DOMContentLoaded
-document.addEventListener('DOMContentLoaded', loadVocabularyData);
+// Exposición global de vocabWordEntriesMap mediante property descriptor
+// para que siempre apunte al mapa actual, no a una copia
+Object.defineProperty(window, 'vocabularyMap', {
+  get() {
+    return vocabWordEntriesMap;
+  },
+  enumerable: true,
+  configurable: true
+});
+
+// No cargar automáticamente aquí - se llama desde index.html
+// cuando el nivel está listo

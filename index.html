@@ -5,7 +5,7 @@
 <title>ChargeLearn – NLP Completo</title>
 
 
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=9">
 
 <body class="academic">
 
@@ -16,8 +16,12 @@
 
   <div class="container" style="width:100%;max-width:1100px;margin:0 auto;">
     <div style="width:100%;min-width:0;">
+      <!-- Toggle Dark Mode -->
+      <div style="position: fixed; top: 10px; right: 20px; z-index: 1001;">
+        <button id="darkModeToggle" style="padding: 8px 16px; border-radius: 6px; font-size: 0.9rem; cursor: pointer;">🌙 Dark Mode</button>
+      </div>
       <!-- Encabezado y guía de uso -->
-      <div class="section" style="background:#fffbe7;border:1.5px solid #ffe08a;margin-bottom:28px;">
+      <div class="section" style="background:#fffbe7; border:1.5px solid #ffe08a; margin-bottom:28px;" id="headerSection">
         <h1 style="color:#0b5fff;font-size:1.35rem;margin:0 0 8px 0;">Plantilla para crear Contenido – English's Content</h1>
         <div class="hint" style="color:#555;font-size:.97rem;margin-bottom:10px;">
           1) Pulsa <b>Elegir carpeta base</b> → 2) Diligencia el formulario → 3) <b>Generar y Guardar</b>.<br>
@@ -55,21 +59,35 @@
       </div>
       <div class="section">
         <h2>1. Información General</h2>
-        <label>Autor</label>
-        <input id="author" type="text" value="" placeholder="Nombre del autor" />
-        <label>Nivel</label>
-        <select id="level">
-          <option value="A1">A1</option>
-          <option value="A2">A2</option>
-          <option value="B1">B1</option>
-          <option value="B2">B2</option>
-          <option value="C1">C1</option>
-          <option value="C2">C2</option>
-          <option value="C3">C3 (Profesional/Especializado)</option>
-        </select>
-        <label>Fecha</label>
-        <input id="date" type="text" readonly />
-        <button id="lockAuthor">Bloquear autor</button>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end;">
+          <div style="grid-column:1 / -1;">
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Tema</label>
+            <input id="themeTitle" type="text" value="" placeholder="Tema principal (ej: Travel and Culture)" style="margin-top:0;" />
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Autor</label>
+            <input id="author" type="text" value="" placeholder="Nombre del autor" style="margin-top:0;" />
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Nivel</label>
+            <select id="level" style="margin-top:0;">
+              <option value="A1">A1</option>
+              <option value="A2">A2</option>
+              <option value="B1">B1</option>
+              <option value="B2">B2</option>
+              <option value="C1">C1</option>
+              <option value="C2">C2</option>
+              <option value="C3">C3 (Profesional/Especializado)</option>
+            </select>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Fecha</label>
+            <input id="date" type="text" readonly style="margin-top:0;" />
+          </div>
+          <div style="display:flex;align-items:flex-end;">
+            <button id="lockAuthor" style="margin-top:0;width:100%;">Bloquear autor</button>
+          </div>
+        </div>
       </div>
       </div>
       <!-- 2. Vocabulario -->
@@ -111,6 +129,7 @@
         <h2>3. Phrasal Verbs</h2>
         <div style="display:flex;flex-direction:column;gap:8px;max-width:600px;">
           <input id="p_phrase" placeholder="look for">
+          <div id="phraseStatus" style="min-height:22px;font-size:.98em;color:#0b5fff;margin:2px 0 0 0;"></div>
           <textarea id="p_example" placeholder="Ejemplo"></textarea>
           <textarea id="p_meaning" placeholder="Significado"></textarea>
           <input id="p_context" placeholder="Contexto">
@@ -142,7 +161,10 @@
         <h2>6. Verbos Modales</h2>
         <div style="display:flex;flex-direction:column;gap:8px;max-width:600px;">
           <input id="m_modal" placeholder="must">
-          <textarea id="m_example"></textarea>
+          <div id="modalStatus" style="min-height:22px;font-size:.98em;color:#0b5fff;margin:2px 0 0 0;"></div>
+          <textarea id="m_example" placeholder="Ejemplo"></textarea>
+          <textarea id="m_meaning" placeholder="Significado"></textarea>
+          <input id="m_context" placeholder="Contexto">
           <button type="button" id="btnAddModal">Agregar</button>
         </div>
         <div id="modalList"></div>
@@ -151,6 +173,7 @@
       <div class="section">
         <h2>7. Tiempos Verbales</h2>
         <input id="t_present" placeholder="Present">
+        <div id="tenseStatus" style="min-height:22px;font-size:.98em;color:#0b5fff;margin:2px 0 0 0;"></div>
         <input id="t_past" placeholder="Past">
         <input id="t_participle" placeholder="Participle">
         <button type="button" id="btnAddTense">Agregar</button>
@@ -167,6 +190,7 @@
       <div class="section">
         <h2>9. Word Family</h2>
         <input id="wf_root" placeholder="Raíz (ej: create)">
+        <div id="wfStatus" style="min-height:22px;font-size:.98em;color:#0b5fff;margin:2px 0 8px 0;"></div>
         <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px 12px;margin-bottom:8px;">
           <div>
             <input id="wf_noun" placeholder="Sustantivo">
@@ -201,7 +225,7 @@
         <div class="mini" style="margin:18px 0 0 0;color:#444">
           <b>Selecciona la carpeta base antes de guardar.</b>
         </div>
-        <div class="section" style="background:#f7f9fc;border:1px solid #e5ebf5;margin-top:18px;">
+        <div id="guideSection" class="section" style="background:#f7f9fc;border:1px solid #e5ebf5;margin-top:18px;">
           <h2 style="color:#0b5fff;font-size:1.1rem;">Guía de uso y recomendaciones</h2>
           <div class="mini" style="margin-bottom:10px;">¿Para qué sirve esta plantilla?<br>
             Esta herramienta permite crear contenido funcional para el aprendizaje del idioma Inglés. Genera automáticamente XML y JSON y, además, guarda las fotos originales en una carpeta local, organizada por idCuenta + fecha y hora.
@@ -266,9 +290,9 @@
 
 
 <script src="https://unpkg.com/compromise@13.11.3/builds/compromise.min.js"></script>
-<script src="tokenizer.js"></script>
-<script src="vocabulario.js"></script>
-<script src="means.js"></script>
+<script src="tokenizer.js?v=8"></script>
+<script src="vocabulario.js?v=8"></script>
+<script src="means.js?v=8"></script>
 <script>
 // ============ TODO EL CÓDIGO DENTRO DE DOMContentLoaded ============
 document.addEventListener('DOMContentLoaded', function() {
@@ -296,24 +320,63 @@ document.addEventListener('DOMContentLoaded', function() {
     dateInput.value = formatTemplateDate(new Date());
   }
   
-  // Cargar vocabulario y phrasal verbs para el nivel seleccionado (por defecto A1)
+  // 🌙 Dark Mode Toggle
+  const darkModeToggle = document.getElementById('darkModeToggle');
+  const savedDarkMode = localStorage.getItem('darkMode') === 'true';
+  
+  if (savedDarkMode) {
+    document.body.classList.add('dark-mode');
+    darkModeToggle.textContent = '☀️ Light Mode';
+  }
+  
+  darkModeToggle.addEventListener('click', function() {
+    document.body.classList.toggle('dark-mode');
+    const isDarkMode = document.body.classList.contains('dark-mode');
+    localStorage.setItem('darkMode', isDarkMode ? 'true' : 'false');
+    darkModeToggle.textContent = isDarkMode ? '☀️ Light Mode' : '🌙 Dark Mode';
+  });
+  
+  // Cargar vocabulario, phrasal verbs, modales y tiempos verbales para el nivel seleccionado (por defecto A1)
   const levelSelect = document.getElementById('level');
   const initialLevel = levelSelect ? levelSelect.value : 'A1';
-  window.loadVocabularyData(initialLevel);
-  if (window.loadPhrasalData) {
-    window.loadPhrasalData(initialLevel);
-  }
+  
+  // Esperar un momento para que las funciones estén disponibles
+  setTimeout(() => {
+    if (window.loadVocabularyData) {
+      window.loadVocabularyData(initialLevel);
+    }
+    if (window.loadPhrasalData) {
+      window.loadPhrasalData(initialLevel);
+    }
+    if (window.loadModalData) {
+      window.loadModalData();
+    }
+    if (window.loadVerbTenseData) {
+      window.loadVerbTenseData();
+    }
+  }, 100);
   
   // Listener para recargar vocabulario y phrasal verbs cuando cambia el nivel
   if (levelSelect) {
     levelSelect.addEventListener('change', function() {
       const selectedLevel = this.value;
       console.log(`Nivel cambiado a: ${selectedLevel}. Recargando datos...`);
-      window.loadVocabularyData(selectedLevel);
+      
+      // Cargar datos del nuevo nivel
+      if (window.loadVocabularyData) {
+        window.loadVocabularyData(selectedLevel);
+      }
       if (window.loadPhrasalData) {
         window.loadPhrasalData(selectedLevel);
       }
-      // Limpiar campos del ítem 2
+      if (window.loadModalData) {
+        window.loadModalData();
+      }
+      if (window.loadVerbTenseData) {
+        window.loadVerbTenseData();
+      }
+      
+      // Limpiar campos del ítem 2 (Vocabulario)
       const vWord = document.getElementById('v_word');
       const vType = document.getElementById('v_type');
       const vMeaning = document.getElementById('v_meaning');
@@ -324,6 +387,58 @@ document.addEventListener('DOMContentLoaded', function() {
       if (vMeaning) vMeaning.value = '';
       if (vOrigin) vOrigin.value = '';
       if (vExamples) vExamples.value = '';
+      if (vWord) vWord.style.background = ''; // Reset background color
+      
+      // Limpiar campos del ítem 3 (Phrasal Verbs)
+      const pPhrase = document.getElementById('p_phrase');
+      const pExample = document.getElementById('p_example');
+      const pMeaning = document.getElementById('p_meaning');
+      const pContext = document.getElementById('p_context');
+      if (pPhrase) pPhrase.value = '';
+      if (pExample) pExample.value = '';
+      if (pMeaning) pMeaning.value = '';
+      if (pContext) pContext.value = '';
+      if (pPhrase) pPhrase.style.background = ''; // Reset background color
+
+      // Limpiar campos del ítem 6 (Verbos Modales)
+      const mModal = document.getElementById('m_modal');
+      const mExample = document.getElementById('m_example');
+      const mMeaning = document.getElementById('m_meaning');
+      const mContext = document.getElementById('m_context');
+      const modalStatus = document.getElementById('modalStatus');
+      if (mModal) mModal.value = '';
+      if (mExample) mExample.value = '';
+      if (mMeaning) mMeaning.value = '';
+      if (mContext) mContext.value = '';
+      if (mModal) mModal.style.background = '';
+      if (modalStatus) modalStatus.textContent = '';
+
+      // Limpiar campos del ítem 7 (Tiempos Verbales)
+      const tPresent = document.getElementById('t_present');
+      const tPast = document.getElementById('t_past');
+      const tParticiple = document.getElementById('t_participle');
+      const tenseStatus = document.getElementById('tenseStatus');
+      if (tPresent) tPresent.value = '';
+      if (tPast) tPast.value = '';
+      if (tParticiple) tParticiple.value = '';
+      if (tPresent) tPresent.style.borderColor = '';
+      if (tenseStatus) tenseStatus.textContent = '';
+
+      // Limpiar campos del ítem 9 (Word Family)
+      const wfRoot = document.getElementById('wf_root');
+      const wfStatus = document.getElementById('wfStatus');
+      const wfIds = [
+        'wf_noun', 'wf_noun_ctx', 'wf_noun_mean',
+        'wf_verb', 'wf_verb_ctx', 'wf_verb_mean',
+        'wf_adj', 'wf_adj_ctx', 'wf_adj_mean',
+        'wf_adv', 'wf_adv_ctx', 'wf_adv_mean'
+      ];
+      if (wfRoot) wfRoot.value = '';
+      wfIds.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+      if (wfStatus) wfStatus.textContent = '';
     });
   }
   
@@ -348,10 +463,19 @@ document.addEventListener('DOMContentLoaded', function() {
   const pExample = document.getElementById("p_example");
   const pMeaning = document.getElementById("p_meaning");
   const pContext = document.getElementById("p_context");
+  const phraseStatus = document.getElementById("phraseStatus");
   
   pPhrase.addEventListener("blur", function() {
     const phrase = pPhrase.value.trim().toLowerCase();
     if (!phrase) {
+      phraseStatus.textContent = "";
+      return;
+    }
+    
+    // Esperar a que phrasalBase esté cargado
+    if (!window.phrasalBase || !window.phrasalBase.phrasal_verbs) {
+      phraseStatus.textContent = "⏳ Cargando phrasal verbs... Intenta de nuevo en unos segundos.";
+      phraseStatus.style.color = '#b30000';
       return;
     }
     
@@ -368,12 +492,16 @@ document.addEventListener('DOMContentLoaded', function() {
         : "";
       
       pPhrase.style.background = '#e6ffe6';
+      phraseStatus.textContent = `✔ Phrasal verb encontrado: ${entry.base}`;
+      phraseStatus.style.color = '#0b5fff';
       console.log(`✔ Phrasal verb encontrado: ${entry.base}`);
     } else {
       pMeaning.value = "";
       pExample.value = "";
       pContext.value = "";
       pPhrase.style.background = '';
+      phraseStatus.textContent = `✖ Phrasal verb no encontrado en el nivel actual`;
+      phraseStatus.style.color = '#b30000';
       console.log(`✖ Phrasal verb no encontrado`);
     }
   });
@@ -389,15 +517,382 @@ document.addEventListener('DOMContentLoaded', function() {
     const div = document.createElement("div");
     div.className = "item";
     div.innerHTML = `<b>${phrase}</b>` +
-      (meaning ? `<br><span style='color:#0b5fff;font-weight:500;'>Significado:</span> <i>${meaning}</i>` : "") +
-      (context ? `<br><span style='color:#16A085;font-weight:500;'>Contexto:</span> <i>${context}</i>` : "") +
-      (example ? `<br><span style='color:#555'>${example}</span>` : "");
+      (meaning ? ` | <span style='color:#0b5fff;font-weight:500;'>Significado:</span> <i>${meaning}</i>` : "") +
+      (context ? ` | <span style='color:#16A085;font-weight:500;'>Contexto:</span> <i>${context}</i>` : "") +
+      (example ? ` | <span style='color:#555'>${example}</span>` : "");
     document.getElementById("phraseList").appendChild(div);
     document.getElementById("p_phrase").value = "";
     document.getElementById("p_example").value = "";
     document.getElementById("p_meaning").value = "";
     document.getElementById("p_context").value = "";
   });
+
+  // 6️⃣ Verbos Modales: autocompletar desde modal-verbs.json
+  let modalBase = { modal_verbs: [] };
+
+  async function loadModalData() {
+    try {
+      const response = await fetch('./data/modal-verbs.json');
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`);
+      }
+      modalBase = await response.json();
+      window.modalBase = modalBase;
+      console.log('Verbos modales cargados:', modalBase.modal_verbs ? modalBase.modal_verbs.length : 0);
+    } catch (error) {
+      console.error('Error cargando modal-verbs.json:', error);
+      modalBase = { modal_verbs: [] };
+      window.modalBase = modalBase;
+    }
+  }
+
+  window.loadModalData = loadModalData;
+
+  function findModalVerb(modal, level) {
+    if (!modalBase || !modalBase.modal_verbs) return null;
+    const search = (modal || '').toLowerCase().trim();
+    const selectedLevel = level || 'A1';
+
+    const exactByLevel = modalBase.modal_verbs.find(entry => {
+      const byBase = (entry.base || '').toLowerCase() === search;
+      const byVariant = Array.isArray(entry.variants) && entry.variants.some(v => (v || '').toLowerCase() === search);
+      const levelMatch = !Array.isArray(entry.levels) || entry.levels.includes(selectedLevel);
+      return (byBase || byVariant) && levelMatch;
+    });
+
+    if (exactByLevel) return exactByLevel;
+
+    return modalBase.modal_verbs.find(entry => {
+      const byBase = (entry.base || '').toLowerCase() === search;
+      const byVariant = Array.isArray(entry.variants) && entry.variants.some(v => (v || '').toLowerCase() === search);
+      return byBase || byVariant;
+    }) || null;
+  }
+
+  const mModal = document.getElementById("m_modal");
+  const mExample = document.getElementById("m_example");
+  const mMeaning = document.getElementById("m_meaning");
+  const mContext = document.getElementById("m_context");
+  const modalStatus = document.getElementById("modalStatus");
+
+  if (mModal) {
+    mModal.addEventListener("blur", function() {
+      const modal = mModal.value.trim().toLowerCase();
+      if (!modal) {
+        modalStatus.textContent = "";
+        return;
+      }
+
+      if (!modalBase || !modalBase.modal_verbs || modalBase.modal_verbs.length === 0) {
+        modalStatus.textContent = "⏳ Cargando verbos modales... Intenta de nuevo en unos segundos.";
+        modalStatus.style.color = '#b30000';
+        return;
+      }
+
+      const selectedLevel = levelSelect ? levelSelect.value : 'A1';
+      const entry = findModalVerb(modal, selectedLevel);
+
+      if (entry) {
+        mMeaning.value = entry.definition || "";
+        mExample.value = Array.isArray(entry.examples) && entry.examples.length > 0 ? entry.examples.join("\n") : "";
+        mContext.value = entry.category
+          ? `${entry.category.primary}${entry.category.secondary && entry.category.secondary.length > 0 ? ', ' + entry.category.secondary.join(', ') : ''}`
+          : "";
+
+        mModal.style.background = '#e6ffe6';
+        modalStatus.textContent = `✔ Verbo modal encontrado: ${entry.base}`;
+        modalStatus.style.color = '#0b5fff';
+      } else {
+        mMeaning.value = "";
+        mExample.value = "";
+        mContext.value = "";
+        mModal.style.background = '';
+        modalStatus.textContent = '✖ Verbo modal no encontrado';
+        modalStatus.style.color = '#b30000';
+      }
+    });
+  }
+
+  const btnAddModal = document.getElementById("btnAddModal");
+  if (btnAddModal) {
+    btnAddModal.addEventListener("click", function() {
+      const modal = document.getElementById("m_modal").value.trim();
+      const example = document.getElementById("m_example").value.trim();
+      const meaning = document.getElementById("m_meaning").value.trim();
+      const context = document.getElementById("m_context").value.trim();
+      if (!modal) return;
+
+      const div = document.createElement("div");
+      div.className = "item";
+      div.innerHTML = `<b>${modal}</b>` +
+        (meaning ? ` | <span style='color:#0b5fff;font-weight:500;'>Significado:</span> <i>${meaning}</i>` : "") +
+        (context ? ` | <span style='color:#16A085;font-weight:500;'>Contexto:</span> <i>${context}</i>` : "") +
+        (example ? ` | <span style='color:#555'>${example.replace(/\n/g, ' | ')}</span>` : "");
+
+      document.getElementById("modalList").appendChild(div);
+      document.getElementById("m_modal").value = "";
+      document.getElementById("m_example").value = "";
+      document.getElementById("m_meaning").value = "";
+      document.getElementById("m_context").value = "";
+      document.getElementById("m_modal").style.background = '';
+      if (modalStatus) modalStatus.textContent = "";
+    });
+  }
+
+  // 7️⃣ Tiempos Verbales: autocompletar por nivel desde verb-tenses.json
+  let verbTenseBase = { verbs: [] };
+
+  async function loadVerbTenseData() {
+    try {
+      const response = await fetch('./data/verb-tenses.json');
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`);
+      }
+      verbTenseBase = await response.json();
+      window.verbTenseBase = verbTenseBase;
+      console.log('Tiempos verbales cargados:', verbTenseBase.verbs ? verbTenseBase.verbs.length : 0);
+    } catch (error) {
+      console.error('Error cargando verb-tenses.json:', error);
+      verbTenseBase = { verbs: [] };
+      window.verbTenseBase = verbTenseBase;
+    }
+  }
+
+  window.loadVerbTenseData = loadVerbTenseData;
+
+  function findVerbTense(present, level) {
+    if (!verbTenseBase || !Array.isArray(verbTenseBase.verbs)) return null;
+    const search = (present || '').toLowerCase().trim();
+    const selectedLevel = level || 'A1';
+
+    return verbTenseBase.verbs.find(entry => {
+      const presentMatch = (entry.present || '').toLowerCase() === search;
+      const levelMatch = !Array.isArray(entry.levels) || entry.levels.includes(selectedLevel);
+      return presentMatch && levelMatch;
+    }) || null;
+  }
+
+  const tPresent = document.getElementById("t_present");
+  const tPast = document.getElementById("t_past");
+  const tParticiple = document.getElementById("t_participle");
+  const tenseStatus = document.getElementById("tenseStatus");
+
+  if (tPresent) {
+    tPresent.addEventListener("blur", function() {
+      const present = tPresent.value.trim().toLowerCase();
+      if (!present) {
+        if (tenseStatus) tenseStatus.textContent = "";
+        return;
+      }
+
+      if (!verbTenseBase || !Array.isArray(verbTenseBase.verbs) || verbTenseBase.verbs.length === 0) {
+        if (tenseStatus) {
+          tenseStatus.textContent = "⏳ Cargando tiempos verbales... Intenta de nuevo en unos segundos.";
+          tenseStatus.style.color = '#b30000';
+        }
+        return;
+      }
+
+      const selectedLevel = levelSelect ? levelSelect.value : 'A1';
+      const entry = findVerbTense(present, selectedLevel);
+
+      if (entry) {
+        tPast.value = entry.past || "";
+        tParticiple.value = entry.participle || "";
+        tPresent.style.borderColor = '';
+        if (tenseStatus) {
+          const verbType = entry.type === 'irregular' ? 'irregular' : 'regular';
+          tenseStatus.textContent = `✔ Verbo ${verbType} encontrado: ${entry.present}`;
+          tenseStatus.style.color = '#0b5fff';
+        }
+      } else {
+        tPast.value = "";
+        tParticiple.value = "";
+        tPresent.style.borderColor = '';
+        if (tenseStatus) {
+          tenseStatus.textContent = '✖ Verbo no encontrado para el nivel actual';
+          tenseStatus.style.color = '#b30000';
+        }
+      }
+    });
+  }
+
+  // 9️⃣ Word Family: autocompletar desde verb-tenses.json
+  const wfRoot = document.getElementById("wf_root");
+  const wfNoun = document.getElementById("wf_noun");
+  const wfNounCtx = document.getElementById("wf_noun_ctx");
+  const wfNounMean = document.getElementById("wf_noun_mean");
+  const wfVerb = document.getElementById("wf_verb");
+  const wfVerbCtx = document.getElementById("wf_verb_ctx");
+  const wfVerbMean = document.getElementById("wf_verb_mean");
+  const wfAdj = document.getElementById("wf_adj");
+  const wfAdjCtx = document.getElementById("wf_adj_ctx");
+  const wfAdjMean = document.getElementById("wf_adj_mean");
+  const wfAdv = document.getElementById("wf_adv");
+  const wfAdvCtx = document.getElementById("wf_adv_ctx");
+  const wfAdvMean = document.getElementById("wf_adv_mean");
+  const wfStatus = document.getElementById("wfStatus");
+
+  function normalizeOrNull(value) {
+    return (value || "").trim() || "null";
+  }
+
+  function findVerbByAnyForm(word, level) {
+    if (!verbTenseBase || !Array.isArray(verbTenseBase.verbs)) return null;
+    const search = (word || '').toLowerCase().trim();
+    const selectedLevel = level || 'A1';
+
+    return verbTenseBase.verbs.find(entry => {
+      const present = (entry.present || '').toLowerCase();
+      const past = (entry.past || '').toLowerCase();
+      const participle = (entry.participle || '').toLowerCase();
+      const levelMatch = !Array.isArray(entry.levels) || entry.levels.includes(selectedLevel);
+      return levelMatch && (present === search || past === search || participle === search);
+    }) || null;
+  }
+
+  function completeWordFamilySchemaWithNulls() {
+    if (wfNoun) wfNoun.value = normalizeOrNull(wfNoun.value);
+    if (wfVerb) wfVerb.value = normalizeOrNull(wfVerb.value);
+    if (wfAdj) wfAdj.value = normalizeOrNull(wfAdj.value);
+    if (wfAdv) wfAdv.value = normalizeOrNull(wfAdv.value);
+
+    if (wfNounCtx) wfNounCtx.value = normalizeOrNull(wfNounCtx.value);
+    if (wfNounMean) wfNounMean.value = normalizeOrNull(wfNounMean.value);
+    if (wfVerbCtx) wfVerbCtx.value = normalizeOrNull(wfVerbCtx.value);
+    if (wfVerbMean) wfVerbMean.value = normalizeOrNull(wfVerbMean.value);
+    if (wfAdjCtx) wfAdjCtx.value = normalizeOrNull(wfAdjCtx.value);
+    if (wfAdjMean) wfAdjMean.value = normalizeOrNull(wfAdjMean.value);
+    if (wfAdvCtx) wfAdvCtx.value = normalizeOrNull(wfAdvCtx.value);
+    if (wfAdvMean) wfAdvMean.value = normalizeOrNull(wfAdvMean.value);
+  }
+
+  function autocompleteWordFamily(sourceValue) {
+    const word = (sourceValue || '').trim().toLowerCase();
+    if (!word) {
+      if (wfStatus) wfStatus.textContent = "";
+      return;
+    }
+
+    if (!verbTenseBase || !Array.isArray(verbTenseBase.verbs) || verbTenseBase.verbs.length === 0) {
+      if (wfStatus) {
+        wfStatus.textContent = "⏳ Cargando word family... Intenta de nuevo en unos segundos.";
+        wfStatus.style.color = '#b30000';
+      }
+      return;
+    }
+
+    const selectedLevel = levelSelect ? levelSelect.value : 'A1';
+    const entry = findVerbByAnyForm(word, selectedLevel);
+
+    if (entry) {
+      if (wfRoot && !wfRoot.value.trim()) wfRoot.value = entry.present || word;
+      if (wfVerb) wfVerb.value = entry.present || word;
+
+      if (wfVerbCtx) wfVerbCtx.value = entry.type ? `verbo_${entry.type}` : "null";
+      if (wfVerbMean) wfVerbMean.value = entry.type ? `Verbo ${entry.type}` : "null";
+
+      if (wfStatus) {
+        wfStatus.textContent = `✔ Word family autocompletada desde verb-tenses.json: ${entry.present}`;
+        wfStatus.style.color = '#0b5fff';
+      }
+    } else {
+      if (wfRoot && !wfRoot.value.trim()) wfRoot.value = word;
+      if (wfVerbCtx) wfVerbCtx.value = "";
+      if (wfVerbMean) wfVerbMean.value = "";
+      if (wfStatus) {
+        wfStatus.textContent = "✖ No se encontró en verb-tenses.json para el nivel actual.";
+        wfStatus.style.color = '#b30000';
+      }
+    }
+  }
+
+  if (wfVerb) {
+    wfVerb.addEventListener("blur", function() {
+      autocompleteWordFamily(wfVerb.value);
+    });
+  }
+
+  if (wfRoot) {
+    wfRoot.addEventListener("blur", function() {
+      if (!wfVerb || !wfVerb.value.trim()) {
+        autocompleteWordFamily(wfRoot.value);
+      }
+    });
+  }
+
+  // Agregar Word Family en una sola línea y completar faltantes con "null"
+  const btnAddWF = document.getElementById("btnAddWF");
+  if (btnAddWF) {
+    btnAddWF.addEventListener("click", function() {
+      const rootValue = normalizeOrNull(wfRoot ? wfRoot.value : "");
+
+      completeWordFamilySchemaWithNulls();
+
+      const nounValue = normalizeOrNull(wfNoun ? wfNoun.value : "");
+      const nounCtxValue = normalizeOrNull(wfNounCtx ? wfNounCtx.value : "");
+      const nounMeanValue = normalizeOrNull(wfNounMean ? wfNounMean.value : "");
+
+      const verbValue = normalizeOrNull(wfVerb ? wfVerb.value : "");
+      const verbCtxValue = normalizeOrNull(wfVerbCtx ? wfVerbCtx.value : "");
+      const verbMeanValue = normalizeOrNull(wfVerbMean ? wfVerbMean.value : "");
+
+      const adjValue = normalizeOrNull(wfAdj ? wfAdj.value : "");
+      const adjCtxValue = normalizeOrNull(wfAdjCtx ? wfAdjCtx.value : "");
+      const adjMeanValue = normalizeOrNull(wfAdjMean ? wfAdjMean.value : "");
+
+      const advValue = normalizeOrNull(wfAdv ? wfAdv.value : "");
+      const advCtxValue = normalizeOrNull(wfAdvCtx ? wfAdvCtx.value : "");
+      const advMeanValue = normalizeOrNull(wfAdvMean ? wfAdvMean.value : "");
+
+      const formatWordFamilyPart = (value, ctx, mean) => {
+        if (value === "null") return "<b>null</b>";
+        if (ctx === "null" && mean === "null") return `<b>${value}</b>`;
+        return `<b>${value}</b> (${ctx} / ${mean})`;
+      };
+
+      const formatVerbPart = (value, ctx, mean) => {
+        if (value === "null") return "<b>null</b>";
+        const normalizedCtx = (ctx || "").replace(/^verbo_/i, "") || "null";
+        const normalizedMean = (mean || "").replace(/^Verbo\s+/i, "") || "null";
+        const prettyMean = normalizedMean !== "null"
+          ? normalizedMean.charAt(0).toUpperCase() + normalizedMean.slice(1)
+          : "null";
+        if (normalizedCtx === "null" && normalizedMean === "null") return `<b>${value}</b>`;
+        return `<b>${value}</b> (${normalizedCtx} / ${prettyMean})`;
+      };
+
+      const div = document.createElement("div");
+      div.className = "item";
+      div.innerHTML =
+        `<span style='color:#0b5fff;font-weight:500;'>Root:</span> <b>${rootValue}</b>` +
+        ` | <span style='color:#16A085;font-weight:500;'>Noun:</span> ${formatWordFamilyPart(nounValue, nounCtxValue, nounMeanValue)}` +
+        ` | <span style='color:#a35768;font-weight:500;'>Verb:</span> ${formatVerbPart(verbValue, verbCtxValue, verbMeanValue)}` +
+        ` | <span style='color:#F39C12;font-weight:500;'>Adjective:</span> ${formatWordFamilyPart(adjValue, adjCtxValue, adjMeanValue)}` +
+        ` | <span style='color:#34495E;font-weight:500;'>Adverb:</span> ${formatWordFamilyPart(advValue, advCtxValue, advMeanValue)}`;
+
+      const wfList = document.getElementById("wfList");
+      if (wfList) wfList.appendChild(div);
+
+      if (wfRoot) wfRoot.value = "";
+      if (wfNoun) wfNoun.value = "";
+      if (wfNounCtx) wfNounCtx.value = "";
+      if (wfNounMean) wfNounMean.value = "";
+      if (wfVerb) wfVerb.value = "";
+      if (wfVerbCtx) wfVerbCtx.value = "";
+      if (wfVerbMean) wfVerbMean.value = "";
+      if (wfAdj) wfAdj.value = "";
+      if (wfAdjCtx) wfAdjCtx.value = "";
+      if (wfAdjMean) wfAdjMean.value = "";
+      if (wfAdv) wfAdv.value = "";
+      if (wfAdvCtx) wfAdvCtx.value = "";
+      if (wfAdvMean) wfAdvMean.value = "";
+      if (wfStatus) {
+        wfStatus.textContent = "✔ Word family agregada correctamente.";
+        wfStatus.style.color = '#0b5fff';
+      }
+    });
+  }
 
   // 2️⃣ Vocabulario: autocompletar desde vocabulary-data.json
   const vWord = document.getElementById("v_word");
@@ -475,6 +970,31 @@ document.addEventListener('DOMContentLoaded', function() {
     vWord.style.background = '';
   });
 
+  // 7️⃣ Tiempos Verbales: agregar registro en una sola línea
+  const btnAddTense = document.getElementById("btnAddTense");
+  if (btnAddTense) {
+    btnAddTense.addEventListener("click", function() {
+      const present = document.getElementById("t_present").value.trim();
+      const past = document.getElementById("t_past").value.trim();
+      const participle = document.getElementById("t_participle").value.trim();
+      if (!present && !past && !participle) return;
+
+      const div = document.createElement("div");
+      div.className = "item";
+      div.innerHTML =
+        (present ? `<span style='color:#0b5fff;font-weight:500;'>Present:</span> <b>${present}</b>` : "") +
+        (past ? `${present ? ' | ' : ''}<span style='color:#16A085;font-weight:500;'>Past:</span> <b>${past}</b>` : "") +
+        (participle ? `${(present || past) ? ' | ' : ''}<span style='color:#555;font-weight:500;'>Participle:</span> <b>${participle}</b>` : "");
+
+      document.getElementById("tenseList").appendChild(div);
+      document.getElementById("t_present").value = "";
+      document.getElementById("t_past").value = "";
+      document.getElementById("t_participle").value = "";
+      document.getElementById("t_present").style.borderColor = '';
+      if (tenseStatus) tenseStatus.textContent = "";
+    });
+  }
+
   // Eventos para tokenizar en las secciones 4, 5 y 8
   const btnTokenGrammar = document.getElementById("btnTokenGrammar");
   const btnTokenParagraph = document.getElementById("btnTokenParagraph");
@@ -490,6 +1010,34 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   }
   
+  // Evento para agregar gramática al listado
+  const btnAddGrammar = document.getElementById("btnAddGrammar");
+  if (btnAddGrammar) {
+    btnAddGrammar.addEventListener("click", function() {
+      const sentence = document.getElementById("g_sentence").value.trim();
+      const explanation = document.getElementById("g_explanation").value.trim();
+      const preview = document.getElementById("grammarPreview");
+      
+      if (!sentence) return;
+      
+      const div = document.createElement("div");
+      div.className = "item";
+      
+      // Si hay tokenización en el preview, usarla; si no, usar texto plano
+      const tokenizedContent = preview.innerHTML.trim() !== '' ? preview.innerHTML : sentence;
+      
+      div.innerHTML = tokenizedContent +
+        (explanation ? ` | <span style='color:#16A085;font-weight:500;'>Explicación:</span> <i>${explanation}</i>` : "");
+      
+      document.getElementById("grammarList").appendChild(div);
+      
+      // Limpiar campos
+      document.getElementById("g_sentence").value = "";
+      document.getElementById("g_explanation").value = "";
+      preview.innerHTML = "";
+    });
+  }
+  
   if (btnTokenParagraph) {
     btnTokenParagraph.addEventListener("click", function() {
       tokenizeToPreview(document.getElementById("paragraphInput").value, "paragraphPreview");
@@ -499,6 +1047,93 @@ document.addEventListener('DOMContentLoaded', function() {
   if (btnTokenConversation) {
     btnTokenConversation.addEventListener("click", function() {
       tokenizeToPreview(document.getElementById("conversationInput").value, "conversationPreview");
+    });
+  }
+
+  // Exportar JSON incluyendo tema en el nombre resumido
+  const btnExportJSON = document.getElementById("btnExportJSON");
+  const themeTitleInput = document.getElementById("themeTitle");
+
+  function updateExportAvailability() {
+    if (!btnExportJSON || !themeTitleInput) return;
+    btnExportJSON.disabled = !themeTitleInput.value.trim();
+  }
+
+  if (themeTitleInput) {
+    themeTitleInput.addEventListener("input", updateExportAvailability);
+  }
+
+  updateExportAvailability();
+
+  if (btnExportJSON) {
+    btnExportJSON.addEventListener("click", function() {
+      const theme = (document.getElementById("themeTitle")?.value || "").trim();
+      const author = (document.getElementById("author")?.value || "").trim();
+      const level = (document.getElementById("level")?.value || "A1").trim();
+      const dateValue = (document.getElementById("date")?.value || "").trim();
+
+      if (!theme) {
+        const exportPreview = document.getElementById("exportPreview");
+        if (exportPreview) {
+          exportPreview.textContent = "⚠ Debes completar el campo Tema (item 1) antes de guardar.";
+        }
+        if (themeTitleInput) {
+          themeTitleInput.focus();
+          themeTitleInput.style.borderColor = "#b30000";
+        }
+        return;
+      }
+
+      if (themeTitleInput) {
+        themeTitleInput.style.borderColor = "";
+      }
+
+      const slugify = (text) => (text || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "_")
+        .replace(/^_+|_+$/g, "")
+        .slice(0, 40) || "tema";
+
+      const now = new Date();
+      const stamp = `${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, "0")}${String(now.getDate()).padStart(2, "0")}_${String(now.getHours()).padStart(2, "0")}${String(now.getMinutes()).padStart(2, "0")}${String(now.getSeconds()).padStart(2, "0")}`;
+      const fileBaseName = `contenido_${level}_${slugify(theme)}_${stamp}`;
+      const fileName = `${fileBaseName}.json`;
+
+      const extractItems = (listId) => Array.from(document.querySelectorAll(`#${listId} .item`)).map(el => el.innerText.trim()).filter(Boolean);
+
+      const payload = {
+        metadata: {
+          theme,
+          author,
+          level,
+          date: dateValue,
+          generated_at: now.toISOString(),
+          resumen_nombre: fileBaseName
+        },
+        vocabulary: vocabItems,
+        phrasal_verbs: phrases,
+        modal_verbs: extractItems("modalList"),
+        verb_tenses: extractItems("tenseList"),
+        grammar: extractItems("grammarList"),
+        word_family: extractItems("wfList")
+      };
+
+      const exportPreview = document.getElementById("exportPreview");
+      if (exportPreview) {
+        exportPreview.textContent = JSON.stringify(payload, null, 2);
+      }
+
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = fileName;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(url);
     });
   }
   

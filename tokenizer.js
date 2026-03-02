@@ -96,6 +96,16 @@ async function loadPhrasalData(level = 'A1') {
 // Exponer globalmente para poder recargar según nivel
 window.loadPhrasalData = loadPhrasalData;
 
+// Exposición global de phrasalBase para acceso desde el HTML
+Object.defineProperty(window, 'phrasalBase', {
+  get() {
+    return phrasalBase;
+  },
+  set(value) {
+    phrasalBase = value;
+  }
+});
+
 // Función para buscar phrasal verb por base
 function findPhrasalVerb(phrase) {
   if (!phrasalBase || !phrasalBase.phrasal_verbs) return null;
@@ -113,8 +123,9 @@ function findPhrasalVerb(phrase) {
 // Exponer función de búsqueda globalmente
 window.findPhrasalVerb = findPhrasalVerb;
 
-// Inicializar al cargar con nivel por defecto
-loadPhrasalData('A1');
+// No cargar automáticamente aquí - se llama desde index.html
+// cuando el nivel está listo
+// loadPhrasalData('A1');
 
 function buildPhrasalSet(){
   phrasalSet.clear();

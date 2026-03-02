@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.0-A1",
-    "total_entries": 0,
+    "total_entries": 20,
     "structure": "Professional scalable architecture",
     "optimized_for": [
       "Web tokenization",
@@ -21,9 +21,9 @@
       "actions"
     ],
     "levels": [
+      "A1",
       "A2",
-      "B1",
-      "B2"
+      "B1"
     ],
     "frequency_scale": {
       "1": "Very rare",
@@ -55,5 +55,466 @@
     "recommendation_logic": "Prioritize high-frequency and weak categories.",
     "spaced_repetition": true
   },
-  "phrasal_verbs": []
+  "phrasal_verbs": [
+    {
+      "base": "get up",
+      "variants": [
+        "get up",
+        "get down",
+        "gets up"
+      ],
+      "examples": [
+        "I get up at 7 o'clock every morning.",
+        "She gets up early for work.",
+        "Do you get up before 8?"
+      ],
+      "definition": "To wake up and get out of bed.",
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "get_up"
+    },
+    {
+      "base": "sit down",
+      "variants": [
+        "sit down",
+        "sits down",
+        "sat down"
+      ],
+      "examples": [
+        "Please sit down on the chair.",
+        "She sits down to eat lunch.",
+        "They sat down and talked."
+      ],
+      "definition": "To move into a seated position.",
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "sit_down"
+    },
+    {
+      "base": "stand up",
+      "variants": [
+        "stand up",
+        "stands up",
+        "stood up"
+      ],
+      "examples": [
+        "Please stand up and say hello.",
+        "He stands up to reach the top shelf.",
+        "We stood up to applaud."
+      ],
+      "definition": "To move to an upright position on your feet.",
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "stand_up"
+    },
+    {
+      "base": "turn on",
+      "variants": [
+        "turn on",
+        "turns on",
+        "turned on"
+      ],
+      "examples": [
+        "Turn on the light please.",
+        "She turns on the TV in the evening.",
+        "He turned on the computer."
+      ],
+      "definition": "To switch something on; to make something start working.",
+      "category": {
+        "primary": "actions",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "turn_on"
+    },
+    {
+      "base": "turn off",
+      "variants": [
+        "turn off",
+        "turns off",
+        "turned off"
+      ],
+      "examples": [
+        "Turn off the light when you leave.",
+        "She turns off the TV before bedtime.",
+        "They turned off the water."
+      ],
+      "definition": "To switch something off; to make something stop working.",
+      "category": {
+        "primary": "actions",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "turn_off"
+    },
+    {
+      "base": "put on",
+      "variants": [
+        "put on",
+        "puts on",
+        "put on"
+      ],
+      "examples": [
+        "Put on your jacket before going outside.",
+        "She puts on her shoes.",
+        "He put on a hat."
+      ],
+      "definition": "To wear or dress in clothing.",
+      "category": {
+        "primary": "actions",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "put_on"
+    },
+    {
+      "base": "take off",
+      "variants": [
+        "take off",
+        "takes off",
+        "took off"
+      ],
+      "examples": [
+        "Take off your shoes in the house.",
+        "She takes off her glasses.",
+        "He took off his coat."
+      ],
+      "definition": "To remove clothing.",
+      "category": {
+        "primary": "actions",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "take_off"
+    },
+    {
+      "base": "look at",
+      "variants": [
+        "look at",
+        "looks at",
+        "looked at"
+      ],
+      "examples": [
+        "Look at that beautiful view!",
+        "She looks at the picture carefully.",
+        "They looked at the menu."
+      ],
+      "definition": "To direct your eyes toward something; to view.",
+      "category": {
+        "primary": "communication",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "look_at"
+    },
+    {
+      "base": "listen to",
+      "variants": [
+        "listen to",
+        "listens to",
+        "listened to"
+      ],
+      "examples": [
+        "Listen to the music.",
+        "She listens to the radio every morning.",
+        "I listened to the teacher carefully."
+      ],
+      "definition": "To pay attention to sound; to hear.",
+      "category": {
+        "primary": "communication",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "listen_to"
+    },
+    {
+      "base": "talk to",
+      "variants": [
+        "talk to",
+        "talks to",
+        "talked to"
+      ],
+      "examples": [
+        "Talk to me about your day.",
+        "She talks to her friend every day.",
+        "I talked to my mother last night."
+      ],
+      "definition": "To speak to or communicate with someone.",
+      "category": {
+        "primary": "communication",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "talk_to"
+    },
+    {
+      "base": "wake up",
+      "variants": [
+        "wake up",
+        "wakes up",
+        "woke up"
+      ],
+      "examples": [
+        "I wake up early every day.",
+        "She wakes up to her alarm clock.",
+        "We woke up and had breakfast."
+      ],
+      "definition": "To stop sleeping; to awaken.",
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "wake_up"
+    },
+    {
+      "base": "go out",
+      "variants": [
+        "go out",
+        "goes out",
+        "went out"
+      ],
+      "examples": [
+        "Do you want to go out tonight?",
+        "She goes out with her friends every weekend.",
+        "We went out to dinner last night."
+      ],
+      "definition": "To leave home or a building; to go somewhere outside.",
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "go_out"
+    },
+    {
+      "base": "come in",
+      "variants": [
+        "come in",
+        "comes in",
+        "came in"
+      ],
+      "examples": [
+        "Come in! The door is open.",
+        "She comes in at 5 o'clock.",
+        "The guests came in and sat down."
+      ],
+      "definition": "To enter a building or room.",
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "come_in"
+    },
+    {
+      "base": "find out",
+      "variants": [
+        "find out",
+        "finds out",
+        "found out"
+      ],
+      "examples": [
+        "Did you find out the answer?",
+        "She finds out the news on TV.",
+        "They found out the truth."
+      ],
+      "definition": "To discover or learn new information.",
+      "category": {
+        "primary": "problem_solving",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "find_out"
+    },
+    {
+      "base": "give up",
+      "variants": [
+        "give up",
+        "gives up",
+        "gave up"
+      ],
+      "examples": [
+        "Don't give up! You can do it.",
+        "He gives up too easily on difficult tasks.",
+        "She gave up smoking last year."
+      ],
+      "definition": "To stop trying; to surrender.",
+      "category": {
+        "primary": "problem_solving",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "give_up"
+    },
+    {
+      "base": "write down",
+      "variants": [
+        "write down",
+        "writes down",
+        "wrote down"
+      ],
+      "examples": [
+        "Please write down your name and address.",
+        "She writes down notes in class.",
+        "I wrote down the important information."
+      ],
+      "definition": "To write something on paper; to record in writing.",
+      "category": {
+        "primary": "actions",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "write_down"
+    },
+    {
+      "base": "pick up",
+      "variants": [
+        "pick up",
+        "picks up",
+        "picked up"
+      ],
+      "examples": [
+        "Can you pick up your toys?",
+        "She picks up the phone to call him.",
+        "I picked up the book from the table."
+      ],
+      "definition": "To lift something from the ground; to take hold of.",
+      "category": {
+        "primary": "actions",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "pick_up"
+    },
+    {
+      "base": "grow up",
+      "variants": [
+        "grow up",
+        "grows up",
+        "grew up"
+      ],
+      "examples": [
+        "I grew up in a small town.",
+        "She grows up so fast!",
+        "They grew up together as friends."
+      ],
+      "definition": "To become an adult; to mature.",
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "grow_up"
+    },
+    {
+      "base": "fall down",
+      "variants": [
+        "fall down",
+        "falls down",
+        "fell down"
+      ],
+      "examples": [
+        "Be careful not to fall down the stairs.",
+        "The child falls down while playing.",
+        "He fell down and hurt his knee."
+      ],
+      "definition": "To drop to the ground; to lose balance and fall.",
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "fall_down"
+    },
+    {
+      "base": "cut down",
+      "variants": [
+        "cut down",
+        "cuts down",
+        "cut down"
+      ],
+      "examples": [
+        "We cut down the old tree.",
+        "She cuts down on sugar for her health.",
+        "They cut down the forest."
+      ],
+      "definition": "To reduce the size or amount; to fell.",
+      "category": {
+        "primary": "actions",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "cut_down"
+    }
+  ]
 }

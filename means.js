@@ -1,36 +1,23 @@
 // means.js
-// Carga y búsqueda de significados del vocabulario
-
-let meansVocabMap = new Map();
-
-async function loadVocabulary() {
-  try {
-    const response = await fetch('vocabulary-data.json');
-    const data = await response.json();
-    if (data && data.vocabulary) {
-      data.vocabulary.forEach(entry => {
-        meansVocabMap.set(entry.word.toLowerCase(), entry.meanings);
-      });
-    }
-    console.log('Vocabulario cargado:', meansVocabMap.size, 'palabras');
-  } catch (error) {
-    console.error('Error cargando vocabulary-data.json', error);
-  }
-}
+// Búsqueda de significados del vocabulario usando los datos ya cargados por vocabulario.js
 
 function getMeaning(word) {
-  word = (word || '').toLowerCase();
-  if (meansVocabMap.has(word)) {
-    // Devuelve el primer significado en español, si existe
-    const meanings = meansVocabMap.get(word);
-    if (meanings && meanings.length > 0) {
-      return meanings[0].definition_es || '';
+  word = (word || '').toLowerCase().trim();
+  
+  // Usar el vocabulario que ya está cargado por nivel desde vocabulario.js
+  if (window.vocabularyBase && window.vocabularyBase.vocabulary) {
+    const entry = window.vocabularyBase.vocabulary.find(v => 
+      (v.word || '').toLowerCase() === word
+    );
+    
+    if (entry && entry.meanings && entry.meanings.length > 0) {
+      // Devuelve el primer significado español
+      return entry.meanings[0].definition_es || entry.meanings[0].definition_en || '';
     }
   }
+  
   return null;
 }
 
-// Llamar a loadVocabulary al cargar la página
-if (typeof window !== 'undefined') {
-  document.addEventListener('DOMContentLoaded', loadVocabulary);
-}
+// Exponer globalmente
+window.getMeaning = getMeaning;
