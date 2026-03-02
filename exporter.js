@@ -14,10 +14,11 @@
     console.log("exportContent llamado", options);
     
     const theme = (document.getElementById("themeTitle")?.value || "").trim();
+    const description = (document.getElementById("themeDescription")?.value || "").trim();
     const author = (document.getElementById("author")?.value || "").trim();
     const level = (document.getElementById("level")?.value || "A1").trim();
 
-    console.log("Datos:", { theme, author, level });
+    console.log("Datos:", { theme, description, author, level });
 
     if (!theme) {
       alert("⚠ Debes completar el campo Tema (item 1) antes de exportar.");
@@ -30,16 +31,16 @@
     console.log("Formato seleccionado:", formatType);
 
     if (formatType === "html") {
-      exportAsHTML({ theme, author, level });
+      exportAsHTML({ theme, description, author, level });
     } else if (formatType === "json") {
-      exportAsJSON({ theme, author, level });
+      exportAsJSON({ theme, description, author, level });
     }
   };
 
   // ============================================================
   // 2. EXPORTAR COMO HTML INTERACTIVO
   // ============================================================
-  function exportAsHTML({ theme, author, level }) {
+  function exportAsHTML({ theme, description, author, level }) {
     console.log("exportAsHTML iniciado");
     
     const now = new Date();
@@ -56,6 +57,7 @@
     try {
       const html = generateInteractiveHTML({
         theme,
+        description,
         author,
         level,
         content,
@@ -76,7 +78,7 @@
   // ============================================================
   // 3. EXPORTAR COMO JSON ESTRUCTURADO
   // ============================================================
-  function exportAsJSON({ theme, author, level }) {
+  function exportAsJSON({ theme, description, author, level }) {
     const now = new Date();
     const ddMmYyyy = `${String(now.getDate()).padStart(2, '0')}_${String(now.getMonth() + 1).padStart(2, '0')}_${now.getFullYear()}`;
     const fileName = `contenido_${slugify(theme)}_${ddMmYyyy}.json`;
@@ -86,6 +88,7 @@
     const payload = {
       metadata: {
         theme,
+        description,
         author,
         level,
         generatedAt: now.toISOString(),
@@ -134,41 +137,18 @@
         .filter(item => item.text);
     };
 
-    // Para párrafo y conversación, buscar primero en preview (tokenizado), luego en input
-    const getParagraphContent = () => {
-      const preview = document.getElementById("paragraphPreview");
-      if (preview && preview.innerHTML.trim()) {
-        return {
-          html: preview.innerHTML,
-          text: preview.textContent.trim()
-        };
-      }
-      const input = document.getElementById("paragraphInput");
-      if (input && input.value.trim()) {
-        return {
-          html: escapeHtml(input.value.trim()),
-          text: input.value.trim()
-        };
-      }
-      return { html: "", text: "" };
-    };
+    const extractSingleFromList = (listId) => {
+      const container = document.getElementById(listId);
+      if (!container) return { html: "", text: "" };
 
-    const getConversationContent = () => {
-      const preview = document.getElementById("conversationPreview");
-      if (preview && preview.innerHTML.trim()) {
-        return {
-          html: preview.innerHTML,
-          text: preview.textContent.trim()
-        };
-      }
-      const input = document.getElementById("conversationInput");
-      if (input && input.value.trim()) {
-        return {
-          html: escapeHtml(input.value.trim()),
-          text: input.value.trim()
-        };
-      }
-      return { html: "", text: "" };
+      const items = Array.from(container.querySelectorAll(".item"));
+      if (items.length === 0) return { html: "", text: "" };
+
+      const lastItem = items[items.length - 1];
+      return {
+        html: lastItem.innerHTML,
+        text: lastItem.textContent.trim()
+      };
     };
 
     return {
@@ -183,8 +163,8 @@
         paragraph: (document.getElementById("paragraph_title")?.value || "").trim(),
         conversation: (document.getElementById("conversation_title")?.value || "").trim()
       },
-      paragraph: getParagraphContent(),
-      conversation: getConversationContent()
+      paragraph: extractSingleFromList("paragraphList"),
+      conversation: extractSingleFromList("conversationList")
     };
   }
 
@@ -308,6 +288,102 @@
   }
 
   // ============================================================
+  // 7B. ENVOLVER CONTENIDO EN INGLÉS PARA PRONUNCIACIÓN
+  // ============================================================
+  function wrapContentWithPronunciation(html) {
+    if (!html || typeof html !== 'string') {
+      return html;
+    }
+
+    // Crear un div temporal para parsear el HTML
+    const tempDiv = document.createElement('div');
+    tempDiv.innerHTML = html;
+
+    // Función recursiva para procesar nodos de texto
+    function processNode(node) {
+      if (node.nodeType === Node.TEXT_NODE) {
+        const text = node.textContent.trim();
+        if (text && text.length > 0) {
+          // Solo procesar si contiene letras (inglés)
+          if (/[a-zA-Z]/.test(text)) {
+            const span = document.createElement('span');
+            span.className = 'pronounce-text';
+            span.setAttribute('data-speak', node.textContent);
+            span.textContent = node.textContent;
+            span.title = '🔊 Click para escuchar pronunciación';
+            node.parentNode.replaceChild(span, node);
+          }
+        }
+      } else if (node.nodeType === Node.ELEMENT_NODE) {
+        // No procesar spans que ya son ref-link o pronounce-text
+        if (!node.classList.contains('ref-link') && 
+            !node.classList.contains('pronounce-text') &&
+            !node.classList.contains('token')) {
+          Array.from(node.childNodes).forEach(processNode);
+        }
+      }
+    }
+
+    // Procesar todos los nodos hijos
+    Array.from(tempDiv.childNodes).forEach(processNode);
+
+    return tempDiv.innerHTML;
+  }
+
+  // ============================================================
+  // 7C. PROCESAR ITEMS INDIVIDUALES PARA PRONUNCIACIÓN
+  // ============================================================
+  function wrapItemsWithPronunciation(items) {
+    if (!items || !Array.isArray(items)) {
+      return items;
+    }
+
+    return items.map(item => {
+      if (item.html) {
+        // Para items con html, envolver el contenido completo
+        const tempDiv = document.createElement('div');
+        tempDiv.innerHTML = item.html;
+        
+        // Buscar texto en inglés que no esté ya en tokens o spans especiales
+        const textNodes = [];
+        function collectTextNodes(node) {
+          if (node.nodeType === Node.TEXT_NODE) {
+            const text = node.textContent.trim();
+            if (text && /[a-zA-Z]/.test(text)) {
+              textNodes.push(node);
+            }
+          } else if (node.nodeType === Node.ELEMENT_NODE) {
+            // Solo procesar si no es un elemento especial
+            if (!node.classList.contains('token') && 
+                !node.classList.contains('ref-link') &&
+                !node.classList.contains('pronounce-text')) {
+              Array.from(node.childNodes).forEach(collectTextNodes);
+            }
+          }
+        }
+        
+        Array.from(tempDiv.childNodes).forEach(collectTextNodes);
+        
+        // Envolver cada nodo de texto encontrado
+        textNodes.forEach(textNode => {
+          const text = textNode.textContent;
+          if (text.trim()) {
+            const span = document.createElement('span');
+            span.className = 'pronounce-text';
+            span.setAttribute('data-speak', text);
+            span.textContent = text;
+            span.title = '🔊 Click para escuchar pronunciación';
+            textNode.parentNode.replaceChild(span, textNode);
+          }
+        });
+        
+        item.html = tempDiv.innerHTML;
+      }
+      return item;
+    });
+  }
+
+  // ============================================================
   // 8. ESTADO DE LA GUÍA DE COLORES
   // ============================================================
   function getColorGuideState() {
@@ -326,14 +402,30 @@
   // ============================================================
   // 6. GENERAR HTML INTERACTIVO
   // ============================================================
-  function generateInteractiveHTML({ theme, author, level, content, generatedAt }) {
+  function generateInteractiveHTML({ theme, description, author, level, content, generatedAt }) {
     const colorGuide = getColorGuideState();
     
     // Crear índice de referencias
     const refIndex = createRefIndex(content);
     
     // Procesar contenido para agregar referencias
-    const processedContent = processContentWithReferences(content, refIndex);
+    let processedContent = processContentWithReferences(content, refIndex);
+    
+    // Agregar sistema de pronunciación a los items
+    processedContent.vocabulary = wrapItemsWithPronunciation(processedContent.vocabulary);
+    processedContent.phrasal_verbs = wrapItemsWithPronunciation(processedContent.phrasal_verbs);
+    processedContent.modal_verbs = wrapItemsWithPronunciation(processedContent.modal_verbs);
+    processedContent.verb_tenses = wrapItemsWithPronunciation(processedContent.verb_tenses);
+    processedContent.grammar = wrapItemsWithPronunciation(processedContent.grammar);
+    processedContent.word_family = wrapItemsWithPronunciation(processedContent.word_family);
+    
+    // Agregar pronunciación a párrafo y conversación
+    if (processedContent.paragraph && processedContent.paragraph.html) {
+      processedContent.paragraph.html = wrapContentWithPronunciation(processedContent.paragraph.html);
+    }
+    if (processedContent.conversation && processedContent.conversation.html) {
+      processedContent.conversation.html = wrapContentWithPronunciation(processedContent.conversation.html);
+    }
 
     const colorMap = {
       noun: { bg: "#2E86DE", text: "#ffffff" },
@@ -358,39 +450,41 @@
 
     const colorGuideCss = `
     .color-check {
-      display: inline-block;
-      width: auto;
-      height: auto;
+      display: inline-flex;
+      width: 18px;
+      height: 18px;
       position: relative;
       vertical-align: middle;
       cursor: pointer;
       margin-right: 8px;
+      flex: 0 0 18px;
     }
     .color-check input[type="checkbox"] {
       width: 18px;
       height: 18px;
       margin: 0;
       position: absolute;
-      left: 0;
-      top: 0;
+      inset: 0;
       cursor: pointer;
       z-index: 2;
       accent-color: transparent;
       opacity: 1;
       appearance: none;
       -webkit-appearance: none;
-      background: transparent;
-      border: none;
+      background: #ffffff;
+      border: 1.8px solid #9aa4b2;
+      border-radius: 4px;
     }
     .color-check .checkmark {
       display: none;
       position: absolute;
-      left: 0;
-      top: 3px;
-      width: 6px;
+      left: 5px;
+      top: 2px;
+      width: 5px;
       height: 10px;
       border-style: solid;
       border-width: 0 2px 2px 0;
+      border-color: #ffffff;
       transform: rotate(45deg);
       z-index: 3;
       pointer-events: none;
@@ -398,25 +492,39 @@
     .color-check input[type="checkbox"]:checked + .checkmark {
       display: block;
     }
-    .legend-item .color-check .checkmark,
-    #colorGuideBar .color-check .checkmark {
-      border-color: #000 !important;
-      left: 6px;
+    .color-check.noun input[type="checkbox"]:checked { background: ${colorMap.noun.bg}; border-color: ${colorMap.noun.bg}; }
+    .color-check.noun .checkmark { border-color: ${colorMap.noun.text}; }
+    .color-check.verb input[type="checkbox"]:checked { background: ${colorMap.verb.bg}; border-color: ${colorMap.verb.bg}; }
+    .color-check.verb .checkmark { border-color: ${colorMap.verb.text}; }
+    .color-check.adjective input[type="checkbox"]:checked { background: ${colorMap.adjective.bg}; border-color: ${colorMap.adjective.bg}; }
+    .color-check.adjective .checkmark { border-color: ${colorMap.adjective.text}; }
+    .color-check.adverb input[type="checkbox"]:checked { background: ${colorMap.adverb.bg}; border-color: ${colorMap.adverb.bg}; }
+    .color-check.adverb .checkmark { border-color: ${colorMap.adverb.text}; }
+    .color-check.pronoun input[type="checkbox"]:checked { background: ${colorMap.pronoun.bg}; border-color: ${colorMap.pronoun.bg}; }
+    .color-check.pronoun .checkmark { border-color: ${colorMap.pronoun.text}; }
+    .color-check.preposition input[type="checkbox"]:checked { background: ${colorMap.preposition.bg}; border-color: ${colorMap.preposition.bg}; }
+    .color-check.preposition .checkmark { border-color: ${colorMap.preposition.text}; }
+    .color-check.phrasal input[type="checkbox"]:checked { background: ${colorMap.phrasal.bg}; border-color: ${colorMap.phrasal.bg}; }
+    .color-check.phrasal .checkmark { border-color: ${colorMap.phrasal.text}; }
+    .color-check.modal input[type="checkbox"]:checked { background: ${colorMap.modal.bg}; border-color: ${colorMap.modal.bg}; }
+    .color-check.modal .checkmark { border-color: ${colorMap.modal.text}; }
+    .color-check.interrogative input[type="checkbox"]:checked { background: ${colorMap.interrogative.bg}; border-color: ${colorMap.interrogative.bg}; }
+    .color-check.interrogative .checkmark { border-color: ${colorMap.interrogative.text}; }
+    .color-check.quantifier input[type="checkbox"]:checked { background: ${colorMap.quantifier.bg}; border-color: ${colorMap.quantifier.bg}; }
+    .color-check.quantifier .checkmark { border-color: ${colorMap.quantifier.text}; }
+    .color-check.demonstrative input[type="checkbox"]:checked { background: ${colorMap.demonstrative.bg}; border-color: ${colorMap.demonstrative.bg}; }
+    .color-check.demonstrative .checkmark { border-color: ${colorMap.demonstrative.text}; }
+    .color-check.article input[type="checkbox"]:checked { background: ${colorMap.article.bg}; border-color: ${colorMap.article.bg}; }
+    .color-check.article .checkmark { border-color: ${colorMap.article.text}; }
+    .color-check.interjection input[type="checkbox"]:checked { background: ${colorMap.interjection.bg}; border-color: ${colorMap.interjection.bg}; }
+    .color-check.interjection .checkmark { border-color: ${colorMap.interjection.text}; }
+    .color-check.unknown input[type="checkbox"]:checked { background: ${colorMap.unknown.bg}; border-color: ${colorMap.unknown.bg}; }
+    .color-check.unknown .checkmark { border-color: ${colorMap.unknown.text}; }
+
+    body.dark-mode .color-check input[type="checkbox"] {
+      background: #0d1117;
+      border-color: #6e7681;
     }
-    .color-check.noun .checkmark { border-color: #2E86DE; }
-    .color-check.verb .checkmark { border-color: #e03e2c; }
-    .color-check.adjective .checkmark { border-color: #a35768; }
-    .color-check.adverb .checkmark { border-color: #16A085; }
-    .color-check.pronoun .checkmark { border-color: #34495E; }
-    .color-check.preposition .checkmark { border-color: #FF8C42; }
-    .color-check.phrasal .checkmark { border-color: #39FF14; }
-    .color-check.modal .checkmark { border-color: #b34e0b; }
-    .color-check.interrogative .checkmark { border-color: #7B68EE; }
-    .color-check.quantifier .checkmark { border-color: #FF6B9D; }
-    .color-check.demonstrative .checkmark { border-color: #00CED1; }
-    .color-check.article .checkmark { border-color: #DA70D6; }
-    .color-check.interjection .checkmark { border-color: #FFD700; }
-    .color-check.unknown .checkmark { border-color: #95a5a6; }
 
     .legend-item {
       display: flex;
@@ -431,29 +539,6 @@
       box-shadow: none;
       letter-spacing: 0.01em;
       text-shadow: none;
-    }
-    #colorGuideBar .legend-item {
-      display: inline-flex;
-      align-items: center;
-      justify-content: flex-start;
-      flex-direction: row;
-      gap: 6px;
-      margin-bottom: 0;
-      padding: 0;
-      white-space: nowrap;
-      font-size: 0.95rem;
-      color: #333;
-      text-align: left;
-    }
-    #colorGuideBar {
-      display: flex;
-      gap: 18px;
-      align-items: center;
-      justify-content: flex-start;
-      padding: 10px 0 6px 0;
-      margin: 0 0 10px 0;
-      overflow-x: auto;
-      border-bottom: 1.5px solid #e0e6f0;
     }
     `;
 
@@ -481,12 +566,38 @@
     }
 
     .container {
-      max-width: 1000px;
+      max-width: 1300px;
       margin: 0 auto;
       background: white;
       border-radius: 12px;
       box-shadow: 0 10px 40px rgba(0,0,0,0.1);
       overflow: hidden;
+      position: relative;
+    }
+
+    .theme-description {
+      background: #f0f4ff;
+      border-left: 4px solid #0b5fff;
+      padding: 15px 20px;
+      margin: 15px 0;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      color: #333;
+      line-height: 1.5;
+    }
+
+    .watermark {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(-45deg);
+      font-size: 5rem;
+      color: rgba(11, 95, 255, 0.05);
+      pointer-events: none;
+      z-index: 9999;
+      white-space: nowrap;
+      font-weight: bold;
+      user-select: none;
     }
 
     .header {
@@ -506,10 +617,81 @@
       font-size: 0.95rem;
       opacity: 0.9;
       padding: 0 30px 20px 30px;
+      color: #333;
+    }
+
+    body.dark-mode .header .meta {
+      color: #c9d1d9;
+      opacity: 1;
+    }
+
+    body.dark-mode .header .meta strong {
+      color: #79c0ff;
+    }
+
+    .svg-strip {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ticker-wrap {
+      background: rgba(255,255,255,0.9);
+      border-top: 1px solid rgba(11, 95, 255, 0.2);
+      border-bottom: 1px solid rgba(11, 95, 255, 0.2);
+      height: 34px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .ticker-track {
+      display: inline-flex;
+      align-items: center;
+      gap: 22px;
+      white-space: nowrap;
+      will-change: transform;
+      animation: tickerMove 35s linear infinite;
+      padding-left: 100%;
+    }
+
+    .ticker-word {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #0b5fff;
+      letter-spacing: 0.01em;
+      opacity: 0.95;
+    }
+
+    .ticker-sep {
+      color: #7fa9ff;
+      font-weight: 700;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
     }
 
     .content {
-      padding: 40px 30px;
+      padding: 40px 40px;
+      user-select: none;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+    }
+
+    .description-text {
+      text-align: left;
+      font-size: 0.95rem;
+      color: #333;
+      margin: 15px 0 20px 0;
+      padding: 0;
+      background: none;
+      line-height: 1.6;
+    }
+
+    body.dark-mode .description-text {
+      color: #c9d1d9;
     }
 
     .section {
@@ -524,45 +706,49 @@
       font-size: 1.8rem;
     }
 
-    .color-guide {
-      background: #f9f9f9;
-      border: 1px solid #ddd;
-      border-radius: 8px;
-      padding: 20px;
-      margin-bottom: 30px;
-    }
-
-    .color-guide h3 {
-      font-size: 1.1rem;
-      margin-bottom: 15px;
-      color: #333;
-    }
-
-    .color-checks {
+    #colorGuideBar {
       display: flex;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-
-    .color-check-item {
-      display: flex;
+      gap: 18px;
       align-items: center;
-      gap: 8px;
-      cursor: pointer;
-      user-select: none;
+      justify-content: flex-start;
+      padding: 10px 0 6px 0;
+      margin: 0 0 10px 0;
+      overflow-x: auto;
+      border-bottom: 1.5px solid #e0e6f0;
+      flex-wrap: wrap;
     }
 
-    .color-check-item input {
-      width: 18px;
-      height: 18px;
-      cursor: pointer;
+    #colorGuideBar .legend-item {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-start;
+      flex-direction: row;
+      gap: 6px;
+      margin-bottom: 0;
+      padding: 0;
+      white-space: nowrap;
+      font-size: 0.95rem;
+      color: #333;
+      text-align: left;
     }
 
-    .color-swatch {
-      width: 20px;
-      height: 20px;
-      border-radius: 3px;
-      border: 1px solid #ccc;
+    .legend-item input[type="checkbox"] {
+      margin-left: 0;
+      margin-right: 7px;
+      width: 16px;
+      height: 16px;
+      accent-color: transparent;
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+      cursor: pointer;
+      appearance: none;
+      -webkit-appearance: none;
+      outline: none;
+      display: inline-block;
+      vertical-align: middle;
+      position: relative;
     }
 
     .token {
@@ -582,6 +768,7 @@
     }
 
     ${cssTokens}
+    ${colorGuideCss}
 
     .item {
       background: #f5f5f5;
@@ -671,6 +858,44 @@
       border-radius: 2px;
     }
 
+    /* Estilos para pronunciación */
+    .pronounce-text {
+      cursor: pointer;
+      display: inline;
+      position: relative;
+      transition: all 0.2s ease;
+      border-bottom: 1px dashed rgba(11, 95, 255, 0.3);
+    }
+
+    .pronounce-text:hover {
+      background-color: rgba(11, 95, 255, 0.08);
+      border-bottom-color: rgba(11, 95, 255, 0.6);
+    }
+
+    .pronounce-text:active {
+      background-color: rgba(11, 95, 255, 0.15);
+      transform: scale(0.98);
+    }
+
+    .pronounce-text::before {
+      content: '🔊';
+      position: absolute;
+      left: -18px;
+      opacity: 0;
+      font-size: 12px;
+      transition: opacity 0.2s ease;
+    }
+
+    .pronounce-text:hover::before {
+      opacity: 0.6;
+    }
+
+    /* Indicador de pronunciación activa */
+    .pronounce-text.speaking {
+      background-color: rgba(11, 95, 255, 0.2);
+      border-bottom: 2px solid #0b5fff;
+    }
+
     .ref-popup {
       position: fixed;
       background: white;
@@ -704,6 +929,122 @@
       color: #333;
     }
 
+    body.dark-mode {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: #c9d1d9;
+    }
+
+    body.dark-mode .container {
+      background: #0e1116;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    }
+
+    body.dark-mode .ticker-wrap {
+      background: rgba(13, 17, 23, 0.92);
+      border-top-color: #2f4f73;
+      border-bottom-color: #2f4f73;
+    }
+
+    body.dark-mode .ticker-word {
+      color: #79c0ff;
+    }
+
+    body.dark-mode .ticker-sep {
+      color: #4d78aa;
+    }
+
+    body.dark-mode .theme-description {
+      background: rgba(121, 192, 255, 0.1);
+      border-left-color: #79c0ff;
+      color: #c9d1d9;
+    }
+
+    body.dark-mode .theme-description strong {
+      color: #79c0ff;
+    }
+
+    body.dark-mode .content {
+      color: #c9d1d9;
+    }
+
+    body.dark-mode .section h2 {
+      color: #79c0ff;
+      border-bottom-color: #79c0ff;
+    }
+
+    body.dark-mode #colorGuideBar {
+      border-bottom-color: #30363d !important;
+    }
+
+    body.dark-mode #colorGuideBar .legend-item {
+      color: #c9d1d9;
+    }
+
+    body.dark-mode .item {
+      background: #16191e;
+      border-left-color: #79c0ff;
+      color: #c9d1d9;
+    }
+
+    body.dark-mode .recommendations {
+      background: linear-gradient(135deg, #2d2416 0%, #3a2f1a 100%);
+      border-left-color: #ffc107;
+      color: #c9d1d9;
+    }
+
+    body.dark-mode .recommendations h3 {
+      color: #ffc107;
+    }
+
+    body.dark-mode .footer {
+      background: #16191e;
+      border-top-color: #30363d;
+      color: #8b949e;
+    }
+
+    body.dark-mode .footer-left {
+      color: #8b949e;
+    }
+
+    body.dark-mode .footer-right {
+      color: #6e7681;
+    }
+
+    body.dark-mode .ref-popup {
+      background: #1e2228;
+      border-color: #30363d;
+      color: #c9d1d9;
+    }
+
+    body.dark-mode .ref-link {
+      color: #79c0ff;
+      text-decoration-color: #79c0ff;
+    }
+
+    body.dark-mode .ref-link:hover {
+      background-color: #1e2228;
+    }
+
+    body.dark-mode .pronounce-text {
+      border-bottom-color: rgba(121, 192, 255, 0.3);
+    }
+
+    body.dark-mode .pronounce-text:hover {
+      background-color: rgba(121, 192, 255, 0.1);
+      border-bottom-color: rgba(121, 192, 255, 0.6);
+    }
+
+    body.dark-mode .pronounce-text.speaking {
+      background-color: rgba(121, 192, 255, 0.2);
+      border-bottom-color: #79c0ff;
+    }
+
+    body.dark-mode #themeModeToggle {
+      background: #0d1117 !important;
+      color: #79c0ff !important;
+      border-color: #79c0ff !important;
+    }
+
     @media print {
       body {
         background: white;
@@ -727,26 +1068,39 @@
     <!-- HEADER CON SVG DINÁMICO -->
     <div class="header">
       ${generateDynamicSVG(theme, level)}
-      <div class="meta" style="margin-top: 20px;">
+      <div class="meta" style="margin-top: 15px;">
+        <span>Tema: <strong>${escapeHtml(theme)}</strong></span> |
+        ${author ? `<span>Autor: <strong>${escapeHtml(author)}</strong></span> |` : ''}
         <span>Nivel: <strong>${escapeHtml(level)}</strong></span> | 
         <span>Generado: <strong>${new Date(generatedAt).toLocaleDateString('es-ES')}</strong></span>
       </div>
     </div>
 
     <div class="content">
-      <!-- COLOR GUIDE INTERACTIVO -->
-      <div class="color-guide">
-        <h3>🎨 Guía de Colores (Haz clic para mostrar/ocultar)</h3>
-        <div class="color-checks">
-          ${Object.entries(colorMap).map(([type, { bg, text }]) => `
-            <label class="color-check-item">
-              <input type="checkbox" class="color-toggle" data-type="${type}" ${colorGuide[type] !== false ? 'checked' : ''}>
-              <div class="color-swatch" style="background-color: ${bg};"></div>
-              <span>${capitalizeType(type)}</span>
-            </label>
-          `).join('')}
-        </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:15px;">
+        <div></div>
+        <button id="themeModeToggle" style="padding:8px 16px;border-radius:6px;border:1px solid #0b5fff;background:white;color:#0b5fff;cursor:pointer;font-weight:500;font-size:0.9rem;">🌙 Dark Mode</button>
       </div>
+
+      <!-- COLOR GUIDE INTERACTIVO -->
+      <div id="colorGuideBar" style="display:flex;gap:18px;align-items:center;justify-content:flex-start;padding:10px 0 6px 0;margin:0 0 10px 0;overflow-x:auto;border-bottom:1.5px solid #e0e6f0;">
+        <div class="legend-item"><label class="color-check noun"><input type="checkbox" class="color-toggle" data-type="noun" ${colorGuide.noun !== false ? 'checked' : ''}><span class="checkmark"></span></label>Nombre</div>
+        <div class="legend-item"><label class="color-check verb"><input type="checkbox" class="color-toggle" data-type="verb" ${colorGuide.verb !== false ? 'checked' : ''}><span class="checkmark"></span></label>Verbo</div>
+        <div class="legend-item"><label class="color-check adjective"><input type="checkbox" class="color-toggle" data-type="adjective" ${colorGuide.adjective !== false ? 'checked' : ''}><span class="checkmark"></span></label>Adjetivo</div>
+        <div class="legend-item"><label class="color-check adverb"><input type="checkbox" class="color-toggle" data-type="adverb" ${colorGuide.adverb !== false ? 'checked' : ''}><span class="checkmark"></span></label>Adverbio</div>
+        <div class="legend-item"><label class="color-check pronoun"><input type="checkbox" class="color-toggle" data-type="pronoun" ${colorGuide.pronoun !== false ? 'checked' : ''}><span class="checkmark"></span></label>Pronombre</div>
+        <div class="legend-item"><label class="color-check preposition"><input type="checkbox" class="color-toggle" data-type="preposition" ${colorGuide.preposition !== false ? 'checked' : ''}><span class="checkmark"></span></label>Preposición</div>
+        <div class="legend-item"><label class="color-check phrasal"><input type="checkbox" class="color-toggle" data-type="phrasal" ${colorGuide.phrasal !== false ? 'checked' : ''}><span class="checkmark"></span></label>Phrasal</div>
+        <div class="legend-item"><label class="color-check modal"><input type="checkbox" class="color-toggle" data-type="modal" ${colorGuide.modal !== false ? 'checked' : ''}><span class="checkmark"></span></label>Modal</div>
+        <div class="legend-item"><label class="color-check interrogative"><input type="checkbox" class="color-toggle" data-type="interrogative" ${colorGuide.interrogative !== false ? 'checked' : ''}><span class="checkmark"></span></label>Interrogativo</div>
+        <div class="legend-item"><label class="color-check quantifier"><input type="checkbox" class="color-toggle" data-type="quantifier" ${colorGuide.quantifier !== false ? 'checked' : ''}><span class="checkmark"></span></label>Cuantificador</div>
+        <div class="legend-item"><label class="color-check demonstrative"><input type="checkbox" class="color-toggle" data-type="demonstrative" ${colorGuide.demonstrative !== false ? 'checked' : ''}><span class="checkmark"></span></label>Demostrativo</div>
+        <div class="legend-item"><label class="color-check article"><input type="checkbox" class="color-toggle" data-type="article" ${colorGuide.article !== false ? 'checked' : ''}><span class="checkmark"></span></label>Artículo</div>
+        <div class="legend-item"><label class="color-check interjection"><input type="checkbox" class="color-toggle" data-type="interjection" ${colorGuide.interjection !== false ? 'checked' : ''}><span class="checkmark"></span></label>Interjección</div>
+        <div class="legend-item"><label class="color-check unknown"><input type="checkbox" class="color-toggle" data-type="unknown" ${colorGuide.unknown !== false ? 'checked' : ''}><span class="checkmark"></span></label>Otro</div>
+      </div>
+
+      ${description ? `<div class="description-text">${escapeHtml(description).replace(/\n/g, '<br>')}</div>` : ''}
 
       <!-- VOCABULARIO -->
       <div class="section">
@@ -860,14 +1214,114 @@
       });
     });
 
-    // Anti-copia: evitar que se copien los colores
+    // ============================================================
+    // SISTEMA DE ALTERNANCIA DARK/LIGHT MODE
+    // ============================================================
+    const themeModeToggle = document.getElementById('themeModeToggle');
+    if (themeModeToggle) {
+      const savedMode = localStorage.getItem('darkMode');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const isDarkMode = savedMode !== null ? savedMode === 'true' : prefersDark;
+
+      if (isDarkMode) {
+        document.body.classList.add('dark-mode');
+      } else {
+        document.body.classList.remove('dark-mode');
+      }
+
+      updateButtonText(document.body.classList.contains('dark-mode'));
+
+      themeModeToggle.addEventListener('click', function() {
+        const isDark = document.body.classList.toggle('dark-mode');
+        localStorage.setItem('darkMode', isDark);
+        updateButtonText(isDark);
+      });
+
+      function updateButtonText(isDarkModeEnabled) {
+        themeModeToggle.textContent = isDarkModeEnabled ? '☀️ Light Mode' : '🌙 Dark Mode';
+      }
+    }
+
+    // ============================================================
+    // SISTEMA ANTI-COPIA AVANZADO
+    // ============================================================
+    
+    // 1. Bloquear selección y copia
     document.addEventListener("copy", function(e) {
-      const selection = window.getSelection();
-      const selectedText = selection.toString();
-      e.clipboardData.setData("text/plain", selectedText);
-      e.clipboardData.setData("text/html", selectedText);
       e.preventDefault();
+      alert('⚠️ Copia deshabilitada - Contenido protegido');
+      return false;
     });
+
+    document.addEventListener("cut", function(e) {
+      e.preventDefault();
+      return false;
+    });
+
+    // 2. Bloquear clic derecho
+    document.addEventListener("contextmenu", function(e) {
+      e.preventDefault();
+      return false;
+    });
+
+    // 3. Bloquear combinaciones de teclado peligrosas
+    document.addEventListener("keydown", function(e) {
+      // Bloquear Ctrl+C, Ctrl+X, Ctrl+A, Ctrl+U, Ctrl+S, Ctrl+P
+      if (e.ctrlKey || e.metaKey) {
+        if (['c', 'x', 'a', 'u', 's', 'p'].includes(e.key.toLowerCase())) {
+          e.preventDefault();
+          return false;
+        }
+      }
+      
+      // Bloquear F12, Ctrl+Shift+I, Ctrl+Shift+J, Ctrl+Shift+C (DevTools)
+      if (e.key === 'F12' || 
+          (e.ctrlKey && e.shiftKey && ['i', 'j', 'c'].includes(e.key.toLowerCase()))) {
+        e.preventDefault();
+        return false;
+      }
+    });
+
+    // 4. Bloquear drag & drop
+    document.addEventListener("dragstart", function(e) {
+      e.preventDefault();
+      return false;
+    });
+
+    // 5. Detectar apertura de DevTools (método básico)
+    let devtoolsOpen = false;
+    const detectDevTools = () => {
+      const threshold = 160;
+      if (window.outerWidth - window.innerWidth > threshold || 
+          window.outerHeight - window.innerHeight > threshold) {
+        if (!devtoolsOpen) {
+          devtoolsOpen = true;
+          document.body.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100vh;font-size:2rem;color:#e03e2c;">⚠️ DevTools detectado - Contenido protegido</div>';
+        }
+      }
+    };
+    
+    setInterval(detectDevTools, 1000);
+
+    // 6. Nota: evitamos bloquear mouse global para no romper toggles/botones
+
+    // 7. Marca de agua dinámica con información del archivo
+    const watermark = document.createElement('div');
+    watermark.className = 'watermark';
+    watermark.textContent = '${escapeHtml(author || 'ChargeLearn')} - ${escapeHtml(theme)}';
+    document.body.appendChild(watermark);
+
+    // 8. Advertencia al imprimir
+    window.addEventListener('beforeprint', function() {
+      if (!confirm('⚠️ Este contenido está protegido. ¿Deseas continuar con la impresión?')) {
+        // No hay forma estándar de cancelar la impresión, solo advertencia
+      }
+    });
+
+    // 9. Mensaje de protección al cargar
+    console.log('%c⚠️ CONTENIDO PROTEGIDO', 'color: red; font-size: 20px; font-weight: bold;');
+    console.log('%cEste contenido está protegido contra copia y distribución no autorizada.', 'font-size: 14px;');
+    console.log('%cAutor: ${escapeHtml(author || 'N/A')} | Generado: ${new Date(generatedAt).toLocaleDateString('es-ES')}', 'color: #0b5fff; font-size: 12px;');
 
     // ============================================================
     // REFERENCES SYSTEM
@@ -921,6 +1375,93 @@
         displayReference(refId, x, y);
       }
     });
+
+    // ============================================================
+    // SISTEMA DE PRONUNCIACIÓN CON WEB SPEECH API
+    // ============================================================
+    
+    // Verificar soporte de Web Speech API
+    const speechSupported = 'speechSynthesis' in window;
+    
+    if (!speechSupported) {
+      console.warn('⚠️ Web Speech API no soportada en este navegador');
+    }
+
+    // Variable para controlar la pronunciación actual
+    let currentSpeaking = null;
+
+    // Función para pronunciar texto
+    function speakText(text, element) {
+      if (!speechSupported) {
+        alert('⚠️ Tu navegador no soporta pronunciación de texto. Prueba con Chrome, Edge o Safari.');
+        return;
+      }
+
+      // Cancelar cualquier pronunciación en curso
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+        if (currentSpeaking) {
+          currentSpeaking.classList.remove('speaking');
+        }
+      }
+
+      // Limpiar el texto (remover etiquetas HTML si las hay)
+      const cleanText = text.replace(/<[^>]*>/g, '').trim();
+      
+      if (!cleanText) {
+        return;
+      }
+
+      // Crear utterance
+      const utterance = new SpeechSynthesisUtterance(cleanText);
+      utterance.lang = 'en-US'; // Inglés estadounidense
+      utterance.rate = 0.9; // Velocidad ligeramente más lenta para aprendizaje
+      utterance.pitch = 1.0;
+      utterance.volume = 1.0;
+
+      // Agregar clase visual mientras se pronuncia
+      element.classList.add('speaking');
+      currentSpeaking = element;
+
+      // Eventos del utterance
+      utterance.onend = function() {
+        element.classList.remove('speaking');
+        currentSpeaking = null;
+      };
+
+      utterance.onerror = function(event) {
+        console.error('Error en pronunciación:', event);
+        element.classList.remove('speaking');
+        currentSpeaking = null;
+      };
+
+      // Pronunciar
+      window.speechSynthesis.speak(utterance);
+    }
+
+    // Event delegation para pronunciación
+    document.addEventListener('click', function(e) {
+      const pronounceElem = e.target.closest('.pronounce-text');
+      if (pronounceElem) {
+        e.stopPropagation();
+        const textToSpeak = pronounceElem.getAttribute('data-speak') || pronounceElem.textContent;
+        speakText(textToSpeak, pronounceElem);
+      }
+    });
+
+    // Detener pronunciación al salir de la página
+    window.addEventListener('beforeunload', function() {
+      if (speechSupported && window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+      }
+    });
+
+    // Mensaje de ayuda en consola
+    if (speechSupported) {
+      console.log('%c🔊 SISTEMA DE PRONUNCIACIÓN ACTIVO', 'color: green; font-size: 14px; font-weight: bold;');
+      console.log('%cHaz click en cualquier texto en inglés para escuchar su pronunciación', 'font-size: 12px;');
+    }
+
   </script>
 </body>
 </html>`;
@@ -959,78 +1500,65 @@
   // ============================================================
   // 9. GENERAR SVG DINÁMICO BASADO EN TEMA Y NIVEL
   // ============================================================
-  function generateDynamicSVG(theme, level) {
-    // Determinar colores según nivel
-    const levelNum = parseInt(level.replace(/[A-Z]/g, '')) || 1;
-    const colorSchemes = {
-      1: { primary: '#0b5fff', secondary: '#e3f2fd', accent: '#2196F3' }, // A1 - Azul claro
-      2: { primary: '#1976d2', secondary: '#e8f5e9', accent: '#4CAF50' }, // A2 - Verde claro
-      3: { primary: '#c62828', secondary: '#fce4ec', accent: '#E91E63' }, // B1 - Rojo claro
-      4: { primary: '#6f42c1', secondary: '#f3e5f5', accent: '#9C27B0' }, // B2 - Púrpura
-      5: { primary: '#0097a7', secondary: '#e0f2f1', accent: '#00BCD4' }, // C1 - Turquesa
-      6: { primary: '#f57c00', secondary: '#fff3e0', accent: '#FF9800' }, // C2 - Naranja
-      7: { primary: '#d32f2f', secondary: '#ffebee', accent: '#F44336' }  // C3 - Rojo fuerte
-    };
-    
-    const colors = colorSchemes[levelNum] || colorSchemes[1];
+  function getTickerWordsForLevel(level, theme) {
+    const fallbackWords = [
+      "learn", "speak", "listen", "read", "write", "practice",
+      "vocabulary", "grammar", "fluency", "conversation", "confidence"
+    ];
 
-    // SVG representativo con elementos educativos
+    const vocabularyEntries = Array.isArray(window.vocabularyBase?.vocabulary)
+      ? window.vocabularyBase.vocabulary
+      : [];
+
+    const levelWords = vocabularyEntries
+      .map(entry => (entry?.word || "").toString().trim().toLowerCase())
+      .filter(word => /^[a-z][a-z'\-]{1,}$/.test(word));
+
+    const uniqueLevelWords = Array.from(new Set(levelWords));
+
+    const shuffle = (items) => {
+      const arr = [...items];
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    };
+
+    const contextualWords = [
+      (theme || "english").toLowerCase(),
+      `level-${(level || "A1").toLowerCase()}`
+    ].filter(Boolean);
+
+    const randomLevelWords = shuffle(uniqueLevelWords).slice(0, 120);
+    const randomFallbackWords = shuffle(fallbackWords).slice(0, 50);
+
+    const merged = [
+      ...randomLevelWords,
+      ...randomFallbackWords,
+      ...contextualWords
+    ];
+
+    return Array.from(new Set(merged)).slice(0, 160);
+  }
+
+  function generateDynamicSVG(theme, level) {
+    const tickerWords = getTickerWordsForLevel(level, theme);
+
+    const tickerItems = tickerWords
+      .filter(Boolean)
+      .map(word => `<span class="ticker-word">${escapeHtml(word)}</span><span class="ticker-sep">•</span>`)
+      .join('');
+
     const svgHTML = `
-    <svg width="100%" height="300" viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg" style="background: linear-gradient(135deg, ${colors.secondary} 0%, #ffffff 100%);">
-      <!-- Fondo decorativo -->
-      <defs>
-        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" style="stop-color:${colors.primary};stop-opacity:0.1" />
-          <stop offset="100%" style="stop-color:${colors.accent};stop-opacity:0.05" />
-        </linearGradient>
-        <pattern id="dots" x="40" y="40" width="40" height="40" patternUnits="userSpaceOnUse">
-          <circle cx="20" cy="20" r="2" fill="${colors.primary}" opacity="0.1"/>
-        </pattern>
-      </defs>
-      
-      <!-- Patrón de fondo -->
-      <rect width="800" height="300" fill="url(#dots)"/>
-      
-      <!-- Círculos decorativos -->
-      <circle cx="100" cy="80" r="50" fill="${colors.primary}" opacity="0.15"/>
-      <circle cx="700" cy="250" r="60" fill="${colors.accent}" opacity="0.12"/>
-      
-      <!-- Libro (símbolo de aprendizaje) -->
-      <g transform="translate(150, 100)">
-        <rect x="0" y="10" width="80" height="60" rx="3" fill="none" stroke="${colors.primary}" stroke-width="3"/>
-        <line x1="40" y1="10" x2="40" y2="70" stroke="${colors.primary}" stroke-width="2"/>
-        <line x1="10" y1="30" x2="70" y2="30" stroke="${colors.accent}" stroke-width="1.5" opacity="0.6"/>
-        <line x1="10" y1="45" x2="70" y2="45" stroke="${colors.accent}" stroke-width="1.5" opacity="0.6"/>
-      </g>
-      
-      <!-- Globo terráqueo (idioma global) -->
-      <g transform="translate(500, 100)">
-        <circle cx="40" cy="40" r="35" fill="none" stroke="${colors.primary}" stroke-width="2.5"/>
-        <path d="M 40 5 Q 60 25 60 40 Q 60 55 40 70 Q 20 55 20 40 Q 20 25 40 5" fill="${colors.accent}" opacity="0.3"/>
-        <circle cx="40" cy="40" r="30" fill="none" stroke="${colors.primary}" stroke-width="1.5" opacity="0.5"/>
-        <!-- Líneas ecuatoriales -->
-        <line x1="10" y1="40" x2="70" y2="40" stroke="${colors.primary}" stroke-width="1" opacity="0.4"/>
-        <line x1="40" y1="10" x2="40" y2="70" stroke="${colors.primary}" stroke-width="1" opacity="0.4"/>
-      </g>
-      
-      <!-- Mega texto principal -->
-      <text x="400" y="200" font-size="32" font-weight="bold" text-anchor="middle" fill="${colors.primary}">
-        ${escapeHtml(theme)}
-      </text>
-      
-      <!-- Subtítulo con nivel -->
-      <text x="400" y="235" font-size="18" text-anchor="middle" fill="${colors.accent}" opacity="0.8">
-        English Level ${level}
-      </text>
-      
-      <!-- Línea decorativa -->
-      <line x1="200" y1="250" x2="600" y2="250" stroke="${colors.primary}" stroke-width="2" opacity="0.3"/>
-      
-      <!-- Créditos generativos -->
-      <text x="400" y="285" font-size="12" text-anchor="middle" fill="#999">
-        Generated by ChargeLearn • Interactive English Learning
-      </text>
-    </svg>
+    <div class="svg-strip">
+      <div class="ticker-wrap">
+        <div class="ticker-track">
+          ${tickerItems}
+          ${tickerItems}
+        </div>
+      </div>
+    </div>
     `;
 
     return svgHTML;
