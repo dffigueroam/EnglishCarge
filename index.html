@@ -342,6 +342,41 @@ document.addEventListener('DOMContentLoaded', function() {
   document.querySelectorAll('.token').forEach(function(token) {
     token.style.display = 'inline-block';
   });
+
+  // 3️⃣ Phrasal Verbs: autocompletar desde phrasal-data-{level}.json
+  const pPhrase = document.getElementById("p_phrase");
+  const pExample = document.getElementById("p_example");
+  const pMeaning = document.getElementById("p_meaning");
+  const pContext = document.getElementById("p_context");
+  
+  pPhrase.addEventListener("blur", function() {
+    const phrase = pPhrase.value.trim().toLowerCase();
+    if (!phrase) {
+      return;
+    }
+    
+    // Buscar el phrasal verb
+    const entry = window.findPhrasalVerb(phrase);
+    if (entry) {
+      // Autocompletar campos
+      pMeaning.value = entry.definition || "";
+      pExample.value = entry.examples && entry.examples.length > 0 
+        ? entry.examples.join("\n") 
+        : "";
+      pContext.value = entry.category 
+        ? `${entry.category.primary}${entry.category.secondary && entry.category.secondary.length > 0 ? ', ' + entry.category.secondary.join(', ') : ""}` 
+        : "";
+      
+      pPhrase.style.background = '#e6ffe6';
+      console.log(`✔ Phrasal verb encontrado: ${entry.base}`);
+    } else {
+      pMeaning.value = "";
+      pExample.value = "";
+      pContext.value = "";
+      pPhrase.style.background = '';
+      console.log(`✖ Phrasal verb no encontrado`);
+    }
+  });
   
   // Agregar phrasal verb con significado y contexto
   document.getElementById("btnAddPhrase").addEventListener("click", () => {

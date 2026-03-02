@@ -75,7 +75,7 @@ let currentPhrasalLevel = 'A1';
 async function loadPhrasalData(level = 'A1') {
   try {
     currentPhrasalLevel = level;
-    const filePath = `phrasal-data-${level}.json`;
+    const filePath = `./data/phrasal-data-${level}.json`;
     console.log(`Cargando phrasal verbs para nivel: ${level} desde ${filePath}`);
     
     const response = await fetch(filePath);
@@ -95,6 +95,23 @@ async function loadPhrasalData(level = 'A1') {
 
 // Exponer globalmente para poder recargar según nivel
 window.loadPhrasalData = loadPhrasalData;
+
+// Función para buscar phrasal verb por base
+function findPhrasalVerb(phrase) {
+  if (!phrasalBase || !phrasalBase.phrasal_verbs) return null;
+  
+  const search = (phrase || '').toLowerCase().trim();
+  
+  // Buscar coincidencia exacta en base
+  const found = phrasalBase.phrasal_verbs.find(pv => 
+    (pv.base || '').toLowerCase() === search
+  );
+  
+  return found || null;
+}
+
+// Exponer función de búsqueda globalmente
+window.findPhrasalVerb = findPhrasalVerb;
 
 // Inicializar al cargar con nivel por defecto
 loadPhrasalData('A1');

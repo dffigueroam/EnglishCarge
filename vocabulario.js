@@ -5,7 +5,7 @@ let currentLevel = 'A1'; // Nivel actual por defecto
 async function loadVocabularyData(level = 'A1') {
   try {
     currentLevel = level;
-    const filePath = `./vocabulary-data-${level}.json`;
+    const filePath = `./data/vocabulary-data-${level}.json`;
     console.log(`Cargando vocabulario para nivel: ${level} desde ${filePath}`);
     
     const response = await fetch(filePath);
