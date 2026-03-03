@@ -999,6 +999,107 @@
       word-break: break-word;
     }
 
+    .wf-item {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+      gap: 12px;
+      align-items: center;
+      padding: 15px;
+      border-radius: 8px;
+      overflow-wrap: anywhere;
+    }
+
+    .wf-root-section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 100%;
+      padding: 15px;
+      border-radius: 6px;
+      gap: 12px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+    }
+
+    .wf-root-value {
+      font-size: 1.6em;
+      font-weight: bold;
+      color: #1f2937;
+      text-align: center;
+      word-break: break-word;
+      line-height: 1.2;
+    }
+
+    .wf-arrow {
+      font-size: 2.2em;
+      color: #0b5fff;
+      font-weight: bold;
+      margin-right: auto;
+    }
+
+    .wf-column {
+      border: 2px solid;
+      padding: 10px;
+      border-radius: 6px;
+      background: #ffffff;
+    }
+
+    .wf-column-label {
+      font-weight: 500;
+      margin-bottom: 6px;
+      font-size: 0.95em;
+    }
+
+    .wf-column-word {
+      font-size: 1.2em;
+      font-weight: 600;
+      color: #111827;
+    }
+
+    .wf-column-context,
+    .wf-column-meaning {
+      font-size: 0.85em;
+      color: #4b5563;
+      margin-top: 4px;
+    }
+
+    .wf-column-meaning {
+      font-style: italic;
+    }
+
+    .wf-example {
+      grid-column: 1 / -1;
+      margin-top: 4px;
+      padding: 10px 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      background: #ffffff;
+      white-space: pre-wrap;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+    }
+
+    .wf-example-label {
+      font-weight: 600;
+      color: #0b5fff;
+    }
+
+    @media (max-width: 1280px) {
+      .wf-item {
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+
+      .wf-example {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .wf-item {
+        grid-template-columns: 1fr;
+      }
+    }
+
     .vocab-link {
       text-decoration: underline dotted #0b5fff;
       cursor: pointer;
@@ -1211,6 +1312,28 @@
       background: #16191e;
       border-left-color: #79c0ff;
       color: #f0f6fc;
+    }
+
+    body.dark-mode .wf-root-section,
+    body.dark-mode .wf-column,
+    body.dark-mode .wf-example {
+      background: #0d1117;
+      border-color: #30363d;
+    }
+
+    body.dark-mode .wf-root-value,
+    body.dark-mode .wf-column-word {
+      color: #f0f6fc;
+    }
+
+    body.dark-mode .wf-column-context,
+    body.dark-mode .wf-column-meaning {
+      color: #9ca3af;
+    }
+
+    body.dark-mode .wf-example-label,
+    body.dark-mode .wf-arrow {
+      color: #79c0ff;
     }
 
     /* Estilos para resumen analítico */
@@ -1480,7 +1603,11 @@
         <h2>🌳 Familias de Palabras</h2>
         ${content.word_family && content.word_family.length > 0 ? `
           ${content.word_family.map(item => `
-            ${item.preserveLayout ? (item.html || '') : `<div class="item">${item.html || escapeHtml(item.text || item)}</div>`}
+            ${item.preserveLayout
+              ? (item.html || '')
+              : (((item.html || '').includes('wf-column') || (item.html || '').includes('wf-root-section'))
+                ? `<div class="item wf-item">${item.html || ''}</div>`
+                : `<div class="item">${item.html || escapeHtml(item.text || item)}</div>`)}
           `).join('')}
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
@@ -1503,16 +1630,16 @@
 
       <!-- RESUMEN ANALÍTICO -->
       ${(() => {
-        const hasSummary = processedContent.interactiveSummary && 
-                          processedContent.interactiveSummary.trim() && 
-                          content.summary && 
-                          content.summary.trim() &&
-                          !content.summary.includes('Haz clic en') &&
-                          !content.summary.includes('Generar Resumen');
+        // Verificar si hay contenido de resumen válido
+        const summaryText = content.summary?.trim() || '';
+        const hasSummary = summaryText.length > 100 && 
+                          processedContent.interactiveSummary && 
+                          processedContent.interactiveSummary.trim();
         
         console.log('Renderizando resumen:', hasSummary, {
           interactiveSummary: !!processedContent.interactiveSummary,
-          summaryLength: content.summary ? content.summary.length : 0
+          summaryLength: summaryText.length,
+          summaryPreview: summaryText.substring(0, 50)
         });
         
         return hasSummary ? `
