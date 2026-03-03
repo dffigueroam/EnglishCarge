@@ -103,11 +103,26 @@
       word_family: content.word_family,
       section_titles: content.section_titles || {},
       paragraph: content.paragraph,
-      conversation: content.conversation
+      conversation: content.conversation,
+      summary: content.summary || ""
     };
 
     const jsonString = JSON.stringify(payload, null, 2);
     downloadFile(jsonString, fileName, "application/json");
+  }
+
+  // ============================================================
+  // 3. LIMPIAR ELEMENTOS DE EDICIÓN (BOTONES DE ELIMINAR)
+  // ============================================================
+  function cleanItemHTML(html) {
+    const tempDiv = document.createElement('div');
+    tempDiv.innerHTML = html;
+    
+    // Remover botones de eliminación
+    const deleteButtons = tempDiv.querySelectorAll('.delete-btn');
+    deleteButtons.forEach(btn => btn.remove());
+    
+    return tempDiv.innerHTML;
   }
 
   // ============================================================
@@ -120,7 +135,7 @@
       return Array.from(container.querySelectorAll(".item"))
         .map(el => ({
           text: el.textContent.trim(),
-          html: el.innerHTML
+          html: cleanItemHTML(el.innerHTML)
         }))
         .filter(item => item.text);
     };
@@ -131,7 +146,7 @@
       return Array.from(container.querySelectorAll(".item"))
         .map(el => ({
           text: el.textContent.trim(),
-          html: el.outerHTML,
+          html: cleanItemHTML(el.outerHTML),
           preserveLayout: true
         }))
         .filter(item => item.text);
@@ -146,7 +161,7 @@
 
       const lastItem = items[items.length - 1];
       return {
-        html: lastItem.innerHTML,
+        html: cleanItemHTML(lastItem.innerHTML),
         text: lastItem.textContent.trim()
       };
     };
@@ -163,8 +178,9 @@
         paragraph: (document.getElementById("paragraph_title")?.value || "").trim(),
         conversation: (document.getElementById("conversation_title")?.value || "").trim()
       },
-      paragraph: extractSingleFromList("paragraphList"),
-      conversation: extractSingleFromList("conversationList")
+      paragraph: extractListItems("paragraphList"),
+      conversation: extractListItems("conversationList"),
+      summary: (document.getElementById("summaryPreview")?.textContent || "").trim()
     };
   }
 
@@ -260,12 +276,22 @@
 
     let result = html;
 
+    // Función para contar palabras
+    const countWords = (text) => {
+      return text.trim().split(/\s+/).filter(w => w.length > 0).length;
+    };
+
     // Crear mapa de referencias ordenadas por longitud (más largas primero)
     const sortedRefs = refIndex
       .filter(ref => ref.term && ref.term.trim())
       .sort((a, b) => b.term.length - a.term.length);
 
     sortedRefs.forEach(ref => {
+      // Solo crear referencias para términos cortos (1-3 palabras)
+      if (countWords(ref.term) > 3) {
+        return; // Saltar términos largos, dejarlos para pronunciación
+      }
+
       // Crear regex para buscar palabras completas (case insensitive)
       const escapedTerm = ref.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       const regex = new RegExp(
@@ -275,10 +301,13 @@
 
       // Solo reemplazar si el término no está ya dentro de un span de referencia
       result = result.replace(regex, (match) => {
-        // Verificar que no esté ya dentro de un ref-link
+        // Verificar que no esté ya dentro de un ref-link o pronounce-text
         const beforeMatch = result.substring(0, result.indexOf(match));
         if (beforeMatch.lastIndexOf('<span class="ref-link"') > beforeMatch.lastIndexOf('</span>')) {
-          return match; // Ya está wrapped, no hacer nada
+          return match; // Ya está wrapped en ref-link, no hacer nada
+        }
+        if (beforeMatch.lastIndexOf('<span class="pronounce-text"') > beforeMatch.lastIndexOf('</span>')) {
+          return match; // Ya está wrapped en pronounce-text, no hacer nada
         }
         return `<span class="ref-link" data-ref-id="${ref.id}" title="${escapeHtml(ref.text)}">${match}</span>`;
       });
@@ -338,6 +367,17 @@
       return items;
     }
 
+    // Función para detectar si un texto es principalmente en español
+    const isSpanishText = (text) => {
+      const spanishChars = /[áéíóúñüàèìòùâêîôûãõç]/i;
+      return spanishChars.test(text);
+    };
+
+    // Función para contar palabras
+    const countWords = (text) => {
+      return text.trim().split(/\s+/).filter(w => w.length > 0).length;
+    };
+
     return items.map(item => {
       if (item.html) {
         // Para items con html, envolver el contenido completo
@@ -364,10 +404,12 @@
         
         Array.from(tempDiv.childNodes).forEach(collectTextNodes);
         
-        // Envolver cada nodo de texto encontrado
+        // Envolver cada nodo de texto encontrado (solo si es largo y no es español)
         textNodes.forEach(textNode => {
-          const text = textNode.textContent;
-          if (text.trim()) {
+          const text = textNode.textContent.trim();
+          const wordCount = countWords(text);
+          // Solo envolver para pronunciación si tiene 4+ palabras (frases largas)
+          if (text && !isSpanishText(text) && wordCount >= 4) {
             const span = document.createElement('span');
             span.className = 'pronounce-text';
             span.setAttribute('data-speak', text);
@@ -381,6 +423,94 @@
       }
       return item;
     });
+  }
+
+  // ============================================================
+  // 7C. PROCESAR RESUMEN PARA HACERLO INTERACTIVO
+  // ============================================================
+  function processInteractiveSummary(summaryText, refIndex) {
+    if (!summaryText || !summaryText.trim()) {
+      return '';
+    }
+
+    // Escapar HTML primero
+    let processedSummary = escapeHtml(summaryText);
+    
+    // Crear un mapa de vocabulario de referencia para tooltips
+    const vocabMap = {};
+    if (refIndex && refIndex.length > 0) {
+      refIndex.forEach(ref => {
+        if (ref.term) {
+          vocabMap[ref.term.toLowerCase()] = {
+            id: ref.id,
+            text: ref.text
+          };
+        }
+      });
+    }
+
+    // Patrón para detectar palabras en inglés (evitar palabras en español del resumen)
+    // Buscar palabras que típicamente aparecen en contextos de ejemplos
+    const englishWordPattern = /\b([a-zA-Z]{2,}(?:\s+[a-z]{2,}){0,2})\b/g;
+    
+    // Lista de palabras comunes en español para excluir
+    const spanishWords = new Set([
+      'el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas',
+      'de', 'del', 'al', 'por', 'para', 'con', 'sin', 'en', 'sobre',
+      'este', 'esta', 'estos', 'estas', 'ese', 'esa', 'esos', 'esas',
+      'que', 'como', 'cuando', 'donde', 'cual', 'cuales',
+      'nivel', 'tema', 'autor', 'contenido', 'elementos', 'palabras',
+      'frase', 'frases', 'verbo', 'verbos', 'tiempo', 'tiempos',
+      'ejemplo', 'ejemplos', 'material', 'sección', 'vocabulario',
+      'gramática', 'entre', 'otras', 'clave', 'total', 'completo',
+      'diseñado', 'relacionados', 'incluye', 'grupos', 'formas',
+      'expresar', 'eventos', 'pasado', 'presente', 'futuro', 'texto'
+    ]);
+
+    // Buscar y marcar solo las palabras que aparecen después de ciertos marcadores
+    // como "Por ejemplo:", "destacan:", dentro de comillas, etc.
+    const exampleMarkers = [
+      /Por ejemplo[:\s]+([^\.]+)/gi,
+      /destacan[:\s]+([^\.]+)/gi,
+      /[""]([^""]+)[""]/g,
+      /Entre ellas[:\s]+([^\.]+)/gi,
+      /\(([^)]+)\)/g
+    ];
+
+    exampleMarkers.forEach(marker => {
+      processedSummary = processedSummary.replace(marker, (match, capturedText) => {
+        if (!capturedText) return match;
+        
+        // Procesar las palabras capturadas
+        let processedText = capturedText;
+        processedText = processedText.replace(englishWordPattern, (word) => {
+          const lowerWord = word.toLowerCase().trim();
+          
+          // Excluir palabras en español
+          if (spanishWords.has(lowerWord) || /^[0-9]+$/.test(word)) {
+            return word;
+          }
+          
+          // Verificar si tiene caracteres válidos en inglés
+          if (!/^[a-zA-Z\s-]+$/.test(word)) {
+            return word;
+          }
+          
+          // Si está en el vocabulario, agregar referencia
+          if (vocabMap[lowerWord]) {
+            const refInfo = vocabMap[lowerWord];
+            return `<span class="ref-link pronounce-text" data-ref-id="${refInfo.id}" data-speak="${word}" title="🔊 ${word} | Click para más info">${word}</span>`;
+          }
+          
+          // Si no, solo agregar pronunciación
+          return `<span class="pronounce-text" data-speak="${word}" title="🔊 Click para escuchar: ${word}">${word}</span>`;
+        });
+        
+        return match.replace(capturedText, processedText);
+      });
+    });
+
+    return processedSummary;
   }
 
   // ============================================================
@@ -404,28 +534,66 @@
   // ============================================================
   function generateInteractiveHTML({ theme, description, author, level, content, generatedAt }) {
     const colorGuide = getColorGuideState();
+    const resolvedDescription = (description || document.getElementById("themeDescription")?.value || "").toString().trim();
     
     // Crear índice de referencias
     const refIndex = createRefIndex(content);
     
-    // Procesar contenido para agregar referencias
-    let processedContent = processContentWithReferences(content, refIndex);
-    
-    // Agregar sistema de pronunciación a los items
-    processedContent.vocabulary = wrapItemsWithPronunciation(processedContent.vocabulary);
-    processedContent.phrasal_verbs = wrapItemsWithPronunciation(processedContent.phrasal_verbs);
-    processedContent.modal_verbs = wrapItemsWithPronunciation(processedContent.modal_verbs);
-    processedContent.verb_tenses = wrapItemsWithPronunciation(processedContent.verb_tenses);
-    processedContent.grammar = wrapItemsWithPronunciation(processedContent.grammar);
-    processedContent.word_family = wrapItemsWithPronunciation(processedContent.word_family);
+    // Primero: Agregar sistema de pronunciación a los items
+    let processedContent = {
+      ...content,
+      vocabulary: wrapItemsWithPronunciation(content.vocabulary),
+      phrasal_verbs: wrapItemsWithPronunciation(content.phrasal_verbs),
+      modal_verbs: wrapItemsWithPronunciation(content.modal_verbs),
+      verb_tenses: wrapItemsWithPronunciation(content.verb_tenses),
+      grammar: wrapItemsWithPronunciation(content.grammar),
+      word_family: wrapItemsWithPronunciation(content.word_family),
+      summary: content.summary // Mantener el resumen original por ahora
+    };
     
     // Agregar pronunciación a párrafo y conversación
-    if (processedContent.paragraph && processedContent.paragraph.html) {
-      processedContent.paragraph.html = wrapContentWithPronunciation(processedContent.paragraph.html);
+    if (processedContent.paragraph && Array.isArray(processedContent.paragraph)) {
+      processedContent.paragraph = processedContent.paragraph.map(item => ({
+        ...item,
+        html: wrapContentWithPronunciation(item.html)
+      }));
     }
-    if (processedContent.conversation && processedContent.conversation.html) {
-      processedContent.conversation.html = wrapContentWithPronunciation(processedContent.conversation.html);
+    if (processedContent.conversation && Array.isArray(processedContent.conversation)) {
+      processedContent.conversation = processedContent.conversation.map(item => ({
+        ...item,
+        html: wrapContentWithPronunciation(item.html)
+      }));
     }
+
+    // Procesar el resumen para hacerlo interactivo
+    if (processedContent.summary && processedContent.summary.trim()) {
+      console.log('Procesando resumen interactivo...', processedContent.summary.substring(0, 100));
+      processedContent.interactiveSummary = processInteractiveSummary(processedContent.summary, refIndex);
+      console.log('Resumen interactivo generado:', processedContent.interactiveSummary ? 'SI' : 'NO');
+    } else {
+      console.log('No hay resumen para procesar');
+    }
+
+    // Segundo: Procesar referencias (después de pronunciación para evitar conflictos)
+    // Convertir arrays de paragraph y conversation a objetos
+    if (Array.isArray(processedContent.paragraph)) {
+      if (processedContent.paragraph.length > 0) {
+        const paragraphItems = processedContent.paragraph.map(item => item.html).join('<br>\n');
+        processedContent.paragraph = { html: paragraphItems, text: processedContent.paragraph.map(item => item.text).join(' ') };
+      } else {
+        processedContent.paragraph = { html: "", text: "" };
+      }
+    }
+    if (Array.isArray(processedContent.conversation)) {
+      if (processedContent.conversation.length > 0) {
+        const conversationItems = processedContent.conversation.map(item => item.html).join('<br>\n');
+        processedContent.conversation = { html: conversationItems, text: processedContent.conversation.map(item => item.text).join(' ') };
+      } else {
+        processedContent.conversation = { html: "", text: "" };
+      }
+    }
+    
+    processedContent = processContentWithReferences(processedContent, refIndex);
 
     const colorMap = {
       noun: { bg: "#2E86DE", text: "#ffffff" },
@@ -621,7 +789,7 @@
     }
 
     body.dark-mode .header .meta {
-      color: #c9d1d9;
+      color: #f0f6fc;
       opacity: 1;
     }
 
@@ -634,6 +802,18 @@
       overflow: hidden;
     }
 
+    .ticker-container {
+      position: relative;
+    }
+
+    #themeModeToggle {
+      position: absolute;
+      top: 3px;
+      right: 15px;
+      z-index: 100;
+      transform: translateY(calc(35% + 30px));
+    }
+
     .ticker-wrap {
       background: rgba(255,255,255,0.9);
       border-top: 1px solid rgba(11, 95, 255, 0.2);
@@ -642,6 +822,20 @@
       display: flex;
       align-items: center;
       overflow: hidden;
+      position: relative;
+    }
+
+    .ticker-wrap::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 200px;
+      height: 100%;
+      background: radial-gradient(ellipse at center, rgba(11, 95, 255, 0.15) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 1;
     }
 
     .ticker-track {
@@ -650,7 +844,7 @@
       gap: 22px;
       white-space: nowrap;
       will-change: transform;
-      animation: tickerMove 35s linear infinite;
+      animation: tickerMove 2000s linear infinite;
       padding-left: 100%;
     }
 
@@ -660,6 +854,9 @@
       color: #0b5fff;
       letter-spacing: 0.01em;
       opacity: 0.95;
+      transition: all 0.3s ease;
+      position: relative;
+      z-index: 2;
     }
 
     .ticker-sep {
@@ -682,16 +879,33 @@
 
     .description-text {
       text-align: left;
-      font-size: 0.95rem;
-      color: #333;
-      margin: 15px 0 20px 0;
-      padding: 0;
-      background: none;
-      line-height: 1.6;
+      font-size: 1.05rem;
+      color: #2c3e50;
+      margin: 20px 0 25px 0;
+      padding: 16px 20px;
+      background: linear-gradient(135deg, rgba(11, 95, 255, 0.04), rgba(11, 95, 255, 0.02));
+      border-left: 4px solid #0b5fff;
+      line-height: 1.7;
+      border-radius: 4px;
+      font-weight: 400;
+    }
+
+    .description-text .desc-label {
+      font-weight: 600;
+      color: #0b5fff;
+      font-size: 1.1rem;
+      display: block;
+      margin-bottom: 10px;
     }
 
     body.dark-mode .description-text {
-      color: #c9d1d9;
+      color: #f0f6fc;
+      background: linear-gradient(135deg, rgba(121, 192, 255, 0.08), rgba(121, 192, 255, 0.04));
+      border-left-color: #58a6ff;
+    }
+
+    body.dark-mode .description-text .desc-label {
+      color: #58a6ff;
     }
 
     .section {
@@ -711,11 +925,17 @@
       gap: 18px;
       align-items: center;
       justify-content: flex-start;
-      padding: 10px 0 6px 0;
+      padding: 10px 20px 6px 20px;
       margin: 0 0 10px 0;
       overflow-x: auto;
       border-bottom: 1.5px solid #e0e6f0;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
+      position: sticky;
+      top: 0;
+      background: white;
+      z-index: 999;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      white-space: nowrap;
     }
 
     #colorGuideBar .legend-item {
@@ -945,6 +1165,11 @@
       border-bottom-color: #2f4f73;
     }
 
+    body.dark-mode .ticker-wrap::after {
+      background: radial-gradient(ellipse at center, rgba(121, 192, 255, 0.45) 0%, rgba(79, 140, 255, 0.15) 40%, transparent 70%);
+      box-shadow: 0 0 30px rgba(121, 192, 255, 0.3);
+    }
+
     body.dark-mode .ticker-word {
       color: #79c0ff;
     }
@@ -964,7 +1189,7 @@
     }
 
     body.dark-mode .content {
-      color: #c9d1d9;
+      color: #f0f6fc;
     }
 
     body.dark-mode .section h2 {
@@ -974,22 +1199,124 @@
 
     body.dark-mode #colorGuideBar {
       border-bottom-color: #30363d !important;
+      background: #0d1117 !important;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.4);
     }
 
     body.dark-mode #colorGuideBar .legend-item {
-      color: #c9d1d9;
+      color: #f0f6fc;
     }
 
     body.dark-mode .item {
       background: #16191e;
       border-left-color: #79c0ff;
+      color: #f0f6fc;
+    }
+
+    /* Estilos para resumen analítico */
+    .summary-section {
+      background: linear-gradient(to right, #f8f9ff, #ffffff);
+      border: 2px solid #0b5fff;
+      border-radius: 8px;
+    }
+
+    .summary-title {
+      color: #0b5fff !important;
+    }
+
+    .summary-content {
+      white-space: pre-wrap;
+      line-height: 1.9;
+      font-size: 0.96rem;
+      padding: 24px;
+      background: rgba(255,255,255,0.9);
+      border-radius: 6px;
+      font-family: inherit;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+
+    .summary-tip {
+      font-size: 0.85rem;
+      color: #666;
+      margin: 12px 0 0 0;
+      padding: 0 24px;
+      font-style: italic;
+    }
+
+    body.dark-mode .summary-section {
+      background: linear-gradient(to right, #0d1117, #161b22);
+      border-color: #58a6ff;
+    }
+
+    body.dark-mode .summary-title {
+      color: #58a6ff !important;
+    }
+
+    body.dark-mode .summary-content {
+      background: rgba(22, 27, 34, 0.9);
       color: #c9d1d9;
+      border-left-color: #58a6ff;
+    }
+
+    body.dark-mode .summary-tip {
+      color: #8b949e;
+    }
+
+    /* Estilos para Word Family en modo oscuro */
+    body.dark-mode .item div[style*="background:white"],
+    body.dark-mode .item div[style*="background:#fff"],
+    body.dark-mode .item div[style*="background: white"],
+    body.dark-mode .item div[style*="background: #fff"] {
+      background: #0d1117 !important;
+    }
+
+    body.dark-mode .item div[style*="border: 2px solid"] {
+      background: #161b22 !important;
+      border-color: #30363d !important;
+    }
+
+    body.dark-mode .item div[style*="color:#333"],
+    body.dark-mode .item div[style*="color: #333"],
+    body.dark-mode .item div[style*="color:#444"],
+    body.dark-mode .item div[style*="color: #444"] {
+      color: #f0f6fc !important;
+    }
+
+    body.dark-mode .item div[style*="font-weight:500;color:"],
+    body.dark-mode .item div[style*="font-weight: 500;color:"] {
+      color: #58a6ff !important;
+    }
+
+    body.dark-mode .item div[style*="border:"],
+    body.dark-mode .item div[style*="border: "] {
+      border-color: #30363d !important;
+    }
+
+    body.dark-mode .item div[style*="border:1px"],
+    body.dark-mode .item div[style*="border: 1px"] {
+      background: #0d1117 !important;
+      border-color: #30363d !important;
+    }
+
+    body.dark-mode .item div[style*="font-size:1.4em"],
+    body.dark-mode .item div[style*="font-size: 1.4em"] {
+      color: #e6edf3 !important;
+    }
+
+    body.dark-mode .item div[style*="color:#0b5fff"],
+    body.dark-mode .item div[style*="color: #0b5fff"] {
+      color: #58a6ff !important;
+    }
+
+    body.dark-mode .item span[style*="color:#0b5fff"],
+    body.dark-mode .item span[style*="color: #0b5fff"] {
+      color: #58a6ff !important;
     }
 
     body.dark-mode .recommendations {
       background: linear-gradient(135deg, #2d2416 0%, #3a2f1a 100%);
       border-left-color: #ffc107;
-      color: #c9d1d9;
+      color: #f0f6fc;
     }
 
     body.dark-mode .recommendations h3 {
@@ -1077,13 +1404,8 @@
     </div>
 
     <div class="content">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:15px;">
-        <div></div>
-        <button id="themeModeToggle" style="padding:8px 16px;border-radius:6px;border:1px solid #0b5fff;background:white;color:#0b5fff;cursor:pointer;font-weight:500;font-size:0.9rem;">🌙 Dark Mode</button>
-      </div>
-
       <!-- COLOR GUIDE INTERACTIVO -->
-      <div id="colorGuideBar" style="display:flex;gap:18px;align-items:center;justify-content:flex-start;padding:10px 0 6px 0;margin:0 0 10px 0;overflow-x:auto;border-bottom:1.5px solid #e0e6f0;">
+      <div id="colorGuideBar">
         <div class="legend-item"><label class="color-check noun"><input type="checkbox" class="color-toggle" data-type="noun" ${colorGuide.noun !== false ? 'checked' : ''}><span class="checkmark"></span></label>Nombre</div>
         <div class="legend-item"><label class="color-check verb"><input type="checkbox" class="color-toggle" data-type="verb" ${colorGuide.verb !== false ? 'checked' : ''}><span class="checkmark"></span></label>Verbo</div>
         <div class="legend-item"><label class="color-check adjective"><input type="checkbox" class="color-toggle" data-type="adjective" ${colorGuide.adjective !== false ? 'checked' : ''}><span class="checkmark"></span></label>Adjetivo</div>
@@ -1100,7 +1422,7 @@
         <div class="legend-item"><label class="color-check unknown"><input type="checkbox" class="color-toggle" data-type="unknown" ${colorGuide.unknown !== false ? 'checked' : ''}><span class="checkmark"></span></label>Otro</div>
       </div>
 
-      ${description ? `<div class="description-text">${escapeHtml(description).replace(/\n/g, '<br>')}</div>` : ''}
+      ${resolvedDescription ? `<div class="description-text"><span class="desc-label">📝 Descripción / Alcance del Contenido:</span>${escapeHtml(resolvedDescription).replace(/\n/g, '<br>')}</div>` : ''}
 
       <!-- VOCABULARIO -->
       <div class="section">
@@ -1179,6 +1501,33 @@
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
 
+      <!-- RESUMEN ANALÍTICO -->
+      ${(() => {
+        const hasSummary = processedContent.interactiveSummary && 
+                          processedContent.interactiveSummary.trim() && 
+                          content.summary && 
+                          content.summary.trim() &&
+                          !content.summary.includes('Haz clic en') &&
+                          !content.summary.includes('Generar Resumen');
+        
+        console.log('Renderizando resumen:', hasSummary, {
+          interactiveSummary: !!processedContent.interactiveSummary,
+          summaryLength: content.summary ? content.summary.length : 0
+        });
+        
+        return hasSummary ? `
+      <div class="section summary-section">
+        <h2 class="summary-title">📖 Resumen Analítico del Contenido</h2>
+        <div class="item summary-content">
+          ${processedContent.interactiveSummary}
+        </div>
+        <p class="summary-tip">
+          💡 Tip: Haz click en las palabras resaltadas para escuchar su pronunciación en inglés
+        </p>
+      </div>
+      ` : '';
+      })()}
+
       <!-- RECOMENDACIONES -->
       <div class="recommendations">
         <h3>💡 Cómo aprovechar este contenido</h3>
@@ -1219,6 +1568,10 @@
     // ============================================================
     const themeModeToggle = document.getElementById('themeModeToggle');
     if (themeModeToggle) {
+      function updateButtonText(isDarkModeEnabled) {
+        themeModeToggle.textContent = isDarkModeEnabled ? '☀️ Light Mode' : '🌙 Dark Mode';
+      }
+
       const savedMode = localStorage.getItem('darkMode');
       const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
       const isDarkMode = savedMode !== null ? savedMode === 'true' : prefersDark;
@@ -1236,10 +1589,6 @@
         localStorage.setItem('darkMode', isDark);
         updateButtonText(isDark);
       });
-
-      function updateButtonText(isDarkModeEnabled) {
-        themeModeToggle.textContent = isDarkModeEnabled ? '☀️ Light Mode' : '🌙 Dark Mode';
-      }
     }
 
     // ============================================================
@@ -1462,6 +1811,26 @@
       console.log('%cHaz click en cualquier texto en inglés para escuchar su pronunciación', 'font-size: 12px;');
     }
 
+    // 🎨 Alt+T: Toggle todos los checkboxes de la guía de colores
+    document.addEventListener("keydown", function(e) {
+      // Detectar Alt+T (atajo disponible)
+      if (e.altKey && (e.key === 't' || e.key === 'T')) {
+        e.preventDefault();
+        
+        const checkboxes = document.querySelectorAll('#colorGuideBar input[type="checkbox"]');
+        
+        // Determinar si activa o desactiva todos
+        const allChecked = Array.from(checkboxes).every(cb => cb.checked);
+        
+        checkboxes.forEach(checkbox => {
+          checkbox.checked = !allChecked;
+          checkbox.dispatchEvent(new Event('change', { bubbles: true }));
+        });
+        
+        console.log(\`✔ Todos los colores \${!allChecked ? 'activados' : 'desactivados'}\`);
+      }
+    });
+
   </script>
 </body>
 </html>`;
@@ -1514,7 +1883,16 @@
       .map(entry => (entry?.word || "").toString().trim().toLowerCase())
       .filter(word => /^[a-z][a-z'\-]{1,}$/.test(word));
 
-    const uniqueLevelWords = Array.from(new Set(levelWords));
+    // Agregar phrasal verbs del nivel
+    const phrasalEntries = Array.isArray(window.phrasalBase?.phrasal_verbs)
+      ? window.phrasalBase.phrasal_verbs
+      : [];
+
+    const phrasalWords = phrasalEntries
+      .map(entry => (entry?.phrasal || "").toString().trim().toLowerCase())
+      .filter(phrasal => phrasal && phrasal.length > 0);
+
+    const uniqueLevelWords = Array.from(new Set([...levelWords, ...phrasalWords]));
 
     const shuffle = (items) => {
       const arr = [...items];
@@ -1530,8 +1908,8 @@
       `level-${(level || "A1").toLowerCase()}`
     ].filter(Boolean);
 
-    const randomLevelWords = shuffle(uniqueLevelWords).slice(0, 120);
-    const randomFallbackWords = shuffle(fallbackWords).slice(0, 50);
+    const randomLevelWords = shuffle(uniqueLevelWords);
+    const randomFallbackWords = shuffle(fallbackWords);
 
     const merged = [
       ...randomLevelWords,
@@ -1539,7 +1917,7 @@
       ...contextualWords
     ];
 
-    return Array.from(new Set(merged)).slice(0, 160);
+    return Array.from(new Set(merged));
   }
 
   function generateDynamicSVG(theme, level) {
@@ -1551,11 +1929,14 @@
       .join('');
 
     const svgHTML = `
-    <div class="svg-strip">
-      <div class="ticker-wrap">
-        <div class="ticker-track">
-          ${tickerItems}
-          ${tickerItems}
+    <div class="ticker-container">
+      <button id="themeModeToggle" style="padding:8px 16px;border-radius:6px;border:1px solid #0b5fff;background:white;color:#0b5fff;cursor:pointer;font-weight:500;font-size:0.9rem;">🌙 Dark Mode</button>
+      <div class="svg-strip">
+        <div class="ticker-wrap">
+          <div class="ticker-track">
+            ${tickerItems}
+            ${tickerItems}
+          </div>
         </div>
       </div>
     </div>

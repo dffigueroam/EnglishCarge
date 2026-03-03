@@ -51,6 +51,10 @@ function tokenizeToPreview(text, previewId) {
     }
   });
 }
+
+// Exponer tokenizeToPreview globalmente
+window.tokenizeToPreview = tokenizeToPreview;
+
 // ==============================
 // TOKENIZER - ChargeLearn
 // Versión estable optimizada
@@ -69,7 +73,8 @@ const modalVerbs = ["can", "could", "may", "might", "must", "shall", "should", "
 // Interjecciones
 const interjections = ["hello", "hi", "hey", "wow", "oh", "ah", "oops", "thank", "thanks", "cheers", "blast", "damn", "hell", "goodness", "gracious", "yay", "hooray", "hurray", "alas", "bye", "goodbye", "gosh", "huh", "hmm", "shh", "psst", "ouch", "ow", "ugh", "yuck", "phew", "whew"];
 
-// Cargar phrasal-data.json por nivel
+// Conjunciones
+const conjunctions = ["and", "or", "but", "nor", "yet", "so", "because", "unless", "until", "while", "since", "although", "though", "whereas", "if", "where"];
 let currentPhrasalLevel = 'A1';
 
 async function loadPhrasalData(level = 'A1') {
@@ -215,6 +220,8 @@ function mapTag(tags, word) {
   
   if (interjections.includes(word)) return "interjection";
   
+  if (conjunctions.includes(word)) return "conjunction";
+  
   const demonstratives = ["that","these","this","those"];
   if (demonstratives.includes(word)) return "demonstrative";
 
@@ -224,8 +231,8 @@ function mapTag(tags, word) {
     return "verb";
   }
 
-  if (tags.includes("Noun")) return "noun";
   if (tags.includes("Pronoun") || pronouns.includes(word)) return "pronoun";
+  if (tags.includes("Noun")) return "noun";
   if (tags.includes("Adverb")) return "adverb";
   if (tags.includes("Adjective")) return "adjective";
   if (tags.includes("Preposition")) return "preposition";
