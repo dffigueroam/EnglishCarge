@@ -994,6 +994,7 @@
       background: #f5f5f5;
       border-left: 4px solid #0b5fff;
       padding: 15px;
+      padding-right: 65px;
       margin: 12px 0;
       border-radius: 4px;
       word-break: break-word;
@@ -1008,18 +1009,24 @@
       z-index: 10;
     }
 
+    .item.item-active {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 14px 28px rgba(0,0,0,0.15), 0 10px 10px rgba(0,0,0,0.12);
+      z-index: 10;
+    }
+
     .item-close-btn {
       position: absolute;
       top: 8px;
       right: 8px;
-      width: 24px;
-      height: 24px;
+      width: 28px;
+      height: 28px;
       background: #ff4444;
       color: white;
       border: none;
       border-radius: 50%;
       cursor: pointer;
-      font-size: 14px;
+      font-size: 16px;
       font-weight: bold;
       line-height: 1;
       display: flex;
@@ -1030,7 +1037,8 @@
       z-index: 20;
     }
 
-    .item:hover .item-close-btn {
+    .item:hover .item-close-btn,
+    .item.item-active .item-close-btn {
       opacity: 1;
     }
 
@@ -1041,21 +1049,22 @@
 
     .item-controls {
       position: absolute;
-      left: -50px;
+      right: 10px;
       top: 50%;
       transform: translateY(-50%);
       display: flex;
       flex-direction: column;
       gap: 8px;
       opacity: 0;
-      transition: opacity 0.3s, left 0.3s;
+      transition: opacity 0.3s, right 0.3s;
       pointer-events: none;
       z-index: 15;
     }
 
-    .item:hover .item-controls {
+    .item:hover .item-controls,
+    .item.item-active .item-controls {
       opacity: 1;
-      left: -45px;
+      right: 10px;
       pointer-events: all;
     }
 
@@ -1103,12 +1112,51 @@
       display: none;
     }
 
+    /* Responsive para controles en móviles */
+    @media (max-width: 768px) {
+      .item {
+        padding-right: 50px;
+      }
+
+      .item-controls {
+        right: 5px;
+        gap: 6px;
+      }
+
+      .item-control-btn {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+      }
+
+      .item-close-btn {
+        width: 24px;
+        height: 24px;
+        font-size: 14px;
+        top: 6px;
+        right: 6px;
+      }
+
+      /* Mostrar controles siempre en móviles (touch devices) */
+      .item .item-controls,
+      .item .item-close-btn {
+        opacity: 0.7;
+        pointer-events: all;
+      }
+
+      .item.item-active .item-controls,
+      .item.item-active .item-close-btn {
+        opacity: 1;
+      }
+    }
+
     .wf-item {
       display: grid;
       grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
       gap: 12px;
       align-items: center;
       padding: 15px;
+      padding-right: 65px;
       border-radius: 8px;
       overflow-wrap: anywhere;
     }
@@ -1936,10 +1984,32 @@
     // FUNCIONES INTERACTIVAS DE CARDS
     // ============================================================
     
+    // Activar card al hacer hover o touch (permanece activa hasta cerrar)
+    document.querySelectorAll('.item').forEach(item => {
+      // Ignorar cards sin controles (como "Sin contenido agregado")
+      if (!item.querySelector('.item-controls')) return;
+      
+      item.addEventListener('mouseenter', function() {
+        this.classList.add('item-active');
+      });
+      
+      // Soporte para touch devices
+      item.addEventListener('click', function(e) {
+        // Si el click fue en un botón, no activar/desactivar
+        if (e.target.closest('.item-control-btn') || e.target.closest('.item-close-btn')) {
+          return;
+        }
+        this.classList.add('item-active');
+      });
+      
+      // No desactivar al salir del mouse - solo al cerrar con X
+    });
+    
     // Cerrar una card
     window.closeItem = function(button) {
       const item = button.closest('.item');
       if (item) {
+        item.classList.remove('item-active');
         item.style.transition = 'opacity 0.3s, transform 0.3s';
         item.style.opacity = '0';
         item.style.transform = 'scale(0.8)';
