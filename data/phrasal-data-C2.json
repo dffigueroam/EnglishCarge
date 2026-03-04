@@ -55,5 +55,326 @@
     "recommendation_logic": "Prioritize high-frequency and weak categories.",
     "spaced_repetition": true
   },
-  "phrasal_verbs": []
+  "phrasal_verbs": [
+    {
+      "base": "encompass",
+      "variants": [
+        "encompass around",
+        "encompass within"
+      ],
+      "definition": "To include or contain; to surround",
+      "examples": [
+        "The study encompasses all major cities"
+      ],
+      "category": "inclusion",
+      "level": "C2",
+      "origin": "From Old French \"encompasser\" (to enclose)",
+      "frequency": 3,
+      "definition_es": "Incluir o contener; rodear"
+    },
+    {
+      "base": "elaborate",
+      "variants": [
+        "elaborate on",
+        "elaborate upon"
+      ],
+      "definition": "To explain in detail; expound upon",
+      "examples": [
+        "Could you elaborate on that point?"
+      ],
+      "category": "explanation",
+      "level": "C2",
+      "origin": "From Latin \"elaborare\" (to work out)",
+      "frequency": 4,
+      "definition_es": "Explicar en detalle; explayarse"
+    },
+    {
+      "base": "excoriate",
+      "variants": [
+        "excoriate from",
+        "excoriate with"
+      ],
+      "definition": "To criticize severely; to strip or wear away skin",
+      "examples": [
+        "Critics excoriated the government's policy"
+      ],
+      "category": "criticism",
+      "level": "C2",
+      "origin": "From Latin \"excoriare\" (to strip skin)",
+      "frequency": 2,
+      "definition_es": "Criticar severamente; desollar"
+    },
+    {
+      "base": "obliterate",
+      "variants": [
+        "obliterate from",
+        "obliterate by"
+      ],
+      "definition": "To destroy completely; to wipe out",
+      "examples": [
+        "The tsunami obliterated entire villages"
+      ],
+      "category": "destruction",
+      "level": "C2",
+      "origin": "From Latin \"oblitterare\" (to blot out)",
+      "frequency": 3,
+      "definition_es": "Destruir completamente; borrar"
+    },
+    {
+      "base": "permeate",
+      "variants": [
+        "permeate through",
+        "permeate into"
+      ],
+      "definition": "To spread throughout; to penetrate",
+      "examples": [
+        "The aroma permeated throughout the house"
+      ],
+      "category": "spreading",
+      "level": "C2",
+      "origin": "From Latin \"permeate\" (to pass through)",
+      "frequency": 3,
+      "definition_es": "Extenderse por todo; penetrar"
+    },
+    {
+      "base": "profligate",
+      "variants": [
+        "profligate about",
+        "profligate with"
+      ],
+      "definition": "To spend wastefully; recklessly extravagant",
+      "examples": [
+        "Politicians were profligate with public money"
+      ],
+      "category": "waste",
+      "level": "C2",
+      "origin": "From Latin \"profligatus\" (dissolved)",
+      "frequency": 2,
+      "definition_es": "Gastar sin cuidado; extravagantemente"
+    },
+    {
+      "base": "proliferate",
+      "variants": [
+        "proliferate from",
+        "proliferate across"
+      ],
+      "definition": "To increase rapidly in number; to multiply",
+      "examples": [
+        "Conspiracy theories proliferated across social media"
+      ],
+      "category": "multiplication",
+      "level": "C2",
+      "origin": "From Latin \"proles\" (offspring)",
+      "frequency": 3,
+      "definition_es": "Aumentar rápidamente; multiplicarse"
+    },
+    {
+      "base": "promulgate",
+      "variants": [
+        "promulgate through",
+        "promulgate by"
+      ],
+      "definition": "To promote or make widely known; to put into effect",
+      "examples": [
+        "The law was promulgated last month"
+      ],
+      "category": "promotion",
+      "level": "C2",
+      "origin": "From Latin \"promulgare\" (to make public)",
+      "frequency": 2,
+      "definition_es": "Promover o dar a conocer; poner en vigor"
+    },
+    {
+      "base": "propagate",
+      "variants": [
+        "propagate through",
+        "propagate by"
+      ],
+      "definition": "To spread ideas or information; to reproduce",
+      "examples": [
+        "False rumors propagated quickly online"
+      ],
+      "category": "spreading",
+      "level": "C2",
+      "origin": "From Latin \"propagare\" (to breed)",
+      "frequency": 3,
+      "definition_es": "Difundir ideas o información; reproducirse"
+    },
+    {
+      "base": "protrude",
+      "variants": [
+        "protrude from",
+        "protrude out of"
+      ],
+      "definition": "To stick out; to jut forth",
+      "examples": [
+        "His elbows protruded from the narrow desk"
+      ],
+      "category": "physical",
+      "level": "C2",
+      "origin": "From Latin \"protrudere\" (to thrust forth)",
+      "frequency": 2,
+      "definition_es": "Sobresalir; asomar"
+    },
+    {
+      "base": "putrefy",
+      "variants": [
+        "putrefy in",
+        "putrefy under"
+      ],
+      "definition": "To decay or rot; to become rotten",
+      "examples": [
+        "The organic matter putrefied in the heat"
+      ],
+      "category": "decay",
+      "level": "C2",
+      "origin": "From Latin \"putrefacere\" (to rot)",
+      "frequency": 1,
+      "definition_es": "Pudrirse; descomponerse"
+    },
+    {
+      "base": "ratiocinate",
+      "variants": [
+        "ratiocinate about",
+        "ratiocinate on"
+      ],
+      "definition": "To think logically; to reason",
+      "examples": [
+        "Philosophers ratiocinate about consciousness"
+      ],
+      "category": "thinking",
+      "level": "C2",
+      "origin": "From Latin \"ratiocinari\" (to calculate)",
+      "frequency": 1,
+      "definition_es": "Pensar lógicamente; razonar"
+    },
+    {
+      "base": "remonstrate",
+      "variants": [
+        "remonstrate against",
+        "remonstrate with"
+      ],
+      "definition": "To express disapproval; to protest strongly",
+      "examples": [
+        "He remonstrated against the unfair decision"
+      ],
+      "category": "protest",
+      "level": "C2",
+      "origin": "From Latin \"remonstrare\" (to demonstrate)",
+      "frequency": 2,
+      "definition_es": "Expresar desaprobación; protestar fuertemente"
+    },
+    {
+      "base": "resplendent",
+      "variants": [
+        "resplendent in",
+        "resplendent with"
+      ],
+      "definition": "To be attractive and impressive; magnificent",
+      "examples": [
+        "The bride looked resplendent in her gown"
+      ],
+      "category": "appearance",
+      "level": "C2",
+      "origin": "From Latin \"resplendere\" (to shine brightly)",
+      "frequency": 2,
+      "definition_es": "Ser atractivo e impresionante; magnífico"
+    },
+    {
+      "base": "retrench",
+      "variants": [
+        "retrench from",
+        "retrench in"
+      ],
+      "definition": "To cut down expenses; to economize",
+      "examples": [
+        "The company retrenched after the losses"
+      ],
+      "category": "economy",
+      "level": "C2",
+      "origin": "From Old French \"retrencher\" (to cut back)",
+      "frequency": 2,
+      "definition_es": "Reducir gastos; economizar"
+    },
+    {
+      "base": "revile",
+      "variants": [
+        "revile against",
+        "revile for"
+      ],
+      "definition": "To criticize harshly; to abuse verbally",
+      "examples": [
+        "Critics reviled the director for his choices"
+      ],
+      "category": "criticism",
+      "level": "C2",
+      "origin": "From Old French \"reviler\" (to revile)",
+      "frequency": 2,
+      "definition_es": "Criticar duramente; abusar verbalmente"
+    },
+    {
+      "base": "roil",
+      "variants": [
+        "roil up",
+        "roil with"
+      ],
+      "definition": "To disturb; to make turbulent; to annoy",
+      "examples": [
+        "The scandal roiled the political waters"
+      ],
+      "category": "disturbance",
+      "level": "C2",
+      "origin": "From Old French \"rouiller\" (to muddy)",
+      "frequency": 2,
+      "definition_es": "Perturbar; hacer turbulento; molestar"
+    },
+    {
+      "base": "ruminate",
+      "variants": [
+        "ruminate on",
+        "ruminate about"
+      ],
+      "definition": "To ponder deeply; to chew the cud",
+      "examples": [
+        "She ruminated on the day's events"
+      ],
+      "category": "thinking",
+      "level": "C2",
+      "origin": "From Latin \"ruminari\" (to chew)",
+      "frequency": 3,
+      "definition_es": "Meditar profundamente; rumiar"
+    },
+    {
+      "base": "scintillate",
+      "variants": [
+        "scintillate with",
+        "scintillate from"
+      ],
+      "definition": "To sparkle; to shine brilliantly; to be witty",
+      "examples": [
+        "Her performance scintillated with brilliance"
+      ],
+      "category": "light/wit",
+      "level": "C2",
+      "origin": "From Latin \"scintillare\" (to sparkle)",
+      "frequency": 2,
+      "definition_es": "Brillar; resplandecer; ser ingenioso"
+    },
+    {
+      "base": "scrutinize",
+      "variants": [
+        "scrutinize for",
+        "scrutinize with"
+      ],
+      "definition": "To examine closely and carefully",
+      "examples": [
+        "Auditors scrutinized every transaction"
+      ],
+      "category": "examination",
+      "level": "C2",
+      "origin": "From Latin \"scrutari\" (to search)",
+      "frequency": 3,
+      "definition_es": "Examinar de cerca y cuidadosamente"
+    }
+  ]
 }

@@ -11,3604 +11,544 @@
   },
   "vocabulary": [
     {
-      "word": "b1_word_1",
-      "pos": "General",
-      "level": "B1",
+      "word": "announce",
+      "pos": "verb",
+      "origin": "From Old French \"annoncer\", to make known publicly",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_2",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_3",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_4",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_5",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_6",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_7",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_8",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_9",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_10",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_11",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_12",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_13",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_14",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_15",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_16",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_17",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_18",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_19",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_20",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_21",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_22",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_23",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_24",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_25",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_26",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_27",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_28",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_29",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_30",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_31",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_32",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_33",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_34",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_35",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_36",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_37",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_38",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_39",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_40",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_41",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_42",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_43",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_44",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_45",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_46",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_47",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_48",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_49",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_50",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_51",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_52",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_53",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_54",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_55",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_56",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_57",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_58",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_59",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_60",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_61",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_62",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_63",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_64",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_65",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_66",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_67",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_68",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_69",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_70",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_71",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_72",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_73",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_74",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_75",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_76",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_77",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_78",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_79",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_80",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_81",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_82",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_83",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_84",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_85",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_86",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_87",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_88",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_89",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_90",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_91",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_92",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_93",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_94",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_95",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_96",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_97",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_98",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_99",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_100",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_101",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_102",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_103",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_104",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_105",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_106",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_107",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_108",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_109",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_110",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_111",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_112",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_113",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_114",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_115",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_116",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_117",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_118",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_119",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_120",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_121",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_122",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_123",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_124",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_125",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_126",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_127",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_128",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_129",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_130",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_131",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_132",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_133",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_134",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_135",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_136",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_137",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_138",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_139",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_140",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
-      ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_141",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "formal",
+          "definition_en": "To make something known officially or publicly",
+          "definition_es": "Anunciar o informar públicamente"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_142",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_143",
-      "pos": "General",
-      "level": "B1",
+      "word": "interview",
+      "pos": "noun",
+      "origin": "From French \"entrevue\", to see each other",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "formal",
+          "definition_en": "A formal meeting where questions are asked",
+          "definition_es": "Una reunión formal para hacer preguntas"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_144",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_145",
-      "pos": "General",
-      "level": "B1",
+      "word": "negotiate",
+      "pos": "verb",
+      "origin": "From Latin \"negotiari\", to conduct business",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "formal",
+          "definition_en": "To discuss to reach an agreement",
+          "definition_es": "Discutir para llegar a un acuerdo"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_146",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_147",
-      "pos": "General",
-      "level": "B1",
+      "word": "strategy",
+      "pos": "noun",
+      "origin": "From Greek \"strategos\", military commander",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "formal",
+          "definition_en": "A plan of action to achieve a goal",
+          "definition_es": "Un plan de acción para lograr un objetivo"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_148",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_149",
-      "pos": "General",
-      "level": "B1",
+      "word": "conference",
+      "pos": "noun",
+      "origin": "From French \"conférence\", a meeting",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "formal",
+          "definition_en": "A large formal meeting on a specific topic",
+          "definition_es": "Una reunión formal sobre un tema específico"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_150",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_151",
-      "pos": "General",
-      "level": "B1",
+      "word": "journey",
+      "pos": "noun",
+      "origin": "From Old French \"journée\", a day or day's travel",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "general",
+          "definition_en": "A trip from one place to another",
+          "definition_es": "Un viaje de un lugar a otro"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_152",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_153",
-      "pos": "General",
-      "level": "B1",
+      "word": "destination",
+      "pos": "noun",
+      "origin": "From Latin \"destinare\", to make firm",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "travel",
+          "definition_en": "The place where someone is traveling to",
+          "definition_es": "El lugar adonde alguien viaja"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_154",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_155",
-      "pos": "General",
-      "level": "B1",
+      "word": "itinerary",
+      "pos": "noun",
+      "origin": "From Latin \"itinerarius\", relating to a journey",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "travel",
+          "definition_en": "A planned route or list of places to visit",
+          "definition_es": "Una ruta planificada o lista de lugares a visitar"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_156",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_157",
-      "pos": "General",
-      "level": "B1",
+      "word": "explore",
+      "pos": "verb",
+      "origin": "From Latin \"explorare\", to search out",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "adventure",
+          "definition_en": "To travel through a place to discover new things",
+          "definition_es": "Viajar por un lugar para descubrir cosas nuevas"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_158",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_159",
-      "pos": "General",
-      "level": "B1",
+      "word": "adventure",
+      "pos": "noun",
+      "origin": "From Old French \"aventure\", a happening or chance",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "adventure",
+          "definition_en": "An exciting or unusual experience",
+          "definition_es": "Una experiencia emocionante o inusual"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_160",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_161",
-      "pos": "General",
-      "level": "B1",
+      "word": "curriculum",
+      "pos": "noun",
+      "origin": "From Latin \"curriculum\", a course or race track",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "education",
+          "definition_en": "All the subjects or courses studied in a school",
+          "definition_es": "Todos los temas o cursos estudiados en una escuela"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_162",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_163",
-      "pos": "General",
-      "level": "B1",
+      "word": "semester",
+      "pos": "noun",
+      "origin": "From Latin \"sex\", six, and \"mensis\", month",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "education",
+          "definition_en": "A period of approximately 6 months in a school year",
+          "definition_es": "Un período de aproximadamente 6 meses en un año escolar"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_164",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_165",
-      "pos": "General",
-      "level": "B1",
+      "word": "assignment",
+      "pos": "noun",
+      "origin": "From Old French \"assigner\", to assign",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "education",
+          "definition_en": "A task given to a student to complete",
+          "definition_es": "Una tarea dada a un estudiante para completar"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_166",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_167",
-      "pos": "General",
-      "level": "B1",
+      "word": "research",
+      "pos": "noun",
+      "origin": "From French \"recherche\", to search thoroughly",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "education",
+          "definition_en": "Careful investigation to discover new information",
+          "definition_es": "Una investigación cuidadosa para descubrir información nueva"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_168",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_169",
-      "pos": "General",
-      "level": "B1",
+      "word": "thesis",
+      "pos": "noun",
+      "origin": "From Greek \"thesis\", a placing or proposal",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "education",
+          "definition_en": "A long essay presenting original research",
+          "definition_es": "Un ensayo largo presentando investigación original"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_170",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_171",
-      "pos": "General",
-      "level": "B1",
+      "word": "diagnosis",
+      "pos": "noun",
+      "origin": "From Greek \"dia\", through, and \"gnosis\", knowledge",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "medical",
+          "definition_en": "The determination of a disease or condition",
+          "definition_es": "La determinación de una enfermedad o condición"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_172",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_173",
-      "pos": "General",
-      "level": "B1",
+      "word": "treatment",
+      "pos": "noun",
+      "origin": "From Old French \"traitement\", handling",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "medical",
+          "definition_en": "Medical care or therapy for a condition",
+          "definition_es": "Atención médica o terapia para una condición"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_174",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_175",
-      "pos": "General",
-      "level": "B1",
+      "word": "symptom",
+      "pos": "noun",
+      "origin": "From Greek \"symptoma\", happen together",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "medical",
+          "definition_en": "A sign that someone has an illness",
+          "definition_es": "Una señal de que alguien tiene una enfermedad"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_176",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_177",
-      "pos": "General",
-      "level": "B1",
+      "word": "prescription",
+      "pos": "noun",
+      "origin": "From Latin \"praescribere\", write before",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "medical",
+          "definition_en": "A doctor's written order for medicine",
+          "definition_es": "Una orden escrita del doctor para medicina"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_178",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_179",
-      "pos": "General",
-      "level": "B1",
+      "word": "therapy",
+      "pos": "noun",
+      "origin": "From Greek \"therapeia\", healing or care",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "medical",
+          "definition_en": "Treatment designed to cure or help with a condition",
+          "definition_es": "Tratamiento diseñado para curar o ayudar con una condición"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_180",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_181",
-      "pos": "General",
-      "level": "B1",
+      "word": "ecosystem",
+      "pos": "noun",
+      "origin": "From Greek \"oikos\", house, and \"system\"",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "environment",
+          "definition_en": "A community of organisms and their physical environment",
+          "definition_es": "Una comunidad de organismos y su ambiente físico"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_182",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_183",
-      "pos": "General",
-      "level": "B1",
+      "word": "pollution",
+      "pos": "noun",
+      "origin": "From Latin \"polluere\", to make foul",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "environment",
+          "definition_en": "Contamination of the environment with harmful substances",
+          "definition_es": "Contaminación del ambiente con sustancias dañinas"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_184",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_185",
-      "pos": "General",
-      "level": "B1",
+      "word": "renewable",
+      "pos": "adjective",
+      "origin": "From Old French \"renewable\", that can be renewed",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "environment",
+          "definition_en": "Able to be replaced naturally or replenished",
+          "definition_es": "Capaz de ser reemplazado naturalmente o reabastecido"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_186",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_187",
-      "pos": "General",
-      "level": "B1",
+      "word": "conservation",
+      "pos": "noun",
+      "origin": "From Latin \"conservare\", to preserve",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "environment",
+          "definition_en": "Protection and preservation of nature",
+          "definition_es": "Protección y preservación de la naturaleza"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_188",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_189",
-      "pos": "General",
-      "level": "B1",
+      "word": "biodiversity",
+      "pos": "noun",
+      "origin": "From Greek \"bio\", life, and Latin \"diversus\", different",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "environment",
+          "definition_en": "The variety of different species in an environment",
+          "definition_es": "La variedad de diferentes especies en un ambiente"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_190",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_191",
-      "pos": "General",
-      "level": "B1",
+      "word": "analyze",
+      "pos": "verb",
+      "origin": "From Greek \"analyein\", to break up",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "academic",
+          "definition_en": "To examine something carefully in detail",
+          "definition_es": "Examinar algo cuidadosamente en detalle"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_192",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_193",
-      "pos": "General",
-      "level": "B1",
+      "word": "complex",
+      "pos": "adjective",
+      "origin": "From Latin \"complexus\", woven together",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "general",
+          "definition_en": "Complicated and consisting of many parts",
+          "definition_es": "Complicado y que consiste en muchas partes"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_194",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_195",
-      "pos": "General",
-      "level": "B1",
+      "word": "challenge",
+      "pos": "noun",
+      "origin": "From Old French \"chalenge\", accusation",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "general",
+          "definition_en": "A difficult task that requires effort to overcome",
+          "definition_es": "Una tarea difícil que requiere esfuerzo para superar"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_196",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_197",
-      "pos": "General",
-      "level": "B1",
+      "word": "opportunity",
+      "pos": "noun",
+      "origin": "From Latin \"opportunitas\", fitness or suitability",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "general",
+          "definition_en": "A favorable chance or occasion",
+          "definition_es": "Una ocasión o oportunidad favorable"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_198",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "b1_word_199",
-      "pos": "General",
-      "level": "B1",
+      "word": "benefit",
+      "pos": "noun",
+      "origin": "From Latin \"benefactum\", good deed",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
+          "context": "general",
+          "definition_en": "An advantage or something that helps you",
+          "definition_es": "Una ventaja o algo que te ayuda"
         }
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
-    },
-    {
-      "word": "b1_word_200",
-      "pos": "General",
-      "level": "B1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative B1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel B1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this B1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra B1 según uso académico, profesional o abstracto."
-        }
+      "level": "b1",
+      "categories": [
+        "general"
       ],
-      "origin": "Etymology: Modern English usage of general. Commonly taught at B1 level for intermediate/advanced communication."
+      "frequency": 3,
+      "examples": []
     }
   ]
 }

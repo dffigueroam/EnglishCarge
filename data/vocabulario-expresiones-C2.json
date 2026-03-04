@@ -1,0 +1,204 @@
+{
+  "expressions": [
+    {
+      "phrase": "as it happens",
+      "spanish": "como resulta que",
+      "definition_en": "By coincidence; by chance",
+      "examples": [
+        "As it happens, I saw her yesterday"
+      ]
+    },
+    {
+      "phrase": "at all costs",
+      "spanish": "a toda costa",
+      "definition_en": "No matter what it takes",
+      "examples": [
+        "We must prevent this disaster at all costs"
+      ]
+    },
+    {
+      "phrase": "by and large",
+      "spanish": "en general",
+      "definition_en": "In general; on the whole",
+      "examples": [
+        "By and large, the plan is working well"
+      ]
+    },
+    {
+      "phrase": "for all intents and purposes",
+      "spanish": "prácticamente",
+      "definition_en": "Essentially; in effect",
+      "examples": [
+        "For all intents and purposes, the project is complete"
+      ]
+    },
+    {
+      "phrase": "give the devil his due",
+      "spanish": "reconocer el mérito",
+      "definition_en": "To acknowledge someone's good qualities",
+      "examples": [
+        "We must give the devil his due; he did work hard"
+      ]
+    },
+    {
+      "phrase": "in the final analysis",
+      "spanish": "en análisis final",
+      "definition_en": "When all is said and done",
+      "examples": [
+        "In the final analysis, quality matters most"
+      ]
+    },
+    {
+      "phrase": "in the long run",
+      "spanish": "a largo plazo",
+      "definition_en": "Eventually; over time",
+      "examples": [
+        "In the long run, education pays off"
+      ]
+    },
+    {
+      "phrase": "no stone unturned",
+      "spanish": "no dejar alguna piedra sin remover",
+      "definition_en": "Try everything possible",
+      "examples": [
+        "We left no stone unturned in our search"
+      ]
+    },
+    {
+      "phrase": "par for the course",
+      "spanish": "lo normal",
+      "definition_en": "What you would normally expect",
+      "examples": [
+        "Bad weather on vacation is par for the course"
+      ]
+    },
+    {
+      "phrase": "seen the light",
+      "spanish": "tener una revelación",
+      "definition_en": "To finally understand something",
+      "examples": [
+        "He finally saw the light about climate change"
+      ]
+    },
+    {
+      "phrase": "take the bull by the horns",
+      "spanish": "enfrentar un problema",
+      "definition_en": "To deal with a problem directly",
+      "examples": [
+        "We must take the bull by the horns on this issue"
+      ]
+    },
+    {
+      "phrase": "the tip of the iceberg",
+      "spanish": "la punta del iceberg",
+      "definition_en": "Only a small part of a bigger problem",
+      "examples": [
+        "These complaints are just the tip of the iceberg"
+      ]
+    },
+    {
+      "phrase": "to be honest",
+      "spanish": "para ser honesto",
+      "definition_en": "To state something truthfully",
+      "examples": [
+        "To be honest, I don't like it"
+      ]
+    },
+    {
+      "phrase": "under the weather",
+      "spanish": "sentirse mal",
+      "definition_en": "Feeling slightly ill",
+      "examples": [
+        "I've been under the weather all week"
+      ]
+    },
+    {
+      "phrase": "when push comes to shove",
+      "spanish": "cuando las cosas se ponen difíciles",
+      "definition_en": "When a difficult situation must be dealt with",
+      "examples": [
+        "When push comes to shove, we'll find a solution"
+      ]
+    },
+    {
+      "phrase": "with all due respect",
+      "spanish": "con todo respeto",
+      "definition_en": "A polite way to disagree",
+      "examples": [
+        "With all due respect, I disagree"
+      ]
+    },
+    {
+      "phrase": "you cannot have your cake and eat it",
+      "spanish": "no puedes tenerlo todo",
+      "definition_en": "You cannot have two desirable but incompatible things",
+      "examples": [
+        "You cannot have your cake and eat it too"
+      ]
+    },
+    {
+      "phrase": "actions speak louder than words",
+      "spanish": "los hechos hablan más que las palabras",
+      "definition_en": "What you do is more important than what you say",
+      "examples": [
+        "Actions speak louder than words; show us your plan"
+      ]
+    },
+    {
+      "phrase": "barking up the wrong tree",
+      "spanish": "buscar en el lugar equivocado",
+      "definition_en": "Looking in the wrong place; wrong approach",
+      "examples": [
+        "If you think I did it, you're barking up the wrong tree"
+      ]
+    },
+    {
+      "phrase": "break the ice",
+      "spanish": "romper el hielo",
+      "definition_en": "To initiate conversation after awkward silence",
+      "examples": [
+        "Would anyone like to break the ice and introduce themselves?"
+      ]
+    },
+    {
+      "phrase": "burning bridges",
+      "spanish": "quemar las naves",
+      "definition_en": "Ending relationships in a way that prevents future reconciliation",
+      "examples": [
+        "Criticizing your boss publicly is burning bridges"
+      ]
+    },
+    {
+      "phrase": "crystal clear",
+      "spanish": "cristal claro",
+      "definition_en": "Absolutely clear; obvious",
+      "examples": [
+        "The instructions are crystal clear"
+      ]
+    },
+    {
+      "phrase": "dead as a doornail",
+      "spanish": "muerto como un clavo",
+      "definition_en": "Completely dead; no longer functioning",
+      "examples": [
+        "The project is dead as a doornail"
+      ]
+    },
+    {
+      "phrase": "early bird catches the worm",
+      "spanish": "al que madruga, Dios lo ayuda",
+      "definition_en": "Success comes to those who start early",
+      "examples": [
+        "The early bird catches the worm; let's start at dawn"
+      ]
+    },
+    {
+      "phrase": "easier said than done",
+      "spanish": "dicho y hecho",
+      "definition_en": "Harder to do than to talk about",
+      "examples": [
+        "That sounds good, but it's easier said than done"
+      ]
+    }
+  ]
+}

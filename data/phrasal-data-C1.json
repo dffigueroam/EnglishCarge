@@ -55,5 +55,366 @@
     "recommendation_logic": "Prioritize high-frequency and weak categories.",
     "spaced_repetition": true
   },
-  "phrasal_verbs": []
+  "phrasal_verbs": [
+    {
+      "base": "back",
+      "variants": [
+        "back up",
+        "back away",
+        "back down",
+        "back off"
+      ],
+      "definition": "To move backwards; stop supporting; yield",
+      "examples": [
+        "The government backed off from its controversial policy"
+      ],
+      "category": "movement/support",
+      "level": "C1",
+      "origin": "From Old English \"bæc\" (back) + English \"up/away/down/off\"",
+      "frequency": 4,
+      "definition_es": "Retroceder; dejar de apoyar; ceder"
+    },
+    {
+      "base": "bear",
+      "variants": [
+        "bear out",
+        "bear with",
+        "bear on",
+        "bear down"
+      ],
+      "definition": "To verify; tolerate; relate to; press hard",
+      "examples": [
+        "The evidence bears out her claim"
+      ],
+      "category": "support/endurance",
+      "level": "C1",
+      "origin": "From Old English \"beran\" (to carry or endure)",
+      "frequency": 4,
+      "definition_es": "Verificar; tolerar; relacionarse con; presionar fuerte"
+    },
+    {
+      "base": "beat",
+      "variants": [
+        "beat around",
+        "beat out",
+        "beat down",
+        "beat up"
+      ],
+      "definition": "To avoid the point; defeat; reduce; harm",
+      "examples": [
+        "Stop beating around the bush and tell me"
+      ],
+      "category": "conflict",
+      "level": "C1",
+      "origin": "From Old English \"beatan\" (to strike)",
+      "frequency": 4,
+      "definition_es": "Evitar el punto; derrotar; reducir; dañar"
+    },
+    {
+      "base": "blow",
+      "variants": [
+        "blow over",
+        "blow up",
+        "blow away",
+        "blow out"
+      ],
+      "definition": "To pass; explode; impress; extinguish",
+      "examples": [
+        "The scandal will blow over eventually"
+      ],
+      "category": "change/surprise",
+      "level": "C1",
+      "origin": "From Old English \"blawan\" (to blow)",
+      "frequency": 4,
+      "definition_es": "Pasar; explotar; impresionar; extinguir"
+    },
+    {
+      "base": "break",
+      "variants": [
+        "break down",
+        "break through",
+        "break away",
+        "break in"
+      ],
+      "definition": "To analyze; overcome; escape; train",
+      "examples": [
+        "The negotiations broke down entirely"
+      ],
+      "category": "separation/progress",
+      "level": "C1",
+      "origin": "From Old English \"brecan\" (to break)",
+      "frequency": 5,
+      "definition_es": "Analizar; superar; escapar; entrenar"
+    },
+    {
+      "base": "bring",
+      "variants": [
+        "bring about",
+        "bring up",
+        "bring forward",
+        "bring down"
+      ],
+      "definition": "To cause; raise; introduce; overturn",
+      "examples": [
+        "His policies brought about significant change"
+      ],
+      "category": "causation",
+      "level": "C1",
+      "origin": "From Old English \"bringan\" (to bring)",
+      "frequency": 5,
+      "definition_es": "Causar; criar; introducir; derribar"
+    },
+    {
+      "base": "build",
+      "variants": [
+        "build up",
+        "build on",
+        "build in",
+        "build out"
+      ],
+      "definition": "To construct; develop; incorporate; expand",
+      "examples": [
+        "Scientists built up a strong case for the theory"
+      ],
+      "category": "creation/progress",
+      "level": "C1",
+      "origin": "From Old English \"byldan\" (to build)",
+      "frequency": 4,
+      "definition_es": "Construir; desarrollar; incorporar; expandir"
+    },
+    {
+      "base": "call",
+      "variants": [
+        "call for",
+        "call upon",
+        "call off",
+        "call out"
+      ],
+      "definition": "To demand; summon; cancel; challenge",
+      "examples": [
+        "The CEO called for a restructuring"
+      ],
+      "category": "communication/demand",
+      "level": "C1",
+      "origin": "From Old Norse \"kalla\" (to call)",
+      "frequency": 4,
+      "definition_es": "Exigir; convocar; cancelar; desafiar"
+    },
+    {
+      "base": "carry",
+      "variants": [
+        "carry out",
+        "carry on",
+        "carry through",
+        "carry over"
+      ],
+      "definition": "To execute; continue; persist; transfer",
+      "examples": [
+        "The project was carried out flawlessly"
+      ],
+      "category": "action/continuation",
+      "level": "C1",
+      "origin": "From Old French \"carier\" (to transport)",
+      "frequency": 4,
+      "definition_es": "Ejecutar; continuar; persistir; transferir"
+    },
+    {
+      "base": "cast",
+      "variants": [
+        "cast out",
+        "cast aside",
+        "cast doubt",
+        "cast about"
+      ],
+      "definition": "To expel; discard; question; search",
+      "examples": [
+        "He was cast out from the community"
+      ],
+      "category": "rejection/questioning",
+      "level": "C1",
+      "origin": "From Old Norse \"kasta\" (to throw)",
+      "frequency": 3,
+      "definition_es": "Expulsar; descartar; cuestionar; buscar"
+    },
+    {
+      "base": "catch",
+      "variants": [
+        "catch up",
+        "catch on",
+        "catch out",
+        "catch off"
+      ],
+      "definition": "To reach; understand; detect; surprise",
+      "examples": [
+        "She quickly caught on to the new system"
+      ],
+      "category": "understanding/action",
+      "level": "C1",
+      "origin": "From Old French \"cachier\" (to chase)",
+      "frequency": 4,
+      "definition_es": "Alcanzar; entender; detectar; sorprender"
+    },
+    {
+      "base": "come",
+      "variants": [
+        "come about",
+        "come across",
+        "come back",
+        "come down to"
+      ],
+      "definition": "To happen; meet; return; amount to",
+      "examples": [
+        "It finally came about after years of negotiation"
+      ],
+      "category": "happening/discovery",
+      "level": "C1",
+      "origin": "From Old English \"cuman\" (to come)",
+      "frequency": 5,
+      "definition_es": "Suceder; encontrarse; regresar; equivaler a"
+    },
+    {
+      "base": "cut",
+      "variants": [
+        "cut down",
+        "cut off",
+        "cut out",
+        "cut back"
+      ],
+      "definition": "To reduce; separate; remove; decrease",
+      "examples": [
+        "We need to cut down on unnecessary expenses"
+      ],
+      "category": "reduction/separation",
+      "level": "C1",
+      "origin": "From Old Norse \"kutta\" (to cut)",
+      "frequency": 4,
+      "definition_es": "Reducir; separar; quitar; disminuir"
+    },
+    {
+      "base": "deal",
+      "variants": [
+        "deal with",
+        "deal out",
+        "deal in",
+        "deal by"
+      ],
+      "definition": "To manage; distribute; trade; treat",
+      "examples": [
+        "How do you deal with stress and anxiety?"
+      ],
+      "category": "management/trade",
+      "level": "C1",
+      "origin": "From Old French \"deler\" (to divide)",
+      "frequency": 4,
+      "definition_es": "Manejar; distribuir; comerciar; tratar"
+    },
+    {
+      "base": "die",
+      "variants": [
+        "die away",
+        "die down",
+        "die out",
+        "die off"
+      ],
+      "definition": "To fade; diminish; cease; perish gradually",
+      "examples": [
+        "The sound died away in the distance"
+      ],
+      "category": "cessation",
+      "level": "C1",
+      "origin": "From Old Norse \"deyja\" (to die)",
+      "frequency": 3,
+      "definition_es": "Desvanecerse; disminuir; cesar; perecer gradualmente"
+    },
+    {
+      "base": "dig",
+      "variants": [
+        "dig in",
+        "dig out",
+        "dig up",
+        "dig into"
+      ],
+      "definition": "To entrench; extract; unearth; investigate",
+      "examples": [
+        "Historians dug up ancient artifacts"
+      ],
+      "category": "discovery/investigation",
+      "level": "C1",
+      "origin": "From Old English \"dician\" (to dig)",
+      "frequency": 3,
+      "definition_es": "Atrincherarse; extraer; desenterrar; investigar"
+    },
+    {
+      "base": "do",
+      "variants": [
+        "do away with",
+        "do over",
+        "do up",
+        "do out of"
+      ],
+      "definition": "To eliminate; repeat; decorate; cheat",
+      "examples": [
+        "We should do away with these outdated rules"
+      ],
+      "category": "action/elimination",
+      "level": "C1",
+      "origin": "From Old English \"don\" (to do)",
+      "frequency": 4,
+      "definition_es": "Eliminar; repetir; decorar; estafar"
+    },
+    {
+      "base": "draw",
+      "variants": [
+        "draw out",
+        "draw up",
+        "draw back",
+        "draw on"
+      ],
+      "definition": "To extract; prepare; withdraw; utilize",
+      "examples": [
+        "He drew up a detailed proposal"
+      ],
+      "category": "action/extraction",
+      "level": "C1",
+      "origin": "From Old English \"dragan\" (to drag)",
+      "frequency": 4,
+      "definition_es": "Extraer; preparar; retirarse; utilizar"
+    },
+    {
+      "base": "drive",
+      "variants": [
+        "drive off",
+        "drive out",
+        "drive home",
+        "drive down"
+      ],
+      "definition": "To scare away; expel; emphasize; reduce",
+      "examples": [
+        "The scandal drove home the importance of ethics"
+      ],
+      "category": "action/emphasis",
+      "level": "C1",
+      "origin": "From Old English \"drifan\" (to drive)",
+      "frequency": 3,
+      "definition_es": "Espantar; expulsar; enfatizar; reducir"
+    },
+    {
+      "base": "drop",
+      "variants": [
+        "drop out",
+        "drop off",
+        "drop by",
+        "drop in on"
+      ],
+      "definition": "To quit; deliver; visit briefly; surprise visit",
+      "examples": [
+        "She dropped out of university after two years"
+      ],
+      "category": "action/discontinuation",
+      "level": "C1",
+      "origin": "From Old Norse \"dropa\" (to drop)",
+      "frequency": 4,
+      "definition_es": "Dejar; entregar; pasar por; sorpresa"
+    }
+  ]
 }
