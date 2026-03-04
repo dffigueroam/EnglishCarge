@@ -1417,18 +1417,62 @@
       border-radius: 8px;
     }
 
+    .summary-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0;
+    }
+
     .summary-title {
       color: #0b5fff !important;
     }
 
-    .summary-content {
+    .summary-card {
+      position: relative;
+      padding-right: 50px;
+    }
+
+    .summary-lang-toggle {
+      position: absolute;
+      top: 50px;
+      right: 12px;
+      background: #0b5fff;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 500;
+      opacity: 0;
+      transition: opacity 0.3s, transform 0.2s, background 0.2s;
+      z-index: 15;
+      box-shadow: 0 2px 8px rgba(11, 95, 255, 0.3);
+    }
+
+    .summary-card:hover .summary-lang-toggle,
+    .summary-card.item-active .summary-lang-toggle {
+      opacity: 1;
+    }
+
+    .summary-lang-toggle:hover {
+      background: #0849cc;
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(11, 95, 255, 0.5);
+    }
+
+    .summary-text {
       white-space: pre-wrap;
       line-height: 1.9;
       font-size: 0.96rem;
+      font-family: inherit;
+    }
+
+    .summary-content {
       padding: 24px;
       background: rgba(255,255,255,0.9);
       border-radius: 6px;
-      font-family: inherit;
       box-shadow: 0 1px 3px rgba(0,0,0,0.05);
     }
 
@@ -1447,6 +1491,16 @@
 
     body.dark-mode .summary-title {
       color: #58a6ff !important;
+    }
+
+    body.dark-mode .summary-lang-toggle {
+      background: #1158c7;
+      box-shadow: 0 2px 8px rgba(88, 166, 255, 0.3);
+    }
+
+    body.dark-mode .summary-lang-toggle:hover {
+      background: #58a6ff;
+      box-shadow: 0 4px 12px rgba(88, 166, 255, 0.5);
     }
 
     body.dark-mode .summary-content {
@@ -1739,9 +1793,17 @@
         
         return hasSummary ? `
       <div class="section summary-section">
-        <h2 class="summary-title">📖 Resumen Analítico del Contenido</h2>
-        <div class="item summary-content">
-          ${processedContent.interactiveSummary}
+        <div class="summary-header">
+          <h2 class="summary-title">📖 Resumen Analítico del Contenido</h2>
+        </div>
+        <div class="item summary-content summary-card" data-section="summary" data-lang="es">
+          <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
+          <button class="summary-lang-toggle" onclick="toggleSummaryLanguage(this)" title="Cambiar idioma">
+            🌐 Ver en Inglés
+          </button>
+          <div class="summary-text" data-es="${escapeHtml(processedContent.interactiveSummary)}" data-en="">
+            ${processedContent.interactiveSummary}
+          </div>
         </div>
         <p class="summary-tip">
           💡 Tip: Haz click en las palabras resaltadas para escuchar su pronunciación en inglés
@@ -1862,6 +1924,38 @@
         if (currentActiveCard === item) {
           currentActiveCard = null;
         }
+      }
+    };
+
+    // Alternar idioma en el resumen (único para la card de resumen)
+    window.toggleSummaryLanguage = function(button) {
+      const summaryCard = button.closest('.summary-card');
+      if (!summaryCard) return;
+      
+      const currentLang = summaryCard.getAttribute('data-lang') || 'es';
+      const summaryText = summaryCard.querySelector('.summary-text');
+      
+      if (!summaryText) return;
+      
+      const spanishContent = summaryText.getAttribute('data-es');
+      const englishContent = summaryText.getAttribute('data-en');
+      
+      if (currentLang === 'es') {
+        // Cambiar a inglés
+        if (!englishContent || englishContent.trim() === '') {
+          alert('⚠️ Traducción al inglés no disponible');
+          return;
+        }
+        summaryCard.setAttribute('data-lang', 'en');
+        summaryText.innerHTML = englishContent;
+        button.innerHTML = '🌐 Ver en Español';
+        button.title = 'Switch to Spanish';
+      } else {
+        // Cambiar a español
+        summaryCard.setAttribute('data-lang', 'es');
+        summaryText.innerHTML = spanishContent;
+        button.innerHTML = '🌐 Ver en Inglés';
+        button.title = 'Switch to English';
       }
     };
 
