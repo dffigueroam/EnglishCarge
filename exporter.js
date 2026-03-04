@@ -997,6 +997,110 @@
       margin: 12px 0;
       border-radius: 4px;
       word-break: break-word;
+      position: relative;
+      transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+      cursor: pointer;
+    }
+
+    .item:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 14px 28px rgba(0,0,0,0.15), 0 10px 10px rgba(0,0,0,0.12);
+      z-index: 10;
+    }
+
+    .item-close-btn {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      width: 24px;
+      height: 24px;
+      background: #ff4444;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 20;
+    }
+
+    .item:hover .item-close-btn {
+      opacity: 1;
+    }
+
+    .item-close-btn:hover {
+      transform: scale(1.1);
+      background: #cc0000;
+    }
+
+    .item-controls {
+      position: absolute;
+      left: -50px;
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      opacity: 0;
+      transition: opacity 0.3s, left 0.3s;
+      pointer-events: none;
+      z-index: 15;
+    }
+
+    .item:hover .item-controls {
+      opacity: 1;
+      left: -45px;
+      pointer-events: all;
+    }
+
+    .item-control-btn {
+      width: 36px;
+      height: 36px;
+      background: #0b5fff;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 8px rgba(11, 95, 255, 0.3);
+      transition: all 0.2s;
+    }
+
+    .item-control-btn:hover {
+      transform: scale(1.15);
+      background: #0849cc;
+      box-shadow: 0 4px 12px rgba(11, 95, 255, 0.5);
+    }
+
+    .item-control-btn.audio-btn {
+      background: #28a745;
+    }
+
+    .item-control-btn.audio-btn:hover {
+      background: #218838;
+      box-shadow: 0 4px 12px rgba(40, 167, 69, 0.5);
+    }
+
+    .item-control-btn.link-btn {
+      background: #ffc107;
+    }
+
+    .item-control-btn.link-btn:hover {
+      background: #e0a800;
+      box-shadow: 0 4px 12px rgba(255, 193, 7, 0.5);
+    }
+
+    .item.item-hidden {
+      display: none;
     }
 
     .wf-item {
@@ -1314,6 +1418,39 @@
       color: #f0f6fc;
     }
 
+    body.dark-mode .item-close-btn {
+      background: #cc0000;
+    }
+
+    body.dark-mode .item-close-btn:hover {
+      background: #ff4444;
+    }
+
+    body.dark-mode .item-control-btn {
+      background: #0d419d;
+      box-shadow: 0 2px 8px rgba(121, 192, 255, 0.3);
+    }
+
+    body.dark-mode .item-control-btn:hover {
+      background: #1158c7;
+    }
+
+    body.dark-mode .item-control-btn.audio-btn {
+      background: #1a5928;
+    }
+
+    body.dark-mode .item-control-btn.audio-btn:hover {
+      background: #28a745;
+    }
+
+    body.dark-mode .item-control-btn.link-btn {
+      background: #997404;
+    }
+
+    body.dark-mode .item-control-btn.link-btn:hover {
+      background: #ffc107;
+    }
+
     body.dark-mode .wf-root-section,
     body.dark-mode .wf-column,
     body.dark-mode .wf-example {
@@ -1551,8 +1688,19 @@
       <div class="section">
         <h2>📚 Vocabulario</h2>
         ${content.vocabulary && content.vocabulary.length > 0 ? `
-          ${content.vocabulary.map((item) => `
-            <div class="item">${item.html || escapeHtml(item.text || item)}</div>
+          ${content.vocabulary.map((item, idx) => `
+            <div class="item" data-section="vocabulary" data-index="${idx}">
+              <div class="item-controls">
+                <button class="item-control-btn audio-btn" onclick="speakItem(this)" title="Escuchar en inglés">
+                  🔊
+                </button>
+                <button class="item-control-btn link-btn" onclick="showItemMeaning(this)" title="Ver significado">
+                  📖
+                </button>
+              </div>
+              <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
+              ${item.html || escapeHtml(item.text || item)}
+            </div>
           `).join('')}
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
@@ -1561,8 +1709,19 @@
       <div class="section">
         <h2>🔗 Phrasal Verbs</h2>
         ${content.phrasal_verbs && content.phrasal_verbs.length > 0 ? `
-          ${content.phrasal_verbs.map(item => `
-            <div class="item">${item.html || escapeHtml(item.text || item)}</div>
+          ${content.phrasal_verbs.map((item, idx) => `
+            <div class="item" data-section="phrasal_verbs" data-index="${idx}">
+              <div class="item-controls">
+                <button class="item-control-btn audio-btn" onclick="speakItem(this)" title="Escuchar en inglés">
+                  🔊
+                </button>
+                <button class="item-control-btn link-btn" onclick="showItemMeaning(this)" title="Ver significado">
+                  📖
+                </button>
+              </div>
+              <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
+              ${item.html || escapeHtml(item.text || item)}
+            </div>
           `).join('')}
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
@@ -1571,8 +1730,19 @@
       <div class="section">
         <h2>🎯 Verbos Modales</h2>
         ${content.modal_verbs && content.modal_verbs.length > 0 ? `
-          ${content.modal_verbs.map(item => `
-            <div class="item">${item.html || escapeHtml(item.text || item)}</div>
+          ${content.modal_verbs.map((item, idx) => `
+            <div class="item" data-section="modal_verbs" data-index="${idx}">
+              <div class="item-controls">
+                <button class="item-control-btn audio-btn" onclick="speakItem(this)" title="Escuchar en inglés">
+                  🔊
+                </button>
+                <button class="item-control-btn link-btn" onclick="showItemMeaning(this)" title="Ver significado">
+                  📖
+                </button>
+              </div>
+              <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
+              ${item.html || escapeHtml(item.text || item)}
+            </div>
           `).join('')}
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
@@ -1581,8 +1751,19 @@
       <div class="section">
         <h2>⏰ Tiempos Verbales</h2>
         ${content.verb_tenses && content.verb_tenses.length > 0 ? `
-          ${content.verb_tenses.map(item => `
-            <div class="item">${item.html || escapeHtml(item.text || item)}</div>
+          ${content.verb_tenses.map((item, idx) => `
+            <div class="item" data-section="verb_tenses" data-index="${idx}">
+              <div class="item-controls">
+                <button class="item-control-btn audio-btn" onclick="speakItem(this)" title="Escuchar en inglés">
+                  🔊
+                </button>
+                <button class="item-control-btn link-btn" onclick="showItemMeaning(this)" title="Ver significado">
+                  📖
+                </button>
+              </div>
+              <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
+              ${item.html || escapeHtml(item.text || item)}
+            </div>
           `).join('')}
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
@@ -1592,8 +1773,19 @@
         <h2>✍️ Gramática</h2>
         ${content.section_titles?.grammar ? `<h3 style="margin:6px 0 12px 0;color:#333;font-size:1.08rem;">${escapeHtml(content.section_titles.grammar)}</h3>` : ''}
         ${content.grammar && content.grammar.length > 0 ? `
-          ${content.grammar.map(item => `
-            <div class="item">${item.html || escapeHtml(item.text || item)}</div>
+          ${content.grammar.map((item, idx) => `
+            <div class="item" data-section="grammar" data-index="${idx}">
+              <div class="item-controls">
+                <button class="item-control-btn audio-btn" onclick="speakItem(this)" title="Escuchar en inglés">
+                  🔊
+                </button>
+                <button class="item-control-btn link-btn" onclick="showItemMeaning(this)" title="Ver significado">
+                  📖
+                </button>
+              </div>
+              <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
+              ${item.html || escapeHtml(item.text || item)}
+            </div>
           `).join('')}
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
@@ -1602,12 +1794,34 @@
       <div class="section">
         <h2>🌳 Familias de Palabras</h2>
         ${content.word_family && content.word_family.length > 0 ? `
-          ${content.word_family.map(item => `
+          ${content.word_family.map((item, idx) => `
             ${item.preserveLayout
               ? (item.html || '')
               : (((item.html || '').includes('wf-column') || (item.html || '').includes('wf-root-section'))
-                ? `<div class="item wf-item">${item.html || ''}</div>`
-                : `<div class="item">${item.html || escapeHtml(item.text || item)}</div>`)}
+                ? `<div class="item wf-item" data-section="word_family" data-index="${idx}">
+                    <div class="item-controls">
+                      <button class="item-control-btn audio-btn" onclick="speakItem(this)" title="Escuchar en inglés">
+                        🔊
+                      </button>
+                      <button class="item-control-btn link-btn" onclick="showItemMeaning(this)" title="Ver significado">
+                        📖
+                      </button>
+                    </div>
+                    <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
+                    ${item.html || ''}
+                  </div>`
+                : `<div class="item" data-section="word_family" data-index="${idx}">
+                    <div class="item-controls">
+                      <button class="item-control-btn audio-btn" onclick="speakItem(this)" title="Escuchar en inglés">
+                        🔊
+                      </button>
+                      <button class="item-control-btn link-btn" onclick="showItemMeaning(this)" title="Ver significado">
+                        📖
+                      </button>
+                    </div>
+                    <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
+                    ${item.html || escapeHtml(item.text || item)}
+                  </div>`)}
           `).join('')}
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
@@ -1717,6 +1931,170 @@
         updateButtonText(isDark);
       });
     }
+
+    // ============================================================
+    // FUNCIONES INTERACTIVAS DE CARDS
+    // ============================================================
+    
+    // Cerrar una card
+    window.closeItem = function(button) {
+      const item = button.closest('.item');
+      if (item) {
+        item.style.transition = 'opacity 0.3s, transform 0.3s';
+        item.style.opacity = '0';
+        item.style.transform = 'scale(0.8)';
+        setTimeout(() => {
+          item.classList.add('item-hidden');
+        }, 300);
+      }
+    };
+
+    // Escuchar contenido en inglés
+    window.speakItem = function(button) {
+      const item = button.closest('.item');
+      if (!item) return;
+      
+      // Extraer texto en inglés del contenido
+      const itemText = item.textContent || item.innerText;
+      
+      // Buscar texto entre <span class="pronounce-text">
+      const pronounceElements = item.querySelectorAll('.pronounce-text');
+      let textToSpeak = '';
+      
+      if (pronounceElements.length > 0) {
+        textToSpeak = Array.from(pronounceElements)
+          .map(el => el.textContent.trim())
+          .join(' ');
+      } else {
+        // Extraer solo el texto en inglés eliminando español y etiquetas
+        textToSpeak = itemText
+          .replace(/\\([^)]+\\)/g, '') // Eliminar contenido entre paréntesis (usualmente español)
+          .replace(/\\[.*?\\]/g, '') // Eliminar contenido entre corchetes
+          .replace(/[📚🔗🎯⏰✍️🌳]/g, '') // Eliminar emojis
+          .split('\\n')[0] // Tomar solo la primera línea
+          .trim()
+          .substring(0, 200); // Limitar longitud
+      }
+      
+      if (textToSpeak && window.speechSynthesis) {
+        // Cancelar cualquier síntesis en curso
+        window.speechSynthesis.cancel();
+        
+        const utterance = new SpeechSynthesisUtterance(textToSpeak);
+        utterance.lang = 'en-US';
+        utterance.rate = 0.9;
+        utterance.pitch = 1;
+        
+        // Feedback visual
+        button.style.transform = 'scale(1.3)';
+        button.style.background = '#1ed760';
+        
+        utterance.onend = () => {
+          button.style.transform = '';
+          button.style.background = '';
+        };
+        
+        utterance.onerror = () => {
+          button.style.transform = '';
+          button.style.background = '';
+          alert('Error al reproducir el audio');
+        };
+        
+        window.speechSynthesis.speak(utterance);
+      } else {
+        alert('Tu navegador no soporta síntesis de voz o no se encontró texto para reproducir');
+      }
+    };
+
+    // Mostrar significado/definición
+    window.showItemMeaning = function(button) {
+      const item = button.closest('.item');
+      if (!item) return;
+      
+      const itemText = item.textContent || item.innerText;
+      
+      // Buscar contenido en español (usualmente entre paréntesis o después de guiones)
+      let meaning = '';
+      
+      // Buscar texto entre paréntesis
+      const parenthesisMatch = itemText.match(/\\(([^)]+)\\)/);
+      if (parenthesisMatch) {
+        meaning = parenthesisMatch[1];
+      } else {
+        // Buscar después de guión o dos puntos
+        const dashMatch = itemText.match(/[-–—:]\\s*(.+?)(?:\\n|$)/);
+        if (dashMatch) {
+          meaning = dashMatch[1].substring(0, 150);
+        }
+      }
+      
+      if (!meaning) {
+        meaning = 'No se encontró traducción explícita. Revisa el contenido de la card.';
+      }
+      
+      // Crear modal temporal
+      const modal = document.createElement('div');
+      modal.style.cssText = \`
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        z-index: 10000;
+        max-width: 500px;
+        width: 90%;
+        animation: modalFadeIn 0.3s ease;
+      \`;
+      
+      if (document.body.classList.contains('dark-mode')) {
+        modal.style.background = '#1e2228';
+        modal.style.color = '#c9d1d9';
+      }
+      
+      modal.innerHTML = \`
+        <h3 style="margin-top:0;color:${document.body.classList.contains('dark-mode') ? '#79c0ff' : '#0b5fff'};">📖 Significado</h3>
+        <p style="line-height:1.6;margin:15px 0;">\${meaning}</p>
+        <button onclick="this.parentElement.remove()" style="
+          background: #0b5fff;
+          color: white;
+          border: none;
+          padding: 10px 20px;
+          border-radius: 6px;
+          cursor: pointer;
+          font-size: 14px;
+          margin-top: 15px;
+        ">Cerrar</button>
+      \`;
+      
+      document.body.appendChild(modal);
+      
+      // Auto-cerrar después de 8 segundos
+      setTimeout(() => {
+        if (modal.parentElement) {
+          modal.style.opacity = '0';
+          setTimeout(() => modal.remove(), 300);
+        }
+      }, 8000);
+    };
+
+    // Agregar animación CSS para el modal
+    const style = document.createElement('style');
+    style.textContent = \`
+      @keyframes modalFadeIn {
+        from {
+          opacity: 0;
+          transform: translate(-50%, -60%);
+        }
+        to {
+          opacity: 1;
+          transform: translate(-50%, -50%);
+        }
+      }
+    \`;
+    document.head.appendChild(style);
 
     // ============================================================
     // SISTEMA ANTI-COPIA AVANZADO
