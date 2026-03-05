@@ -2,19 +2,45 @@
  * API GRAMMAR MODULE
  * Maneja la validación gramatical usando LanguageTool API
  * Servicio: api.languagetool.org/v2/check
+ * 
+ * IMPORTANTE: Cada usuario debe estar registrado con sus propias credenciales
  */
+
+const apiConfig = require('./api-config.js');
 
 const grammarAPI = {};
 
-grammarAPI.checkGrammarWithLanguageTool = async function(text) {
+/**
+ * Validar gramática usando credenciales del usuario
+ * @param {string} username - Usuario autenticado
+ * @param {string} text - Texto a validar
+ * @returns {Promise<Array>} Array de errores gramaticales encontrados
+ */
+grammarAPI.checkGrammarWithLanguageTool = async function(username, text) {
+  // Validar usuario existe
+  if (!username || username.trim() === '') {
+    throw new Error('❌ Username es requerido');
+  }
+
+  const user = apiConfig.getUser(username);
+  
   try {
-    console.log('🔍 Llamando a LanguageTool API para validar gramática...');
-    const response = await fetch('https://api.languagetool.org/v2/check', {
+    console.log(`\n🔍 [${username}] Validando gramática...`);
+    
+    const endpoint = user.apiKeys.languageTool.endpoint;
+    const params = new URLSearchParams({
+      text: text,
+      language: user.preferences.language
+    });
+
+    // Agregar API key si está disponible
+    if (user.apiKeys.languageTool.apiKey) {
+      params.append('api_key', user.apiKeys.languageTool.apiKey);
+    }
+
+    const response = await fetch(endpoint, {
       method: 'POST',
-      body: new URLSearchParams({
-        text: text,
-        language: 'en-US'
-      })
+      body: params
     });
 
     if (!response.ok) {
@@ -24,18 +50,23 @@ grammarAPI.checkGrammarWithLanguageTool = async function(text) {
 
     const data = await response.json();
     const matches = data.matches || [];
-    console.log(`   ✅ Validación completada. Errores encontrados: ${matches.length}`);
+    console.log(`   ✅ [${username}] Validación completada. Errores encontrados: ${matches.length}`);
+
+    // Actualizar estadísticas de usuario
+    apiConfig.updateUserStats(username, 'grammar', 1);
 
     return matches.map(match => {
       const category = grammarAPI.translateGrammarErrorCategory(match.rule.id);
       return {
         message: category + ': ' + match.message,
         rule: match.rule.description || match.rule.id,
-        suggestions: (match.replacements || []).slice(0, 3).map(r => r.value)
+        suggestions: (match.replacements || []).slice(0, 3).map(r => r.value),
+        username: username,
+        timestamp: new Date().toISOString()
       };
     });
   } catch (error) {
-    console.warn('⚠️ Error de LanguageTool API:', error.message);
+    console.warn('⚠️ [' + username + '] Error de LanguageTool API:', error.message);
     return [];
   }
 };
@@ -65,4 +96,7 @@ grammarAPI.translateGrammarErrorCategory = function(ruleId) {
   return '📋 Gramática';
 };
 
+// ============================================================
+// EXPORT
+// ============================================================
 module.exports = grammarAPI;

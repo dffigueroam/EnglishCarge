@@ -5,6 +5,7 @@
  */
 
 // API IMPORTS
+const apiConfig = require('./api-config.js');
 const translationAPI = require('./api-translation.js');
 const grammarAPI = require('./api-grammar.js');
 
@@ -69,7 +70,21 @@ const grammarAPI = require('./api-grammar.js');
         console.log("🌍 INICIO TRADUCCIÓN DEL RESUMEN");
         console.log("   📝 Texto original (primeros 100 chars):", content.summary.substring(0, 100));
         
-        const summaryEN = await translationAPI.translateText(content.summary, 'es', 'en');
+        // Obtener usuario actual en sesión
+        const currentUser = apiConfig.getCurrentUsername();
+        
+        if (!currentUser) {
+          console.warn("⚠️ No hay usuario en sesión. Usando API anónima.");
+          // Fallback: registrar usuario temporal anónimo
+          try {
+            apiConfig.registerUser('anonimo_' + Date.now(), { email: 'anonimo@local' });
+            apiConfig.setCurrentUser('anonimo_' + Date.now());
+          } catch (e) {
+            console.error("❌ No se pudo crear usuario anónimo");
+          }
+        }
+        
+        const summaryEN = await translationAPI.translateText(apiConfig.getCurrentUsername(), content.summary, 'es', 'en');
         
         console.log("   ✅ Traducción recibida. Longitud:", summaryEN ? summaryEN.length : 0);
         console.log("   📝 Traducción (primeros 100 chars):", summaryEN ? summaryEN.substring(0, 100) : "(vacía)");
