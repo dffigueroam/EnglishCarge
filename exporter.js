@@ -11,33 +11,56 @@
   // 0. FUNCIÓN DE TRADUCCIÓN
   // ============================================================
   async function translateText(text, langFrom, langTo) {
-    if (!text || !text.trim()) return '';
+    if (!text || !text.trim()) {
+      console.warn('⚠️ translateText: Texto vacío recibido');
+      return '';
+    }
+    
+    console.log(`🌍 Iniciando traducción: ${langFrom} → ${langTo}`);
+    console.log(`   Texto original longitud: ${text.length} caracteres`);
     
     try {
       const chunks = splitTextForTranslation(text, 450);
+      console.log(`   Dividido en ${chunks.length} chunks`);
+      
       const translatedChunks = [];
 
-      for (const chunk of chunks) {
+      for (let i = 0; i < chunks.length; i++) {
+        const chunk = chunks[i];
+        console.log(`   📦 Traduciendo chunk ${i + 1}/${chunks.length} (${chunk.length} chars)...`);
+        
         const url = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(chunk) + '&langpair=' + langFrom + '|' + langTo;
         const response = await fetch(url);
 
         if (!response.ok) {
-          throw new Error('Translation service unavailable');
+          console.error(`   ❌ Error HTTP ${response.status}: ${response.statusText}`);
+          throw new Error('Translation service unavailable (HTTP ' + response.status + ')');
         }
 
         const data = await response.json();
         const translated = data?.responseData?.translatedText || '';
 
         if (!translated.trim()) {
-          throw new Error('Translation failed');
+          console.error('   ❌ API devolvió traducción vacía');
+          console.error('   Respuesta completa:', JSON.stringify(data));
+          throw new Error('Translation failed - empty response');
         }
 
+        console.log(`   ✅ Chunk ${i + 1} traducido: ${translated.substring(0, 50)}...`);
         translatedChunks.push(translated.trim());
+        
+        // Pequeño delay para evitar rate limiting
+        if (i < chunks.length - 1) {
+          await new Promise(resolve => setTimeout(resolve, 100));
+        }
       }
 
-      return translatedChunks.join(' ');
+      const fullTranslation = translatedChunks.join(' ');
+      console.log(`   ✅ Traducción completa: ${fullTranslation.length} caracteres`);
+      return fullTranslation;
     } catch (error) {
-      console.error('Translation error:', error);
+      console.error('❌ Translation error:', error.message);
+      console.error('   Stack:', error.stack);
       throw error;
     }
   }
@@ -100,41 +123,56 @@
   // 2. EXPORTAR COMO HTML INTERACTIVO
   // ============================================================
   async function exportAsHTML({ theme, description, author, level }) {
-    console.log("exportAsHTML iniciado");
+    console.log("========== INICIO EXPORTACIÓN ==========");
     
     const now = new Date();
     const ddMmYyyy = `${String(now.getDate()).padStart(2, '0')}_${String(now.getMonth() + 1).padStart(2, '0')}_${now.getFullYear()}`;
     const fileName = `contenido_${slugify(theme)}_${ddMmYyyy}.html`;
 
-    console.log("Nombre de archivo:", fileName);
+    console.log("📄 Nombre de archivo:", fileName);
 
     // Recopilar contenido desde index
     let content = getContentFromIndex();
-    console.log("Contenido recopilado:", content);
+    console.log("📋 Contenido recopilado. Resumen longitud:", content.summary ? content.summary.length : 0);
 
     // Traducir resumen a inglés si existe
     if (content.summary && content.summary.trim()) {
       try {
-        console.log("Iniciando traducción del resumen...");
+        console.log("🌍 INICIO TRADUCCIÓN DEL RESUMEN");
+        console.log("   📝 Texto original (primeros 100 chars):", content.summary.substring(0, 100));
+        
         const summaryEN = await translateText(content.summary, 'es', 'en');
-        content.summary_en = summaryEN;
         
-        // Procesar resumen en inglés para agregar pronunciación interactiva
-        const tempDiv = document.createElement('div');
-        tempDiv.textContent = summaryEN;
-        const summaryENInteractive = wrapContentWithPronunciation(tempDiv.innerHTML);
-        content.summary_en_interactive = summaryENInteractive;
+        console.log("   ✅ Traducción recibida. Longitud:", summaryEN ? summaryEN.length : 0);
+        console.log("   📝 Traducción (primeros 100 chars):", summaryEN ? summaryEN.substring(0, 100) : "(vacía)");
         
-        console.log("Resumen traducido y procesado exitosamente");
+        if (summaryEN && summaryEN.trim() && summaryEN.trim().length > 0) {
+          content.summary_en = summaryEN;
+          content.summary_en_interactive = summaryEN;
+          console.log("   ✅ summary_en asignado. Longitud:", content.summary_en.length);
+          console.log("   ✅ summary_en_interactive asignado. Longitud:", content.summary_en_interactive.length);
+        } else {
+          console.warn("   ⚠️ Traducción vacía o inválida recibida");
+          content.summary_en = "";
+          content.summary_en_interactive = "";
+        }
       } catch (error) {
-        console.warn("Error al traducir resumen:", error);
+        console.error("   ❌ Error al traducir:", error.message);
         content.summary_en = "";
         content.summary_en_interactive = "";
       }
+    } else {
+      console.warn("⚠️ No hay resumen disponible para traducir");
     }
+
+    // Mostrar estado antes de generar HTML
+    console.log("📊 ESTADO ANTES DE GENERAR HTML:");
+    console.log("   summary_en:", content.summary_en ? `${content.summary_en.length} chars` : "(no existe)");
+    console.log("   summary_en_interactive:", content.summary_en_interactive ? `${content.summary_en_interactive.length} chars` : "(no existe)");
 
     // Generar HTML
     try {
+      console.log("🔧 Generando HTML interactivo...");
       const html = generateInteractiveHTML({
         theme,
         description,
@@ -144,13 +182,16 @@
         generatedAt: now.toISOString()
       });
 
-      console.log("HTML generado, longitud:", html.length);
+      console.log("✅ HTML generado. Longitud:", html.length);
+      console.log("   Verificando si contiene 'summary-en-content':", html.includes('summary-en-content') ? "SÍ" : "NO");
+      console.log("   Verificando si contiene traducción inglesa:", html.includes(content.summary_en_interactive) ? "SÍ" : "NO");
 
       // Descargar
       downloadFile(html, fileName, "text/html");
-      console.log("Descarga iniciada");
+      console.log("📥 Descarga iniciada");
+      console.log("========== FIN EXPORTACIÓN ==========\n");
     } catch (error) {
-      console.error("Error al generar HTML:", error);
+      console.error("❌ Error al generar HTML:", error);
       alert("Error al generar el archivo: " + error.message);
     }
   }
@@ -613,6 +654,10 @@
   // 6. GENERAR HTML INTERACTIVO
   // ============================================================
   function generateInteractiveHTML({ theme, description, author, level, content, generatedAt }) {
+    console.log('� GENERANDO HTML INTERACTIVO');
+    console.log('   summary_en_interactive recibido:', content.summary_en_interactive ? `${content.summary_en_interactive.length} chars` : '(no existe)');
+    console.log('   summary_en recibido:', content.summary_en ? `${content.summary_en.length} chars` : '(no existe)');
+    
     const colorGuide = getColorGuideState();
     const resolvedDescription = (description || document.getElementById("themeDescription")?.value || "").toString().trim();
     
@@ -621,15 +666,17 @@
     
     // Primero: Agregar sistema de pronunciación a los items
     let processedContent = {
-      ...content,
+      ...content,  // Esto copia TODAS las propiedades incluyendo summary_en, summary_en_interactive
       vocabulary: wrapItemsWithPronunciation(content.vocabulary),
       phrasal_verbs: wrapItemsWithPronunciation(content.phrasal_verbs),
       modal_verbs: wrapItemsWithPronunciation(content.modal_verbs),
       verb_tenses: wrapItemsWithPronunciation(content.verb_tenses),
       grammar: wrapItemsWithPronunciation(content.grammar),
       word_family: wrapItemsWithPronunciation(content.word_family),
-      summary: content.summary // Mantener el resumen original por ahora
+      summary: content.summary // Mantener el resumen original 
     };
+
+    console.log('   ✅ processedContent.summary_en_interactive:', processedContent.summary_en_interactive ? `${processedContent.summary_en_interactive.length} chars` : '(no existe)');
     
     // Agregar pronunciación a párrafo y conversación
     if (processedContent.paragraph && Array.isArray(processedContent.paragraph)) {
@@ -1255,6 +1302,169 @@
 
     .vocab-link:hover {
       background-color: #eff3ff;
+    }
+
+    /* Estilos para Práctica de Escritura */
+    .practice-section {
+      background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+      border: 2px solid #2196f3;
+      padding: 24px;
+      border-radius: 8px;
+      margin: 30px 0;
+    }
+
+    .practice-title {
+      color: #1976d2;
+      margin-bottom: 12px;
+      font-size: 1.4rem;
+    }
+
+    .practice-textarea {
+      width: 100%;
+      height: 120px;
+      padding: 12px;
+      border: 1px solid #90caf9;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      resize: vertical;
+      margin-bottom: 12px;
+      background: #ffffff;
+      color: #333;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .practice-textarea:focus {
+      outline: none;
+      border-color: #1976d2;
+      box-shadow: 0 0 8px rgba(25, 118, 210, 0.2);
+    }
+
+    .practice-btn {
+      background: linear-gradient(135deg, #1976d2, #1565c0);
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+      display: inline-block;
+    }
+
+    .practice-btn:hover {
+      background: linear-gradient(135deg, #1565c0, #1565c0);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(25, 118, 210, 0.3);
+    }
+
+    .practice-btn:active {
+      transform: translateY(0);
+    }
+
+    .practice-btn:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .practice-results {
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 6px;
+      display: none;
+      animation: slideIn 0.3s ease;
+    }
+
+    .practice-results.show {
+      display: block;
+    }
+
+    .practice-results.success {
+      background: linear-gradient(135deg, #c8e6c9, #a5d6a7);
+      border-left: 4px solid #4caf50;
+      color: #2e7d32;
+    }
+
+    .practice-results.error {
+      background: linear-gradient(135deg, #ffcccc, #ffb3b3);
+      border-left: 4px solid #f44336;
+      color: #c62828;
+    }
+
+    .practice-error-item {
+      margin: 10px 0;
+      padding: 8px;
+      background: rgba(255, 255, 255, 0.5);
+      border-radius: 4px;
+    }
+
+    .practice-error-text {
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .practice-suggestion {
+      font-size: 0.9rem;
+      font-style: italic;
+      color: #d32f2f;
+      margin-left: 12px;
+    }
+
+    @keyframes slideIn {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    body.dark-mode .practice-section {
+      background: linear-gradient(135deg, #0d47a1, #0a3d91);
+      border-color: #42a5f5;
+    }
+
+    body.dark-mode .practice-title {
+      color: #64b5f6;
+    }
+
+    body.dark-mode .practice-textarea {
+      background: #1e1e1e;
+      color: #e0e0e0;
+      border-color: #42a5f5;
+    }
+
+    body.dark-mode .practice-textarea:focus {
+      border-color: #64b5f6;
+      box-shadow: 0 0 8px rgba(100, 181, 246, 0.3);
+    }
+
+    body.dark-mode .practice-btn {
+      background: linear-gradient(135deg, #42a5f5, #2196f3);
+    }
+
+    body.dark-mode .practice-btn:hover {
+      background: linear-gradient(135deg, #2196f3, #1976d2);
+    }
+
+    body.dark-mode .practice-results.success {
+      background: linear-gradient(135deg, #1b5e20, #2e7d32);
+      border-left-color: #4caf50;
+      color: #a5d6a7;
+    }
+
+    body.dark-mode .practice-results.error {
+      background: linear-gradient(135deg, #b71c1c, #c62828);
+      border-left-color: #ef5350;
+      color: #ffcdd2;
+    }
+
+    body.dark-mode .practice-error-item {
+      background: rgba(0, 0, 0, 0.3);
     }
 
     .recommendations {
@@ -1913,11 +2123,17 @@
                           processedContent.interactiveSummary && 
                           processedContent.interactiveSummary.trim();
         
-        console.log('Renderizando resumen:', hasSummary, {
-          interactiveSummary: !!processedContent.interactiveSummary,
-          summaryLength: summaryText.length,
-          summaryPreview: summaryText.substring(0, 50)
-        });
+        // CORRECCIÓN: Usar processedContent en lugar de content para obtener la traducción
+        const englishSummary = processedContent.summary_en_interactive || processedContent.summary_en || content.summary_en_interactive || content.summary_en || '';
+        const hasEnglish = englishSummary && englishSummary.trim().length > 0;
+        
+        console.log('📊 RENDERIZADO FINAL DEL RESUMEN:');
+        console.log('   hasSummary:', hasSummary);
+        console.log('   hasEnglish:', hasEnglish);
+        console.log('   englishLength:', englishSummary.length);
+        console.log('   englishPreview:', englishSummary.substring(0, 100));
+        console.log('   processedContent.summary_en_interactive existe:', !!processedContent.summary_en_interactive);
+        console.log('   content.summary_en_interactive existe:', !!content.summary_en_interactive);
         
         return hasSummary ? `
       <div class="section summary-section">
@@ -1929,7 +2145,7 @@
           <button class="summary-lang-toggle" onclick="toggleSummaryLanguage(this)" title="Cambiar idioma">
             🌐 Ver en Inglés
           </button>
-          <div class="summary-text" data-es="${encodeURIComponent(processedContent.interactiveSummary)}" data-es-plain="${encodeURIComponent(summaryText)}" data-en="${encodeURIComponent(content.summary_en_interactive || content.summary_en || '')}">
+          <div class="summary-text" data-es="${encodeURIComponent(processedContent.interactiveSummary)}" data-en="${encodeURIComponent(englishSummary)}">
             ${processedContent.interactiveSummary}
           </div>
         </div>
@@ -1939,6 +2155,16 @@
       </div>
       ` : '';
       })()}
+
+
+      <!-- PRÁCTICA DE ESCRITURA -->
+      <div class="section practice-section">
+        <h2 class="practice-title">✍️ Practica tu Escritura</h2>
+        <p style="color: #666; margin-bottom: 12px;">Escribe una frase en inglés y verifica su gramática y ortografía:</p>
+        <textarea id="practiceInput" class="practice-textarea" placeholder="Escribe tu frase en inglés aquí..." maxlength="500"></textarea>
+        <button id="practiceBtn" class="practice-btn">🔍 Verificar Gramática</button>
+        <div id="practiceResults" class="practice-results"></div>
+      </div>
 
       <!-- RECOMENDACIONES -->
       <div class="recommendations">
@@ -2380,6 +2606,201 @@
       }
     });
 
+  </script>
+  <script>
+    // ============================================================
+    // GRAMMAR CHECKER MODULE - INLINE
+    // Versión estable para HTML exportado
+    // ============================================================
+    window.initGrammarChecker = function() {
+      const practiceInput = document.getElementById('practiceInput');
+      const practiceBtn = document.getElementById('practiceBtn');
+      const practiceResults = document.getElementById('practiceResults');
+
+      if (!practiceBtn || !practiceInput || !practiceResults) {
+        console.warn('⚠️ Grammar checker: elementos no encontrados en el DOM');
+        return;
+      }
+
+      practiceBtn.addEventListener('click', async function() {
+        const text = practiceInput.value.trim();
+
+        if (!text) {
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Por favor escribe una frase primero</strong></div>';
+          practiceResults.classList.add('show');
+          return;
+        }
+
+        practiceBtn.disabled = true;
+        practiceBtn.textContent = '⏳ Validando...';
+        practiceResults.classList.remove('show');
+
+        try {
+          // Validación local rápida
+          const localErrors = performLocalGrammarCheck(text);
+
+          // Solicitar LanguageTool API
+          const apiErrors = await checkGrammarWithLanguageTool(text);
+
+          // Combinar y mostrar resultados
+          const allErrors = [...localErrors, ...apiErrors];
+
+          if (allErrors.length === 0) {
+            practiceResults.innerHTML = '<div class="practice-results success show">✅ <strong>¡Excelente!</strong> No se encontraron errores de gramática u ortografía.</div>';
+          } else {
+            let errorHTML = '<div class="practice-results error show"><strong>🔴 Se encontraron ' + allErrors.length + ' error(es):</strong><br>';
+            allErrors.forEach((err, idx) => {
+              errorHTML += '<div class="practice-error-item">';
+              errorHTML += '<div class="practice-error-text">' + (idx + 1) + '. ' + (err.message || err.rule) + '</div>';
+              if (err.suggestions && err.suggestions.length > 0) {
+                errorHTML += '<div class="practice-suggestion">💡 Sugerencias: ' + err.suggestions.join(', ') + '</div>';
+              }
+              errorHTML += '</div>';
+            });
+            errorHTML += '</div>';
+            practiceResults.innerHTML = errorHTML;
+          }
+
+          practiceResults.classList.add('show');
+        } catch (error) {
+          console.error('Error en validación:', error);
+          practiceResults.innerHTML = '<div class="practice-results error show">❌ Error al validar: ' + error.message + '</div>';
+          practiceResults.classList.add('show');
+        } finally {
+          practiceBtn.disabled = false;
+          practiceBtn.textContent = '🔍 Verificar Gramática';
+        }
+      });
+
+      console.log('✅ Grammar checker inicializado');
+    };
+
+    // VALIDACIÓN LOCAL BÁSICA (sin API)
+    function performLocalGrammarCheck(text) {
+      const errors = [];
+
+      // Patrón 1: Contracciones comunes mal escritas
+      const contractionPattern = /\b(dont|didnt|cant|wont|isnt|arent|havent|hasnt|shouldnt|wouldnt|couldnt)\b/gi;
+      let match;
+      const contractionMap = {
+        'dont': "don't", 'didnt': "didn't", 'cant': "can't", 'wont': "won't",
+        'isnt': "isn't", 'arent': "aren't", 'havent': "haven't", 'hasnt': "hasn't",
+        'shouldnt': "shouldn't", 'wouldnt': "wouldn't", 'couldnt': "couldn't"
+      };
+      
+      while ((match = contractionPattern.exec(text)) !== null) {
+        const wrongForm = match[0].toLowerCase();
+        errors.push({
+          message: '❌ Ortografía: Falta el apóstrofo en la contracción "' + match[0] + '". Debes escribir "' + contractionMap[wrongForm] + '"',
+          rule: 'Contracción incorrecta',
+          suggestions: [contractionMap[wrongForm]]
+        });
+      }
+
+      // Patrón 2: Mayúscula inicial
+      if (text.length > 0 && !/^[A-Z]|^['"\u201C]/.test(text)) {
+        errors.push({
+          message: '🔤 Mayúsculas: La primera letra de la oración debe ir en mayúscula',
+          rule: 'Mayúscula inicial faltante',
+          suggestions: [text.charAt(0).toUpperCase() + text.slice(1)]
+        });
+      }
+
+      // Patrón 3: Puntuación final
+      if (!/[.!?\\n]$/.test(text)) {
+        errors.push({
+          message: '📝 Puntuación: La oración debe terminar con un signo de puntuación (punto, signo de interrogación o exclamación)',
+          rule: 'Puntuación final faltante',
+          suggestions: [text + '.']
+        });
+      }
+
+      // Patrón 4: Doble espacio
+      if (/  +/.test(text)) {
+        errors.push({
+          message: '⚠️ Espaciado: Se detectaron espacios múltiples entre palabras',
+          rule: 'Espacios dobles',
+          suggestions: [text.replace(/  +/g, ' ')]
+        });
+      }
+
+      return errors;
+    }
+
+    // Traducir categorías de errores al español
+    function translateGrammarErrorCategory(ruleId) {
+      const categories = {
+        'UPPERCASE_SENTENCE_START': '🔤 Mayúsculas',
+        'MORFOLOGIK_RULE': '📖 Ortografía',
+        'EN_A_VS_AN': '📝 Artículo',
+        'ARTICLE_MISSING': '📝 Artículo faltante',
+        'EN_UNPAIRED_BRACKETS': '⚠️ Paréntesis sin cerrar',
+        'WHITESPACE_RULE': '⚠️ Espaciado',
+        'DOUBLE_PUNCTUATION': '📝 Puntuación doble',
+        'COMMA_PARENTHESIS_WHITESPACE': '⚠️ Espaciado',
+        'ENGLISH_WORD_REPEAT': '⚠️ Palabra repetida',
+        'HE_VERB_AGR': '⚖️ Concordancia sujeto-verbo',
+        'AGREEMENT_SENT_START': '⚖️ Concordancia',
+        'BEEN_PART_AGREEMENT': '⚖️ Concordancia verbal',
+        'DT_PRP': '📝 Error de determinante',
+        'IT_VBZ': '⚖️ Concordancia',
+        'THIS_NNS': '⚖️ Concordancia singular/plural'
+      };
+      
+      for (const key in categories) {
+        if (ruleId.includes(key)) return categories[key];
+      }
+      return '📋 Gramática';
+    }
+
+    // LANGUAGETOOL API INTEGRATION
+    
+    async function checkGrammarWithLanguageTool(text) {
+      try {
+        const response = await fetch('https://api.languagetool.org/v2/check', {
+          method: 'POST',
+          body: new URLSearchParams({
+            text: text,
+            language: 'en-US'
+          })
+        });
+
+        if (!response.ok) {
+          throw new Error('API no disponible');
+        }
+
+        const data = await response.json();
+        const matches = data.matches || [];
+
+        return matches.map(match => {
+          const category = translateGrammarErrorCategory(match.rule.id);
+          return {
+            message: category + ': ' + match.message,
+            rule: match.rule.description || match.rule.id,
+            suggestions: match.replacements.slice(0, 3).map(r => r.value)
+          };
+        });
+      } catch (error) {
+        console.warn('Error de LanguageTool API:', error);
+        return [];
+      }
+    }
+
+    // ============================================================
+    // INICIALIZAR GRAMMAR CHECKER CUANDO DOM ESTÉ LISTO
+    // ============================================================
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', function() {
+        if (window.initGrammarChecker) {
+          window.initGrammarChecker();
+        }
+      });
+    } else {
+      // Ya está cargado
+      if (window.initGrammarChecker) {
+        window.initGrammarChecker();
+      }
+    }
   </script>
 </body>
 </html>`;
