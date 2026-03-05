@@ -1801,7 +1801,7 @@
           <button class="summary-lang-toggle" onclick="toggleSummaryLanguage(this)" title="Cambiar idioma">
             🌐 Ver en Inglés
           </button>
-          <div class="summary-text" data-es="${escapeHtml(processedContent.interactiveSummary)}" data-en="">
+          <div class="summary-text" data-es="${encodeURIComponent(processedContent.interactiveSummary)}" data-es-plain="${encodeURIComponent(summaryText)}" data-en="">
             ${processedContent.interactiveSummary}
           </div>
         </div>
@@ -1937,25 +1937,31 @@
       
       if (!summaryText) return;
       
-      const spanishContent = summaryText.getAttribute('data-es');
-      const englishContent = summaryText.getAttribute('data-en');
+      // Decodificar contenido de forma segura
+      const decodeURI = function(str) {
+        if (!str) return '';
+        try { return decodeURIComponent(str); } catch (e) { return str; }
+      };
+      
+      const spanishContent = decodeURI(summaryText.getAttribute('data-es'));
+      const englishContent = decodeURI(summaryText.getAttribute('data-en'));
       
       if (currentLang === 'es') {
         // Cambiar a inglés
         if (!englishContent || englishContent.trim() === '') {
-          alert('⚠️ Traducción al inglés no disponible');
+          alert('⚠️ Traducción al inglés aún no disponible. Próximamente.');
           return;
         }
         summaryCard.setAttribute('data-lang', 'en');
         summaryText.innerHTML = englishContent;
         button.innerHTML = '🌐 Ver en Español';
-        button.title = 'Switch to Spanish';
+        button.title = 'Cambiar a español';
       } else {
         // Cambiar a español
         summaryCard.setAttribute('data-lang', 'es');
         summaryText.innerHTML = spanishContent;
         button.innerHTML = '🌐 Ver en Inglés';
-        button.title = 'Switch to English';
+        button.title = 'Cambiar a inglés';
       }
     };
 
