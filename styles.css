@@ -556,8 +556,8 @@ body.dark-mode #guideSection code {
 
 .wf-example-label {
   font-weight: 600;
-  color: #0b5fff;
-}
+  color: #678dd3;
+}/*#0b5fff*/
 
 .wf-highlight {
   background-color: #FFD700;

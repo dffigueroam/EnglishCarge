@@ -1,14 +1,15 @@
 {
   "metadata": {
-    "version": "1.0-A1",
-    "total_entries": 25,
+    "version": "1.1-A1",
+    "total_entries": 35,
     "structure": "Expressions and American slang for A1 level",
     "optimized_for": [
       "Common expressions",
       "American slang",
       "Everyday phrases"
     ],
-    "level": "A1"
+    "level": "A1",
+    "changelog": "v1.1: Added 10 essential A1 expressions: I don't understand, can you repeat that?, what does X mean?, how much is it?, where is...?, I need help, I'm hungry/tired, let's go, I'm fine. These cover basic comprehension, shopping, directions, and daily needs — gaps in the original set."
   },
   "expressions": [
     {
@@ -42,7 +43,7 @@
       "meanings": [
         {
           "spanish": "¿Qué tal? / ¿Qué pasa?",
-          "definition_en": "Informal greeting meaning 'hello' or 'what's happening?'"
+          "definition_en": "Informal greeting meaning 'hello' or 'what is happening?'"
         }
       ],
       "examples": [
@@ -130,7 +131,7 @@
         }
       ],
       "examples": [
-        "Thanks! 'You're welcome!'",
+        "Thanks! You're welcome!",
         "You're welcome! Happy to help."
       ],
       "category": "politeness",
@@ -147,7 +148,7 @@
       "meanings": [
         {
           "spanish": "Disculpe / Perdón",
-          "definition_en": "Polite way to get someone's attention or apologize."
+          "definition_en": "Polite way to get someone's attention or to apologize for a minor inconvenience."
         }
       ],
       "examples": [
@@ -168,12 +169,12 @@
       "meanings": [
         {
           "spanish": "Sin problema / No hay problema",
-          "definition_en": "Casual way of saying 'it's okay' or 'don't worry about it'."
+          "definition_en": "Casual way of saying 'it is okay' or 'do not worry about it'."
         }
       ],
       "examples": [
-        "Sorry about that! 'No problem!'",
-        "Can you help me? 'No problem, buddy!'"
+        "Sorry about that! No problem!",
+        "Can you help me? No problem, buddy!"
       ],
       "category": "politeness",
       "frequency": 5,
@@ -193,7 +194,7 @@
         }
       ],
       "examples": [
-        "I just got a new job! 'That's cool!'",
+        "I just got a new job! That's cool!",
         "That's cool, I like that idea."
       ],
       "category": "approval",
@@ -231,7 +232,7 @@
       "meanings": [
         {
           "spanish": "No sé / No tengo idea",
-          "definition_en": "Expression indicating you don't have the answer to a question."
+          "definition_en": "Expression indicating you do not have the answer to a question."
         }
       ],
       "examples": [
@@ -252,7 +253,7 @@
       "meanings": [
         {
           "spanish": "Buenos días",
-          "definition_en": "Greeting used in the morning."
+          "definition_en": "Greeting used in the morning hours."
         }
       ],
       "examples": [
@@ -261,6 +262,26 @@
       ],
       "category": "greeting",
       "frequency": 5,
+      "origin": "Standard English"
+    },
+    {
+      "phrase": "good afternoon",
+      "variants": [
+        "good afternoon",
+        "afternoon"
+      ],
+      "meanings": [
+        {
+          "spanish": "Buenas tardes",
+          "definition_en": "Greeting used in the afternoon hours, typically from noon to early evening."
+        }
+      ],
+      "examples": [
+        "Good afternoon! How is your day going?",
+        "Good afternoon, class. Please sit down."
+      ],
+      "category": "greeting",
+      "frequency": 4,
       "origin": "Standard English"
     },
     {
@@ -273,7 +294,7 @@
       "meanings": [
         {
           "spanish": "Buenas noches",
-          "definition_en": "Greeting or goodbye used before going to sleep."
+          "definition_en": "Greeting or farewell used before going to sleep or late at night."
         }
       ],
       "examples": [
@@ -294,7 +315,7 @@
       "meanings": [
         {
           "spanish": "Por cierto / A propósito",
-          "definition_en": "Expression used to introduce additional information."
+          "definition_en": "Expression used to introduce additional or unrelated information."
         }
       ],
       "examples": [
@@ -336,7 +357,7 @@
       "meanings": [
         {
           "spanish": "Creo que sí",
-          "definition_en": "Expression of mild agreement or uncertainty."
+          "definition_en": "Expression of mild agreement or slight uncertainty."
         }
       ],
       "examples": [
@@ -357,7 +378,7 @@
       "meanings": [
         {
           "spanish": "Lo siento / Disculpa",
-          "definition_en": "Expression of apology or regret."
+          "definition_en": "Expression of apology or regret for something you did."
         }
       ],
       "examples": [
@@ -399,7 +420,7 @@
       "meanings": [
         {
           "spanish": "Me encanta",
-          "definition_en": "Expression showing strong liking or enjoyment."
+          "definition_en": "Expression showing strong liking or enjoyment of something."
         }
       ],
       "examples": [
@@ -420,7 +441,7 @@
       "meanings": [
         {
           "spanish": "Seguramente / Definitivamente",
-          "definition_en": "Expression confirming something definitely."
+          "definition_en": "Expression confirming something with certainty."
         }
       ],
       "examples": [
@@ -441,7 +462,7 @@
       "meanings": [
         {
           "spanish": "Más suerte la próxima vez",
-          "definition_en": "Encouraging phrase said when someone fails or doesn't succeed."
+          "definition_en": "Encouraging phrase said when someone fails or does not succeed."
         }
       ],
       "examples": [
@@ -504,7 +525,7 @@
       "meanings": [
         {
           "spanish": "Así se hace / Eso es",
-          "definition_en": "Expression of approval or encouragement."
+          "definition_en": "Expression of approval or encouragement for doing something correctly."
         }
       ],
       "examples": [
@@ -525,7 +546,7 @@
       "meanings": [
         {
           "spanish": "¡Vete de aquí! / ¡No puede ser!",
-          "definition_en": "Expression of disbelief or expression telling someone to leave."
+          "definition_en": "Expression of disbelief, or a command telling someone to leave."
         }
       ],
       "examples": [
@@ -535,6 +556,216 @@
       "category": "expression",
       "frequency": 3,
       "origin": "American slang"
+    },
+    {
+      "phrase": "i don't understand",
+      "variants": [
+        "i don't understand",
+        "i don't get it",
+        "i'm confused"
+      ],
+      "meanings": [
+        {
+          "spanish": "No entiendo",
+          "definition_en": "Expression used when you do not comprehend something that was said or explained."
+        }
+      ],
+      "examples": [
+        "I don't understand, can you explain again?",
+        "Sorry, I don't understand. Can you speak slower?"
+      ],
+      "category": "communication",
+      "frequency": 5,
+      "origin": "Standard English"
+    },
+    {
+      "phrase": "can you repeat that",
+      "variants": [
+        "can you repeat that",
+        "say that again",
+        "come again"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Puedes repetirlo? / ¿Cómo dices?",
+          "definition_en": "Polite request to say something again because you did not hear or understand."
+        }
+      ],
+      "examples": [
+        "Can you repeat that? I didn't hear you.",
+        "Sorry, can you repeat that more slowly?"
+      ],
+      "category": "communication",
+      "frequency": 5,
+      "origin": "Standard English"
+    },
+    {
+      "phrase": "what does it mean",
+      "variants": [
+        "what does it mean",
+        "what does that mean",
+        "what's the meaning"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Qué significa?",
+          "definition_en": "Question asked when you want to know the meaning of a word or phrase."
+        }
+      ],
+      "examples": [
+        "What does 'umbrella' mean?",
+        "I don't know this word. What does it mean?"
+      ],
+      "category": "communication",
+      "frequency": 5,
+      "origin": "Standard English"
+    },
+    {
+      "phrase": "how much is it",
+      "variants": [
+        "how much is it",
+        "how much does it cost",
+        "what's the price"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Cuánto cuesta?",
+          "definition_en": "Question used when asking the price of something in a store or market."
+        }
+      ],
+      "examples": [
+        "How much is this shirt?",
+        "Excuse me, how much is it?"
+      ],
+      "category": "shopping",
+      "frequency": 5,
+      "origin": "Standard English"
+    },
+    {
+      "phrase": "where is",
+      "variants": [
+        "where is",
+        "where's",
+        "do you know where"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Dónde está?",
+          "definition_en": "Question used to ask for the location of a person or place."
+        }
+      ],
+      "examples": [
+        "Where is the nearest bathroom?",
+        "Excuse me, where is the bus stop?"
+      ],
+      "category": "navigation",
+      "frequency": 5,
+      "origin": "Standard English"
+    },
+    {
+      "phrase": "i need help",
+      "variants": [
+        "i need help",
+        "can you help me",
+        "help me please"
+      ],
+      "meanings": [
+        {
+          "spanish": "Necesito ayuda",
+          "definition_en": "Expression used to ask for assistance from someone."
+        }
+      ],
+      "examples": [
+        "I need help with this homework.",
+        "Excuse me, I need help. I'm lost."
+      ],
+      "category": "basic",
+      "frequency": 5,
+      "origin": "Standard English"
+    },
+    {
+      "phrase": "i'm hungry",
+      "variants": [
+        "i'm hungry",
+        "i'm starving",
+        "i could eat"
+      ],
+      "meanings": [
+        {
+          "spanish": "Tengo hambre",
+          "definition_en": "Expression indicating you want or need to eat food."
+        }
+      ],
+      "examples": [
+        "I'm hungry. What's for dinner?",
+        "I'm so hungry! Let's eat."
+      ],
+      "category": "basic",
+      "frequency": 5,
+      "origin": "Standard English"
+    },
+    {
+      "phrase": "i'm tired",
+      "variants": [
+        "i'm tired",
+        "i'm exhausted",
+        "i'm sleepy"
+      ],
+      "meanings": [
+        {
+          "spanish": "Estoy cansado/a",
+          "definition_en": "Expression indicating you feel a need to rest or sleep."
+        }
+      ],
+      "examples": [
+        "I'm tired. I want to go to bed.",
+        "I'm so tired after work today."
+      ],
+      "category": "basic",
+      "frequency": 5,
+      "origin": "Standard English"
+    },
+    {
+      "phrase": "let's go",
+      "variants": [
+        "let's go",
+        "let's get going",
+        "let's move"
+      ],
+      "meanings": [
+        {
+          "spanish": "Vamos / ¡Vámonos!",
+          "definition_en": "Expression urging others to start moving or begin an activity."
+        }
+      ],
+      "examples": [
+        "Let's go! The movie starts soon.",
+        "Let's go to the park!"
+      ],
+      "category": "urging",
+      "frequency": 5,
+      "origin": "Standard English"
+    },
+    {
+      "phrase": "i'm fine",
+      "variants": [
+        "i'm fine",
+        "i'm okay",
+        "i'm good"
+      ],
+      "meanings": [
+        {
+          "spanish": "Estoy bien",
+          "definition_en": "Common response to 'how are you?' meaning you feel well or acceptable."
+        }
+      ],
+      "examples": [
+        "How are you? I'm fine, thanks!",
+        "Don't worry, I'm fine."
+      ],
+      "category": "greeting",
+      "frequency": 5,
+      "origin": "Standard English"
     }
   ]
 }
