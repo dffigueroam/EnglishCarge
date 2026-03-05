@@ -23,9 +23,9 @@
       <!-- Encabezado y guía de uso -->
       <div class="section" style="background:#fffbe7; border:1.5px solid #ffe08a; margin-bottom:28px;" id="headerSection">
         <h1 style="color:#0b5fff;font-size:1.35rem;margin:0 0 8px 0;">Plantilla para crear Contenido – English's Content</h1>
-        <div class="hint" style="color:#555;font-size:.97rem;margin-bottom:10px;">
+        <div class="hint" style="color:#fffbe7;font-size:.97rem;margin-bottom:10px;">
           1) Pulsa <b>Elegir carpeta base</b> → 2) Diligencia el formulario → 3) <b>Generar y Guardar</b>.<br>
-          Se creará <code>{idCuenta}_{YYYYMMDD_HHMMSS}</code> con XML, JSON y fotos.<br>
+          Se creará <code>nombre del tema_YYYYMMDD_HHMMSS</code> con XML, JSON.<br>
         </div>
         <div class="toolbar" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
           <button class="secondary">Elegir carpeta base</button>
@@ -33,16 +33,16 @@
           <span class="mini">Destino: (sin carpeta)</span>
         </div>
         <!-- Guía de colores y checks -->
-        <div id="colorGuideBar" style="display:flex;gap:18px;align-items:center;justify-content:flex-start;padding:10px 0 6px 0;margin:0 0 10px 0;overflow-x:auto;border-bottom:1.5px solid #e0e6f0;">
+        <div id="colorGuideBar" style="display:flex; flex-wrap:wrap;gap:18px;align-items:center;justify-content:flex-start;padding:10px 0 6px 0;margin:0 0 10px 0;overflow-x:auto;border-bottom:1.5px solid #e0e6f0;">
+          <div class="legend-item"><label class="color-check interrogative"><input type="checkbox" checked data-type="interrogative"><span class="checkmark"></span></label>Interrogativo</div>
+          <div class="legend-item"><label class="color-check pronoun"><input type="checkbox" checked data-type="pronoun"><span class="checkmark"></span></label>Pronombre</div>
           <div class="legend-item"><label class="color-check noun"><input type="checkbox" checked data-type="noun"><span class="checkmark"></span></label>Nombre</div>
           <div class="legend-item"><label class="color-check verb"><input type="checkbox" checked data-type="verb"><span class="checkmark"></span></label>Verbo</div>
           <div class="legend-item"><label class="color-check adjective"><input type="checkbox" checked data-type="adjective"><span class="checkmark"></span></label>Adjetivo</div>
           <div class="legend-item"><label class="color-check adverb"><input type="checkbox" checked data-type="adverb"><span class="checkmark"></span></label>Adverbio</div>
-          <div class="legend-item"><label class="color-check pronoun"><input type="checkbox" checked data-type="pronoun"><span class="checkmark"></span></label>Pronombre</div>
           <div class="legend-item"><label class="color-check preposition"><input type="checkbox" checked data-type="preposition"><span class="checkmark"></span></label>Preposición</div>
           <div class="legend-item"><label class="color-check phrasal"><input type="checkbox" checked data-type="phrasal"><span class="checkmark"></span></label>Phrasal</div>
           <div class="legend-item"><label class="color-check modal"><input type="checkbox" checked data-type="modal"><span class="checkmark"></span></label>Modal</div>
-          <div class="legend-item"><label class="color-check interrogative"><input type="checkbox" checked data-type="interrogative"><span class="checkmark"></span></label>Interrogativo</div>
           <div class="legend-item"><label class="color-check quantifier"><input type="checkbox" checked data-type="quantifier"><span class="checkmark"></span></label>Cuantificador</div>
           <div class="legend-item"><label class="color-check demonstrative"><input type="checkbox" checked data-type="demonstrative"><span class="checkmark"></span></label>Demostrativo</div>
           <div class="legend-item"><label class="color-check article"><input type="checkbox" checked data-type="article"><span class="checkmark"></span></label>Artículo</div>
@@ -1956,7 +1956,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
   // Exportar usando el módulo exporter.js
   if (btnExportJSON) {
-    btnExportJSON.addEventListener("click", function() {
+    btnExportJSON.addEventListener("click", async function() {
       try {
         if (!window.exportContent || typeof window.exportContent !== 'function') {
           alert('⚠️ Error: módulo de exportación no cargado. Recarga la página.');
@@ -1971,7 +1971,7 @@ document.addEventListener('DOMContentLoaded', function() {
         
         // Ejecutar la exportación
         const formatType = document.getElementById("exportFormat")?.value || "html";
-        window.exportContent({ formatType });
+        await window.exportContent({ formatType });
         
         // Mostrar confirmación y restaurar el botón después de un tiempo
         setTimeout(() => {

@@ -8,9 +8,68 @@
   'use strict';
 
   // ============================================================
+  // 0. FUNCIÓN DE TRADUCCIÓN
+  // ============================================================
+  async function translateText(text, langFrom, langTo) {
+    if (!text || !text.trim()) return '';
+    
+    try {
+      const chunks = splitTextForTranslation(text, 450);
+      const translatedChunks = [];
+
+      for (const chunk of chunks) {
+        const url = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(chunk) + '&langpair=' + langFrom + '|' + langTo;
+        const response = await fetch(url);
+
+        if (!response.ok) {
+          throw new Error('Translation service unavailable');
+        }
+
+        const data = await response.json();
+        const translated = data?.responseData?.translatedText || '';
+
+        if (!translated.trim()) {
+          throw new Error('Translation failed');
+        }
+
+        translatedChunks.push(translated.trim());
+      }
+
+      return translatedChunks.join(' ');
+    } catch (error) {
+      console.error('Translation error:', error);
+      throw error;
+    }
+  }
+
+  function splitTextForTranslation(text, maxLength = 450) {
+    const chunks = [];
+    let remaining = (text || '').replace(/\s+/g, ' ').trim();
+
+    while (remaining.length > maxLength) {
+      let cutIndex = remaining.lastIndexOf('. ', maxLength);
+      if (cutIndex < Math.floor(maxLength * 0.5)) {
+        cutIndex = remaining.lastIndexOf(' ', maxLength);
+      }
+      if (cutIndex < 1) {
+        cutIndex = maxLength;
+      }
+
+      chunks.push(remaining.slice(0, cutIndex + 1).trim());
+      remaining = remaining.slice(cutIndex + 1).trim();
+    }
+
+    if (remaining) {
+      chunks.push(remaining);
+    }
+
+    return chunks;
+  }
+
+  // ============================================================
   // 1. FUNCIÓN PRINCIPAL DE EXPORTACIÓN
   // ============================================================
-  window.exportContent = function(options = {}) {
+  window.exportContent = async function(options = {}) {
     console.log("exportContent llamado", options);
     
     const theme = (document.getElementById("themeTitle")?.value || "").trim();
@@ -31,7 +90,7 @@
     console.log("Formato seleccionado:", formatType);
 
     if (formatType === "html") {
-      exportAsHTML({ theme, description, author, level });
+      await exportAsHTML({ theme, description, author, level });
     } else if (formatType === "json") {
       exportAsJSON({ theme, description, author, level });
     }
@@ -40,7 +99,7 @@
   // ============================================================
   // 2. EXPORTAR COMO HTML INTERACTIVO
   // ============================================================
-  function exportAsHTML({ theme, description, author, level }) {
+  async function exportAsHTML({ theme, description, author, level }) {
     console.log("exportAsHTML iniciado");
     
     const now = new Date();
@@ -50,8 +109,29 @@
     console.log("Nombre de archivo:", fileName);
 
     // Recopilar contenido desde index
-    const content = getContentFromIndex();
+    let content = getContentFromIndex();
     console.log("Contenido recopilado:", content);
+
+    // Traducir resumen a inglés si existe
+    if (content.summary && content.summary.trim()) {
+      try {
+        console.log("Iniciando traducción del resumen...");
+        const summaryEN = await translateText(content.summary, 'es', 'en');
+        content.summary_en = summaryEN;
+        
+        // Procesar resumen en inglés para agregar pronunciación interactiva
+        const tempDiv = document.createElement('div');
+        tempDiv.textContent = summaryEN;
+        const summaryENInteractive = wrapContentWithPronunciation(tempDiv.innerHTML);
+        content.summary_en_interactive = summaryENInteractive;
+        
+        console.log("Resumen traducido y procesado exitosamente");
+      } catch (error) {
+        console.warn("Error al traducir resumen:", error);
+        content.summary_en = "";
+        content.summary_en_interactive = "";
+      }
+    }
 
     // Generar HTML
     try {
@@ -1388,6 +1468,54 @@
       background: #ff4444;
     }
 
+    /* Botón flotante para detener pronunciación */
+    .stop-pronunciation-btn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 60px;
+      height: 60px;
+      background: #ff4444;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 24px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(255, 68, 68, 0.4);
+      z-index: 9999;
+      transition: transform 0.2s, background 0.2s;
+      animation: pulseStop 1.5s ease-in-out infinite;
+    }
+
+    .stop-pronunciation-btn.active {
+      display: flex;
+    }
+
+    .stop-pronunciation-btn:hover {
+      background: #cc0000;
+      transform: scale(1.1);
+    }
+
+    .stop-pronunciation-btn:active {
+      transform: scale(0.95);
+    }
+
+    @keyframes pulseStop {
+      0%, 100% { box-shadow: 0 4px 12px rgba(255, 68, 68, 0.4); }
+      50% { box-shadow: 0 4px 20px rgba(255, 68, 68, 0.7); }
+    }
+
+    body.dark-mode .stop-pronunciation-btn {
+      background: #ff6666;
+    }
+
+    body.dark-mode .stop-pronunciation-btn:hover {
+      background: #ff4444;
+    }
+
     body.dark-mode .wf-root-section,
     body.dark-mode .wf-column,
     body.dark-mode .wf-example {
@@ -1430,13 +1558,13 @@
 
     .summary-card {
       position: relative;
-      padding-right: 50px;
+      padding-right: 200px;
     }
 
     .summary-lang-toggle {
       position: absolute;
-      top: 50px;
-      right: 12px;
+      top: 8px;
+      right: 45px;
       background: #0b5fff;
       color: white;
       border: none;
@@ -1801,7 +1929,7 @@
           <button class="summary-lang-toggle" onclick="toggleSummaryLanguage(this)" title="Cambiar idioma">
             🌐 Ver en Inglés
           </button>
-          <div class="summary-text" data-es="${encodeURIComponent(processedContent.interactiveSummary)}" data-es-plain="${encodeURIComponent(summaryText)}" data-en="">
+          <div class="summary-text" data-es="${encodeURIComponent(processedContent.interactiveSummary)}" data-es-plain="${encodeURIComponent(summaryText)}" data-en="${encodeURIComponent(content.summary_en_interactive || content.summary_en || '')}">
             ${processedContent.interactiveSummary}
           </div>
         </div>
@@ -1820,6 +1948,11 @@
         </ul>
       </div>
     </div>
+
+    <!-- Botón flotante para detener pronunciación -->
+    <button id="stopPronunciationBtn" class="stop-pronunciation-btn" title="Detener pronunciación (Esc)">
+      ⏹️
+    </button>
 
     <!-- FOOTER -->
     <div class="footer">
@@ -2113,6 +2246,23 @@
     // Variable para controlar la pronunciación actual
     let currentSpeaking = null;
 
+    // Referencia al botón de detener
+    const stopBtn = document.getElementById('stopPronunciationBtn');
+
+    // Función para detener pronunciación
+    window.stopPronunciation = function() {
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+        if (currentSpeaking) {
+          currentSpeaking.classList.remove('speaking');
+          currentSpeaking = null;
+        }
+        if (stopBtn) {
+          stopBtn.classList.remove('active');
+        }
+      }
+    };
+
     // Función para pronunciar texto
     function speakText(text, element) {
       if (!speechSupported) {
@@ -2146,20 +2296,38 @@
       element.classList.add('speaking');
       currentSpeaking = element;
 
+      // Mostrar botón de detener
+      if (stopBtn) {
+        stopBtn.classList.add('active');
+      }
+
       // Eventos del utterance
       utterance.onend = function() {
         element.classList.remove('speaking');
         currentSpeaking = null;
+        if (stopBtn) {
+          stopBtn.classList.remove('active');
+        }
       };
 
       utterance.onerror = function(event) {
         console.error('Error en pronunciación:', event);
         element.classList.remove('speaking');
         currentSpeaking = null;
+        if (stopBtn) {
+          stopBtn.classList.remove('active');
+        }
       };
 
       // Pronunciar
       window.speechSynthesis.speak(utterance);
+    }
+
+    // Click en botón de detener
+    if (stopBtn) {
+      stopBtn.addEventListener('click', function() {
+        window.stopPronunciation();
+      });
     }
 
     // Event delegation para pronunciación
@@ -2186,7 +2354,14 @@
     }
 
     // 🎨 Alt+T: Toggle todos los checkboxes de la guía de colores
+    // ESC: Detener pronunciación
     document.addEventListener("keydown", function(e) {
+      // ESC para detener pronunciación
+      if (e.key === 'Escape') {
+        window.stopPronunciation();
+        return;
+      }
+      
       // Detectar Alt+T (atajo disponible)
       if (e.altKey && (e.key === 't' || e.key === 'T')) {
         e.preventDefault();

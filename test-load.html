@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Test Exporter Load</title>
+</head>
+<body>
+  <h1>Testing exporter.js load...</h1>
+  <div id="result"></div>
+  
+  <script>
+    window.onerror = function(msg, url, lineNum, colNum, error) {
+      document.getElementById('result').innerHTML += '<p style="color:red;">ERROR: ' + msg + ' at line ' + lineNum + '</p>';
+      return true;
+    };
+    
+    document.addEventListener('DOMContentLoaded', function() {
+      if (window.exportContent && typeof window.exportContent === 'function') {
+        document.getElementById('result').innerHTML = '<p style="color:green;">✅ exportContent loaded successfully</p>';
+      } else {
+        document.getElementById('result').innerHTML = '<p style="color:red;">⚠️ exportContent NOT found</p>';
+      }
+    });
+  </script>
+  
+  <script src="exporter.js"></script>
+</body>
+</html>
