@@ -1,566 +1,1061 @@
 {
   "metadata": {
-    "version": "1.0-B2",
-    "total_entries": 25,
+    "version": "1.1-B2",
+    "total_entries": 44,
     "structure": "Expressions and conversational phrases for B2 level",
     "optimized_for": [
       "Contextual conversation",
+      "Academic discourse",
       "Spoken fluency",
-      "Situational dialogue"
+      "Persuasion and debate"
     ],
     "level": "B2",
-    "based_on": "A1 expressions dataset structure"
+    "changelog": "v1.1: Full rebuild. Original B2 file was an exact copy of the A1 file (same 25 phrases, zero B2 content). Replaced with 44 expressions appropriate for B2: sophisticated hedging, academic argument, nuanced agreement and disagreement, hypothetical reasoning, rhetorical techniques, discourse management, and polished professional communication."
   },
   "expressions": [
     {
-      "phrase": "how are you",
+      "phrase": "not to mention",
       "variants": [
-        "how are you",
-        "how r you",
-        "how you doing"
+        "not to mention",
+        "let alone",
+        "to say nothing of"
       ],
       "meanings": [
         {
-          "spanish": "¿Cómo estás?",
-          "definition_en": "A greeting asking someone how they are feeling."
+          "spanish": "Sin mencionar / Por no decir nada de",
+          "definition_en": "Used to introduce an additional point that reinforces what was just said, often escalating it."
         }
       ],
       "examples": [
-        "Hey! How are you today?",
-        "How are you doing this evening?"
+        "The project is over budget, not to mention three months behind schedule.",
+        "She speaks French and German, not to mention Italian."
       ],
-      "category": "greeting",
+      "category": "emphasis",
       "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
+      "register": "neutral",
+      "origin": "Standard English — an ironic understatement structure where something is 'not mentioned' but then mentioned.",
+      "b2_note": "Key B2 device for adding a compelling secondary point. The irony of the phrase (mentioning while saying 'not to mention') adds rhetorical force."
     },
     {
-      "phrase": "what's up",
+      "phrase": "by the same token",
       "variants": [
-        "what's up",
-        "whats up",
-        "wazzup"
+        "by the same token",
+        "similarly",
+        "in the same vein"
       ],
       "meanings": [
         {
-          "spanish": "¿Qué tal? / ¿Qué pasa?",
-          "definition_en": "Informal greeting meaning 'hello' or 'what's happening?'"
+          "spanish": "Del mismo modo / Por la misma razón",
+          "definition_en": "Expression introducing a point that applies equally to or follows logically from what was just said."
         }
       ],
       "examples": [
-        "What's up, buddy?",
-        "Hey man, what's up?"
+        "If we increase wages, by the same token we must raise productivity.",
+        "By the same token, if freedom is a right, responsibility must be too."
       ],
-      "category": "greeting",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "see you later",
-      "variants": [
-        "see you later",
-        "see you",
-        "see ya later"
-      ],
-      "meanings": [
-        {
-          "spanish": "Hasta luego / Nos vemos",
-          "definition_en": "A goodbye expression meaning you will see someone again soon."
-        }
-      ],
-      "examples": [
-        "Bye! See you later!",
-        "I gotta go. See you later, alligator!"
-      ],
-      "category": "goodbye",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "nice to meet you",
-      "variants": [
-        "nice to meet you",
-        "great to meet you",
-        "pleased to meet you"
-      ],
-      "meanings": [
-        {
-          "spanish": "Mucho gusto",
-          "definition_en": "Polite expression said when meeting someone for the first time."
-        }
-      ],
-      "examples": [
-        "Hi, I'm John. Nice to meet you!",
-        "Nice to meet you, Sarah!"
-      ],
-      "category": "greeting",
+      "category": "reasoning",
       "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
+      "register": "formal",
+      "origin": "Old English 'tacen' (sign, evidence). Originally a legal or commercial term for a sign proving a claim.",
+      "b2_note": "Sophisticated B2 connector for linking two logically parallel arguments. More formal than 'similarly'."
     },
     {
-      "phrase": "thank you very much",
+      "phrase": "it goes without saying",
       "variants": [
-        "thank you very much",
-        "thanks very much",
-        "thank you so much"
+        "it goes without saying",
+        "needless to say",
+        "it stands to reason"
       ],
       "meanings": [
         {
-          "spanish": "Muchas gracias",
-          "definition_en": "Polite way to express strong gratitude."
+          "spanish": "Huelga decir / No hace falta decir",
+          "definition_en": "Expression indicating that something is so obvious it does not need to be stated — but then stating it anyway for emphasis."
         }
       ],
       "examples": [
-        "Thank you very much for your help!",
-        "Thanks very much, I really appreciate it."
+        "It goes without saying that confidentiality must be maintained.",
+        "Needless to say, the results exceeded all expectations."
       ],
-      "category": "politeness",
+      "category": "emphasis",
       "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
+      "register": "formal",
+      "origin": "French 'cela va sans dire' — a direct translation that entered English in the 19th century.",
+      "b2_note": "A B2 rhetorical device that signals an important point while implying it is self-evident."
     },
     {
-      "phrase": "you're welcome",
+      "phrase": "to put it another way",
       "variants": [
-        "you're welcome",
-        "youre welcome",
-        "you are welcome"
+        "to put it another way",
+        "in other words",
+        "put differently"
       ],
       "meanings": [
         {
-          "spanish": "De nada",
-          "definition_en": "Polite response to someone thanking you."
+          "spanish": "Dicho de otro modo / Es decir",
+          "definition_en": "Expression used to rephrase something more clearly or to approach it from a different angle."
         }
       ],
       "examples": [
-        "Thanks! 'You're welcome!'",
-        "You're welcome! Happy to help."
+        "The data is inconclusive. To put it another way, we can't draw any firm conclusions yet.",
+        "She isn't qualified. Put differently, we need to look for other candidates."
       ],
-      "category": "politeness",
+      "category": "clarification",
       "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
+      "register": "neutral",
+      "origin": "Standard English paraphrase marker — restructuring a point to improve understanding.",
+      "b2_note": "Essential B2 discourse management tool for rephrasing complex ideas."
     },
     {
-      "phrase": "excuse me",
+      "phrase": "as things stand",
       "variants": [
-        "excuse me",
-        "excuse me please",
-        "pardon me"
+        "as things stand",
+        "at present",
+        "as it currently stands"
       ],
       "meanings": [
         {
-          "spanish": "Disculpe / Perdón",
-          "definition_en": "Polite way to get someone's attention or apologize."
+          "spanish": "Tal como están las cosas / En la situación actual",
+          "definition_en": "Expression describing the current state of a situation, often implying it may change."
         }
       ],
       "examples": [
-        "Excuse me, can you help me?",
-        "Excuse me, where is the bathroom?"
+        "As things stand, there is no viable alternative to the current system.",
+        "At present, the funding has not been confirmed."
       ],
-      "category": "politeness",
+      "category": "context",
       "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
+      "register": "formal",
+      "origin": "Standard English — framing the present situation before proposing a change or alternative.",
+      "b2_note": "B2 expression for grounding an argument in current reality. Common in reports and presentations."
     },
     {
-      "phrase": "no problem",
+      "phrase": "to take something with a grain of salt",
       "variants": [
-        "no problem",
-        "no prob",
-        "no worries"
+        "take it with a grain of salt",
+        "be sceptical about",
+        "treat with caution"
       ],
       "meanings": [
         {
-          "spanish": "Sin problema / No hay problema",
-          "definition_en": "Casual way of saying 'it's okay' or 'don't worry about it'."
+          "spanish": "Tomar algo con reservas / Con un grano de sal",
+          "definition_en": "To receive information with scepticism; to not accept it completely or uncritically."
         }
       ],
       "examples": [
-        "Sorry about that! 'No problem!'",
-        "Can you help me? 'No problem, buddy!'"
+        "I'd take the sales figures with a grain of salt — they're self-reported.",
+        "Any report from that source should be treated with a degree of caution."
       ],
-      "category": "politeness",
+      "category": "critical_thinking",
+      "frequency": 4,
+      "register": "neutral",
+      "origin": "Latin 'cum grano salis' — attributed to Pliny the Elder. A small amount of salt was thought to neutralize poison; by extension, to help swallow something dubious.",
+      "b2_note": "Useful B2 expression for signalling intellectual scepticism without outright rejection."
+    },
+    {
+      "phrase": "for all intents and purposes",
+      "variants": [
+        "for all intents and purposes",
+        "to all intents and purposes",
+        "in effect",
+        "essentially"
+      ],
+      "meanings": [
+        {
+          "spanish": "En la práctica / Para todos los efectos",
+          "definition_en": "Expression meaning 'in every practical sense' or 'effectively, even if not officially."
+        }
+      ],
+      "examples": [
+        "For all intents and purposes, the project has already failed.",
+        "To all intents and purposes, she was running the company despite her official title."
+      ],
+      "category": "emphasis",
+      "frequency": 4,
+      "register": "neutral",
+      "origin": "Legal English — a phrase from English law meaning 'in every way that matters practically'.",
+      "b2_note": "B2 expression for drawing a practical conclusion that may differ from the technical or official position."
+    },
+    {
+      "phrase": "to turn a blind eye to",
+      "variants": [
+        "turn a blind eye to",
+        "overlook",
+        "choose to ignore"
+      ],
+      "meanings": [
+        {
+          "spanish": "Hacer la vista gorda / Ignorar deliberadamente",
+          "definition_en": "To deliberately ignore wrongdoing or a problem; to choose not to notice something."
+        }
+      ],
+      "examples": [
+        "Management turned a blind eye to the safety violations for years.",
+        "Society has too often turned a blind eye to domestic abuse."
+      ],
+      "category": "critical_thinking",
+      "frequency": 4,
+      "register": "neutral",
+      "origin": "From Admiral Horatio Nelson at the Battle of Copenhagen (1801), who reportedly held his telescope to his blind eye to avoid seeing the signal to withdraw.",
+      "b2_note": "B2 expression for describing a deliberate failure to act on known problems. Strong in critical analysis."
+    },
+    {
+      "phrase": "in stark contrast to",
+      "variants": [
+        "in stark contrast to",
+        "as opposed to",
+        "unlike",
+        "while in comparison"
+      ],
+      "meanings": [
+        {
+          "spanish": "En marcado contraste con / A diferencia de",
+          "definition_en": "Expression highlighting a strong, clear difference between two things."
+        }
+      ],
+      "examples": [
+        "In stark contrast to last year's results, this quarter showed significant growth.",
+        "Her calm response stood in stark contrast to his aggressive tone."
+      ],
+      "category": "contrast",
       "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
+      "register": "formal",
+      "origin": "Latin 'contrastare' (to stand against). 'Stark' from Old English 'stearc' (rigid, strong). Together: a sharp, rigid opposition.",
+      "b2_note": "Essential B2 academic and analytical contrast expression. Stronger and more formal than 'but' or 'however'."
     },
     {
-      "phrase": "that's cool",
+      "phrase": "at the expense of",
       "variants": [
-        "that's cool",
-        "thats cool",
-        "that's awesome"
+        "at the expense of",
+        "to the detriment of",
+        "by sacrificing"
       ],
       "meanings": [
         {
-          "spanish": "Eso está genial / Qué chévere",
-          "definition_en": "Expression showing that something is good, interesting, or impressive."
+          "spanish": "A expensas de / En detrimento de",
+          "definition_en": "Expression indicating that something was achieved by harming or disadvantaging something else."
         }
       ],
       "examples": [
-        "I just got a new job! 'That's cool!'",
-        "That's cool, I like that idea."
+        "Economic growth was achieved at the expense of environmental protection.",
+        "She pursued her career at the expense of her personal relationships."
       ],
-      "category": "approval",
+      "category": "analysis",
       "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
+      "register": "formal",
+      "origin": "Old French 'expense' from Latin 'expensa' (spending). Used figuratively to describe a trade-off where one thing suffers for another.",
+      "b2_note": "Critical B2 expression for identifying a hidden cost or trade-off in an argument or situation."
     },
     {
-      "phrase": "hang out",
+      "phrase": "to no avail",
       "variants": [
-        "hang out",
-        "hang w you",
-        "chill out"
+        "to no avail",
+        "without success",
+        "fruitlessly",
+        "in vain"
       ],
       "meanings": [
         {
-          "spanish": "Pasar tiempo juntos / Relajarse",
-          "definition_en": "To spend time with someone in a relaxed, informal way."
+          "spanish": "En vano / Sin resultado",
+          "definition_en": "Without achieving the intended result; unsuccessfully."
         }
       ],
       "examples": [
-        "Do you want to hang out this weekend?",
-        "Let's hang out at the mall later."
+        "He appealed against the decision, but to no avail.",
+        "They searched the building thoroughly, to no avail."
+      ],
+      "category": "result",
+      "frequency": 4,
+      "register": "formal",
+      "origin": "Old French 'valoir' (to be worth) → 'avail' (benefit, use). 'To no avail' = producing no benefit.",
+      "b2_note": "Formal B2 expression for describing a failed attempt. Common in written English, academic and news contexts."
+    },
+    {
+      "phrase": "to draw a distinction between",
+      "variants": [
+        "draw a distinction between",
+        "differentiate between",
+        "make a distinction between"
+      ],
+      "meanings": [
+        {
+          "spanish": "Establecer una distinción entre / Diferenciar entre",
+          "definition_en": "To clearly identify and explain the difference between two things that might be confused."
+        }
+      ],
+      "examples": [
+        "We need to draw a distinction between correlation and causation.",
+        "The judge drew a distinction between intent and outcome."
+      ],
+      "category": "analysis",
+      "frequency": 5,
+      "register": "formal",
+      "origin": "Latin 'distinctio' (separation, difference) + Old English 'dragan' (to draw/pull). A metaphor of pulling apart two similar things.",
+      "b2_note": "Essential B2 analytical phrase. Strong signal of rigorous thinking in academic writing or debate."
+    },
+    {
+      "phrase": "to beg the question",
+      "variants": [
+        "that begs the question",
+        "which raises the question",
+        "which prompts the question"
+      ],
+      "meanings": [
+        {
+          "spanish": "Lo que lleva a preguntarse / Lo que plantea la pregunta",
+          "definition_en": "To raise or prompt an obvious or important question as a result of what was just said. (Note: in strict logic, this phrase has a different technical meaning, but the modern use is widespread.)"
+        }
+      ],
+      "examples": [
+        "The policy was expensive, which begs the question: was it worth it?",
+        "This raises the question of who is ultimately responsible."
+      ],
+      "category": "critical_thinking",
+      "frequency": 4,
+      "register": "neutral",
+      "origin": "From Medieval Latin 'petitio principii' (assuming the conclusion). The modern usage — 'to raise a question' — emerged in the 20th century.",
+      "b2_note": "B2 expression for signalling that a logical question follows from what was stated. The 'raises the question' variant is technically more precise."
+    },
+    {
+      "phrase": "more often than not",
+      "variants": [
+        "more often than not",
+        "in most cases",
+        "as a rule",
+        "typically"
+      ],
+      "meanings": [
+        {
+          "spanish": "La mayoría de las veces / Por regla general",
+          "definition_en": "Expression indicating something happens most of the time, without stating it is universal."
+        }
+      ],
+      "examples": [
+        "More often than not, the simplest explanation turns out to be correct.",
+        "As a rule, deadlines that are not properly planned are missed."
+      ],
+      "category": "generalization",
+      "frequency": 5,
+      "register": "neutral",
+      "origin": "Standard English frequency qualifier, stating a tendency rather than an absolute rule.",
+      "b2_note": "Key B2 hedge for making confident generalizations without overstating. Avoids the trap of 'always' or 'never'."
+    },
+    {
+      "phrase": "needless to say",
+      "variants": [
+        "needless to say",
+        "it should be noted",
+        "it is worth pointing out"
+      ],
+      "meanings": [
+        {
+          "spanish": "Huelga decir / No hace falta aclarar",
+          "definition_en": "Used to introduce something the speaker considers obvious, often to emphasize a point."
+        }
+      ],
+      "examples": [
+        "Needless to say, the error caused significant damage to the company's reputation.",
+        "It should be noted that this represents only a fraction of the total cost."
+      ],
+      "category": "emphasis",
+      "frequency": 5,
+      "register": "formal",
+      "origin": "Standard English discourse marker for introducing an implied or obvious statement.",
+      "b2_note": "B2 rhetorical marker. 'It should be noted' is the more academic/formal variant."
+    },
+    {
+      "phrase": "so to speak",
+      "variants": [
+        "so to speak",
+        "as it were",
+        "in a manner of speaking"
+      ],
+      "meanings": [
+        {
+          "spanish": "Por así decirlo / Como quien dice",
+          "definition_en": "A hedging expression used after a metaphor or unusual use of language to signal it should not be taken too literally."
+        }
+      ],
+      "examples": [
+        "She is the glue that holds the team together, so to speak.",
+        "The two departments have been at war, as it were, for the past year."
+      ],
+      "category": "hedging",
+      "frequency": 4,
+      "register": "neutral",
+      "origin": "Standard English metalinguistic marker — a signal that the preceding phrase is figurative rather than literal.",
+      "b2_note": "Useful B2 expression for acknowledging that you are using metaphorical or approximate language."
+    },
+    {
+      "phrase": "all the more",
+      "variants": [
+        "all the more",
+        "even more so",
+        "that much more"
+      ],
+      "meanings": [
+        {
+          "spanish": "Aún más / Todavía más",
+          "definition_en": "Expression intensifying a quality or condition because of an additional reason."
+        }
+      ],
+      "examples": [
+        "The achievement was all the more impressive given the limited resources.",
+        "Her success is all the more remarkable considering the obstacles she overcame."
+      ],
+      "category": "emphasis",
+      "frequency": 4,
+      "register": "neutral",
+      "origin": "Old English comparative structure — used to intensify a quality in light of an additional factor.",
+      "b2_note": "Elegant B2 intensifier. Always used with 'because', 'given that', or 'considering' — the added reason strengthens the claim."
+    },
+    {
+      "phrase": "to cut a long story short",
+      "variants": [
+        "to cut a long story short",
+        "in short",
+        "to summarize",
+        "the bottom line is"
+      ],
+      "meanings": [
+        {
+          "spanish": "Para resumir / En pocas palabras",
+          "definition_en": "Expression used to summarize a complicated situation or story by getting to the most important point."
+        }
+      ],
+      "examples": [
+        "To cut a long story short, we missed the deadline and had to renegotiate.",
+        "The bottom line is: we need more funding or we scale back."
+      ],
+      "category": "summary",
+      "frequency": 5,
+      "register": "neutral",
+      "origin": "First recorded in Samuel Richardson's novel Pamela (1740). A conversational device to bypass unnecessary detail.",
+      "b2_note": "Practical B2 discourse management expression. 'The bottom line is' is the more professional variant."
+    },
+    {
+      "phrase": "in no uncertain terms",
+      "variants": [
+        "in no uncertain terms",
+        "unequivocally",
+        "in the strongest possible terms"
+      ],
+      "meanings": [
+        {
+          "spanish": "Sin ningún tipo de ambigüedad / De manera categórica",
+          "definition_en": "Expression meaning very clearly and directly, without any room for misunderstanding."
+        }
+      ],
+      "examples": [
+        "The manager told her in no uncertain terms that her behaviour was unacceptable.",
+        "The statement condemned the action in no uncertain terms."
+      ],
+      "category": "emphasis",
+      "frequency": 4,
+      "register": "neutral",
+      "origin": "Standard English emphatic phrase — negating 'uncertain' creates a double negative meaning extreme clarity.",
+      "b2_note": "Strong B2 expression for describing a blunt, unambiguous communication. Often describes firm criticism or rejection."
+    },
+    {
+      "phrase": "to be taken aback",
+      "variants": [
+        "be taken aback",
+        "be surprised by",
+        "be caught off guard"
+      ],
+      "meanings": [
+        {
+          "spanish": "Quedarse sorprendido / Desconcertado",
+          "definition_en": "To be surprised or shocked, especially by something unexpected or unpleasant."
+        }
+      ],
+      "examples": [
+        "She was taken aback by the directness of his criticism.",
+        "I was taken aback when I saw the final cost."
+      ],
+      "category": "emotion",
+      "frequency": 4,
+      "register": "neutral",
+      "origin": "Nautical metaphor — when a ship's sails are 'aback', they are pushed back by the wind, causing the ship to stop suddenly.",
+      "b2_note": "Natural B2 expression for describing genuine surprise. More formal and specific than 'I was surprised'."
+    },
+    {
+      "phrase": "to stand one's ground",
+      "variants": [
+        "stand one's ground",
+        "hold one's position",
+        "refuse to back down"
+      ],
+      "meanings": [
+        {
+          "spanish": "Mantenerse firme / No ceder terreno",
+          "definition_en": "To refuse to change your opinion or position despite opposition or pressure."
+        }
+      ],
+      "examples": [
+        "Despite the hostile questions, she stood her ground and defended her position.",
+        "He stood his ground even when the board tried to overrule him."
+      ],
+      "category": "negotiation",
+      "frequency": 4,
+      "register": "neutral",
+      "origin": "Military metaphor — soldiers ordered to hold their position rather than retreat. Used figuratively from the 18th century.",
+      "b2_note": "B2 expression for describing firm resistance to pressure in debate, negotiation, or confrontation."
+    },
+    {
+      "phrase": "to shed new light on",
+      "variants": [
+        "shed new light on",
+        "cast new light on",
+        "reveal new insights into"
+      ],
+      "meanings": [
+        {
+          "spanish": "Arrojar nueva luz sobre / Revelar nuevos aspectos de",
+          "definition_en": "To provide new information or a new perspective that makes something easier to understand."
+        }
+      ],
+      "examples": [
+        "Recent excavations have shed new light on the lives of early settlers.",
+        "This study casts new light on the link between sleep and memory."
+      ],
+      "category": "academic",
+      "frequency": 5,
+      "register": "formal",
+      "origin": "Old English 'scead' (light). The metaphor of illuminating obscurity with new information is common in academic writing.",
+      "b2_note": "High-frequency B2 academic expression. Signals that new evidence advances understanding of a complex topic."
+    },
+    {
+      "phrase": "to give the benefit of the doubt",
+      "variants": [
+        "give the benefit of the doubt",
+        "assume good intentions",
+        "trust without proof"
+      ],
+      "meanings": [
+        {
+          "spanish": "Dar el beneficio de la duda / Dar crédito a alguien",
+          "definition_en": "To choose to believe that someone had good intentions or is innocent despite some uncertainty."
+        }
+      ],
+      "examples": [
+        "The report contains some inconsistencies, but I'm willing to give them the benefit of the doubt.",
+        "In the absence of clear evidence, we must give the suspect the benefit of the doubt."
+      ],
+      "category": "reasoning",
+      "frequency": 4,
+      "register": "neutral",
+      "origin": "Legal English — in cases where evidence is uncertain, the doubt benefits the accused. First used figuratively in the 19th century.",
+      "b2_note": "B2 expression for describing a generous or provisional acceptance in the absence of certainty."
+    },
+    {
+      "phrase": "to have a bearing on",
+      "variants": [
+        "have a bearing on",
+        "be relevant to",
+        "affect or influence"
+      ],
+      "meanings": [
+        {
+          "spanish": "Tener relevancia para / Influir en",
+          "definition_en": "To be connected to or have an influence on a situation or issue."
+        }
+      ],
+      "examples": [
+        "New evidence has a direct bearing on the outcome of the trial.",
+        "His personal opinion should have no bearing on the decision."
+      ],
+      "category": "analysis",
+      "frequency": 4,
+      "register": "formal",
+      "origin": "Old English 'beran' (to carry, hold). To bear weight or relevance on a matter.",
+      "b2_note": "Formal B2 expression for establishing relevance or influence between two things. Common in academic and legal writing."
+    },
+    {
+      "phrase": "beyond the shadow of a doubt",
+      "variants": [
+        "beyond the shadow of a doubt",
+        "without question",
+        "without a shadow of a doubt"
+      ],
+      "meanings": [
+        {
+          "spanish": "Sin ninguna sombra de duda / Indudablemente",
+          "definition_en": "With absolute certainty; leaving no room for doubt."
+        }
+      ],
+      "examples": [
+        "The evidence proved, beyond a shadow of a doubt, that she was innocent.",
+        "This is, without question, the most important decision of his career."
+      ],
+      "category": "certainty",
+      "frequency": 4,
+      "register": "formal",
+      "origin": "Legal English — from the standard of proof 'beyond reasonable doubt', intensified metaphorically as 'beyond a shadow of a doubt'.",
+      "b2_note": "B2 expression for conveying absolute certainty. Especially strong in formal and legal contexts."
+    },
+    {
+      "phrase": "to take into account",
+      "variants": [
+        "take into account",
+        "take into consideration",
+        "factor in"
+      ],
+      "meanings": [
+        {
+          "spanish": "Tener en cuenta / Considerar",
+          "definition_en": "To consider or include a particular factor when making a judgement or decision."
+        }
+      ],
+      "examples": [
+        "We need to take into account the impact on local communities.",
+        "When setting the price, we must factor in all production costs."
+      ],
+      "category": "reasoning",
+      "frequency": 5,
+      "register": "formal",
+      "origin": "Old French 'acompter' (to reckon) — to include something in your calculation or reckoning.",
+      "b2_note": "Core B2 analytical expression. Very common in academic writing, reports, and presentations."
+    },
+    {
+      "phrase": "to speak volumes",
+      "variants": [
+        "speak volumes",
+        "say it all",
+        "tell you everything"
+      ],
+      "meanings": [
+        {
+          "spanish": "Decirlo todo / Ser muy revelador",
+          "definition_en": "To communicate a great deal of information indirectly — through actions, looks, or behaviour — without using words."
+        }
+      ],
+      "examples": [
+        "The fact that no one attended the farewell party spoke volumes about his reputation.",
+        "Her silence, in that moment, spoke volumes."
+      ],
+      "category": "communication",
+      "frequency": 4,
+      "register": "neutral",
+      "origin": "Early 19th century — to say as much as many volumes (books) worth of information, but without explicit speech.",
+      "b2_note": "B2 expression for describing a powerfully revealing action or silence. Common in opinion writing and analysis."
+    },
+    {
+      "phrase": "to push the boundaries",
+      "variants": [
+        "push the boundaries",
+        "challenge the limits",
+        "push the envelope"
+      ],
+      "meanings": [
+        {
+          "spanish": "Empujar los límites / Desafiar los límites establecidos",
+          "definition_en": "To go beyond what is usual, expected, or traditionally accepted; to challenge existing limits."
+        }
+      ],
+      "examples": [
+        "The architect is known for pushing the boundaries of conventional design.",
+        "This research pushes the boundaries of what we thought was scientifically possible."
+      ],
+      "category": "innovation",
+      "frequency": 4,
+      "register": "neutral",
+      "origin": "'Push the envelope' originated in aerospace — the 'flight envelope' defines the performance limits of an aircraft. Extended broadly.",
+      "b2_note": "B2 expression for describing innovation, creativity, or intellectual daring. Common in academic and professional contexts."
+    },
+    {
+      "phrase": "the crux of the matter",
+      "variants": [
+        "the crux of the matter",
+        "the heart of the issue",
+        "the key point",
+        "the nub of it"
+      ],
+      "meanings": [
+        {
+          "spanish": "El punto central / El meollo del asunto",
+          "definition_en": "The most important or critical part of an issue or problem."
+        }
+      ],
+      "examples": [
+        "The crux of the matter is whether the company can prove it acted in good faith.",
+        "The heart of the issue is a fundamental disagreement about priorities."
+      ],
+      "category": "analysis",
+      "frequency": 5,
+      "register": "neutral",
+      "origin": "Latin 'crux' (cross, also a difficulty or puzzle). In the 18th century, 'crux' came to mean a central difficulty that needs to be resolved.",
+      "b2_note": "Essential B2 expression for identifying the core issue in a complex argument or situation."
+    },
+    {
+      "phrase": "to bridge the gap",
+      "variants": [
+        "bridge the gap",
+        "close the divide",
+        "narrow the gap"
+      ],
+      "meanings": [
+        {
+          "spanish": "Cerrar la brecha / Reducir la distancia",
+          "definition_en": "To reduce or eliminate the difference or division between two positions, groups, or situations."
+        }
+      ],
+      "examples": [
+        "The initiative aims to bridge the gap between academic research and practical application.",
+        "There is still much work to do to bridge the gap between rich and poor."
+      ],
+      "category": "professional",
+      "frequency": 5,
+      "register": "neutral",
+      "origin": "Engineering metaphor — building a bridge to cross a physical gap. Used figuratively in English from the 19th century.",
+      "b2_note": "Common B2 expression in professional and academic writing for describing efforts to reduce disparity or connect opposing elements."
+    },
+    {
+      "phrase": "to be at odds with",
+      "variants": [
+        "be at odds with",
+        "conflict with",
+        "contradict",
+        "be incompatible with"
+      ],
+      "meanings": [
+        {
+          "spanish": "Estar en contradicción con / Estar reñido con",
+          "definition_en": "To be in conflict or disagreement with someone or something; to contradict."
+        }
+      ],
+      "examples": [
+        "His public statements are at odds with his actual behaviour.",
+        "The findings are at odds with the original hypothesis."
+      ],
+      "category": "contrast",
+      "frequency": 5,
+      "register": "formal",
+      "origin": "Old Norse 'odda' (triangle, odd number). 'At odds' originally meant unequal or imbalanced; evolved to mean in disagreement.",
+      "b2_note": "Essential B2 expression for identifying inconsistencies or contradictions. Very common in critical analysis."
+    },
+    {
+      "phrase": "to set a precedent",
+      "variants": [
+        "set a precedent",
+        "establish a standard",
+        "pave the way for"
+      ],
+      "meanings": [
+        {
+          "spanish": "Sentar un precedente / Establecer un estándar",
+          "definition_en": "To do something for the first time in a way that establishes an official example for future cases."
+        }
+      ],
+      "examples": [
+        "The ruling set a precedent for how similar cases would be handled in future.",
+        "This merger could set a dangerous precedent for the industry."
+      ],
+      "category": "professional",
+      "frequency": 4,
+      "register": "formal",
+      "origin": "Latin 'praecedere' (to go before). A legal term — a previous case used to justify a decision in a new one.",
+      "b2_note": "Important B2 legal and professional expression. Often used with 'dangerous' or 'important' to indicate the significance of the precedent."
+    },
+    {
+      "phrase": "in hindsight",
+      "variants": [
+        "in hindsight",
+        "looking back",
+        "with the benefit of hindsight"
+      ],
+      "meanings": [
+        {
+          "spanish": "En retrospectiva / Mirando atrás",
+          "definition_en": "Understanding a past event or situation more clearly because you now know what happened as a result of it."
+        }
+      ],
+      "examples": [
+        "In hindsight, we should have consulted more stakeholders before launching.",
+        "With the benefit of hindsight, the warning signs were obvious."
+      ],
+      "category": "reflection",
+      "frequency": 5,
+      "register": "neutral",
+      "origin": "English compound: 'hind' (behind) + 'sight' (vision). Coined in the mid-19th century — seeing clearly what is behind you.",
+      "b2_note": "Essential B2 expression for critical reflection on past decisions. Common in reports, post-mortems, and academic analysis."
+    },
+    {
+      "phrase": "to be on the same page",
+      "variants": [
+        "be on the same page",
+        "be aligned",
+        "share the same understanding"
+      ],
+      "meanings": [
+        {
+          "spanish": "Estar en la misma sintonía / Estar alineados",
+          "definition_en": "To have the same understanding, expectations, or agreement about something."
+        }
+      ],
+      "examples": [
+        "Before we begin, let's make sure we're all on the same page about the timeline.",
+        "Are you and the client on the same page regarding deliverables?"
+      ],
+      "category": "professional",
+      "frequency": 5,
+      "register": "neutral",
+      "origin": "American English — metaphor from reading the same page of a document, ensuring everyone has the same information.",
+      "b2_note": "Widely used B2 professional expression. Very common in meetings and project management contexts."
+    },
+    {
+      "phrase": "to fly in the face of",
+      "variants": [
+        "fly in the face of",
+        "go against",
+        "contradict",
+        "defy"
+      ],
+      "meanings": [
+        {
+          "spanish": "Ir en contra de / Contradecir abiertamente",
+          "definition_en": "To openly contradict or go against something, especially evidence, logic, or convention."
+        }
+      ],
+      "examples": [
+        "This decision flies in the face of all available evidence.",
+        "The policy flies in the face of what experts have been recommending for years."
+      ],
+      "category": "analysis",
+      "frequency": 4,
+      "register": "formal",
+      "origin": "16th-century English — originally meant to fly toward or confront the face of something directly and aggressively.",
+      "b2_note": "Strong B2 expression for emphasizing a dramatic contradiction with evidence, logic, or established practice."
+    },
+    {
+      "phrase": "to make a compelling case",
+      "variants": [
+        "make a compelling case",
+        "make a strong argument",
+        "present a convincing argument"
+      ],
+      "meanings": [
+        {
+          "spanish": "Presentar un argumento convincente / Hacer un planteamiento sólido",
+          "definition_en": "To present arguments so persuasively that they are difficult to dismiss or reject."
+        }
+      ],
+      "examples": [
+        "The report makes a compelling case for investment in public transport.",
+        "She made a compelling case for reforming the admissions process."
+      ],
+      "category": "persuasion",
+      "frequency": 5,
+      "register": "formal",
+      "origin": "Legal English — 'making a case' originally referred to presenting evidence in court. Extended to any persuasive argument.",
+      "b2_note": "Essential B2 expression for academic and professional writing. Signals strong evidenced argumentation."
+    },
+    {
+      "phrase": "to be conspicuous by its absence",
+      "variants": [
+        "conspicuous by its absence",
+        "noticeably absent",
+        "notably missing"
+      ],
+      "meanings": [
+        {
+          "spanish": "Brillar por su ausencia / Notoriamente ausente",
+          "definition_en": "Something is very noticeable precisely because it is missing — its absence is meaningful."
+        }
+      ],
+      "examples": [
+        "Any mention of environmental impact was conspicuous by its absence in the report.",
+        "At the summit on inequality, billionaires were conspicuous by their absence."
+      ],
+      "category": "analysis",
+      "frequency": 3,
+      "register": "formal",
+      "origin": "Attributed to John Stuart Mill (1867), paraphrasing Tacitus: the most striking thing is what is not there.",
+      "b2_note": "Sophisticated B2 expression for critical observation. Draws attention to what a text, speech, or policy fails to mention."
+    },
+    {
+      "phrase": "to have reservations about",
+      "variants": [
+        "have reservations about",
+        "have concerns about",
+        "be uncertain about"
+      ],
+      "meanings": [
+        {
+          "spanish": "Tener reservas sobre / Tener dudas sobre",
+          "definition_en": "To feel uncertain or have doubts about the wisdom or correctness of something."
+        }
+      ],
+      "examples": [
+        "I have some reservations about the methodology used in this study.",
+        "She expressed reservations about the new hiring policy during the meeting."
+      ],
+      "category": "disagreement",
+      "frequency": 5,
+      "register": "neutral",
+      "origin": "Latin 'reservare' (to keep back). 'Reservations' are concerns held back before giving full endorsement.",
+      "b2_note": "Polite B2 expression for signalling partial disagreement or caution without full rejection. Common in professional and academic discourse."
+    },
+    {
+      "phrase": "to acknowledge the elephant in the room",
+      "variants": [
+        "address the elephant in the room",
+        "the elephant in the room",
+        "ignore the obvious"
+      ],
+      "meanings": [
+        {
+          "spanish": "Abordar el elefante en la sala / El tema que nadie quiere mencionar",
+          "definition_en": "An obvious problem or controversial issue that everyone is aware of but no one wants to discuss."
+        }
+      ],
+      "examples": [
+        "Let's address the elephant in the room: the project is simply too expensive.",
+        "There was an elephant in the room throughout the entire meeting — nobody mentioned the resignation."
+      ],
+      "category": "communication",
+      "frequency": 4,
+      "register": "neutral",
+      "origin": "Coined by The New York Times in 1959 to describe a problem too large to ignore but socially too uncomfortable to address.",
+      "b2_note": "Very natural B2 idiom for naming a subject that others are avoiding. Great for meeting facilitation and critical writing."
+    },
+    {
+      "phrase": "to fall short of",
+      "variants": [
+        "fall short of",
+        "fail to meet",
+        "not live up to"
+      ],
+      "meanings": [
+        {
+          "spanish": "No llegar a / Quedarse corto de",
+          "definition_en": "To fail to reach a target, standard, or expectation."
+        }
+      ],
+      "examples": [
+        "The results fell short of expectations.",
+        "The proposal falls short of what is needed to address the problem."
+      ],
+      "category": "analysis",
+      "frequency": 5,
+      "register": "neutral",
+      "origin": "Old English 'sceort' + 'feallan'. From archery — an arrow that doesn't reach the target. Extended to any failure to meet a standard.",
+      "b2_note": "High-frequency B2 expression for evaluating performance or proposals. Common in reports, reviews, and critical analysis."
+    },
+    {
+      "phrase": "to read between the lines",
+      "variants": [
+        "read between the lines",
+        "infer",
+        "pick up on the subtext"
+      ],
+      "meanings": [
+        {
+          "spanish": "Leer entre líneas / Entender lo que no se dice",
+          "definition_en": "To understand the hidden or unstated meaning in what someone says or writes."
+        }
+      ],
+      "examples": [
+        "If you read between the lines, it's clear they're planning to reduce the workforce.",
+        "Reading between the lines of his speech, the policy direction is already decided."
+      ],
+      "category": "critical_thinking",
+      "frequency": 5,
+      "register": "neutral",
+      "origin": "From wartime cryptography — secret messages hidden between the lines of ordinary text.",
+      "b2_note": "B2 expression for describing interpretation of subtext or implication. Indicates analytical reading or listening."
+    },
+    {
+      "phrase": "on balance",
+      "variants": [
+        "on balance",
+        "on the whole",
+        "all things considered",
+        "weighing everything up"
+      ],
+      "meanings": [
+        {
+          "spanish": "En general / Considerando todo",
+          "definition_en": "After considering all the advantages and disadvantages; on the whole."
+        }
+      ],
+      "examples": [
+        "On balance, I think the benefits outweigh the risks.",
+        "All things considered, it was a successful project."
+      ],
+      "category": "conclusion",
+      "frequency": 5,
+      "register": "neutral",
+      "origin": "Old French 'balance' (weighing scales). 'On balance' evokes tipping scales after placing all arguments on each side.",
+      "b2_note": "Essential B2 conclusion expression. Signals a measured, balanced judgement — preferred over blunt 'in conclusion'."
+    },
+    {
+      "phrase": "to overstep the mark",
+      "variants": [
+        "overstep the mark",
+        "cross the line",
+        "go too far"
+      ],
+      "meanings": [
+        {
+          "spanish": "Pasarse de la raya / Ir demasiado lejos",
+          "definition_en": "To exceed what is acceptable in terms of behaviour, authority, or social norms."
+        }
+      ],
+      "examples": [
+        "The journalist overstepped the mark by publishing private information.",
+        "He overstepped the mark when he criticized his boss in front of clients."
       ],
       "category": "social",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "i don't know",
-      "variants": [
-        "i don't know",
-        "i dunno",
-        "no idea"
-      ],
-      "meanings": [
-        {
-          "spanish": "No sé / No tengo idea",
-          "definition_en": "Expression indicating you don't have the answer to a question."
-        }
-      ],
-      "examples": [
-        "Where's my phone? I don't know!",
-        "What time is the movie? Dunno, maybe 7?"
-      ],
-      "category": "basic",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "good morning",
-      "variants": [
-        "good morning",
-        "morning",
-        "gm"
-      ],
-      "meanings": [
-        {
-          "spanish": "Buenos días",
-          "definition_en": "Greeting used in the morning."
-        }
-      ],
-      "examples": [
-        "Good morning! How did you sleep?",
-        "Morning! Ready for work?"
-      ],
-      "category": "greeting",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "good night",
-      "variants": [
-        "good night",
-        "goodnight",
-        "nite"
-      ],
-      "meanings": [
-        {
-          "spanish": "Buenas noches",
-          "definition_en": "Greeting or goodbye used before going to sleep."
-        }
-      ],
-      "examples": [
-        "Good night! Sleep well!",
-        "Goodnight everyone, see you tomorrow."
-      ],
-      "category": "goodbye",
       "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
+      "register": "neutral",
+      "origin": "From competitive sporting or martial contexts — stepping beyond a defined physical boundary. Used figuratively in English from the 19th century.",
+      "b2_note": "B2 expression for describing a boundary violation in professional or social behaviour."
     },
     {
-      "phrase": "by the way",
+      "phrase": "without prejudice",
       "variants": [
-        "by the way",
-        "btw",
-        "by the by"
+        "without prejudice",
+        "impartially",
+        "setting aside preconceptions"
       ],
       "meanings": [
         {
-          "spanish": "Por cierto / A propósito",
-          "definition_en": "Expression used to introduce additional information."
+          "spanish": "Sin prejuicios / De manera imparcial",
+          "definition_en": "Without bias or previous assumptions influencing your judgement; also a legal term protecting communications from being used in court."
         }
       ],
       "examples": [
-        "We're going to the park. By the way, bring water!",
-        "BTW, I can't come tomorrow."
+        "We ask you to consider the proposal without prejudice to previous decisions.",
+        "The offer was made on a without-prejudice basis."
       ],
-      "category": "conversation",
-      "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "right now",
-      "variants": [
-        "right now",
-        "right this second",
-        "asap"
-      ],
-      "meanings": [
-        {
-          "spanish": "Ahora mismo",
-          "definition_en": "At this very moment; immediately."
-        }
-      ],
-      "examples": [
-        "Can you help me right now?",
-        "I need you right now, it's urgent!"
-      ],
-      "category": "time",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "i think so",
-      "variants": [
-        "i think so",
-        "i believe so",
-        "i guess"
-      ],
-      "meanings": [
-        {
-          "spanish": "Creo que sí",
-          "definition_en": "Expression of mild agreement or uncertainty."
-        }
-      ],
-      "examples": [
-        "Is it raining? I think so.",
-        "Will you be there? I think so!"
-      ],
-      "category": "agreement",
-      "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "i'm sorry",
-      "variants": [
-        "i'm sorry",
-        "im sorry",
-        "i apologize"
-      ],
-      "meanings": [
-        {
-          "spanish": "Lo siento / Disculpa",
-          "definition_en": "Expression of apology or regret."
-        }
-      ],
-      "examples": [
-        "I'm sorry, I didn't mean to hurt you.",
-        "I'm so sorry for being late!"
-      ],
-      "category": "politeness",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "come on",
-      "variants": [
-        "come on",
-        "come on man",
-        "cmon"
-      ],
-      "meanings": [
-        {
-          "spanish": "Vamos / Anda",
-          "definition_en": "Expression urging someone to hurry or to express disbelief."
-        }
-      ],
-      "examples": [
-        "Come on, we're going to be late!",
-        "Come on, that's not fair!"
-      ],
-      "category": "urging",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "i love it",
-      "variants": [
-        "i love it",
-        "i love this",
-        "i'm in love"
-      ],
-      "meanings": [
-        {
-          "spanish": "Me encanta",
-          "definition_en": "Expression showing strong liking or enjoyment."
-        }
-      ],
-      "examples": [
-        "This coffee is amazing! I love it!",
-        "I love this song!"
-      ],
-      "category": "approval",
-      "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "for sure",
-      "variants": [
-        "for sure",
-        "fo sho",
-        "definitely"
-      ],
-      "meanings": [
-        {
-          "spanish": "Seguramente / Definitivamente",
-          "definition_en": "Expression confirming something definitely."
-        }
-      ],
-      "examples": [
-        "Will you be there? For sure!",
-        "That's cool, for sure."
-      ],
-      "category": "agreement",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "better luck next time",
-      "variants": [
-        "better luck next time",
-        "good try",
-        "nice attempt"
-      ],
-      "meanings": [
-        {
-          "spanish": "Más suerte la próxima vez",
-          "definition_en": "Encouraging phrase said when someone fails or doesn't succeed."
-        }
-      ],
-      "examples": [
-        "You didn't win, but better luck next time!",
-        "It didn't work out, better luck next time."
-      ],
-      "category": "encouragement",
+      "category": "professional",
       "frequency": 3,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
+      "register": "formal",
+      "origin": "Latin 'praejudicium' (a prior judgement). A legal term meaning a communication cannot be used as evidence, but now used broadly to mean impartially.",
+      "b2_note": "Important B2 formal/legal expression. The legal sense (protecting negotiations) and the general sense (without bias) are both in use."
     },
     {
-      "phrase": "in a minute",
+      "phrase": "to be in a position to",
       "variants": [
-        "in a minute",
-        "in a sec",
-        "just a moment"
+        "be in a position to",
+        "be able to",
+        "have the capacity to"
       ],
       "meanings": [
         {
-          "spanish": "En un minuto",
-          "definition_en": "Expression saying you will do something very soon."
+          "spanish": "Estar en posición de / Poder hacer algo",
+          "definition_en": "To have the ability, authority, or circumstances that allow you to do something."
         }
       ],
       "examples": [
-        "Can you help? Yes, in a minute!",
-        "I'll be ready in a minute."
+        "I'm not in a position to make that decision without board approval.",
+        "Once the funding is confirmed, we will be in a position to proceed."
       ],
-      "category": "time",
-      "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "never mind",
-      "variants": [
-        "never mind",
-        "nevermind",
-        "forget it"
-      ],
-      "meanings": [
-        {
-          "spanish": "No importa / Olvídalo",
-          "definition_en": "Expression saying something is not important or to drop the subject."
-        }
-      ],
-      "examples": [
-        "What did you say? Never mind!",
-        "Forget about what I said, never mind."
-      ],
-      "category": "dismissal",
-      "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "that's the way",
-      "variants": [
-        "that's the way",
-        "way to go",
-        "that's it"
-      ],
-      "meanings": [
-        {
-          "spanish": "Así se hace / Eso es",
-          "definition_en": "Expression of approval or encouragement."
-        }
-      ],
-      "examples": [
-        "Great job! That's the way!",
-        "Way to go, you did it!"
-      ],
-      "category": "approval",
-      "frequency": 3,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
-    },
-    {
-      "phrase": "get out of here",
-      "variants": [
-        "get out of here",
-        "gtfo",
-        "no way"
-      ],
-      "meanings": [
-        {
-          "spanish": "¡Vete de aquí! / ¡No puede ser!",
-          "definition_en": "Expression of disbelief or expression telling someone to leave."
-        }
-      ],
-      "examples": [
-        "You won? Get out of here! That's awesome!",
-        "Get out of here, I don't believe you!"
-      ],
-      "category": "expression",
-      "frequency": 3,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B2 communicative complexity."
+      "category": "professional",
+      "frequency": 5,
+      "register": "formal",
+      "origin": "French 'position' from Latin 'positio' (placing). 'Being in a position' — standing at a point where action is possible.",
+      "b2_note": "Polite, formal B2 phrase for explaining constraints on your authority or readiness to act."
     }
   ]
 }

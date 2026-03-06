@@ -1,2 +1,2 @@
 taskkill /F /IM httpd.exe 2>$null; taskkill /F /IM node.exe 2>$null; Write-Host "Servidores detenidos"
-npx http-server . -p 8080
+npx http-server . -p 8081

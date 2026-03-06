@@ -1,4 +1,4 @@
-/**
+﻿/**
  * EXPORTER.JS
  * Módulo de exportación para ChargeLearn
  * Genera HTML interactivo con colores funcionales, JSON estructurado, y anti-copia
@@ -22,11 +22,29 @@ if (typeof require === 'function') {
   }
 }
 
+let xlsx, fs, path;
+if (typeof require !== 'undefined') {
+  xlsx = require('xlsx'); // Asegúrate de que este módulo esté instalado
+  fs = require('fs');
+  path = require('path');
+} else {
+  console.warn('⚠️ Módulos Node.js no disponibles en este entorno');
+}
+
 (function() {
   'use strict';
 
+  console.log('🔵 exporter.js cargando...');
+
+  const MYMEMORY_ENABLED = false;
+
   async function fallbackTranslateText(text, langFrom, langTo) {
     if (!text || !text.trim()) {
+      return '';
+    }
+
+    if (!MYMEMORY_ENABLED) {
+      console.warn('[MyMemory] Desactivado: no se realizara traduccion remota.');
       return '';
     }
 
@@ -54,18 +72,27 @@ if (typeof require === 'function') {
   // 1. FUNCIÓN PRINCIPAL DE EXPORTACIÓN
   // ============================================================
   window.exportContent = async function(options = {}) {
-    console.log("exportContent llamado", options);
+    console.log("✅ exportContent llamado", options);
     
     const theme = (document.getElementById("themeTitle")?.value || "").trim();
     const description = (document.getElementById("themeDescription")?.value || "").trim();
     const author = (document.getElementById("author")?.value || "").trim();
     const level = (document.getElementById("level")?.value || "A1").trim();
+    const recipientName = (document.getElementById("recipientName")?.value || "").trim();
+    const recipientEmail = (document.getElementById("recipientEmail")?.value || "").trim();
 
     console.log("Datos:", { theme, description, author, level });
+    console.log("Datos del destinatario:", { recipientName, recipientEmail });
 
     if (!theme) {
       alert("⚠ Debes completar el campo Tema (item 1) antes de exportar.");
       document.getElementById("themeTitle")?.focus();
+      return;
+    }
+
+    if (!recipientName || !recipientEmail) {
+      alert("⚠ Debes completar el nombre y correo del destinatario antes de exportar.");
+      document.getElementById("recipientName")?.focus();
       return;
     }
 
@@ -74,16 +101,20 @@ if (typeof require === 'function') {
     console.log("Formato seleccionado:", formatType);
 
     if (formatType === "html") {
-      await exportAsHTML({ theme, description, author, level });
+      await exportAsHTML({ theme, description, author, level, recipientName, recipientEmail });
     } else if (formatType === "json") {
-      exportAsJSON({ theme, description, author, level });
+      exportAsJSON({ theme, description, author, level, recipientName, recipientEmail });
     }
+
+    // Generar entregables después de exportar
+    // console.log("Generando entregables para clientes...");
+    // generateDeliverablesFromExcel(); // Función no implementada - comentada temporalmente
   };
 
   // ============================================================
   // 2. EXPORTAR COMO HTML INTERACTIVO
   // ============================================================
-  async function exportAsHTML({ theme, description, author, level }) {
+  async function exportAsHTML({ theme, description, author, level, recipientName, recipientEmail }) {
     console.log("========== INICIO EXPORTACIÓN ==========");
     
     const now = new Date();
@@ -96,62 +127,9 @@ if (typeof require === 'function') {
     let content = getContentFromIndex();
     console.log("📋 Contenido recopilado. Resumen longitud:", content.summary ? content.summary.length : 0);
 
-    // Traducir resumen a inglés si existe
+    // Eliminar traducción del resumen
     if (content.summary && content.summary.trim()) {
-      try {
-        console.log("🌍 INICIO TRADUCCIÓN DEL RESUMEN");
-        console.log("   📝 Texto original (primeros 100 chars):", content.summary.substring(0, 100));
-        
-        let summaryEN = '';
-
-        if (
-          apiConfig &&
-          translationAPI &&
-          typeof apiConfig.getCurrentUsername === 'function' &&
-          typeof apiConfig.registerUser === 'function' &&
-          typeof apiConfig.setCurrentUser === 'function' &&
-          typeof translationAPI.translateText === 'function'
-        ) {
-          let currentUser = apiConfig.getCurrentUsername();
-
-          if (!currentUser) {
-            console.warn("⚠️ No hay usuario en sesión. Usando API anónima.");
-            try {
-              const anonUsername = 'anonimo_' + Date.now();
-              apiConfig.registerUser(anonUsername, { email: 'anonimo@local' });
-              apiConfig.setCurrentUser(anonUsername);
-              currentUser = anonUsername;
-            } catch (e) {
-              console.error("❌ No se pudo crear usuario anónimo");
-            }
-          }
-
-          summaryEN = await translationAPI.translateText(currentUser, content.summary, 'es', 'en');
-        } else {
-          console.warn("⚠️ Módulos API no disponibles en navegador; usando fallback de traducción.");
-          summaryEN = await fallbackTranslateText(content.summary, 'es', 'en');
-        }
-        
-        console.log("   ✅ Traducción recibida. Longitud:", summaryEN ? summaryEN.length : 0);
-        console.log("   📝 Traducción (primeros 100 chars):", summaryEN ? summaryEN.substring(0, 100) : "(vacía)");
-        
-        if (summaryEN && summaryEN.trim() && summaryEN.trim().length > 0) {
-          content.summary_en = summaryEN;
-          content.summary_en_interactive = summaryEN;
-          console.log("   ✅ summary_en asignado. Longitud:", content.summary_en.length);
-          console.log("   ✅ summary_en_interactive asignado. Longitud:", content.summary_en_interactive.length);
-        } else {
-          console.warn("   ⚠️ Traducción vacía o inválida recibida");
-          content.summary_en = "";
-          content.summary_en_interactive = "";
-        }
-      } catch (error) {
-        console.error("   ❌ Error al traducir:", error.message);
-        content.summary_en = "";
-        content.summary_en_interactive = "";
-      }
-    } else {
-      console.warn("⚠️ No hay resumen disponible para traducir");
+      console.log("🌍 Traducción del resumen deshabilitada.");
     }
 
     // Mostrar estado antes de generar HTML
@@ -168,15 +146,19 @@ if (typeof require === 'function') {
         author,
         level,
         content,
+        recipientName,
+        recipientEmail,
         generatedAt: now.toISOString()
       });
+      const encryptedHtml = await buildEncryptedExportShell(html, recipientEmail);
 
       console.log("✅ HTML generado. Longitud:", html.length);
+      console.log("🔐 HTML encriptado. Longitud:", encryptedHtml.length);
       console.log("   Verificando si contiene 'summary-en-content':", html.includes('summary-en-content') ? "SÍ" : "NO");
       console.log("   Verificando si contiene traducción inglesa:", html.includes(content.summary_en_interactive) ? "SÍ" : "NO");
 
       // Descargar
-      downloadFile(html, fileName, "text/html");
+      downloadFile(encryptedHtml, fileName, "text/html");
       console.log("📥 Descarga iniciada");
       console.log("========== FIN EXPORTACIÓN ==========\n");
     } catch (error) {
@@ -188,7 +170,7 @@ if (typeof require === 'function') {
   // ============================================================
   // 3. EXPORTAR COMO JSON ESTRUCTURADO
   // ============================================================
-  function exportAsJSON({ theme, description, author, level }) {
+  function exportAsJSON({ theme, description, author, level, recipientName, recipientEmail }) {
     const now = new Date();
     const ddMmYyyy = `${String(now.getDate()).padStart(2, '0')}_${String(now.getMonth() + 1).padStart(2, '0')}_${now.getFullYear()}`;
     const fileName = `contenido_${slugify(theme)}_${ddMmYyyy}.json`;
@@ -524,7 +506,7 @@ if (typeof require === 'function') {
             span.className = 'pronounce-text';
             span.setAttribute('data-speak', text);
             span.textContent = text;
-            span.title = '🔊 Click para escuchar pronunciación';
+            span.title = '🔊 Click para escuchar: ${text}';
             textNode.parentNode.replaceChild(span, textNode);
           }
         });
@@ -642,10 +624,20 @@ if (typeof require === 'function') {
   // ============================================================
   // 6. GENERAR HTML INTERACTIVO
   // ============================================================
-  function generateInteractiveHTML({ theme, description, author, level, content, generatedAt }) {
-    console.log('� GENERANDO HTML INTERACTIVO');
+  function generateInteractiveHTML({ theme, description, author, level, content, recipientName, recipientEmail, generatedAt }) {
+    console.log('🔧 GENERANDO HTML INTERACTIVO');
     console.log('   summary_en_interactive recibido:', content.summary_en_interactive ? `${content.summary_en_interactive.length} chars` : '(no existe)');
     console.log('   summary_en recibido:', content.summary_en ? `${content.summary_en.length} chars` : '(no existe)');
+    console.log('   recipientEmail:', recipientEmail);
+
+    const generatedDate = new Date(generatedAt || Date.now());
+    const generatedDay = String(generatedDate.getDate()).padStart(2, '0');
+    const generatedMonth = new Intl.DateTimeFormat('es-ES', { month: 'short' })
+      .format(generatedDate)
+      .replace('.', '')
+      .toLowerCase();
+    const generatedYear = String(generatedDate.getFullYear());
+    const generatedDateHeader = `${generatedDay} ${generatedMonth} ${generatedYear}`;
     
     const colorGuide = getColorGuideState();
     const resolvedDescription = (description || document.getElementById("themeDescription")?.value || "").toString().trim();
@@ -1478,6 +1470,26 @@ if (typeof require === 'function') {
       line-height: 1.5;
     }
 
+    .shortcuts-section {
+      border: 2px solid #0b5fff;
+      border-radius: 10px;
+      padding: 14px 16px;
+      background: #f5f9ff;
+      margin: 18px 20px 22px 20px;
+    }
+
+    .shortcuts-section h2 {
+      margin-top: 0;
+      color: #0b5fff;
+    }
+
+    .shortcuts-section ul {
+      margin: 0;
+      padding-left: 18px;
+      line-height: 1.7;
+      color: #1f2937;
+    }
+
     .footer {
       background: #f9f9f9;
       padding: 20px 30px;
@@ -1558,8 +1570,15 @@ if (typeof require === 'function') {
 
     /* Indicador de pronunciación activa */
     .pronounce-text.speaking {
-      background-color: rgba(11, 95, 255, 0.2);
-      border-bottom: 2px solid #0b5fff;
+      background-color: rgba(11, 95, 255, 0.25);
+      border-bottom: 3px solid #0b5fff;
+      color: #0d47a1 !important;
+      font-weight: 600 !important;
+      text-shadow: 0 0 1px rgba(255, 255, 255, 0.8);
+      padding: 4px 8px;
+      border-radius: 4px;
+      transform: scale(1.02);
+      transition: all 0.2s ease;
     }
 
     .ref-popup {
@@ -1901,6 +1920,24 @@ if (typeof require === 'function') {
       color: #ffc107;
     }
 
+    body.dark-mode .shortcuts-section {
+      background: #111b2f;
+      border-color: #58a6ff;
+      box-shadow: inset 0 0 0 1px rgba(88, 166, 255, 0.25);
+    }
+
+    body.dark-mode .shortcuts-section h2 {
+      color: #79c0ff;
+    }
+
+    body.dark-mode .shortcuts-section ul {
+      color: #e6edf3;
+    }
+
+    body.dark-mode .shortcuts-section strong {
+      color: #a5d6ff;
+    }
+
     body.dark-mode .footer {
       background: #16191e;
       border-top-color: #30363d;
@@ -1940,8 +1977,15 @@ if (typeof require === 'function') {
     }
 
     body.dark-mode .pronounce-text.speaking {
-      background-color: rgba(121, 192, 255, 0.2);
-      border-bottom-color: #79c0ff;
+      background-color: rgba(121, 192, 255, 0.3);
+      border-bottom: 3px solid #79c0ff;
+      color: #c9e0ff !important;
+      font-weight: 600 !important;
+      text-shadow: 0 0 2px rgba(0, 0, 0, 0.5);
+      padding: 4px 8px;
+      border-radius: 4px;
+      transform: scale(1.02);
+      transition: all 0.2s ease;
     }
 
     body.dark-mode #themeModeToggle {
@@ -1966,10 +2010,182 @@ if (typeof require === 'function') {
         display: none !important;
       }
     }
+
+    /* ============================================================ */
+    /* SISTEMA DE PROTECCIÓN Y ACTIVACIÓN */
+    /* ============================================================ */
+    #activationOverlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 99999;
+      animation: fadeIn 0.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .activation-card {
+      background: white;
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+      max-width: 450px;
+      width: 90%;
+      text-align: center;
+      animation: slideUp 0.6s ease;
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .activation-card h2 {
+      color: #667eea;
+      margin-bottom: 10px;
+      font-size: 1.8rem;
+    }
+
+    .activation-card p {
+      color: #666;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    .activation-input {
+      width: 100%;
+      padding: 14px 18px;
+      border: 2px solid #e0e0e0;
+      border-radius: 8px;
+      font-size: 1rem;
+      margin-bottom: 20px;
+      transition: all 0.3s ease;
+      box-sizing: border-box;
+    }
+
+    .activation-input:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    .activation-btn {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .activation-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+    }
+
+    .activation-btn:active {
+      transform: translateY(0);
+    }
+
+    .activation-btn:disabled {
+      background: #ccc;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .activation-error {
+      background: #fee;
+      border: 1px solid #fcc;
+      color: #c33;
+      padding: 12px;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      font-size: 0.95rem;
+      display: none;
+    }
+
+    .activation-error.show {
+      display: block;
+      animation: shake 0.5s ease;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-10px); }
+      75% { transform: translateX(10px); }
+    }
+
+    .activation-icon {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    .blocked-message {
+      background: #fff3cd;
+      border: 2px solid #ffc107;
+      border-radius: 12px;
+      padding: 25px;
+      margin-top: 20px;
+      text-align: left;
+    }
+
+    .blocked-message h3 {
+      color: #856404;
+      margin-bottom: 15px;
+    }
+
+    .blocked-message p {
+      color: #856404;
+      margin-bottom: 10px;
+    }
+
+    .content-protected {
+      filter: blur(10px);
+      pointer-events: none;
+      user-select: none;
+    }
   </style>
 </head>
-<body>
-  <div class="container">
+<body data-recipient-email="${escapeHtml(recipientEmail)}">
+  <!-- OVERLAY DE ACTIVACIÓN -->
+  <div id="activationOverlay">
+    <div class="activation-card">
+      <div class="activation-icon">🔐</div>
+      <h2>Activar Contenido</h2>
+      <p>Este contenido está protegido. Por favor, ingresa tu correo electrónico para activarlo en este dispositivo.</p>
+      <div id="activationError" class="activation-error"></div>
+      <input 
+        type="email" 
+        id="emailInput" 
+        class="activation-input" 
+        placeholder="tu-correo@ejemplo.com"
+        autocomplete="email"
+      />
+      <button id="activateBtn" class="activation-btn">✓ Activar</button>
+      <div id="blockedMessage" class="blocked-message" style="display: none;"></div>
+    </div>
+  </div>
+
+  <div class="container" id="mainContent">
     <!-- HEADER CON SVG DINÁMICO -->
     <div class="header">
       ${generateDynamicSVG(theme, level)}
@@ -1977,7 +2193,7 @@ if (typeof require === 'function') {
         <span>Tema: <strong>${escapeHtml(theme)}</strong></span> |
         ${author ? `<span>Autor: <strong>${escapeHtml(author)}</strong></span> |` : ''}
         <span>Nivel: <strong>${escapeHtml(level)}</strong></span> | 
-        <span>Generado: <strong>${new Date(generatedAt).toLocaleDateString('es-ES')}</strong></span>
+        <span>Generado: <strong>${generatedDateHeader}</strong></span>
       </div>
     </div>
 
@@ -2179,9 +2395,215 @@ if (typeof require === 'function') {
         <small>${new Date(generatedAt).toLocaleDateString('es-ES')}</small>
       </div>
     </div>
+
+    <div class="section shortcuts-section">
+      <h2>Atajos y Controles</h2>
+      <ul>
+        <li><strong>Alt+T</strong>: Activa o desactiva todos los colores de la guía.</li>
+        <li><strong>Esc</strong>: Detiene la pronunciación en curso.</li>
+        <li><strong>Click</strong> en texto en inglés resaltado: Reproduce pronunciación.</li>
+        <li><strong>Click</strong> en el botón flotante "Detener pronunciación": Detiene el audio.</li>
+        <li><strong>Click</strong> en "Dark Mode / Light Mode": Cambia entre modo claro y oscuro.</li>
+        <li><strong>Click</strong> en "✕" dentro de una tarjeta: Cierra esa tarjeta activa.</li>
+      </ul>
+    </div>
   </div>
 
   <script>
+    // ============================================================
+    // SISTEMA DE PROTECCIÓN CON DEVICE ID
+    // ============================================================
+    (function() {
+      'use strict';
+
+      // Politica comercial activa: licencia permanente sin vencimiento por tiempo.
+      const LICENSE_POLICY = 'no-expiration';
+      const STORAGE_KEY = 'contentActivation_' + btoa(document.body.dataset.recipientEmail || 'default');
+      const recipientEmail = document.body.dataset.recipientEmail || '';
+
+      // Generar Device ID único (fingerprint simplificado)
+      function generateDeviceID() {
+        const canvas = document.createElement('canvas');
+        const ctx = canvas.getContext('2d');
+        ctx.textBaseline = 'top';
+        ctx.font = '14px Arial';
+        ctx.fillText('Device Fingerprint', 2, 2);
+        const canvasData = canvas.toDataURL();
+        
+        const fingerprint = {
+          canvas: hashString(canvasData),
+          screen: window.screen.width + 'x' + window.screen.height + 'x' + window.screen.colorDepth,
+          timezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
+          cores: navigator.hardwareConcurrency || 0,
+          userAgent: hashString(navigator.userAgent)
+        };
+        
+        return hashString(JSON.stringify(fingerprint));
+      }
+
+      // Función hash simple
+      function hashString(str) {
+        let hash = 0;
+        for (let i = 0; i < str.length; i++) {
+          const char = str.charCodeAt(i);
+          hash = ((hash << 5) - hash) + char;
+          hash = hash & hash;
+        }
+        return Math.abs(hash).toString(36);
+      }
+
+      // Verificar si ya está activado
+      function checkActivation() {
+        try {
+          const stored = localStorage.getItem(STORAGE_KEY);
+          if (!stored) return null;
+          const parsed = JSON.parse(stored);
+
+          // Compatibilidad con activaciones antiguas y refuerzo de politica sin vencimiento.
+          if (!parsed.licensePolicy) {
+            parsed.licensePolicy = LICENSE_POLICY;
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
+          }
+
+          return parsed;
+        } catch (e) {
+          return null;
+        }
+      }
+
+      // Guardar activación
+      function saveActivation(email, deviceID) {
+        const data = {
+          email: email,
+          deviceID: deviceID,
+          licensePolicy: LICENSE_POLICY,
+          expiresAt: null,
+          activatedAt: new Date().toISOString(),
+          activatedDate: new Date().toLocaleDateString('es-ES')
+        };
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      }
+
+      // Exponer contexto de usuario activo para que cualquier consumo remoto
+      // quede asociado al email que activo este archivo.
+      function setActiveUserContext(email) {
+        const normalized = String(email || '').trim().toLowerCase();
+        window.__activeUserEmail = normalized;
+        window.getActivatedUserEmail = function() {
+          return window.__activeUserEmail || '';
+        };
+      }
+
+      // Manejar activación
+      function handleActivation() {
+        const emailInput = document.getElementById('emailInput');
+        const activateBtn = document.getElementById('activateBtn');
+        const errorDiv = document.getElementById('activationError');
+        const overlay = document.getElementById('activationOverlay');
+        const mainContent = document.getElementById('mainContent');
+
+        activateBtn.addEventListener('click', function() {
+          const inputEmail = emailInput.value.trim().toLowerCase();
+          const expectedEmail = recipientEmail.toLowerCase();
+
+          // Validar email
+          if (!inputEmail) {
+            errorDiv.textContent = '[!] Por favor ingresa tu correo electronico';
+            errorDiv.classList.add('show');
+            return;
+          }
+
+          if (inputEmail !== expectedEmail) {
+            errorDiv.textContent = '[X] El correo ingresado no coincide con el destinatario de este contenido';
+            errorDiv.classList.add('show');
+            return;
+          }
+
+          // Generar Device ID y activar
+          const deviceID = generateDeviceID();
+          saveActivation(inputEmail, deviceID);
+          setActiveUserContext(inputEmail);
+
+          // Mostrar contenido
+          overlay.style.display = 'none';
+          mainContent.classList.remove('content-protected');
+
+          // Marca de agua personalizada
+          const watermark = document.querySelector('.watermark');
+          if (watermark) {
+            watermark.textContent = inputEmail.split('@')[0].toUpperCase();
+          }
+        });
+
+        // Enter para activar
+        emailInput.addEventListener('keypress', function(e) {
+          if (e.key === 'Enter') {
+            activateBtn.click();
+          }
+        });
+      }
+
+      // Mostrar mensaje de bloqueo
+      function showBlockedMessage(reason) {
+        const overlay = document.getElementById('activationOverlay');
+        const card = overlay.querySelector('.activation-card');
+        const errorDiv = document.getElementById('activationError');
+        const blockedMsg = document.getElementById('blockedMessage');
+        const emailInput = document.getElementById('emailInput');
+        const activateBtn = document.getElementById('activateBtn');
+
+        emailInput.style.display = 'none';
+        activateBtn.style.display = 'none';
+        errorDiv.style.display = 'none';
+
+        const blockHtml = '<h3>[BLOQUEADO] Contenido Bloqueado</h3>' +
+          '<p><strong>Razon:</strong> ' + reason + '</p>' +
+          '<p>Este contenido fue activado en otro dispositivo y solo puede usarse en ese equipo.</p>' +
+          '<p>Si deseas acceder desde este dispositivo, contacta al proveedor del contenido para obtener una licencia adicional.</p>' +
+          '<hr style="margin: 15px 0; border: none; border-top: 1px solid #ddd;">' +
+          '<p style="font-size: 0.9rem; margin-top: 15px;">' +
+          '<strong>Contacto:</strong> ' + recipientEmail +
+          '</p>';
+        blockedMsg.innerHTML = blockHtml;
+        blockedMsg.style.display = 'block';
+      }
+
+      // Inicializar al cargar
+      document.addEventListener('DOMContentLoaded', function() {
+        const activation = checkActivation();
+        const currentDeviceID = generateDeviceID();
+        const overlay = document.getElementById('activationOverlay');
+        const mainContent = document.getElementById('mainContent');
+
+        if (!activation) {
+          // Primera vez - mostrar formulario de activación
+          mainContent.classList.add('content-protected');
+          handleActivation();
+        } else {
+          // Ya está activado - verificar dispositivo
+          if (activation.deviceID === currentDeviceID) {
+            // Mismo dispositivo - permitir acceso
+            overlay.style.display = 'none';
+            mainContent.classList.remove('content-protected');
+            setActiveUserContext(activation.email);
+            
+            // Actualizar marca de agua
+            const watermark = document.querySelector('.watermark');
+            if (watermark) {
+              watermark.textContent = activation.email.split('@')[0].toUpperCase();
+            }
+          } else {
+            // Dispositivo diferente - bloquear
+            mainContent.classList.add('content-protected');
+            showBlockedMessage('Este contenido está vinculado a otro dispositivo');
+          }
+        }
+      });
+    })();
+
+    // ============================================================
+    // FUNCIONALIDADES ORIGINALES
+    // ============================================================
     // Color toggle funcionalidad
     document.querySelectorAll(".color-toggle").forEach(checkbox => {
       checkbox.addEventListener("change", function() {
@@ -2613,9 +3035,16 @@ if (typeof require === 'function') {
 
       practiceBtn.addEventListener('click', async function() {
         const text = practiceInput.value.trim();
+        const activeUserEmail = (window.getActivatedUserEmail && window.getActivatedUserEmail()) || '';
 
         if (!text) {
           practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Por favor escribe una frase primero</strong></div>';
+          practiceResults.classList.add('show');
+          return;
+        }
+
+        if (!activeUserEmail) {
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Debes activar el archivo para usar la revision de escritura.</strong></div>';
           practiceResults.classList.add('show');
           return;
         }
@@ -2629,7 +3058,7 @@ if (typeof require === 'function') {
           const localErrors = performLocalGrammarCheck(text);
 
           // Solicitar LanguageTool API
-          const apiErrors = await checkGrammarWithLanguageTool(text);
+          const apiErrors = await checkGrammarWithLanguageTool(text, activeUserEmail);
 
           // Combinar y mostrar resultados
           const allErrors = [...localErrors, ...apiErrors];
@@ -2744,14 +3173,24 @@ if (typeof require === 'function') {
 
     // LANGUAGETOOL API INTEGRATION
     
-    async function checkGrammarWithLanguageTool(text) {
+    async function checkGrammarWithLanguageTool(text, activeUserEmail) {
       try {
+        const params = new URLSearchParams({
+          text: text,
+          language: 'en-US'
+        });
+
+        // Si la API/Proxy lo soporta, enviamos el email para trazabilidad de consumo.
+        if (activeUserEmail) {
+          params.append('username', activeUserEmail);
+        }
+
         const response = await fetch('https://api.languagetool.org/v2/check', {
           method: 'POST',
-          body: new URLSearchParams({
-            text: text,
-            language: 'en-US'
-          })
+          headers: activeUserEmail ? {
+            'X-User-Email': activeUserEmail
+          } : undefined,
+          body: params
         });
 
         if (!response.ok) {
@@ -2814,7 +3253,7 @@ if (typeof require === 'function') {
       recommendations.push("Repite en voz alta para mejorar la pronunciación");
       recommendations.push("Crea historias simples usando las palabras aprendidas");
     } else if (levelNum <= 4) {
-      recommendations.push("Crea párrafos completos usando el estructura presentada");
+      recommendations.push("Crea párrafo completos usando el estructura presentada");
       recommendations.push("Practica diálogos conversacionales");
     } else {
       recommendations.push("Analiza las transformaciones de palabras en la sección de Word Family");
@@ -2903,6 +3342,195 @@ if (typeof require === 'function') {
 
     return svgHTML;
   }
+
+  async function buildEncryptedExportShell(rawHtml, recipientEmail) {
+    const safeRecipient = String(recipientEmail || "").replace(/'/g, "\\'");
+    const subtle = window.crypto && window.crypto.subtle;
+    if (!subtle) {
+      throw new Error("WebCrypto no disponible en este navegador");
+    }
+
+    const encoder = new TextEncoder();
+    const randomSecret = "chl_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 14);
+    const salt = window.crypto.getRandomValues(new Uint8Array(16));
+    const iv = window.crypto.getRandomValues(new Uint8Array(12));
+
+    const keyMaterial = await subtle.importKey(
+      "raw",
+      encoder.encode(randomSecret),
+      "PBKDF2",
+      false,
+      ["deriveKey"]
+    );
+
+    const aesKey = await subtle.deriveKey(
+      {
+        name: "PBKDF2",
+        salt,
+        iterations: 150000,
+        hash: "SHA-256"
+      },
+      keyMaterial,
+      {
+        name: "AES-GCM",
+        length: 256
+      },
+      false,
+      ["encrypt"]
+    );
+
+    const encryptedBuffer = await subtle.encrypt(
+      { name: "AES-GCM", iv },
+      aesKey,
+      encoder.encode(String(rawHtml || ""))
+    );
+
+    const bytesToBase64 = (bytes) => {
+      const view = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes);
+      let binary = "";
+      for (let i = 0; i < view.length; i++) {
+        binary += String.fromCharCode(view[i]);
+      }
+      return btoa(binary);
+    };
+
+    const payload = bytesToBase64(new Uint8Array(encryptedBuffer));
+    const saltB64 = bytesToBase64(salt);
+    const ivB64 = bytesToBase64(iv);
+    const reverseString = (s) => String(s || "").split("").reverse().join("");
+    const payloadToken = reverseString(payload);
+    const saltToken = reverseString(saltB64);
+    const ivToken = reverseString(ivB64);
+    const secretToken = reverseString(btoa(randomSecret));
+
+    return `<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contenido Protegido</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f172a;
+      color: #e2e8f0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .loading {
+      text-align: center;
+      max-width: 520px;
+      padding: 28px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+    }
+    .spinner {
+      width: 34px;
+      height: 34px;
+      border: 4px solid rgba(226, 232, 240, 0.25);
+      border-top-color: #38bdf8;
+      border-radius: 50%;
+      margin: 0 auto 14px auto;
+      animation: spin 1s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    code {
+      color: #38bdf8;
+      word-break: break-all;
+    }
+  </style>
+</head>
+<body>
+  <div class="loading">
+    <div class="spinner"></div>
+    <h2>Preparando contenido seguro...</h2>
+    <p>El archivo se encuentra encriptado en reposo y se está desencriptando de forma local.</p>
+    <p style="opacity:0.85;">Destinatario: <code>${safeRecipient}</code></p>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const decodeToken = function(token) {
+        return String(token || '').split('').reverse().join('');
+      };
+
+      const encryptedPayload = decodeToken('${payloadToken}');
+      const secret = atob(decodeToken('${secretToken}'));
+      const saltB64 = decodeToken('${saltToken}');
+      const ivB64 = decodeToken('${ivToken}');
+      const subtle = window.crypto && window.crypto.subtle;
+
+      function b64ToU8(b64) {
+        const binary = atob(b64);
+        const out = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) {
+          out[i] = binary.charCodeAt(i);
+        }
+        return out;
+      }
+
+      async function decryptPayload() {
+        if (!subtle) {
+          throw new Error('WebCrypto no disponible');
+        }
+
+        const encoder = new TextEncoder();
+        const keyMaterial = await subtle.importKey(
+          'raw',
+          encoder.encode(secret),
+          'PBKDF2',
+          false,
+          ['deriveKey']
+        );
+
+        const aesKey = await subtle.deriveKey(
+          {
+            name: 'PBKDF2',
+            salt: b64ToU8(saltB64),
+            iterations: 150000,
+            hash: 'SHA-256'
+          },
+          keyMaterial,
+          {
+            name: 'AES-GCM',
+            length: 256
+          },
+          false,
+          ['decrypt']
+        );
+
+        const decrypted = await subtle.decrypt(
+          { name: 'AES-GCM', iv: b64ToU8(ivB64) },
+          aesKey,
+          b64ToU8(encryptedPayload)
+        );
+
+        return new TextDecoder().decode(new Uint8Array(decrypted));
+      }
+
+      decryptPayload()
+        .then((html) => {
+          document.open();
+          document.write(html);
+          document.close();
+        })
+        .catch((error) => {
+          document.body.innerHTML = '<div class="loading"><h2>Error al cargar el contenido</h2><p>No se pudo desencriptar el archivo. Solicita una nueva copia del material.</p><p><code>' + String(error && error.message ? error.message : error) + '</code></p></div>';
+        });
+    })();
+  </script>
+</body>
+</html>`;
+  }
+
   function slugify(text) {
     return (text || "")
       .normalize("NFD")
@@ -2950,5 +3578,7 @@ if (typeof require === 'function') {
     link.remove();
     URL.revokeObjectURL(url);
   }
+
+  console.log('✅ exporter.js cargado correctamente. window.exportContent:', typeof window.exportContent);
 
 })();

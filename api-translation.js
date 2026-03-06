@@ -9,6 +9,7 @@
 const apiConfig = require('./api-config.js');
 
 const translationAPI = {};
+const MYMEMORY_ENABLED = false;
 
 /**
  * Traducir texto usando credenciales del usuario
@@ -28,6 +29,11 @@ translationAPI.translateText = async function(username, text, langFrom, langTo) 
   
   if (!text || !text.trim()) {
     console.warn('⚠️ translateText: Texto vacío recibido');
+    return '';
+  }
+
+  if (!MYMEMORY_ENABLED) {
+    console.warn('[MyMemory] Desactivado: translateText devolvera vacio sin consumir API.');
     return '';
   }
   

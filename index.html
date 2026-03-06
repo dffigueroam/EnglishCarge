@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -95,6 +95,14 @@
           </div>
           <div style="display:flex;align-items:flex-end;">
             <button id="lockAuthor" style="margin-top:0;width:100%;">Bloquear autor</button>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Nombre Destinatario</label>
+            <input id="recipientName" type="text" placeholder="Nombre del destinatario" style="margin-top:0;" />
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Correo</label>
+            <input id="recipientEmail" type="email" placeholder="correo@ejemplo.com" style="margin-top:0;" />
           </div>
         </div>
       </div>
@@ -340,9 +348,9 @@
           </details>
           <details><summary><b>Solución de problemas</b></summary>
             <ul>
-              <li><b>No puedo guardar en la carpeta:</b> vuelve a pulsar <i>“Elegir carpeta base”</i> y acepta permisos.</li>
+              <li><b>No puedo guardar en la carpeta:</b> vuelve a pulsar <i>"Elegir carpeta base"</i> y acepta permisos.</li>
               <li><b>El navegador dice que la función no existe:</b> usa Chrome/Edge/Brave/Opera (no Firefox/Safari).</li>
-              <li><b>El archivo se ve “sin estilos”:</b> guarda como <code>.html</code>, ábrelo en Chrome/Edge; si lo abriste como <code>file://</code> y falla, sirve localmente:<br>
+              <li><b>El archivo se ve "sin estilos":</b> guarda como <code>.html</code>, ábrelo en Chrome/Edge; si lo abriste como <code>file://</code> y falla, sirve localmente:<br>
                 <pre style="background:#0e1116;color:#dfe6f7;padding:8px;border-radius:8px;overflow:auto">python -m http.server 8080
 # abre http://localhost:8080/reporte_visita.html</pre>
               </li>
@@ -351,7 +359,7 @@
             </ul>
           </details>
           <div class="mini" style="margin-top:10px;color:#444">
-            <b>Última nota:</b> Si necesitas que “Etapa” sea obligatorio, avísame y lo activo. También puedo agregar un validador XSD/JSON Schema.
+            <b>Última nota:</b> Si necesitas que "Etapa" sea obligatorio, avísame y lo activo. También puedo agregar un validador XSD/JSON Schema.
           </div>
         </div>
       </div>
@@ -369,6 +377,9 @@
 <script>
 // ============ TODO EL CÓDIGO DENTRO DE DOMContentLoaded ============
 document.addEventListener('DOMContentLoaded', function() {
+  
+  console.log('🔵 DOM cargado. Verificando exporter.js...');
+  console.log('🔍 typeof window.exportContent:', typeof window.exportContent);
   
   // Variables globales (accesibles para exporter.js)
   window.phrases = [];
@@ -678,7 +689,7 @@ document.addEventListener('DOMContentLoaded', function() {
         mMeaning.value = entry.definition || "";
         mExample.value = Array.isArray(entry.examples) && entry.examples.length > 0 ? entry.examples.join("\n") : "";
         mContext.value = entry.category
-          ? `${entry.category.primary}${entry.category.secondary && entry.category.secondary.length > 0 ? ', ' + entry.category.secondary.join(', ') : ''}`
+          ? `${entry.category.primary}${entry.category.secondary && entry.category.secondary.length > 0 ? ', ' + entry.category.secondary.join(', ') : ""}`
           : "";
 
         mModal.style.background = '#e6ffe6';
@@ -1267,6 +1278,8 @@ document.addEventListener('DOMContentLoaded', function() {
       description: document.getElementById('themeDescription')?.value || '',
       author: document.getElementById('author')?.value || '',
       level: document.getElementById('level')?.value || 'A1',
+      recipientName: document.getElementById('recipientName')?.value || '',
+      recipientEmail: document.getElementById('recipientEmail')?.value || '',
       
       // Campos de entrada pendientes (no agregados aún)
       pendingInputs: {
@@ -1499,6 +1512,8 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('themeDescription').value = draft.description || '';
     document.getElementById('author').value = draft.author || '';
     document.getElementById('level').value = draft.level || 'A1';
+    document.getElementById('recipientName').value = draft.recipientName || '';
+    document.getElementById('recipientEmail').value = draft.recipientEmail || '';
 
     // Cargar campos de entrada pendientes (no agregados)
     if (draft.pendingInputs) {
@@ -1719,6 +1734,8 @@ document.addEventListener('DOMContentLoaded', function() {
           description: source.description || parsedData.description || parsedData.metadata?.description || '',
           author: source.author || parsedData.author || parsedData.metadata?.author || '',
           level: source.level || parsedData.level || parsedData.metadata?.level || 'A1',
+          recipientName: source.recipientName || parsedData.recipientName || '',
+          recipientEmail: source.recipientEmail || parsedData.recipientEmail || '',
           vocabulary: Array.isArray(source.vocabulary) ? source.vocabulary : [],
           phrasal_verbs: Array.isArray(source.phrasal_verbs) ? source.phrasal_verbs : [],
           modal_verbs: Array.isArray(source.modal_verbs) ? source.modal_verbs : [],
@@ -1739,6 +1756,8 @@ document.addEventListener('DOMContentLoaded', function() {
         setFieldValue('themeDescription', draftData.description || '');
         setFieldValue('author', draftData.author || '');
         setFieldValue('level', draftData.level || 'A1');
+        setFieldValue('recipientName', draftData.recipientName || '');
+        setFieldValue('recipientEmail', draftData.recipientEmail || '');
 
         // Cargar campos de entrada pendientes (no agregados)
         if (draftData.pendingInputs) {
@@ -1958,10 +1977,16 @@ document.addEventListener('DOMContentLoaded', function() {
   if (btnExportJSON) {
     btnExportJSON.addEventListener("click", async function() {
       try {
+        console.log('🔍 Verificando window.exportContent:', typeof window.exportContent);
+        console.log('🔍 window.exportContent existe?', !!window.exportContent);
+        
         if (!window.exportContent || typeof window.exportContent !== 'function') {
+          console.error('❌ window.exportContent NO es una función');
           alert('⚠️ Error: módulo de exportación no cargado. Recarga la página.');
           return;
         }
+        
+        console.log('✅ window.exportContent es función, procediendo...');
         
         // Deshabilitar botón durante la exportación
         const originalText = btnExportJSON.textContent;
@@ -2088,7 +2113,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const checkbox = document.querySelector(`#colorGuideBar input[data-type="${type}"]`);
       if (checkbox) {
         checkbox.checked = !!checked;
-        checkbox.dispatchEvent(new Event("change"));
+        checkbox.dispatchEvent(new Event("change", { bubbles: true }));
       }
     });
 
