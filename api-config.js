@@ -2,7 +2,11 @@
  * API CONFIGURATION MODULE
  * Configuración de credenciales de API por usuario
  * Cada usuario debe configurar sus propias API keys
+ * 
+ * Las credenciales se guardan en: credentials/users-credentials.json
  */
+
+const credentialsStorage = require('./credentials-storage.js');
 
 const apiConfig = {};
 
@@ -23,7 +27,7 @@ const apiConfig = {};
  */
 
 // ============================================================
-// ALMACENAMIENTO DE USUARIOS (en memoria o localStorage)
+// ALMACENAMIENTO DE USUARIOS (en memoria para sesión actual)
 // ============================================================
 const users = {};
 
@@ -33,10 +37,11 @@ apiConfig.registerUser = function(username, config) {
   }
 
   if (users[username]) {
-    throw new Error('❌ Usuario ya registrado: ' + username);
+    throw new Error('❌ Usuario ya registrado en sesión actual: ' + username);
   }
 
-  users[username] = {
+  // Crear usuario en memoria (sesión actual)
+  const userData = {
     username: username,
     email: config.email || '',
     created: new Date().toISOString(),
@@ -63,8 +68,17 @@ apiConfig.registerUser = function(username, config) {
     }
   };
 
-  console.log('✅ Usuario registrado:', username);
-  return users[username];
+  users[username] = userData;
+
+  // TAMBIÉN guardar en archivo para persistencia
+  try {
+    credentialsStorage.addUserCredential(username, config);
+  } catch (error) {
+    console.warn(`⚠️ No se guardaron credenciales en archivo: ${error.message}`);
+  }
+
+  console.log('✅ Usuario registrado en sesión:', username);
+  return userData;
 };
 
 apiConfig.getUser = function(username) {
@@ -82,6 +96,14 @@ apiConfig.updateUserApiKey = function(username, service, apiKey) {
   }
 
   user.apiKeys[service].apiKey = apiKey;
+  
+  // Guardar cambio en archivo
+  try {
+    credentialsStorage.updateUserApiKey(username, service, apiKey);
+  } catch (error) {
+    console.warn(`⚠️ No se guardó en archivo: ${error.message}`);
+  }
+  
   console.log(`✅ API key actualizada para ${username} en ${service}`);
   return user;
 };
@@ -94,6 +116,14 @@ apiConfig.updateUserPreference = function(username, preference, value) {
   }
 
   user.preferences[preference] = value;
+  
+  // Guardar cambio en archivo
+  try {
+    credentialsStorage.updateUserPreference(username, preference, value);
+  } catch (error) {
+    console.warn(`⚠️ No se guardó en archivo: ${error.message}`);
+  }
+  
   console.log(`✅ Preferencia actualizada para ${username}: ${preference} = ${value}`);
   return user;
 };
@@ -128,7 +158,8 @@ apiConfig.listAllUsers = function() {
     username: username,
     email: users[username].email,
     created: users[username].created,
-    stats: users[username].usageStats
+    stats: users[username].usageStats,
+    hasSavedCredentials: credentialsStorage.userExists(username)
   }));
 };
 
@@ -141,6 +172,53 @@ apiConfig.deleteUser = function(username) {
 };
 
 // ============================================================
+// CARGAR CREDENCIALES DESDE ARCHIVO
+// ============================================================
+apiConfig.loadSavedCredentials = function(username) {
+  try {
+    const credential = credentialsStorage.getUserCredential(username);
+    
+    // Cargar en memoria
+    users[username] = {
+      username: credential.username,
+      email: credential.email,
+      created: credential.created,
+      apiKeys: credential.apiKeys,
+      preferences: credential.preferences,
+      usageStats: {
+        translationRequests: 0,
+        grammarRequests: 0,
+        totalCharactersTranslated: 0,
+        lastUsed: null
+      }
+    };
+    
+    console.log(`✅ Credenciales cargadas desde archivo para: ${username}`);
+    return users[username];
+  } catch (error) {
+    console.error(`❌ Error al cargar credenciales: ${error.message}`);
+    throw error;
+  }
+};
+
+// ============================================================
+// CARGAR TODOS LOS USUARIOS GUARDADOS
+// ============================================================
+apiConfig.loadAllSavedUsers = function() {
+  const savedUsers = credentialsStorage.listAllUsers();
+  
+  savedUsers.forEach(userData => {
+    try {
+      apiConfig.loadSavedCredentials(userData.username);
+    } catch (error) {
+      console.warn(`⚠️ No se pudo cargar usuario ${userData.username}: ${error.message}`);
+    }
+  });
+  
+  console.log(`✅ Cargados ${Object.keys(users).length} usuarios desde archivo`);
+  return Object.keys(users);
+};
+
 // SESSION MANAGEMENT
 // ============================================================
 let currentUser = null;
@@ -197,6 +275,17 @@ apiConfig.getTimeoutConfig = function(username) {
     maxChunkSize: user.preferences.maxChunkSize,
     delayBetweenRequests: user.preferences.delayBetweenRequests
   };
+};
+
+// ============================================================
+// ACCESO A CREDENCIALES GUARDADAS
+// ============================================================
+apiConfig.getCredentialsFilePath = function() {
+  return credentialsStorage.getCredentialsFilePath();
+};
+
+apiConfig.listSavedUsers = function() {
+  return credentialsStorage.listAllUsers();
 };
 
 // ============================================================
