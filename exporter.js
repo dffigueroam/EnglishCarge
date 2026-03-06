@@ -4,13 +4,45 @@
  * Genera HTML interactivo con colores funcionales, JSON estructurado, y anti-copia
  */
 
-// API IMPORTS
-const apiConfig = require('./api-config.js');
-const translationAPI = require('./api-translation.js');
-const grammarAPI = require('./api-grammar.js');
+// API IMPORTS (Node opcional, navegador seguro)
+let apiConfig = null;
+let translationAPI = null;
+
+if (typeof require === 'function') {
+  try {
+    apiConfig = require('./api-config.js');
+  } catch (error) {
+    console.warn('⚠️ api-config.js no disponible en este entorno');
+  }
+
+  try {
+    translationAPI = require('./api-translation.js');
+  } catch (error) {
+    console.warn('⚠️ api-translation.js no disponible en este entorno');
+  }
+}
 
 (function() {
   'use strict';
+
+  async function fallbackTranslateText(text, langFrom, langTo) {
+    if (!text || !text.trim()) {
+      return '';
+    }
+
+    try {
+      const url = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(text) + '&langpair=' + langFrom + '|' + langTo;
+      const response = await fetch(url);
+      if (!response.ok) {
+        throw new Error('Translation service unavailable (HTTP ' + response.status + ')');
+      }
+      const data = await response.json();
+      return (data && data.responseData && data.responseData.translatedText) || '';
+    } catch (error) {
+      console.warn('⚠️ Fallback de traducción falló:', error.message);
+      return '';
+    }
+  }
 
   // ============================================================
   // 0. FUNCIONES DE API (IMPORTADAS DE MÓDULOS EXTERNOS)
@@ -70,21 +102,35 @@ const grammarAPI = require('./api-grammar.js');
         console.log("🌍 INICIO TRADUCCIÓN DEL RESUMEN");
         console.log("   📝 Texto original (primeros 100 chars):", content.summary.substring(0, 100));
         
-        // Obtener usuario actual en sesión
-        const currentUser = apiConfig.getCurrentUsername();
-        
-        if (!currentUser) {
-          console.warn("⚠️ No hay usuario en sesión. Usando API anónima.");
-          // Fallback: registrar usuario temporal anónimo
-          try {
-            apiConfig.registerUser('anonimo_' + Date.now(), { email: 'anonimo@local' });
-            apiConfig.setCurrentUser('anonimo_' + Date.now());
-          } catch (e) {
-            console.error("❌ No se pudo crear usuario anónimo");
+        let summaryEN = '';
+
+        if (
+          apiConfig &&
+          translationAPI &&
+          typeof apiConfig.getCurrentUsername === 'function' &&
+          typeof apiConfig.registerUser === 'function' &&
+          typeof apiConfig.setCurrentUser === 'function' &&
+          typeof translationAPI.translateText === 'function'
+        ) {
+          let currentUser = apiConfig.getCurrentUsername();
+
+          if (!currentUser) {
+            console.warn("⚠️ No hay usuario en sesión. Usando API anónima.");
+            try {
+              const anonUsername = 'anonimo_' + Date.now();
+              apiConfig.registerUser(anonUsername, { email: 'anonimo@local' });
+              apiConfig.setCurrentUser(anonUsername);
+              currentUser = anonUsername;
+            } catch (e) {
+              console.error("❌ No se pudo crear usuario anónimo");
+            }
           }
+
+          summaryEN = await translationAPI.translateText(currentUser, content.summary, 'es', 'en');
+        } else {
+          console.warn("⚠️ Módulos API no disponibles en navegador; usando fallback de traducción.");
+          summaryEN = await fallbackTranslateText(content.summary, 'es', 'en');
         }
-        
-        const summaryEN = await translationAPI.translateText(apiConfig.getCurrentUsername(), content.summary, 'es', 'en');
         
         console.log("   ✅ Traducción recibida. Longitud:", summaryEN ? summaryEN.length : 0);
         console.log("   📝 Traducción (primeros 100 chars):", summaryEN ? summaryEN.substring(0, 100) : "(vacía)");
