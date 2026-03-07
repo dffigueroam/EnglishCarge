@@ -1,566 +1,1074 @@
 {
   "metadata": {
-    "version": "1.0-B3",
-    "total_entries": 25,
-    "structure": "Expressions and conversational phrases for B3 level",
-    "optimized_for": [
-      "Contextual conversation",
-      "Spoken fluency",
-      "Situational dialogue"
+    "version": "2.0-C1",
+    "total_entries": 50,
+    "structure": "Advanced idiomatic expressions and fixed phrases for C1 level",
+    "optimized_for": ["Academic writing", "Professional speech", "Critical discourse", "Formal argumentation"],
+    "level": "C1",
+    "notes": "All expressions reflect authentic C1 communicative needs: complex discourse markers, hedging language, stance phrases, academic connectors, and sophisticated conversational idioms."
+  },
+  "taxonomy": {
+    "categories": [
+      "discourse_markers", "hedging", "concession", "emphasis",
+      "stance", "academic_connectors", "argumentation", "idiomatic_formal",
+      "register_shifting", "evaluation"
     ],
-    "level": "B3",
-    "based_on": "A1 expressions dataset structure"
+    "register_levels": {
+      "formal": "Academic papers, official reports, professional documents",
+      "semi-formal": "Business meetings, presentations, educated conversation",
+      "neutral": "Educated spoken and written English across contexts"
+    }
   },
   "expressions": [
     {
-      "phrase": "how are you",
-      "variants": [
-        "how are you",
-        "how r you",
-        "how you doing"
-      ],
+      "id": "expr_001",
+      "phrase": "by the same token",
+      "variants": ["by the same token", "by that same logic"],
       "meanings": [
         {
-          "spanish": "¿Cómo estás?",
-          "definition_en": "A greeting asking someone how they are feeling."
+          "spanish": "Del mismo modo / Con la misma lógica",
+          "definition_en": "Used to introduce a consequence or parallel argument that follows from the same reasoning just applied."
         }
       ],
       "examples": [
-        "Hey! How are you today?",
-        "How are you doing this evening?"
+        "If we accept that governments have a duty to protect individual freedoms, then by the same token, we must accept limitations on those freedoms when they threaten collective safety.",
+        "She argued for greater corporate accountability; by the same token, she acknowledged that over-regulation could stifle innovation."
       ],
-      "category": "greeting",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
-    },
-    {
-      "phrase": "what's up",
-      "variants": [
-        "what's up",
-        "whats up",
-        "wazzup"
-      ],
-      "meanings": [
-        {
-          "spanish": "¿Qué tal? / ¿Qué pasa?",
-          "definition_en": "Informal greeting meaning 'hello' or 'what's happening?'"
-        }
-      ],
-      "examples": [
-        "What's up, buddy?",
-        "Hey man, what's up?"
-      ],
-      "category": "greeting",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
-    },
-    {
-      "phrase": "see you later",
-      "variants": [
-        "see you later",
-        "see you",
-        "see ya later"
-      ],
-      "meanings": [
-        {
-          "spanish": "Hasta luego / Nos vemos",
-          "definition_en": "A goodbye expression meaning you will see someone again soon."
-        }
-      ],
-      "examples": [
-        "Bye! See you later!",
-        "I gotta go. See you later, alligator!"
-      ],
-      "category": "goodbye",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
-    },
-    {
-      "phrase": "nice to meet you",
-      "variants": [
-        "nice to meet you",
-        "great to meet you",
-        "pleased to meet you"
-      ],
-      "meanings": [
-        {
-          "spanish": "Mucho gusto",
-          "definition_en": "Polite expression said when meeting someone for the first time."
-        }
-      ],
-      "examples": [
-        "Hi, I'm John. Nice to meet you!",
-        "Nice to meet you, Sarah!"
-      ],
-      "category": "greeting",
+      "category": "discourse_markers",
+      "register": "semi-formal",
       "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "common_context": "Academic writing, formal debate, structured argument",
+      "confusion_risk": "Not interchangeable with 'similarly' — it specifically invokes the same reasoning, not just similarity",
+      "origin": "Archaic use of 'token' meaning 'evidence' or 'proof'"
     },
     {
-      "phrase": "thank you very much",
-      "variants": [
-        "thank you very much",
-        "thanks very much",
-        "thank you so much"
-      ],
+      "id": "expr_002",
+      "phrase": "bear in mind",
+      "variants": ["bear in mind", "keep in mind", "bear this in mind"],
       "meanings": [
         {
-          "spanish": "Muchas gracias",
-          "definition_en": "Polite way to express strong gratitude."
+          "spanish": "Tener en cuenta / Considerar",
+          "definition_en": "To consciously hold a piece of relevant information when forming a judgement or taking action."
         }
       ],
       "examples": [
-        "Thank you very much for your help!",
-        "Thanks very much, I really appreciate it."
+        "Bear in mind that these projections are based on data collected before the policy shift.",
+        "When evaluating the findings, it is important to bear in mind the limitations of the sample size."
       ],
-      "category": "politeness",
+      "category": "discourse_markers",
+      "register": "neutral",
       "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "common_context": "Academic writing, presentations, advising",
+      "confusion_risk": "More emphatic and formal than 'remember' in written contexts",
+      "origin": "Old English 'beran' (to carry)"
     },
     {
-      "phrase": "you're welcome",
-      "variants": [
-        "you're welcome",
-        "youre welcome",
-        "you are welcome"
-      ],
+      "id": "expr_003",
+      "phrase": "in light of",
+      "variants": ["in light of", "in the light of"],
       "meanings": [
         {
-          "spanish": "De nada",
-          "definition_en": "Polite response to someone thanking you."
+          "spanish": "A la luz de / Teniendo en cuenta",
+          "definition_en": "Considering a specific piece of information as relevant context for an argument or decision."
         }
       ],
       "examples": [
-        "Thanks! 'You're welcome!'",
-        "You're welcome! Happy to help."
+        "In light of the newly released data, the original conclusions require significant revision.",
+        "In the light of recent geopolitical developments, the alliance has had to reassess its strategic priorities."
       ],
-      "category": "politeness",
+      "category": "academic_connectors",
+      "register": "formal",
       "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "common_context": "Academic writing, formal reports, policy documents",
+      "confusion_risk": "Similar to 'given that' but more often used to introduce new evidence that changes an existing view",
+      "origin": "Metaphorical extension of 'light' as clarity or understanding"
     },
     {
-      "phrase": "excuse me",
-      "variants": [
-        "excuse me",
-        "excuse me please",
-        "pardon me"
-      ],
+      "id": "expr_004",
+      "phrase": "on the grounds that",
+      "variants": ["on the grounds that", "on what grounds", "on the basis that"],
       "meanings": [
         {
-          "spanish": "Disculpe / Perdón",
-          "definition_en": "Polite way to get someone's attention or apologize."
+          "spanish": "Con el argumento de que / Bajo el fundamento de que",
+          "definition_en": "Introducing the stated reason or justification for an action, claim, or decision."
         }
       ],
       "examples": [
-        "Excuse me, can you help me?",
-        "Excuse me, where is the bathroom?"
+        "The proposal was rejected on the grounds that it lacked sufficient empirical support.",
+        "She challenged the dismissal on the grounds that proper procedure had not been followed."
       ],
-      "category": "politeness",
+      "category": "argumentation",
+      "register": "formal",
       "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "common_context": "Legal writing, academic argumentation, formal disputes",
+      "confusion_risk": "More formal and specific than 'because'; introduces a stated justification rather than a cause",
+      "origin": "Legal English, 'ground' used as foundation or basis"
     },
     {
-      "phrase": "no problem",
-      "variants": [
-        "no problem",
-        "no prob",
-        "no worries"
-      ],
+      "id": "expr_005",
+      "phrase": "it goes without saying",
+      "variants": ["it goes without saying", "needless to say"],
       "meanings": [
         {
-          "spanish": "Sin problema / No hay problema",
-          "definition_en": "Casual way of saying 'it's okay' or 'don't worry about it'."
+          "spanish": "Huelga decir / Es obvio que",
+          "definition_en": "Used to introduce something the speaker considers self-evident, often for rhetorical emphasis."
         }
       ],
       "examples": [
-        "Sorry about that! 'No problem!'",
-        "Can you help me? 'No problem, buddy!'"
+        "It goes without saying that transparency is a prerequisite for institutional trust.",
+        "Needless to say, any agreement that ignores enforcement mechanisms is essentially meaningless."
       ],
-      "category": "politeness",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
-    },
-    {
-      "phrase": "that's cool",
-      "variants": [
-        "that's cool",
-        "thats cool",
-        "that's awesome"
-      ],
-      "meanings": [
-        {
-          "spanish": "Eso está genial / Qué chévere",
-          "definition_en": "Expression showing that something is good, interesting, or impressive."
-        }
-      ],
-      "examples": [
-        "I just got a new job! 'That's cool!'",
-        "That's cool, I like that idea."
-      ],
-      "category": "approval",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
-    },
-    {
-      "phrase": "hang out",
-      "variants": [
-        "hang out",
-        "hang w you",
-        "chill out"
-      ],
-      "meanings": [
-        {
-          "spanish": "Pasar tiempo juntos / Relajarse",
-          "definition_en": "To spend time with someone in a relaxed, informal way."
-        }
-      ],
-      "examples": [
-        "Do you want to hang out this weekend?",
-        "Let's hang out at the mall later."
-      ],
-      "category": "social",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
-    },
-    {
-      "phrase": "i don't know",
-      "variants": [
-        "i don't know",
-        "i dunno",
-        "no idea"
-      ],
-      "meanings": [
-        {
-          "spanish": "No sé / No tengo idea",
-          "definition_en": "Expression indicating you don't have the answer to a question."
-        }
-      ],
-      "examples": [
-        "Where's my phone? I don't know!",
-        "What time is the movie? Dunno, maybe 7?"
-      ],
-      "category": "basic",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
-    },
-    {
-      "phrase": "good morning",
-      "variants": [
-        "good morning",
-        "morning",
-        "gm"
-      ],
-      "meanings": [
-        {
-          "spanish": "Buenos días",
-          "definition_en": "Greeting used in the morning."
-        }
-      ],
-      "examples": [
-        "Good morning! How did you sleep?",
-        "Morning! Ready for work?"
-      ],
-      "category": "greeting",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
-    },
-    {
-      "phrase": "good night",
-      "variants": [
-        "good night",
-        "goodnight",
-        "nite"
-      ],
-      "meanings": [
-        {
-          "spanish": "Buenas noches",
-          "definition_en": "Greeting or goodbye used before going to sleep."
-        }
-      ],
-      "examples": [
-        "Good night! Sleep well!",
-        "Goodnight everyone, see you tomorrow."
-      ],
-      "category": "goodbye",
+      "category": "emphasis",
+      "register": "semi-formal",
       "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "common_context": "Speeches, essays, formal opinion pieces",
+      "confusion_risk": "Paradoxically, it is usually said precisely because the speaker feels it needs to be stated",
+      "origin": "Calque of the French 'cela va sans dire'"
     },
     {
-      "phrase": "by the way",
-      "variants": [
-        "by the way",
-        "btw",
-        "by the by"
-      ],
+      "id": "expr_006",
+      "phrase": "to a large extent",
+      "variants": ["to a large extent", "to a great extent", "to a considerable extent"],
       "meanings": [
         {
-          "spanish": "Por cierto / A propósito",
-          "definition_en": "Expression used to introduce additional information."
+          "spanish": "En gran medida",
+          "definition_en": "Indicating that something is significantly, though not completely, true or applicable."
         }
       ],
       "examples": [
-        "We're going to the park. By the way, bring water!",
-        "BTW, I can't come tomorrow."
+        "The success of the project was, to a large extent, attributable to strong coordination between teams.",
+        "To a considerable extent, public distrust of institutions has been driven by media framing."
       ],
-      "category": "conversation",
+      "category": "hedging",
+      "register": "formal",
+      "frequency": 5,
+      "common_context": "Academic writing, reports, qualified argumentation",
+      "confusion_risk": "Used when making a qualified claim; stronger than 'somewhat' but stops short of claiming something is entirely true",
+      "origin": "Formal academic English quantifier phrase"
+    },
+    {
+      "id": "expr_007",
+      "phrase": "far from",
+      "variants": ["far from", "far from being", "far from clear"],
+      "meanings": [
+        {
+          "spanish": "Lejos de / Todo lo contrario",
+          "definition_en": "Used to emphasize that something is not at all what might be expected or assumed."
+        }
+      ],
+      "examples": [
+        "Far from resolving the conflict, the intervention appears to have intensified it.",
+        "The relationship between these variables is far from clear, as the data shows significant variation."
+      ],
+      "category": "concession",
+      "register": "formal",
       "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "common_context": "Academic argument, critical analysis, counterargument",
+      "confusion_risk": "Used for emphasis and contrast, not merely distance — 'far from solving it' means it is not solving it at all",
+      "origin": "Emphatic negation construction in formal English"
     },
     {
-      "phrase": "right now",
-      "variants": [
-        "right now",
-        "right this second",
-        "asap"
-      ],
+      "id": "expr_008",
+      "phrase": "as it stands",
+      "variants": ["as it stands", "as things stand", "as the situation stands"],
       "meanings": [
         {
-          "spanish": "Ahora mismo",
-          "definition_en": "At this very moment; immediately."
+          "spanish": "Tal como están las cosas / En el estado actual",
+          "definition_en": "Referring to the current situation or state of something, often implying it may need to change."
         }
       ],
       "examples": [
-        "Can you help me right now?",
-        "I need you right now, it's urgent!"
+        "As it stands, the legislation does not provide adequate protection for whistleblowers.",
+        "As things stand, it is difficult to see how the two sides could reach a compromise."
       ],
-      "category": "time",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
-    },
-    {
-      "phrase": "i think so",
-      "variants": [
-        "i think so",
-        "i believe so",
-        "i guess"
-      ],
-      "meanings": [
-        {
-          "spanish": "Creo que sí",
-          "definition_en": "Expression of mild agreement or uncertainty."
-        }
-      ],
-      "examples": [
-        "Is it raining? I think so.",
-        "Will you be there? I think so!"
-      ],
-      "category": "agreement",
+      "category": "stance",
+      "register": "semi-formal",
       "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "common_context": "Policy analysis, legal documents, reports, debates",
+      "confusion_risk": "Not the same as 'currently'; implies a provisional or problematic state that may be subject to change",
+      "origin": "Fixed phrase in analytical and legal English"
     },
     {
-      "phrase": "i'm sorry",
-      "variants": [
-        "i'm sorry",
-        "im sorry",
-        "i apologize"
-      ],
+      "id": "expr_009",
+      "phrase": "with the benefit of hindsight",
+      "variants": ["with the benefit of hindsight", "in hindsight", "with hindsight"],
       "meanings": [
         {
-          "spanish": "Lo siento / Disculpa",
-          "definition_en": "Expression of apology or regret."
+          "spanish": "A posteriori / Con la perspectiva del tiempo",
+          "definition_en": "Looking back at past events with fuller knowledge of their outcomes and consequences."
         }
       ],
       "examples": [
-        "I'm sorry, I didn't mean to hurt you.",
-        "I'm so sorry for being late!"
+        "With the benefit of hindsight, it is clear that earlier intervention would have prevented the crisis.",
+        "In hindsight, the decision to delay the audit appears to have been a serious oversight."
       ],
-      "category": "politeness",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
-    },
-    {
-      "phrase": "come on",
-      "variants": [
-        "come on",
-        "come on man",
-        "cmon"
-      ],
-      "meanings": [
-        {
-          "spanish": "Vamos / Anda",
-          "definition_en": "Expression urging someone to hurry or to express disbelief."
-        }
-      ],
-      "examples": [
-        "Come on, we're going to be late!",
-        "Come on, that's not fair!"
-      ],
-      "category": "urging",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
-    },
-    {
-      "phrase": "i love it",
-      "variants": [
-        "i love it",
-        "i love this",
-        "i'm in love"
-      ],
-      "meanings": [
-        {
-          "spanish": "Me encanta",
-          "definition_en": "Expression showing strong liking or enjoyment."
-        }
-      ],
-      "examples": [
-        "This coffee is amazing! I love it!",
-        "I love this song!"
-      ],
-      "category": "approval",
+      "category": "stance",
+      "register": "neutral",
       "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "common_context": "Retrospective analysis, case studies, policy review",
+      "confusion_risk": "Implies the speaker did not have this knowledge at the time; used for reflective, not predictive, statements",
+      "origin": "'Hindsight' from hind (behind) + sight — seeing from behind the event"
     },
     {
-      "phrase": "for sure",
-      "variants": [
-        "for sure",
-        "fo sho",
-        "definitely"
-      ],
+      "id": "expr_010",
+      "phrase": "under scrutiny",
+      "variants": ["under scrutiny", "come under scrutiny", "subject to scrutiny"],
       "meanings": [
         {
-          "spanish": "Seguramente / Definitivamente",
-          "definition_en": "Expression confirming something definitely."
+          "spanish": "Bajo escrutinio / Sujeto a examen riguroso",
+          "definition_en": "Being examined or investigated closely and critically."
         }
       ],
       "examples": [
-        "Will you be there? For sure!",
-        "That's cool, for sure."
+        "The company's accounting practices have come under intense scrutiny following the whistleblower's disclosure.",
+        "Any theory worth taking seriously must be able to hold up under scrutiny."
       ],
-      "category": "agreement",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "category": "evaluation",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Investigative journalism, academic peer review, legal proceedings",
+      "confusion_risk": "More intense than 'under review'; implies critical examination with intent to find problems or inconsistencies",
+      "origin": "Latin 'scrutinium', from 'scrutari' — to examine carefully"
     },
     {
-      "phrase": "better luck next time",
-      "variants": [
-        "better luck next time",
-        "good try",
-        "nice attempt"
-      ],
+      "id": "expr_011",
+      "phrase": "take something with a grain of salt",
+      "variants": ["take it with a grain of salt", "take that with a pinch of salt"],
       "meanings": [
         {
-          "spanish": "Más suerte la próxima vez",
-          "definition_en": "Encouraging phrase said when someone fails or doesn't succeed."
+          "spanish": "Tomar algo con escepticismo / No creer algo al pie de la letra",
+          "definition_en": "To view a claim or statement with healthy scepticism, without fully accepting it as true."
         }
       ],
       "examples": [
-        "You didn't win, but better luck next time!",
-        "It didn't work out, better luck next time."
+        "The vendor's performance projections should be taken with a grain of salt — they have a commercial interest in the outcome.",
+        "I tend to take self-reported data in surveys with a pinch of salt without independent corroboration."
       ],
-      "category": "encouragement",
+      "category": "evaluation",
+      "register": "semi-formal",
+      "frequency": 4,
+      "common_context": "Critical discussion, academic hedging, professional advice",
+      "confusion_risk": "Not dismissal of the claim, but a signal to apply critical judgement rather than wholesale acceptance",
+      "origin": "Latin 'cum grano salis' — attributed to Pliny the Elder"
+    },
+    {
+      "id": "expr_012",
+      "phrase": "at face value",
+      "variants": ["at face value", "take at face value"],
+      "meanings": [
+        {
+          "spanish": "Literalmente / Por su valor aparente",
+          "definition_en": "Accepting something as it appears without deeper analysis or questioning of ulterior motives."
+        }
+      ],
+      "examples": [
+        "We cannot simply take these assurances at face value without examining the mechanisms for enforcement.",
+        "The statement, taken at face value, seems reasonable, but the context significantly complicates its implications."
+      ],
+      "category": "evaluation",
+      "register": "semi-formal",
+      "frequency": 4,
+      "common_context": "Critical analysis, political commentary, academic argumentation",
+      "confusion_risk": "Usually used in contexts that imply deeper meaning is being missed; rarely used positively",
+      "origin": "From the nominal value printed on a banknote or coin"
+    },
+    {
+      "id": "expr_013",
+      "phrase": "by all accounts",
+      "variants": ["by all accounts", "by most accounts"],
+      "meanings": [
+        {
+          "spanish": "Según todos los indicios / Al parecer",
+          "definition_en": "Used to indicate that something is widely reported or agreed upon, though the speaker has not directly verified it."
+        }
+      ],
+      "examples": [
+        "By all accounts, the pilot programme was a significant success in its early stages.",
+        "By most accounts, the previous administration had struggled with internal coordination."
+      ],
+      "category": "hedging",
+      "register": "neutral",
+      "frequency": 4,
+      "common_context": "Reporting, analysis, historical narrative",
+      "confusion_risk": "Signals that the speaker is relying on external reports rather than direct observation",
+      "origin": "From bookkeeping sense of 'accounts' as reports or testimony"
+    },
+    {
+      "id": "expr_014",
+      "phrase": "to no avail",
+      "variants": ["to no avail", "of no avail", "without avail"],
+      "meanings": [
+        {
+          "spanish": "En vano / Sin resultado",
+          "definition_en": "Without producing the intended effect or result despite effort."
+        }
+      ],
+      "examples": [
+        "Repeated attempts to renegotiate the terms of the agreement proved to no avail.",
+        "The team tried several approaches to isolate the variable, but to no avail."
+      ],
+      "category": "evaluation",
+      "register": "formal",
       "frequency": 3,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "common_context": "Formal writing, academic prose, reporting on failed efforts",
+      "confusion_risk": "More emphatic and literary than 'without success'; unsuitable for casual speech",
+      "origin": "Old French 'valoir' — to be of value or use"
     },
     {
-      "phrase": "in a minute",
-      "variants": [
-        "in a minute",
-        "in a sec",
-        "just a moment"
-      ],
+      "id": "expr_015",
+      "phrase": "in the wake of",
+      "variants": ["in the wake of", "following in the wake of"],
       "meanings": [
         {
-          "spanish": "En un minuto",
-          "definition_en": "Expression saying you will do something very soon."
+          "spanish": "A raíz de / Tras / En la estela de",
+          "definition_en": "As a result of, or in the period immediately following, a significant event — especially a disruptive one."
         }
       ],
       "examples": [
-        "Can you help? Yes, in a minute!",
-        "I'll be ready in a minute."
+        "In the wake of the financial crisis, regulators imposed stricter requirements on capital reserves.",
+        "Several policy changes emerged in the wake of the report's damning findings."
       ],
-      "category": "time",
+      "category": "academic_connectors",
+      "register": "formal",
+      "frequency": 5,
+      "common_context": "Journalism, academic writing, policy analysis",
+      "confusion_risk": "Specifically implies the event was disruptive or significant; not interchangeable with 'after' in neutral contexts",
+      "origin": "Nautical metaphor — the trail of disturbed water left by a moving vessel"
+    },
+    {
+      "id": "expr_016",
+      "phrase": "it remains to be seen",
+      "variants": ["it remains to be seen", "it has yet to be seen", "time will tell"],
+      "meanings": [
+        {
+          "spanish": "Queda por verse / Está por verse",
+          "definition_en": "The outcome is uncertain and cannot be determined from current evidence."
+        }
+      ],
+      "examples": [
+        "It remains to be seen whether the proposed measures will be sufficient to reverse the decline.",
+        "It remains to be seen how the electorate will respond to such a significant policy reversal."
+      ],
+      "category": "hedging",
+      "register": "neutral",
       "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "common_context": "Analysis, commentary, academic conclusion sections",
+      "confusion_risk": "Used specifically when the speaker genuinely cannot predict the outcome; not a rhetorical hedge for already-decided matters",
+      "origin": "Fixed phrase in analytical English"
     },
     {
-      "phrase": "never mind",
-      "variants": [
-        "never mind",
-        "nevermind",
-        "forget it"
-      ],
+      "id": "expr_017",
+      "phrase": "as a rule",
+      "variants": ["as a rule", "as a general rule", "as a rule of thumb"],
       "meanings": [
         {
-          "spanish": "No importa / Olvídalo",
-          "definition_en": "Expression saying something is not important or to drop the subject."
+          "spanish": "Por regla general / Generalmente",
+          "definition_en": "Indicating that something is generally or typically true, with possible exceptions."
         }
       ],
       "examples": [
-        "What did you say? Never mind!",
-        "Forget about what I said, never mind."
+        "As a rule, organizations that fail to adapt to technological change within a decade face structural decline.",
+        "As a rule of thumb, any model that cannot account for at least 70% of the variance is insufficiently robust."
       ],
-      "category": "dismissal",
+      "category": "hedging",
+      "register": "neutral",
       "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "common_context": "Generalizations in academic or professional contexts",
+      "confusion_risk": "Softer than 'always'; signals a general tendency open to exceptions",
+      "origin": "Latin 'regula' — rule or standard"
     },
     {
-      "phrase": "that's the way",
-      "variants": [
-        "that's the way",
-        "way to go",
-        "that's it"
-      ],
+      "id": "expr_018",
+      "phrase": "out of proportion",
+      "variants": ["out of proportion", "disproportionate to", "blown out of proportion"],
       "meanings": [
         {
-          "spanish": "Así se hace / Eso es",
-          "definition_en": "Expression of approval or encouragement."
+          "spanish": "Desproporcionado / Exagerado",
+          "definition_en": "Larger, greater, or more extreme than the situation or evidence warrants."
         }
       ],
       "examples": [
-        "Great job! That's the way!",
-        "Way to go, you did it!"
+        "The media response was entirely out of proportion to the actual scale of the incident.",
+        "Critics argued that the penalties were blown out of proportion relative to the severity of the offence."
       ],
-      "category": "approval",
-      "frequency": 3,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "category": "evaluation",
+      "register": "semi-formal",
+      "frequency": 4,
+      "common_context": "Critical commentary, policy analysis, formal argumentation",
+      "confusion_risk": "'Blown out of proportion' is more informal and often implies media or emotional exaggeration",
+      "origin": "Mathematical concept of proportion applied to evaluative judgement"
     },
     {
-      "phrase": "get out of here",
-      "variants": [
-        "get out of here",
-        "gtfo",
-        "no way"
-      ],
+      "id": "expr_019",
+      "phrase": "to that end",
+      "variants": ["to that end", "to this end", "to these ends"],
       "meanings": [
         {
-          "spanish": "¡Vete de aquí! / ¡No puede ser!",
-          "definition_en": "Expression of disbelief or expression telling someone to leave."
+          "spanish": "Con ese fin / Para ese propósito",
+          "definition_en": "In order to achieve the objective previously stated."
         }
       ],
       "examples": [
-        "You won? Get out of here! That's awesome!",
-        "Get out of here, I don't believe you!"
+        "The committee recommended a series of structural reforms; to that end, a working group was established.",
+        "Bridging the digital divide requires investment in both infrastructure and skills training. To that end, the budget has allocated £200 million."
       ],
-      "category": "expression",
+      "category": "discourse_markers",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Policy documents, academic writing, formal reports",
+      "confusion_risk": "More precise than 'therefore'; specifically refers back to a named goal rather than a logical consequence",
+      "origin": "From 'end' in the sense of objective or purpose"
+    },
+    {
+      "id": "expr_020",
+      "phrase": "in stark contrast",
+      "variants": ["in stark contrast", "in sharp contrast", "in stark contrast to"],
+      "meanings": [
+        {
+          "spanish": "En marcado contraste / En contraste total",
+          "definition_en": "Used to highlight a very strong or unexpected difference between two things."
+        }
+      ],
+      "examples": [
+        "In stark contrast to its predecessor, the new framework prioritizes flexibility over prescriptive compliance.",
+        "The urban data paints a very different picture — in sharp contrast to rural findings, retention rates are declining."
+      ],
+      "category": "discourse_markers",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Comparative analysis, academic writing, journalism",
+      "confusion_risk": "'Stark' intensifies the contrast beyond what 'in contrast' alone would suggest — use when the difference is genuinely striking",
+      "origin": "Old English 'stearc' (rigid, strong)"
+    },
+    {
+      "id": "expr_021",
+      "phrase": "serve as a case in point",
+      "variants": ["serve as a case in point", "as a case in point", "be a case in point"],
+      "meanings": [
+        {
+          "spanish": "Servir como ejemplo ilustrativo / Ser un ejemplo del caso",
+          "definition_en": "To function as a specific, concrete example that illustrates a general claim."
+        }
+      ],
+      "examples": [
+        "The 2008 financial crisis serves as a case in point: regulatory gaps can have catastrophic systemic consequences.",
+        "Finland's education reform serves as a useful case in point for how teacher autonomy can coexist with accountability."
+      ],
+      "category": "argumentation",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Academic argumentation, illustrative examples in essays and reports",
+      "confusion_risk": "More formal and specific than 'for example'; used when the example closely and precisely mirrors the general point",
+      "origin": "Legal English — a case directly on point (i.e. directly applicable)"
+    },
+    {
+      "id": "expr_022",
+      "phrase": "in the absence of",
+      "variants": ["in the absence of", "absent any"],
+      "meanings": [
+        {
+          "spanish": "A falta de / En ausencia de",
+          "definition_en": "When something is lacking or not present, making a particular consequence or action necessary."
+        }
+      ],
+      "examples": [
+        "In the absence of reliable data, any conclusion drawn from this study must be considered provisional.",
+        "In the absence of a clear regulatory framework, companies have taken widely divergent approaches."
+      ],
+      "category": "academic_connectors",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Academic papers, policy analysis, legal writing",
+      "confusion_risk": "Implies that the missing element would have changed the situation; not interchangeable with 'without' in all contexts",
+      "origin": "Formal English — 'absence' from Latin 'absentia'"
+    },
+    {
+      "id": "expr_023",
+      "phrase": "lend credence to",
+      "variants": ["lend credence to", "give credence to"],
+      "meanings": [
+        {
+          "spanish": "Dar credibilidad a / Avalar",
+          "definition_en": "To support or add plausibility to a claim, theory, or view."
+        }
+      ],
+      "examples": [
+        "The latest experimental results lend considerable credence to the hypothesis initially dismissed as implausible.",
+        "His testimony gives credence to the claim that the decision was made unilaterally."
+      ],
+      "category": "argumentation",
+      "register": "formal",
       "frequency": 3,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for B3 communicative complexity."
+      "common_context": "Academic writing, analytical journalism, formal argumentation",
+      "confusion_risk": "Does not mean 'prove'; it means the evidence makes a claim more believable or difficult to dismiss",
+      "origin": "Latin 'credere' — to believe"
+    },
+    {
+      "id": "expr_024",
+      "phrase": "at the expense of",
+      "variants": ["at the expense of", "to the detriment of"],
+      "meanings": [
+        {
+          "spanish": "A expensas de / En detrimento de",
+          "definition_en": "Achieving one thing by sacrificing or harming another."
+        }
+      ],
+      "examples": [
+        "Economic growth was pursued at the expense of environmental sustainability for decades.",
+        "The organization expanded rapidly, but at the expense of its original community-focused mission."
+      ],
+      "category": "argumentation",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Critical analysis, policy evaluation, ethical argumentation",
+      "confusion_risk": "Implies a trade-off with negative consequences, not merely that resources were spent",
+      "origin": "Old French 'espense' — expenditure or cost"
+    },
+    {
+      "id": "expr_025",
+      "phrase": "by no means",
+      "variants": ["by no means", "by no means certain", "in no way"],
+      "meanings": [
+        {
+          "spanish": "De ninguna manera / En absoluto",
+          "definition_en": "Used for emphatic negation, often when correcting a misconception or qualifying an expectation."
+        }
+      ],
+      "examples": [
+        "The situation, while improving, is by no means resolved.",
+        "This is by no means an exhaustive account of the factors contributing to the decline."
+      ],
+      "category": "emphasis",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Academic writing, formal speech, corrective argumentation",
+      "confusion_risk": "Stronger and more formal than 'not at all'; often used before an adjective to qualify or correct",
+      "origin": "Old English 'mænan' — mean, way, or method"
+    },
+    {
+      "id": "expr_026",
+      "phrase": "strike a balance",
+      "variants": ["strike a balance", "achieve a balance", "find a balance"],
+      "meanings": [
+        {
+          "spanish": "Encontrar el equilibrio / Lograr un balance",
+          "definition_en": "To find an acceptable middle position between two competing demands or values."
+        }
+      ],
+      "examples": [
+        "Effective policy must strike a balance between innovation and consumer protection.",
+        "The author strikes an impressive balance between theoretical rigour and accessible prose."
+      ],
+      "category": "argumentation",
+      "register": "neutral",
+      "frequency": 4,
+      "common_context": "Policy writing, academic conclusions, professional recommendations",
+      "confusion_risk": "Implies conscious mediation between two legitimate but conflicting needs, not mere compromise",
+      "origin": "Metaphor from weighing scales"
+    },
+    {
+      "id": "expr_027",
+      "phrase": "above all",
+      "variants": ["above all", "above all else", "most importantly of all"],
+      "meanings": [
+        {
+          "spanish": "Sobre todo / Ante todo",
+          "definition_en": "Used to single out the most important point in a list or argument."
+        }
+      ],
+      "examples": [
+        "Above all, any reform must be grounded in evidence rather than ideological preference.",
+        "The system needs to be efficient, transparent, and, above all, resistant to abuse."
+      ],
+      "category": "emphasis",
+      "register": "neutral",
+      "frequency": 4,
+      "common_context": "Conclusions, summaries, prioritization in argumentation",
+      "confusion_risk": "Used to elevate the importance of one point over others already mentioned — not for the first item in a list",
+      "origin": "Translates Latin 'praecipue' — especially, above all"
+    },
+    {
+      "id": "expr_028",
+      "phrase": "in tandem with",
+      "variants": ["in tandem with", "alongside", "in conjunction with"],
+      "meanings": [
+        {
+          "spanish": "En paralelo con / Conjuntamente con",
+          "definition_en": "Happening at the same time as something else, or working alongside it in a coordinated way."
+        }
+      ],
+      "examples": [
+        "Fiscal reform must proceed in tandem with institutional restructuring if it is to be effective.",
+        "The drug trial was conducted in tandem with a separate study measuring patient quality of life."
+      ],
+      "category": "discourse_markers",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Academic writing, policy analysis, project coordination",
+      "confusion_risk": "More specific than 'and' — implies active coordination or parallelism rather than mere co-occurrence",
+      "origin": "Latin 'tandem' — at last; later used in English for paired arrangement"
+    },
+    {
+      "id": "expr_029",
+      "phrase": "fall prey to",
+      "variants": ["fall prey to", "fall victim to"],
+      "meanings": [
+        {
+          "spanish": "Ser víctima de / Caer en",
+          "definition_en": "To become a victim of something harmful, especially through vulnerability or lack of awareness."
+        }
+      ],
+      "examples": [
+        "Even experienced analysts can fall prey to confirmation bias if they do not actively seek disconfirming evidence.",
+        "Several smaller firms fell prey to the predatory pricing strategy used by the market leader."
+      ],
+      "category": "idiomatic_formal",
+      "register": "semi-formal",
+      "frequency": 3,
+      "common_context": "Critical analysis, psychology writing, journalism",
+      "confusion_risk": "Implies vulnerability and a degree of passivity; does not suggest the victim was complicit",
+      "origin": "From hunting metaphor — prey as the hunted animal"
+    },
+    {
+      "id": "expr_030",
+      "phrase": "hold true",
+      "variants": ["hold true", "remain true", "hold valid"],
+      "meanings": [
+        {
+          "spanish": "Seguir siendo válido / Mantenerse cierto",
+          "definition_en": "To continue to be correct or applicable in a particular context."
+        }
+      ],
+      "examples": [
+        "While this principle generally holds true, it does not apply in cases where coercion has been demonstrated.",
+        "The same logic holds true for emerging markets, where structural volatility amplifies these effects."
+      ],
+      "category": "academic_connectors",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Academic argumentation, logical analysis",
+      "confusion_risk": "Used to extend or qualify the scope of a claim — 'remains valid under these conditions'",
+      "origin": "Old English 'haldan' — to keep or maintain"
+    },
+    {
+      "id": "expr_031",
+      "phrase": "shed light on",
+      "variants": ["shed light on", "cast light on", "throw light on"],
+      "meanings": [
+        {
+          "spanish": "Arrojar luz sobre / Esclarecer",
+          "definition_en": "To clarify or provide new understanding about something complex or poorly understood."
+        }
+      ],
+      "examples": [
+        "The interviews shed considerable light on the informal power dynamics operating within the organization.",
+        "Recent archaeological findings cast new light on the complexity of pre-Columbian trade networks."
+      ],
+      "category": "academic_connectors",
+      "register": "formal",
+      "frequency": 5,
+      "common_context": "Research findings, explanatory writing, academic analysis",
+      "confusion_risk": "Implies new information that reveals something previously unclear — not used when the point was already obvious",
+      "origin": "Metaphorical use of light as understanding"
+    },
+    {
+      "id": "expr_032",
+      "phrase": "on the assumption that",
+      "variants": ["on the assumption that", "assuming that", "on the premise that"],
+      "meanings": [
+        {
+          "spanish": "Bajo el supuesto de que / Asumiendo que",
+          "definition_en": "Using a stated premise as the basis for an argument or plan, which may or may not be confirmed."
+        }
+      ],
+      "examples": [
+        "The model was built on the assumption that demand would remain stable throughout the forecast period.",
+        "On the assumption that this data is accurate, the implications for policy are considerable."
+      ],
+      "category": "hedging",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Academic modelling, scientific writing, conditional argumentation",
+      "confusion_risk": "Flags a conditional premise that could be challenged — signals intellectual honesty about underlying assumptions",
+      "origin": "Latin 'assumptio' — a taking up, a premise"
+    },
+    {
+      "id": "expr_033",
+      "phrase": "more often than not",
+      "variants": ["more often than not", "in most cases", "as often as not"],
+      "meanings": [
+        {
+          "spanish": "La mayoría de las veces / En la mayoría de los casos",
+          "definition_en": "Happening in the majority of cases, but not always."
+        }
+      ],
+      "examples": [
+        "More often than not, institutional resistance to reform stems from fear of accountability rather than resource constraints.",
+        "When teams lack a shared goal, more often than not, communication breaks down."
+      ],
+      "category": "hedging",
+      "register": "neutral",
+      "frequency": 4,
+      "common_context": "Analytical observation, generalizations based on experience",
+      "confusion_risk": "Implies a statistical tendency rather than a rule — more formal than 'usually'",
+      "origin": "Fixed idiomatic comparison in English"
+    },
+    {
+      "id": "expr_034",
+      "phrase": "against the backdrop of",
+      "variants": ["against the backdrop of", "set against the background of"],
+      "meanings": [
+        {
+          "spanish": "En el contexto de / Sobre el telón de fondo de",
+          "definition_en": "Used to place an event or development within a relevant broader context or setting."
+        }
+      ],
+      "examples": [
+        "Against the backdrop of rising inflation, the central bank's decision to hold rates steady was widely criticized.",
+        "The novel is set against the backdrop of rapid industrialization in the north of England."
+      ],
+      "category": "discourse_markers",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Journalism, academic writing, narrative contextualization",
+      "confusion_risk": "More evocative than 'in the context of'; the backdrop is usually significant and implicitly relevant to the main subject",
+      "origin": "Theatre metaphor — the painted scene behind the performers"
+    },
+    {
+      "id": "expr_035",
+      "phrase": "at stake",
+      "variants": ["at stake", "what is at stake", "with so much at stake"],
+      "meanings": [
+        {
+          "spanish": "En juego / Lo que está en cuestión",
+          "definition_en": "At risk of being lost or gained depending on the outcome of a situation."
+        }
+      ],
+      "examples": [
+        "With democratic norms at stake, the outcome of the election carries implications far beyond domestic politics.",
+        "What is at stake is not merely market share, but the long-term viability of the entire sector."
+      ],
+      "category": "emphasis",
+      "register": "neutral",
+      "frequency": 5,
+      "common_context": "Political analysis, ethical argumentation, high-stakes decision contexts",
+      "confusion_risk": "Implies significant potential loss or consequence — not used for trivial matters",
+      "origin": "From the sense of a wager — money placed on a stake in the ground"
+    },
+    {
+      "id": "expr_036",
+      "phrase": "call into question",
+      "variants": ["call into question", "bring into question", "raise questions about"],
+      "meanings": [
+        {
+          "spanish": "Poner en duda / Cuestionar",
+          "definition_en": "To create doubt or uncertainty about the validity, accuracy, or legitimacy of something."
+        }
+      ],
+      "examples": [
+        "The contradiction in the witness's testimony calls into question the reliability of the entire account.",
+        "These findings call into question the long-held assumption that economic growth automatically reduces inequality."
+      ],
+      "category": "argumentation",
+      "register": "formal",
+      "frequency": 5,
+      "common_context": "Academic argumentation, investigative journalism, legal analysis",
+      "confusion_risk": "More formal and targeted than 'doubt'; implies specific evidentiary reasons for scepticism",
+      "origin": "From the legal sense of calling a witness to account"
+    },
+    {
+      "id": "expr_037",
+      "phrase": "without exception",
+      "variants": ["without exception", "with no exception", "across the board"],
+      "meanings": [
+        {
+          "spanish": "Sin excepción / En todos los casos",
+          "definition_en": "Applying universally to all cases, with no cases excluded."
+        }
+      ],
+      "examples": [
+        "The new safety standards apply, without exception, to all facilities operating under the revised licence.",
+        "Without exception, every country that implemented the protocol reported measurable reductions in emissions."
+      ],
+      "category": "emphasis",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Policy documents, legal texts, formal argumentation",
+      "confusion_risk": "A very strong claim; using it requires high confidence in the universality of the statement",
+      "origin": "Latin 'exceptio' — a taking out or exclusion"
+    },
+    {
+      "id": "expr_038",
+      "phrase": "compound the problem",
+      "variants": ["compound the problem", "compound the issue", "compound the effect"],
+      "meanings": [
+        {
+          "spanish": "Agravar el problema / Complicar la situación",
+          "definition_en": "To make an already difficult situation even worse by adding another negative factor."
+        }
+      ],
+      "examples": [
+        "Inadequate drainage compounds the problem of soil erosion in areas already vulnerable to flooding.",
+        "Lack of access to reliable data compounded the issue of inconsistent policy implementation."
+      ],
+      "category": "argumentation",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Problem analysis, academic writing, risk assessment",
+      "confusion_risk": "Implies layering of negative factors, not just repetition — each factor multiplies the difficulty",
+      "origin": "Latin 'componere' — to put together"
+    },
+    {
+      "id": "expr_039",
+      "phrase": "draw a conclusion",
+      "variants": ["draw a conclusion", "reach a conclusion", "arrive at a conclusion"],
+      "meanings": [
+        {
+          "spanish": "Llegar a una conclusión / Extraer una conclusión",
+          "definition_en": "To make a judgement or determination based on available evidence or reasoning."
+        }
+      ],
+      "examples": [
+        "It would be premature to draw a conclusion from a dataset of this size.",
+        "The study's design does not allow us to draw causal conclusions — only correlational ones."
+      ],
+      "category": "academic_connectors",
+      "register": "formal",
+      "frequency": 5,
+      "common_context": "Academic writing, logical argumentation, reporting",
+      "confusion_risk": "More precise than 'conclude'; emphasizes the inferential process rather than a mere statement of fact",
+      "origin": "Latin 'concludere' — to close, to complete"
+    },
+    {
+      "id": "expr_040",
+      "phrase": "take a toll on",
+      "variants": ["take a toll on", "take its toll on"],
+      "meanings": [
+        {
+          "spanish": "Hacer mella en / Cobrar un precio / Desgastar",
+          "definition_en": "To gradually cause damage, harm, or exhaustion over time."
+        }
+      ],
+      "examples": [
+        "Years of underinvestment in infrastructure have taken a serious toll on the region's economic competitiveness.",
+        "The prolonged uncertainty took a significant toll on staff morale and productivity."
+      ],
+      "category": "idiomatic_formal",
+      "register": "neutral",
+      "frequency": 4,
+      "common_context": "Impact analysis, psychology, policy evaluation",
+      "confusion_risk": "Implies cumulative, ongoing damage rather than a single incident; often used with 'significant', 'serious', 'heavy'",
+      "origin": "From toll as a tax or levy extracted over time"
+    },
+    {
+      "id": "expr_041",
+      "phrase": "push the boundaries",
+      "variants": ["push the boundaries", "push boundaries", "push the envelope"],
+      "meanings": [
+        {
+          "spanish": "Ampliar los límites / Llevar al límite / Innovar más allá de lo establecido",
+          "definition_en": "To challenge existing limits, norms, or conventions in order to innovate or provoke change."
+        }
+      ],
+      "examples": [
+        "The research pushes the boundaries of what was previously thought computationally feasible.",
+        "Pushing the boundaries of ethical practice without adequate oversight carries serious risks."
+      ],
+      "category": "idiomatic_formal",
+      "register": "neutral",
+      "frequency": 4,
+      "common_context": "Innovation, research, critical discussion of norms",
+      "confusion_risk": "Can be positive (pioneering) or negative (transgressing norms) depending on context",
+      "origin": "From spatial metaphors of territory and limits"
+    },
+    {
+      "id": "expr_042",
+      "phrase": "come to fruition",
+      "variants": ["come to fruition", "bear fruit", "come to pass"],
+      "meanings": [
+        {
+          "spanish": "Hacerse realidad / Dar fruto / Materializarse",
+          "definition_en": "To reach successful completion or realization after a period of development or effort."
+        }
+      ],
+      "examples": [
+        "Years of careful negotiation finally came to fruition when the agreement was signed in Vienna.",
+        "The long-term investment strategy began to bear fruit in the third year of implementation."
+      ],
+      "category": "idiomatic_formal",
+      "register": "formal",
+      "frequency": 3,
+      "common_context": "Achievement narratives, project evaluation, policy outcomes",
+      "confusion_risk": "Implies a process of maturation — not used for sudden or accidental outcomes",
+      "origin": "Latin 'fructus' — fruit, enjoyment, or benefit"
+    },
+    {
+      "id": "expr_043",
+      "phrase": "in no uncertain terms",
+      "variants": ["in no uncertain terms", "in unambiguous terms"],
+      "meanings": [
+        {
+          "spanish": "Sin rodeos / De manera inequívoca / Claramente",
+          "definition_en": "In a very clear, direct, and unambiguous manner, leaving no room for doubt."
+        }
+      ],
+      "examples": [
+        "The committee made clear in no uncertain terms that the submission was unacceptable as written.",
+        "The regulator stated in no uncertain terms that further violations would result in licence revocation."
+      ],
+      "category": "emphasis",
+      "register": "semi-formal",
+      "frequency": 4,
+      "common_context": "Formal warnings, official statements, confrontational discourse",
+      "confusion_risk": "Always used to emphasize directness; typically precedes something critical or non-negotiable",
+      "origin": "Legal and official English — emphasizing the absence of qualifying language"
+    },
+    {
+      "id": "expr_044",
+      "phrase": "bridge the gap",
+      "variants": ["bridge the gap", "close the gap", "narrow the gap"],
+      "meanings": [
+        {
+          "spanish": "Cerrar la brecha / Salvar la distancia",
+          "definition_en": "To reduce or eliminate a significant difference or disconnect between two things."
+        }
+      ],
+      "examples": [
+        "The initiative was designed to bridge the gap between academic research and practical policy implementation.",
+        "Closing the digital gap between urban and rural communities requires sustained investment over many years."
+      ],
+      "category": "idiomatic_formal",
+      "register": "neutral",
+      "frequency": 4,
+      "common_context": "Policy discussion, social analysis, educational discourse",
+      "confusion_risk": "'Bridge' implies building a connection; 'close' or 'narrow' imply reducing a measurable difference — not always interchangeable",
+      "origin": "Engineering metaphor applied to abstract divisions"
+    },
+    {
+      "id": "expr_045",
+      "phrase": "go hand in hand",
+      "variants": ["go hand in hand", "go hand in hand with"],
+      "meanings": [
+        {
+          "spanish": "Ir de la mano / Estar estrechamente vinculado",
+          "definition_en": "To be closely associated or connected with something, such that they naturally occur or function together."
+        }
+      ],
+      "examples": [
+        "Economic development and environmental stewardship need not be in conflict — they can go hand in hand.",
+        "Trust and transparency go hand in hand in any functional institutional relationship."
+      ],
+      "category": "discourse_markers",
+      "register": "neutral",
+      "frequency": 4,
+      "common_context": "Policy argumentation, thematic analysis, educational writing",
+      "confusion_risk": "Implies natural and mutually reinforcing connection, not merely co-occurrence",
+      "origin": "From the physical image of two people walking hand in hand"
+    },
+    {
+      "id": "expr_046",
+      "phrase": "under the guise of",
+      "variants": ["under the guise of", "under the pretence of"],
+      "meanings": [
+        {
+          "spanish": "Con el pretexto de / Bajo el disfraz de",
+          "definition_en": "Disguised or concealed behind an ostensibly different purpose or identity."
+        }
+      ],
+      "examples": [
+        "The surveillance programme was introduced under the guise of counterterrorism measures.",
+        "Significant budget cuts were implemented under the guise of efficiency reform."
+      ],
+      "category": "idiomatic_formal",
+      "register": "formal",
+      "frequency": 3,
+      "common_context": "Political commentary, critical analysis, investigative journalism",
+      "confusion_risk": "Implies deliberate concealment or misrepresentation of intent — has a critical, accusatory tone",
+      "origin": "Old French 'guise' — manner, appearance, or disguise"
+    },
+    {
+      "id": "expr_047",
+      "phrase": "on closer examination",
+      "variants": ["on closer examination", "on closer inspection", "under closer scrutiny"],
+      "meanings": [
+        {
+          "spanish": "Al examinarlo más de cerca / Analizándolo más a fondo",
+          "definition_en": "When something is analysed more carefully than was initially done."
+        }
+      ],
+      "examples": [
+        "The evidence appears convincing at first glance, but on closer examination, several inconsistencies emerge.",
+        "On closer inspection, the methodology reveals a number of assumptions that are difficult to justify."
+      ],
+      "category": "discourse_markers",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Critical analysis, academic writing, argument review",
+      "confusion_risk": "Implies the initial impression was incomplete or misleading; used to introduce a critique or qualification",
+      "origin": "Formal analytical English"
+    },
+    {
+      "id": "expr_048",
+      "phrase": "make inroads into",
+      "variants": ["make inroads into", "make significant inroads into"],
+      "meanings": [
+        {
+          "spanish": "Hacer avances en / Adentrarse en / Penetrar en",
+          "definition_en": "To begin to have a noticeable effect or achieve progress in an area that was previously difficult or resistant."
+        }
+      ],
+      "examples": [
+        "The new treatment has made significant inroads into reducing antibiotic-resistant infections.",
+        "Renewable energy providers are beginning to make inroads into markets long dominated by fossil fuel companies."
+      ],
+      "category": "idiomatic_formal",
+      "register": "semi-formal",
+      "frequency": 3,
+      "common_context": "Market analysis, scientific progress, social change narratives",
+      "confusion_risk": "Implies initial progress into resistant territory — not used when success is already complete",
+      "origin": "Military metaphor — inroads as incursions into enemy-held territory"
+    },
+    {
+      "id": "expr_049",
+      "phrase": "at odds with",
+      "variants": ["at odds with", "in conflict with", "out of step with"],
+      "meanings": [
+        {
+          "spanish": "En contradicción con / En conflicto con",
+          "definition_en": "In disagreement, conflict, or contradiction with something else."
+        }
+      ],
+      "examples": [
+        "The minister's statements are at odds with the official data published by the same department.",
+        "The organization's public stance on inclusion is increasingly at odds with its internal practices."
+      ],
+      "category": "argumentation",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Contradiction analysis, legal writing, investigative reporting",
+      "confusion_risk": "More specific than 'different from'; implies a tension or conflict that demands resolution",
+      "origin": "From 'odds' as probability or degree of difference"
+    },
+    {
+      "id": "expr_050",
+      "phrase": "contingent on",
+      "variants": ["contingent on", "contingent upon", "dependent on whether"],
+      "meanings": [
+        {
+          "spanish": "Supeditado a / Condicionado a",
+          "definition_en": "Depending on or subject to a particular condition being met before proceeding."
+        }
+      ],
+      "examples": [
+        "The release of further funding is contingent on the submission of a satisfactory progress report.",
+        "Whether this strategy succeeds is entirely contingent on the stability of the regulatory environment."
+      ],
+      "category": "academic_connectors",
+      "register": "formal",
+      "frequency": 4,
+      "common_context": "Contract language, academic conditional reasoning, policy conditions",
+      "confusion_risk": "More precise and formal than 'depends on'; used in contexts requiring clear conditional logic",
+      "origin": "Latin 'contingere' — to touch, to happen"
     }
   ]
 }

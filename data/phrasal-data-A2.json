@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-A2",
-    "total_entries": 35,
+    "total_entries": 37,
     "structure": "Professional scalable architecture",
     "optimized_for": [
       "Web tokenization",
@@ -10,8 +10,8 @@
     ],
     "level": "A2",
     "enriched": true,
-    "last_update": "2026-03-04T00:00:00.000Z",
-    "changelog": "v2.1: Full rebuild. Original file contained 402 fabricated/placeholder entries (e.g. 'ask up', 'add down') with generic definitions and grammatically incorrect examples. Replaced with 35 real, high-frequency A2 phrasal verbs with accurate definitions, natural examples, correct grammar, and Spanish translations."
+    "last_update": "2026-03-06T00:00:00.000Z",
+    "changelog": "v2.1: Full rebuild. Added essential A2 phrasal verbs including come over and come along."
   },
   "taxonomy": {
     "categories": [
@@ -23,7 +23,8 @@
       "problem_solving",
       "actions",
       "health",
-      "technology"
+      "technology",
+      "social"
     ],
     "levels": [
       "A1",
@@ -62,295 +63,19 @@
   },
   "phrasal_verbs": [
     {
-      "base": "set up",
+      "base": "wake up",
       "variants": [
-        "set up",
-        "sets up",
-        "set up",
-        "setting up"
+        "wake up",
+        "wakes up",
+        "woke up",
+        "waking up"
       ],
       "examples": [
-        "Can you help me set up my new phone?",
-        "She sets up the classroom before the students arrive.",
-        "They set up a meeting for Friday."
+        "What time do you wake up?",
+        "She woke up at 6 AM today.",
+        "I need to wake up early tomorrow."
       ],
-      "definition": "To arrange, organize, or prepare something for use.",
-      "category": {
-        "primary": "actions",
-        "secondary": [
-          "work_study"
-        ]
-      },
-      "level": "A2",
-      "separable": true,
-      "transitivity": "transitive",
-      "frequency": 5,
-      "token_key": "set_up",
-      "origin": "Old English 'settan' + 'up'. Means to prepare or establish something.",
-      "definition_es": "Preparar u organizar algo para usarlo. Ejemplo: '¿Puedes ayudarme a configurar mi teléfono nuevo?'"
-    },
-    {
-      "base": "work out",
-      "variants": [
-        "work out",
-        "works out",
-        "worked out",
-        "working out"
-      ],
-      "examples": [
-        "I work out at the gym three times a week.",
-        "Things worked out well in the end.",
-        "Can you help me work out this math problem?"
-      ],
-      "definition": "To exercise physically; or to solve a problem; or to end well.",
-      "category": {
-        "primary": "health",
-        "secondary": [
-          "problem_solving"
-        ]
-      },
-      "level": "A2",
-      "separable": true,
-      "transitivity": "both",
-      "frequency": 5,
-      "token_key": "work_out",
-      "origin": "Old English 'wyrcan' + 'out'. Multiple meanings: exercise, calculate, or resolve.",
-      "definition_es": "Hacer ejercicio; también resolver un problema o salir bien. Ejemplo: 'Hago ejercicio tres veces por semana.'"
-    },
-    {
-      "base": "run out",
-      "variants": [
-        "run out",
-        "runs out",
-        "ran out",
-        "running out"
-      ],
-      "examples": [
-        "We ran out of milk this morning.",
-        "The battery is running out.",
-        "I always run out of time during exams."
-      ],
-      "definition": "To have no more of something; to use up a supply completely.",
-      "category": {
-        "primary": "daily_routine",
-        "secondary": [
-          "problem_solving"
-        ]
-      },
-      "level": "A2",
-      "separable": false,
-      "transitivity": "intransitive",
-      "frequency": 5,
-      "token_key": "run_out",
-      "origin": "Old English 'rinnan' + 'out'. Means to deplete a resource or supply.",
-      "definition_es": "Quedarse sin algo. Ejemplo: 'Nos quedamos sin leche esta mañana.'"
-    },
-    {
-      "base": "take out",
-      "variants": [
-        "take out",
-        "takes out",
-        "took out",
-        "taking out"
-      ],
-      "examples": [
-        "Take out your notebook and write this down.",
-        "She took out some money from the ATM.",
-        "He takes out the trash every Monday."
-      ],
-      "definition": "To remove something from a place or container.",
-      "category": {
-        "primary": "actions",
-        "secondary": [
-          "daily_routine"
-        ]
-      },
-      "level": "A2",
-      "separable": true,
-      "transitivity": "transitive",
-      "frequency": 5,
-      "token_key": "take_out",
-      "origin": "Old English 'tacan' + 'out'. To remove from inside a space.",
-      "definition_es": "Sacar algo de un lugar. Ejemplo: 'Saca tu cuaderno y anota esto.'"
-    },
-    {
-      "base": "put down",
-      "variants": [
-        "put down",
-        "puts down",
-        "put down",
-        "putting down"
-      ],
-      "examples": [
-        "Please put down your phone during dinner.",
-        "She put down her bag on the chair.",
-        "He put down his thoughts in a notebook."
-      ],
-      "definition": "To place something on a surface; to stop holding or carrying it.",
-      "category": {
-        "primary": "actions",
-        "secondary": []
-      },
-      "level": "A2",
-      "separable": true,
-      "transitivity": "transitive",
-      "frequency": 4,
-      "token_key": "put_down",
-      "origin": "Old English 'putian' + 'down'. To place something on a surface.",
-      "definition_es": "Poner algo en una superficie. Ejemplo: 'Por favor deja tu teléfono durante la cena.'"
-    },
-    {
-      "base": "log in",
-      "variants": [
-        "log in",
-        "logs in",
-        "logged in",
-        "logging in"
-      ],
-      "examples": [
-        "You need to log in with your email and password.",
-        "She logs in to check her messages every morning.",
-        "I can't log in — I forgot my password."
-      ],
-      "definition": "To enter your username and password to access a computer system or website.",
-      "category": {
-        "primary": "technology",
-        "secondary": [
-          "work_study"
-        ]
-      },
-      "level": "A2",
-      "separable": false,
-      "transitivity": "intransitive",
-      "frequency": 5,
-      "token_key": "log_in",
-      "origin": "Modern English computing term. To authenticate access to a digital system.",
-      "definition_es": "Iniciar sesión en un sistema o página web. Ejemplo: 'Necesitas iniciar sesión con tu correo y contraseña.'"
-    },
-    {
-      "base": "log out",
-      "variants": [
-        "log out",
-        "logs out",
-        "logged out",
-        "logging out"
-      ],
-      "examples": [
-        "Remember to log out when you finish.",
-        "She always logs out of her email at work.",
-        "He forgot to log out and someone else saw his account."
-      ],
-      "definition": "To end a session on a computer system or website.",
-      "category": {
-        "primary": "technology",
-        "secondary": []
-      },
-      "level": "A2",
-      "separable": false,
-      "transitivity": "intransitive",
-      "frequency": 5,
-      "token_key": "log_out",
-      "origin": "Modern English computing term. Opposite of 'log in'.",
-      "definition_es": "Cerrar sesión en un sistema o página web. Ejemplo: 'Recuerda cerrar sesión cuando termines.'"
-    },
-    {
-      "base": "shut down",
-      "variants": [
-        "shut down",
-        "shuts down",
-        "shut down",
-        "shutting down"
-      ],
-      "examples": [
-        "Please shut down your computer before leaving.",
-        "The store shuts down at 9 pm.",
-        "They shut down the factory last year."
-      ],
-      "definition": "To turn off a machine or system; to close a business or operation.",
-      "category": {
-        "primary": "technology",
-        "secondary": [
-          "work_study"
-        ]
-      },
-      "level": "A2",
-      "separable": true,
-      "transitivity": "transitive",
-      "frequency": 4,
-      "token_key": "shut_down",
-      "origin": "Old English 'scyttan' + 'down'. To stop functioning or operating.",
-      "definition_es": "Apagar una máquina o cerrar una operación. Ejemplo: 'Apaga tu computadora antes de salir.'"
-    },
-    {
-      "base": "start up",
-      "variants": [
-        "start up",
-        "starts up",
-        "started up",
-        "starting up"
-      ],
-      "examples": [
-        "It takes a minute for the computer to start up.",
-        "She started up her own business last year.",
-        "The car won't start up in cold weather."
-      ],
-      "definition": "To begin operating; to launch a machine, business, or process.",
-      "category": {
-        "primary": "technology",
-        "secondary": [
-          "work_study"
-        ]
-      },
-      "level": "A2",
-      "separable": true,
-      "transitivity": "both",
-      "frequency": 4,
-      "token_key": "start_up",
-      "origin": "Old English 'styrtan' + 'up'. To initiate or begin something.",
-      "definition_es": "Encender o poner en marcha algo. Ejemplo: 'La computadora tarda un minuto en arrancar.'"
-    },
-    {
-      "base": "check out",
-      "variants": [
-        "check out",
-        "checks out",
-        "checked out",
-        "checking out"
-      ],
-      "examples": [
-        "You should check out that new restaurant on Main Street.",
-        "She checked out of the hotel at noon.",
-        "Check out this video — it's really funny!"
-      ],
-      "definition": "To look at something interesting; or to leave a hotel; or to examine something.",
-      "category": {
-        "primary": "daily_routine",
-        "secondary": [
-          "communication"
-        ]
-      },
-      "level": "A2",
-      "separable": true,
-      "transitivity": "transitive",
-      "frequency": 5,
-      "token_key": "check_out",
-      "origin": "Old English 'ceċċan' + 'out'. Multiple meanings: inspect, or leave (hotel).",
-      "definition_es": "Mirar algo interesante; también salir de un hotel. Ejemplo: 'Deberías ver ese restaurante nuevo.'"
-    },
-    {
-      "base": "check in",
-      "variants": [
-        "check in",
-        "checks in",
-        "checked in",
-        "checking in"
-      ],
-      "examples": [
-        "We need to check in two hours before the flight.",
-        "She checks in at the front desk when she arrives.",
-        "I checked in at the hotel and went straight to my room."
-      ],
-      "definition": "To register your arrival at a hotel, airport, or event.",
+      "definition": "To stop sleeping and become awake.",
       "category": {
         "primary": "daily_routine",
         "secondary": [
@@ -358,400 +83,65 @@
         ]
       },
       "level": "A2",
-      "separable": false,
-      "transitivity": "intransitive",
-      "frequency": 5,
-      "token_key": "check_in",
-      "origin": "Modern English. To confirm arrival at a location or service. Opposite of 'check out'.",
-      "definition_es": "Registrarse a la llegada en un hotel o aeropuerto. Ejemplo: 'Debemos registrarnos dos horas antes del vuelo.'"
-    },
-    {
-      "base": "get on",
-      "variants": [
-        "get on",
-        "gets on",
-        "got on",
-        "getting on"
-      ],
-      "examples": [
-        "Get on the bus quickly, it's about to leave!",
-        "How are you getting on at your new job?",
-        "She gets on well with her coworkers."
-      ],
-      "definition": "To board a vehicle; or to progress; or to have a good relationship with someone.",
-      "category": {
-        "primary": "movement",
-        "secondary": [
-          "relationships"
-        ]
-      },
-      "level": "A2",
-      "separable": false,
-      "transitivity": "both",
-      "frequency": 5,
-      "token_key": "get_on",
-      "origin": "Old English 'gietan' + 'on'. Multiple uses: board a vehicle or have a positive relationship.",
-      "definition_es": "Subirse a un vehículo; también llevarse bien con alguien. Ejemplo: '¡Sube al bus, ya se va!'"
-    },
-    {
-      "base": "get over",
-      "variants": [
-        "get over",
-        "gets over",
-        "got over",
-        "getting over"
-      ],
-      "examples": [
-        "It takes time to get over a cold.",
-        "She finally got over her breakup.",
-        "He couldn't get over how beautiful the city was."
-      ],
-      "definition": "To recover from an illness or difficult situation; to stop being upset about something.",
-      "category": {
-        "primary": "health",
-        "secondary": [
-          "problem_solving"
-        ]
-      },
-      "level": "A2",
-      "separable": false,
+      "separable": true,
       "transitivity": "transitive",
-      "frequency": 4,
-      "token_key": "get_over",
-      "origin": "Old English 'gietan' + 'over'. To recover or move past a difficulty.",
-      "definition_es": "Recuperarse de una enfermedad o situación difícil. Ejemplo: 'Se tarda un tiempo en recuperarse de un resfriado.'"
+      "frequency": 5,
+      "token_key": "wake_up",
+      "definition_es": "Dejar de dormir y despertarse. Ejemplo: '¿A qué hora te despiertas?'"
     },
     {
-      "base": "get along",
+      "base": "give up",
       "variants": [
-        "get along",
-        "gets along",
-        "got along",
-        "getting along"
+        "give up",
+        "gives up",
+        "gave up",
+        "giving up"
       ],
       "examples": [
-        "Do you get along with your neighbors?",
-        "She gets along with everyone at school.",
-        "My brother and I don't always get along."
+        "Don't give up! Keep trying.",
+        "He gave up smoking last year.",
+        "She never gives up on her dreams."
       ],
-      "definition": "To have a friendly relationship with someone; to coexist well.",
+      "definition": "To stop trying or to quit something.",
+      "category": {
+        "primary": "problem_solving",
+        "secondary": [
+          "emotional"
+        ]
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "give_up",
+      "definition_es": "Dejar de intentar o renunciar a algo. Ejemplo: '¡No te rindas! Sigue intentando.'"
+    },
+    {
+      "base": "look after",
+      "variants": [
+        "look after",
+        "looks after",
+        "looked after",
+        "looking after"
+      ],
+      "examples": [
+        "Can you look after my dog this weekend?",
+        "She looks after her little brother.",
+        "Who will look after the house while you're away?"
+      ],
+      "definition": "To take care of someone or something.",
       "category": {
         "primary": "relationships",
-        "secondary": [
-          "communication"
-        ]
-      },
-      "level": "A2",
-      "separable": false,
-      "transitivity": "intransitive",
-      "frequency": 4,
-      "token_key": "get_along",
-      "origin": "Old English 'gietan' + 'along'. To maintain a positive social relationship.",
-      "definition_es": "Llevarse bien con alguien. Ejemplo: '¿Te llevas bien con tus vecinos?'"
-    },
-    {
-      "base": "get around",
-      "variants": [
-        "get around",
-        "gets around",
-        "got around",
-        "getting around"
-      ],
-      "examples": [
-        "It's easy to get around the city by subway.",
-        "She gets around very well despite her injury.",
-        "How do you get around without a car?"
-      ],
-      "definition": "To travel or move from place to place; to manage mobility.",
-      "category": {
-        "primary": "movement",
         "secondary": [
           "daily_routine"
         ]
       },
       "level": "A2",
       "separable": false,
-      "transitivity": "intransitive",
-      "frequency": 4,
-      "token_key": "get_around",
-      "origin": "Old English 'gietan' + 'around'. To navigate or move within an area.",
-      "definition_es": "Moverse de un lugar a otro. Ejemplo: 'Es fácil moverse por la ciudad en metro.'"
-    },
-    {
-      "base": "give back",
-      "variants": [
-        "give back",
-        "gives back",
-        "gave back",
-        "giving back"
-      ],
-      "examples": [
-        "Can you give back my book when you're done?",
-        "She gave back the money she borrowed.",
-        "He gives back to his community every year."
-      ],
-      "definition": "To return something to its owner.",
-      "category": {
-        "primary": "actions",
-        "secondary": [
-          "relationships"
-        ]
-      },
-      "level": "A2",
-      "separable": true,
-      "transitivity": "transitive",
-      "frequency": 4,
-      "token_key": "give_back",
-      "origin": "Old English 'giefan' + 'back'. To return something to its original owner.",
-      "definition_es": "Devolver algo a su dueño. Ejemplo: '¿Me puedes devolver mi libro cuando termines?'"
-    },
-    {
-      "base": "give off",
-      "variants": [
-        "give off",
-        "gives off",
-        "gave off",
-        "giving off"
-      ],
-      "examples": [
-        "The candle gives off a nice smell.",
-        "The fire gave off a lot of heat.",
-        "Some plants give off a strong scent."
-      ],
-      "definition": "To produce or emit something such as heat, light, or smell.",
-      "category": {
-        "primary": "actions",
-        "secondary": []
-      },
-      "level": "A2",
-      "separable": false,
-      "transitivity": "transitive",
-      "frequency": 3,
-      "token_key": "give_off",
-      "origin": "Old English 'giefan' + 'off'. To emit or release a substance or sensation.",
-      "definition_es": "Emitir o producir algo como calor, luz u olor. Ejemplo: 'La vela emite un olor agradable.'"
-    },
-    {
-      "base": "go off",
-      "variants": [
-        "go off",
-        "goes off",
-        "went off",
-        "going off"
-      ],
-      "examples": [
-        "My alarm goes off at 6 every morning.",
-        "The fire alarm went off during lunch.",
-        "The milk went off — don't drink it."
-      ],
-      "definition": "To make a loud noise suddenly (alarm); or to go bad (food).",
-      "category": {
-        "primary": "daily_routine",
-        "secondary": [
-          "communication"
-        ]
-      },
-      "level": "A2",
-      "separable": false,
-      "transitivity": "intransitive",
-      "frequency": 4,
-      "token_key": "go_off",
-      "origin": "Old English 'gan' + 'off'. Multiple meanings: sound suddenly or become spoiled.",
-      "definition_es": "Sonar de repente (alarma); o ponerse malo (comida). Ejemplo: 'Mi alarma suena a las 6 cada mañana.'"
-    },
-    {
-      "base": "go away",
-      "variants": [
-        "go away",
-        "goes away",
-        "went away",
-        "going away"
-      ],
-      "examples": [
-        "The headache went away after I took medicine.",
-        "We're going away for the weekend.",
-        "Please go away, I need to concentrate."
-      ],
-      "definition": "To leave a place; or to disappear; or to travel for a short trip.",
-      "category": {
-        "primary": "movement",
-        "secondary": []
-      },
-      "level": "A2",
-      "separable": false,
-      "transitivity": "intransitive",
-      "frequency": 5,
-      "token_key": "go_away",
-      "origin": "Old English 'gan' + 'away'. To depart or disappear from a location.",
-      "definition_es": "Irse de un lugar; o desaparecer. Ejemplo: 'El dolor de cabeza desapareció después de tomar la medicina.'"
-    },
-    {
-      "base": "fall out",
-      "variants": [
-        "fall out",
-        "falls out",
-        "fell out",
-        "falling out"
-      ],
-      "examples": [
-        "She fell out with her best friend over money.",
-        "My key fell out of my pocket.",
-        "They fell out and stopped talking."
-      ],
-      "definition": "To have an argument with someone and stop being friendly; or to drop out of something.",
-      "category": {
-        "primary": "relationships",
-        "secondary": [
-          "communication"
-        ]
-      },
-      "level": "A2",
-      "separable": false,
-      "transitivity": "intransitive",
-      "frequency": 3,
-      "token_key": "fall_out",
-      "origin": "Old English 'feallan' + 'out'. To have a dispute or drop from a container.",
-      "definition_es": "Pelearse con alguien y dejar de ser amigos. Ejemplo: 'Ella se peleó con su mejor amiga por dinero.'"
-    },
-    {
-      "base": "hang up",
-      "variants": [
-        "hang up",
-        "hangs up",
-        "hung up",
-        "hanging up"
-      ],
-      "examples": [
-        "She hung up the phone without saying goodbye.",
-        "Hang up your coat when you come in.",
-        "Don't hang up — I have something to tell you!"
-      ],
-      "definition": "To end a phone call; or to put something on a hook or hanger.",
-      "category": {
-        "primary": "communication",
-        "secondary": [
-          "daily_routine"
-        ]
-      },
-      "level": "A2",
-      "separable": true,
-      "transitivity": "both",
-      "frequency": 4,
-      "token_key": "hang_up",
-      "origin": "Old English 'hangian' + 'up'. To terminate a call or place on a hook.",
-      "definition_es": "Colgar el teléfono; o colgar algo en un gancho. Ejemplo: 'Ella colgó el teléfono sin despedirse.'"
-    },
-    {
-      "base": "hold on",
-      "variants": [
-        "hold on",
-        "holds on",
-        "held on",
-        "holding on"
-      ],
-      "examples": [
-        "Hold on, let me check my calendar.",
-        "She held on to the railing going down the stairs.",
-        "Hold on a second — I'll be right back."
-      ],
-      "definition": "To wait; or to grasp something tightly.",
-      "category": {
-        "primary": "communication",
-        "secondary": [
-          "actions"
-        ]
-      },
-      "level": "A2",
-      "separable": false,
-      "transitivity": "intransitive",
-      "frequency": 5,
-      "token_key": "hold_on",
-      "origin": "Old English 'healdan' + 'on'. To wait or maintain grip on something.",
-      "definition_es": "Esperar un momento; o agarrar algo fuerte. Ejemplo: 'Espera, voy a revisar mi calendario.'"
-    },
-    {
-      "base": "look up",
-      "variants": [
-        "look up",
-        "looks up",
-        "looked up",
-        "looking up"
-      ],
-      "examples": [
-        "Look up the word in the dictionary.",
-        "She looked up the address online.",
-        "Things are looking up since he got a new job."
-      ],
-      "definition": "To search for information in a reference; or for a situation to improve.",
-      "category": {
-        "primary": "work_study",
-        "secondary": [
-          "problem_solving"
-        ]
-      },
-      "level": "A2",
-      "separable": true,
-      "transitivity": "transitive",
-      "frequency": 4,
-      "token_key": "look_up",
-      "origin": "Old English 'locian' + 'up'. To search for information or improve.",
-      "definition_es": "Buscar información en un diccionario o en línea. Ejemplo: 'Busca la palabra en el diccionario.'"
-    },
-    {
-      "base": "look forward to",
-      "variants": [
-        "look forward to",
-        "looks forward to",
-        "looked forward to",
-        "looking forward to"
-      ],
-      "examples": [
-        "I'm looking forward to the weekend.",
-        "She looks forward to seeing her family.",
-        "We're all looking forward to your visit!"
-      ],
-      "definition": "To feel excited and happy about something that will happen in the future.",
-      "category": {
-        "primary": "communication",
-        "secondary": [
-          "relationships"
-        ]
-      },
-      "level": "A2",
-      "separable": false,
       "transitivity": "transitive",
       "frequency": 5,
-      "token_key": "look_forward_to",
-      "origin": "Old English 'locian' + 'forward' + 'to'. To anticipate with pleasure.",
-      "definition_es": "Tener ganas de algo que va a pasar. Ejemplo: 'Tengo muchas ganas de que llegue el fin de semana.'"
-    },
-    {
-      "base": "carry on",
-      "variants": [
-        "carry on",
-        "carries on",
-        "carried on",
-        "carrying on"
-      ],
-      "examples": [
-        "Please carry on with your work.",
-        "She carried on studying even when she was tired.",
-        "They carried on talking for hours."
-      ],
-      "definition": "To continue doing something.",
-      "category": {
-        "primary": "work_study",
-        "secondary": [
-          "actions"
-        ]
-      },
-      "level": "A2",
-      "separable": false,
-      "transitivity": "intransitive",
-      "frequency": 4,
-      "token_key": "carry_on",
-      "origin": "Old French 'carier' + 'on'. To continue an activity without stopping.",
-      "definition_es": "Continuar haciendo algo. Ejemplo: 'Por favor continúa con tu trabajo.'"
+      "token_key": "look_after",
+      "definition_es": "Cuidar a alguien o algo. Ejemplo: '¿Puedes cuidar mi perro este fin de semana?'"
     },
     {
       "base": "find out",
@@ -762,15 +152,15 @@
         "finding out"
       ],
       "examples": [
-        "Did you find out what time the party starts?",
-        "She found out the truth about her missing keys.",
-        "I need to find out more about this course."
+        "I found out the truth yesterday.",
+        "Let's find out what happened.",
+        "She found out about the party."
       ],
-      "definition": "To discover or learn new information through research or experience.",
+      "definition": "To discover or learn information.",
       "category": {
-        "primary": "problem_solving",
+        "primary": "communication",
         "secondary": [
-          "work_study"
+          "problem_solving"
         ]
       },
       "level": "A2",
@@ -778,23 +168,129 @@
       "transitivity": "transitive",
       "frequency": 5,
       "token_key": "find_out",
-      "origin": "Old English 'findan' + 'out'. To discover information not previously known.",
-      "definition_es": "Descubrir o enterarse de algo. Ejemplo: '¿Averiguaste a qué hora empieza la fiesta?'"
+      "definition_es": "Descubrir o enterarse de información. Ejemplo: 'Descubrí la verdad ayer.'"
     },
     {
-      "base": "drop off",
+      "base": "turn on",
       "variants": [
-        "drop off",
-        "drops off",
-        "dropped off",
-        "dropping off"
+        "turn on",
+        "turns on",
+        "turned on",
+        "turning on"
       ],
       "examples": [
-        "Can you drop me off at the station?",
-        "She drops her kids off at school every morning.",
-        "He dropped off the package at the post office."
+        "Please turn on the lights.",
+        "She turned on the TV.",
+        "Can you turn on the heater?"
       ],
-      "definition": "To take someone or deliver something to a place before continuing.",
+      "definition": "To activate or start a device.",
+      "category": {
+        "primary": "technology",
+        "secondary": [
+          "daily_routine"
+        ]
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "turn_on",
+      "definition_es": "Encender o activar un dispositivo. Ejemplo: 'Por favor enciende las luces.'"
+    },
+    {
+      "base": "turn off",
+      "variants": [
+        "turn off",
+        "turns off",
+        "turned off",
+        "turning off"
+      ],
+      "examples": [
+        "Don't forget to turn off the computer.",
+        "He turned off the radio.",
+        "Turn off your phone during the movie."
+      ],
+      "definition": "To deactivate or stop a device.",
+      "category": {
+        "primary": "technology",
+        "secondary": [
+          "daily_routine"
+        ]
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "turn_off",
+      "definition_es": "Apagar o desactivar un dispositivo. Ejemplo: 'No olvides apagar la computadora.'"
+    },
+    {
+      "base": "pick up",
+      "variants": [
+        "pick up",
+        "picks up",
+        "picked up",
+        "picking up"
+      ],
+      "examples": [
+        "Pick up your clothes from the floor.",
+        "I'll pick you up at 8 PM.",
+        "She picked up the phone."
+      ],
+      "definition": "To lift something; or to collect someone/something.",
+      "category": {
+        "primary": "actions",
+        "secondary": [
+          "movement"
+        ]
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "pick_up",
+      "definition_es": "Levantar algo; o recoger a alguien/algo. Ejemplo: 'Recoge tu ropa del piso.'"
+    },
+    {
+      "base": "put on",
+      "variants": [
+        "put on",
+        "puts on",
+        "putting on"
+      ],
+      "examples": [
+        "Put on your jacket, it's cold outside.",
+        "She put on her shoes.",
+        "Don't forget to put on sunscreen."
+      ],
+      "definition": "To dress in or wear something.",
+      "category": {
+        "primary": "daily_routine",
+        "secondary": [
+          "actions"
+        ]
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "put_on",
+      "definition_es": "Ponerse o vestirse con algo. Ejemplo: 'Ponte el abrigo, hace frío afuera.'"
+    },
+    {
+      "base": "take off",
+      "variants": [
+        "take off",
+        "takes off",
+        "took off",
+        "taking off"
+      ],
+      "examples": [
+        "Take off your shoes before entering.",
+        "The plane took off on time.",
+        "He took off his hat."
+      ],
+      "definition": "To remove clothing; or (for planes) to leave the ground.",
       "category": {
         "primary": "movement",
         "secondary": [
@@ -805,37 +301,62 @@
       "separable": true,
       "transitivity": "transitive",
       "frequency": 5,
-      "token_key": "drop_off",
-      "origin": "Old English 'droppian' + 'off'. To leave someone or deliver something at a location.",
-      "definition_es": "Dejar a alguien o entregar algo en un lugar. Ejemplo: '¿Me puedes dejar en la estación?'"
+      "token_key": "take_off",
+      "definition_es": "Quitarse ropa; o (para aviones) despegar. Ejemplo: 'Quítate los zapatos antes de entrar.'"
     },
     {
-      "base": "fill in",
+      "base": "sit down",
       "variants": [
-        "fill in",
-        "fills in",
-        "filled in",
-        "filling in"
+        "sit down",
+        "sits down",
+        "sat down",
+        "sitting down"
       ],
       "examples": [
-        "Please fill in this form with your name and address.",
-        "She filled in for her sick colleague.",
-        "Fill in the blanks with the correct word."
+        "Please sit down and relax.",
+        "She sat down on the bench.",
+        "Let's sit down and talk."
       ],
-      "definition": "To complete a form or document; or to substitute for someone.",
+      "definition": "To lower your body into a sitting position.",
       "category": {
-        "primary": "work_study",
+        "primary": "movement",
         "secondary": [
           "daily_routine"
         ]
       },
       "level": "A2",
-      "separable": true,
-      "transitivity": "transitive",
-      "frequency": 4,
-      "token_key": "fill_in",
-      "origin": "Old English 'fyllan' + 'in'. To complete blank spaces on a document.",
-      "definition_es": "Completar un formulario; o reemplazar a alguien. Ejemplo: 'Por favor rellena este formulario con tu nombre y dirección.'"
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "sit_down",
+      "definition_es": "Sentarse. Ejemplo: 'Por favor siéntate y relájate.'"
+    },
+    {
+      "base": "stand up",
+      "variants": [
+        "stand up",
+        "stands up",
+        "stood up",
+        "standing up"
+      ],
+      "examples": [
+        "Everyone stood up when the boss entered.",
+        "Stand up straight!",
+        "He stood up to leave."
+      ],
+      "definition": "To rise to a standing position.",
+      "category": {
+        "primary": "movement",
+        "secondary": [
+          "daily_routine"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "stand_up",
+      "definition_es": "Ponerse de pie. Ejemplo: 'Todos se pusieron de pie cuando entró el jefe.'"
     },
     {
       "base": "throw away",
@@ -846,15 +367,15 @@
         "throwing away"
       ],
       "examples": [
-        "Don't throw away those old magazines.",
-        "She threw away her broken umbrella.",
-        "He always throws away his receipts."
+        "Don't throw away that paper!",
+        "She threw away the old magazines.",
+        "We should throw away this broken toy."
       ],
-      "definition": "To put something in the trash; to discard or dispose of something.",
+      "definition": "To discard or put in the trash.",
       "category": {
-        "primary": "daily_routine",
+        "primary": "actions",
         "secondary": [
-          "actions"
+          "daily_routine"
         ]
       },
       "level": "A2",
@@ -862,8 +383,142 @@
       "transitivity": "transitive",
       "frequency": 4,
       "token_key": "throw_away",
-      "origin": "Old English 'thrawan' + 'away'. To discard or dispose of something.",
-      "definition_es": "Tirar algo a la basura. Ejemplo: 'No tires esas revistas viejas.'"
+      "definition_es": "Tirar a la basura o descartar. Ejemplo: '¡No tires ese papel!'"
+    },
+    {
+      "base": "fill out",
+      "variants": [
+        "fill out",
+        "fills out",
+        "filled out",
+        "filling out"
+      ],
+      "examples": [
+        "Please fill out this form.",
+        "I filled out the application yesterday.",
+        "You need to fill out all the fields."
+      ],
+      "definition": "To complete a form or document.",
+      "category": {
+        "primary": "work_study",
+        "secondary": [
+          "communication"
+        ]
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "fill_out",
+      "definition_es": "Completar un formulario o documento. Ejemplo: 'Por favor completa este formulario.'"
+    },
+    {
+      "base": "work out",
+      "variants": [
+        "work out",
+        "works out",
+        "worked out",
+        "working out"
+      ],
+      "examples": [
+        "I work out at the gym every morning.",
+        "The plan didn't work out as expected.",
+        "Let's work out a solution together."
+      ],
+      "definition": "To exercise; or to find a solution; or to succeed.",
+      "category": {
+        "primary": "health",
+        "secondary": [
+          "problem_solving"
+        ]
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "work_out",
+      "definition_es": "Ejercitarse; o encontrar una solución; o resultar bien. Ejemplo: 'Hago ejercicio en el gimnasio cada mañana.'"
+    },
+    {
+      "base": "hang out",
+      "variants": [
+        "hang out",
+        "hangs out",
+        "hung out",
+        "hanging out"
+      ],
+      "examples": [
+        "Let's hang out this weekend!",
+        "She hangs out with her friends after school.",
+        "We hung out at the café yesterday."
+      ],
+      "definition": "To spend time socially (informal).",
+      "category": {
+        "primary": "social",
+        "secondary": [
+          "relationships"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "hang_out",
+      "definition_es": "Pasar tiempo socialmente (informal). Ejemplo: '¡Pasemos tiempo juntos este fin de semana!'"
+    },
+    {
+      "base": "come over",
+      "variants": [
+        "come over",
+        "comes over",
+        "came over",
+        "coming over"
+      ],
+      "examples": [
+        "Do you want to come over this weekend?",
+        "My friends are coming over for dinner tonight.",
+        "She came over to help me with my homework."
+      ],
+      "definition": "To visit someone at their home.",
+      "category": {
+        "primary": "social",
+        "secondary": [
+          "relationships"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "come_over",
+      "definition_es": "Visitar a alguien en su casa. Ejemplo: '¿Quieres venir este fin de semana?'"
+    },
+    {
+      "base": "come along",
+      "variants": [
+        "come along",
+        "comes along",
+        "came along",
+        "coming along"
+      ],
+      "examples": [
+        "Why don't you come along with us to the party?",
+        "How is your English coming along?",
+        "Come along, we're going to be late!"
+      ],
+      "definition": "To accompany someone; or to make progress; or to hurry (imperative).",
+      "category": {
+        "primary": "social",
+        "secondary": [
+          "movement"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "come_along",
+      "definition_es": "Acompañar a alguien; o progresar; o apurarse (imperativo). Ejemplo: '¿Por qué no vienes con nosotros a la fiesta?'"
     },
     {
       "base": "show up",
@@ -874,15 +529,15 @@
         "showing up"
       ],
       "examples": [
-        "He never shows up on time.",
-        "She showed up at the party with flowers.",
-        "Only five people showed up to the meeting."
+        "He didn't show up to the meeting.",
+        "She always shows up on time.",
+        "Will you show up to the party?"
       ],
-      "definition": "To arrive at a place, especially when expected.",
+      "definition": "To arrive or appear, especially unexpectedly.",
       "category": {
-        "primary": "movement",
+        "primary": "social",
         "secondary": [
-          "communication"
+          "movement"
         ]
       },
       "level": "A2",
@@ -890,120 +545,34 @@
       "transitivity": "intransitive",
       "frequency": 4,
       "token_key": "show_up",
-      "origin": "Modern English. To appear or arrive at a place.",
-      "definition_es": "Aparecer o llegar a un lugar. Ejemplo: 'Él nunca llega a tiempo.'"
+      "definition_es": "Llegar o aparecer, especialmente inesperadamente. Ejemplo: 'Él no apareció a la reunión.'"
     },
     {
-      "base": "keep on",
+      "base": "call back",
       "variants": [
-        "keep on",
-        "keeps on",
-        "kept on",
-        "keeping on"
+        "call back",
+        "calls back",
+        "called back",
+        "calling back"
       ],
       "examples": [
-        "Keep on practicing and you will improve.",
-        "She kept on talking even after class ended.",
-        "He keeps on forgetting his keys."
+        "I'll call you back in 5 minutes.",
+        "She called back later that evening.",
+        "Can you call me back when you're free?"
       ],
-      "definition": "To continue doing something without stopping.",
-      "category": {
-        "primary": "work_study",
-        "secondary": [
-          "actions"
-        ]
-      },
-      "level": "A2",
-      "separable": false,
-      "transitivity": "intransitive",
-      "frequency": 4,
-      "token_key": "keep_on",
-      "origin": "Old English 'cepan' + 'on'. To continue an action persistently.",
-      "definition_es": "Seguir haciendo algo sin parar. Ejemplo: 'Sigue practicando y mejorarás.'"
-    },
-    {
-      "base": "turn up",
-      "variants": [
-        "turn up",
-        "turns up",
-        "turned up",
-        "turning up"
-      ],
-      "examples": [
-        "Can you turn up the volume? I can't hear.",
-        "He turned up two hours late.",
-        "Something always turns up when you need it."
-      ],
-      "definition": "To increase the volume or level; or to arrive unexpectedly.",
-      "category": {
-        "primary": "daily_routine",
-        "secondary": [
-          "communication"
-        ]
-      },
-      "level": "A2",
-      "separable": true,
-      "transitivity": "both",
-      "frequency": 4,
-      "token_key": "turn_up",
-      "origin": "Old English 'turnian' + 'up'. To increase a level or arrive unannounced.",
-      "definition_es": "Subir el volumen; o aparecer de repente. Ejemplo: '¿Puedes subir el volumen? No escucho.'"
-    },
-    {
-      "base": "turn down",
-      "variants": [
-        "turn down",
-        "turns down",
-        "turned down",
-        "turning down"
-      ],
-      "examples": [
-        "Please turn down the music — it's too loud.",
-        "She turned down the job offer.",
-        "He turned down her invitation to dinner."
-      ],
-      "definition": "To reduce the volume or level; or to refuse or reject something.",
-      "category": {
-        "primary": "daily_routine",
-        "secondary": [
-          "communication"
-        ]
-      },
-      "level": "A2",
-      "separable": true,
-      "transitivity": "transitive",
-      "frequency": 4,
-      "token_key": "turn_down",
-      "origin": "Old English 'turnian' + 'down'. To lower a level or decline an offer.",
-      "definition_es": "Bajar el volumen; o rechazar algo. Ejemplo: 'Por favor baja la música, está muy alta.'"
-    },
-    {
-      "base": "ask for",
-      "variants": [
-        "ask for",
-        "asks for",
-        "asked for",
-        "asking for"
-      ],
-      "examples": [
-        "Don't be afraid to ask for help.",
-        "She asked for a glass of water.",
-        "He asked for directions to the station."
-      ],
-      "definition": "To request something from someone.",
+      "definition": "To return a phone call.",
       "category": {
         "primary": "communication",
         "secondary": [
-          "daily_routine"
+          "technology"
         ]
       },
       "level": "A2",
-      "separable": false,
+      "separable": true,
       "transitivity": "transitive",
-      "frequency": 5,
-      "token_key": "ask_for",
-      "origin": "Old English 'ascian' + 'for'. To make a request for something.",
-      "definition_es": "Pedir algo a alguien. Ejemplo: 'No tengas miedo de pedir ayuda.'"
+      "frequency": 4,
+      "token_key": "call_back",
+      "definition_es": "Devolver una llamada telefónica. Ejemplo: 'Te llamaré de vuelta en 5 minutos.'"
     },
     {
       "base": "pay for",
@@ -1030,8 +599,465 @@
       "transitivity": "transitive",
       "frequency": 5,
       "token_key": "pay_for",
-      "origin": "Old English 'paegan' + 'for'. To exchange money for a good or service.",
       "definition_es": "Dar dinero a cambio de algo. Ejemplo: '¿Cómo desea pagar esto?'"
+    },
+    {
+      "base": "go on",
+      "variants": [
+        "go on",
+        "goes on",
+        "went on",
+        "going on"
+      ],
+      "examples": [
+        "What's going on here?",
+        "The show must go on.",
+        "Please go on, I'm listening."
+      ],
+      "definition": "To continue; or to happen.",
+      "category": {
+        "primary": "actions",
+        "secondary": [
+          "communication"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "go_on",
+      "definition_es": "Continuar; o suceder. Ejemplo: '¿Qué está pasando aquí?'"
+    },
+    {
+      "base": "look for",
+      "variants": [
+        "look for",
+        "looks for",
+        "looked for",
+        "looking for"
+      ],
+      "examples": [
+        "I'm looking for my keys.",
+        "She's looking for a new job.",
+        "What are you looking for?"
+      ],
+      "definition": "To search for something or someone.",
+      "category": {
+        "primary": "actions",
+        "secondary": [
+          "problem_solving"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "look_for",
+      "definition_es": "Buscar algo o alguien. Ejemplo: 'Estoy buscando mis llaves.'"
+    },
+    {
+      "base": "get on",
+      "variants": [
+        "get on",
+        "gets on",
+        "got on",
+        "getting on"
+      ],
+      "examples": [
+        "We need to get on the bus now.",
+        "She got on the train at 8 AM.",
+        "Let's get on with the meeting."
+      ],
+      "definition": "To board a vehicle; or to continue with something.",
+      "category": {
+        "primary": "movement",
+        "secondary": [
+          "daily_routine"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "get_on",
+      "definition_es": "Subirse a un vehículo; o continuar con algo. Ejemplo: 'Necesitamos subir al autobús ahora.'"
+    },
+    {
+      "base": "get off",
+      "variants": [
+        "get off",
+        "gets off",
+        "got off",
+        "getting off"
+      ],
+      "examples": [
+        "I get off work at 6 PM.",
+        "Get off the bus at the next stop.",
+        "She got off the plane tired."
+      ],
+      "definition": "To leave a vehicle; or to finish work.",
+      "category": {
+        "primary": "movement",
+        "secondary": [
+          "work_study"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "get_off",
+      "definition_es": "Bajarse de un vehículo; o salir del trabajo. Ejemplo: 'Salgo del trabajo a las 6 PM.'"
+    },
+    {
+      "base": "come in",
+      "variants": [
+        "come in",
+        "comes in",
+        "came in",
+        "coming in"
+      ],
+      "examples": [
+        "Come in! The door is open.",
+        "She came in late to the meeting.",
+        "May I come in?"
+      ],
+      "definition": "To enter a place.",
+      "category": {
+        "primary": "movement",
+        "secondary": [
+          "daily_routine"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "come_in",
+      "definition_es": "Entrar a un lugar. Ejemplo: '¡Pasa! La puerta está abierta.'"
+    },
+    {
+      "base": "go out",
+      "variants": [
+        "go out",
+        "goes out",
+        "went out",
+        "going out"
+      ],
+      "examples": [
+        "Let's go out for dinner tonight.",
+        "The fire went out.",
+        "Are you going out this weekend?"
+      ],
+      "definition": "To leave home for social activities; or to stop burning.",
+      "category": {
+        "primary": "social",
+        "secondary": [
+          "movement"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "go_out",
+      "definition_es": "Salir de casa para actividades sociales; o apagarse. Ejemplo: 'Salgamos a cenar esta noche.'"
+    },
+    {
+      "base": "take care",
+      "variants": [
+        "take care",
+        "takes care",
+        "took care",
+        "taking care"
+      ],
+      "examples": [
+        "Take care! See you soon.",
+        "She takes care of her grandmother.",
+        "I'll take care of it."
+      ],
+      "definition": "To be careful; or to look after someone/something.",
+      "category": {
+        "primary": "relationships",
+        "secondary": [
+          "daily_routine"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "take_care",
+      "definition_es": "Cuidarse; o cuidar a alguien/algo. Ejemplo: '¡Cuídate! Nos vemos pronto.'"
+    },
+    {
+      "base": "break down",
+      "variants": [
+        "break down",
+        "breaks down",
+        "broke down",
+        "breaking down"
+      ],
+      "examples": [
+        "My car broke down on the highway.",
+        "The machine broke down again.",
+        "She broke down in tears."
+      ],
+      "definition": "To stop working (machines); or to lose emotional control.",
+      "category": {
+        "primary": "problems",
+        "secondary": [
+          "emotional"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "break_down",
+      "definition_es": "Descomponerse (máquinas); o perder el control emocional. Ejemplo: 'Mi auto se descompuso en la autopista.'"
+    },
+    {
+      "base": "set up",
+      "variants": [
+        "set up",
+        "sets up",
+        "setting up"
+      ],
+      "examples": [
+        "Let's set up a meeting for next week.",
+        "He set up his own business.",
+        "Can you help me set up the tent?"
+      ],
+      "definition": "To arrange or organize something; or to establish.",
+      "category": {
+        "primary": "work_study",
+        "secondary": [
+          "actions"
+        ]
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "set_up",
+      "definition_es": "Arreglar u organizar algo; o establecer. Ejemplo: 'Programemos una reunión para la próxima semana.'"
+    },
+    {
+      "base": "check out",
+      "variants": [
+        "check out",
+        "checks out",
+        "checked out",
+        "checking out"
+      ],
+      "examples": [
+        "We need to check out of the hotel by 11 AM.",
+        "Check out this new app!",
+        "I'll check it out later."
+      ],
+      "definition": "To leave a hotel after staying; or to examine something (informal).",
+      "category": {
+        "primary": "daily_routine",
+        "secondary": [
+          "actions"
+        ]
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "check_out",
+      "definition_es": "Salir de un hotel después de hospedarse; o examinar algo (informal). Ejemplo: 'Tenemos que salir del hotel a las 11 AM.'"
+    },
+    {
+      "base": "run out",
+      "variants": [
+        "run out",
+        "runs out",
+        "ran out",
+        "running out"
+      ],
+      "examples": [
+        "We're running out of time!",
+        "The store ran out of milk.",
+        "Don't let the battery run out."
+      ],
+      "definition": "To use all of something; to have no more left.",
+      "category": {
+        "primary": "problem_solving",
+        "secondary": [
+          "daily_routine"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "run_out",
+      "definition_es": "Agotarse; no tener más. Ejemplo: '¡Se nos está acabando el tiempo!'"
+    },
+    {
+      "base": "bring back",
+      "variants": [
+        "bring back",
+        "brings back",
+        "brought back",
+        "bringing back"
+      ],
+      "examples": [
+        "This song brings back memories.",
+        "Please bring back my book tomorrow.",
+        "The store will bring back the old design."
+      ],
+      "definition": "To return something; or to cause someone to remember.",
+      "category": {
+        "primary": "actions",
+        "secondary": [
+          "emotional"
+        ]
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "bring_back",
+      "definition_es": "Devolver algo; o hacer que alguien recuerde. Ejemplo: 'Esta canción trae recuerdos.'"
+    },
+    {
+      "base": "grow up",
+      "variants": [
+        "grow up",
+        "grows up",
+        "grew up",
+        "growing up"
+      ],
+      "examples": [
+        "I grew up in a small town.",
+        "Where did you grow up?",
+        "Children grow up so fast."
+      ],
+      "definition": "To develop from a child to an adult.",
+      "category": {
+        "primary": "relationships",
+        "secondary": [
+          "daily_routine"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "grow_up",
+      "definition_es": "Crecer de niño a adulto. Ejemplo: 'Crecí en un pueblo pequeño.'"
+    },
+    {
+      "base": "go back",
+      "variants": [
+        "go back",
+        "goes back",
+        "went back",
+        "going back"
+      ],
+      "examples": [
+        "I want to go back home.",
+        "Let's go back to the beginning.",
+        "She went back to work after lunch."
+      ],
+      "definition": "To return to a place or point.",
+      "category": {
+        "primary": "movement",
+        "secondary": [
+          "daily_routine"
+        ]
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "go_back",
+      "definition_es": "Volver a un lugar o punto. Ejemplo: 'Quiero volver a casa.'"
+    },
+    {
+      "base": "write down",
+      "variants": [
+        "write down",
+        "writes down",
+        "wrote down",
+        "writing down"
+      ],
+      "examples": [
+        "Write down your phone number, please.",
+        "I wrote down the important points.",
+        "Don't forget to write it down."
+      ],
+      "definition": "To record something in writing.",
+      "category": {
+        "primary": "work_study",
+        "secondary": [
+          "communication"
+        ]
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "write_down",
+      "definition_es": "Anotar o escribir algo. Ejemplo: 'Escribe tu número de teléfono, por favor.'"
+    },
+    {
+      "base": "sign up",
+      "variants": [
+        "sign up",
+        "signs up",
+        "signed up",
+        "signing up"
+      ],
+      "examples": [
+        "I signed up for a yoga class.",
+        "You need to sign up online.",
+        "She's signing up for the marathon."
+      ],
+      "definition": "To register or enroll for something.",
+      "category": {
+        "primary": "work_study",
+        "secondary": [
+          "actions"
+        ]
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "sign_up",
+      "definition_es": "Registrarse o inscribirse en algo. Ejemplo: 'Me inscribí en una clase de yoga.'"
+    },
+    {
+      "base": "figure out",
+      "variants": [
+        "figure out",
+        "figures out",
+        "figured out",
+        "figuring out"
+      ],
+      "examples": [
+        "I can't figure out this math problem.",
+        "She finally figured out the answer.",
+        "Let's try to figure it out together."
+      ],
+      "definition": "To understand or solve something.",
+      "category": {
+        "primary": "problem_solving",
+        "secondary": [
+          "work_study"
+        ]
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "figure_out",
+      "definition_es": "Entender o resolver algo. Ejemplo: 'No puedo resolver este problema de matemáticas.'"
     }
   ]
 }

@@ -299,6 +299,9 @@
           <button type="button" id="btnImportJSON">Cargar JSON</button>
           <input id="importJsonFile" type="file" accept="application/json,.json" style="display:none;" />
         </div>
+        <div style="margin:-4px 0 12px 0;padding:10px 12px;border-radius:8px;border:1px solid #f6c96f;background:#fff7e6;color:#8a5a00;font-size:.92rem;">
+          Advertencia: al activar un archivo recibido, este solo podra verse en ese mismo equipo.
+        </div>
         <div id="exportStatusMessage" class="mini" style="margin:-6px 0 12px 0;color:#b54708;display:none;font-weight:600;"></div>
         <div id="exportPreview" class="preview"></div>
         <div class="mini" style="margin:18px 0 0 0;color:#444">
@@ -861,10 +864,80 @@ document.addEventListener('DOMContentLoaded', function() {
     if (wfAdvMean) wfAdvMean.value = normalizeOrNull(wfAdvMean.value);
   }
 
+  const wordFamilyPresets = {
+    create: {
+      roots: ["create", "creation", "creative", "creatively"],
+      root: "create",
+      noun: "creation",
+      nounCtx: "result",
+      nounMean: "Acto o proceso de crear",
+      verb: "create",
+      verbCtx: "verbo_regular",
+      verbMean: "Crear o producir algo",
+      adj: "creative",
+      adjCtx: "quality",
+      adjMean: "Que tiene creatividad",
+      adv: "creatively",
+      advCtx: "manner",
+      advMean: "De manera creativa"
+    },
+    act: {
+      roots: ["act", "action", "active", "actively"],
+      root: "act",
+      noun: "action",
+      nounCtx: "result",
+      nounMean: "Accion o acto realizado",
+      verb: "act",
+      verbCtx: "verbo_regular",
+      verbMean: "Actuar o realizar una accion",
+      adj: "active",
+      adjCtx: "quality",
+      adjMean: "Que realiza acciones",
+      adv: "actively",
+      advCtx: "manner",
+      advMean: "De forma activa"
+    }
+  };
+
+  function getWordFamilyPreset(word) {
+    const normalized = (word || '').trim().toLowerCase();
+    if (!normalized) return null;
+    return Object.values(wordFamilyPresets).find(preset =>
+      preset.roots.includes(normalized)
+    ) || null;
+  }
+
+  function applyWordFamilyPreset(preset) {
+    if (!preset) return;
+    if (wfRoot) wfRoot.value = preset.root;
+    if (wfNoun) wfNoun.value = preset.noun;
+    if (wfNounCtx) wfNounCtx.value = preset.nounCtx;
+    if (wfNounMean) wfNounMean.value = preset.nounMean;
+    if (wfVerb) wfVerb.value = preset.verb;
+    if (wfVerbCtx) wfVerbCtx.value = preset.verbCtx;
+    if (wfVerbMean) wfVerbMean.value = preset.verbMean;
+    if (wfAdj) wfAdj.value = preset.adj;
+    if (wfAdjCtx) wfAdjCtx.value = preset.adjCtx;
+    if (wfAdjMean) wfAdjMean.value = preset.adjMean;
+    if (wfAdv) wfAdv.value = preset.adv;
+    if (wfAdvCtx) wfAdvCtx.value = preset.advCtx;
+    if (wfAdvMean) wfAdvMean.value = preset.advMean;
+  }
+
   function autocompleteWordFamily(sourceValue) {
     const word = (sourceValue || '').trim().toLowerCase();
     if (!word) {
       if (wfStatus) wfStatus.textContent = "";
+      return;
+    }
+
+    const preset = getWordFamilyPreset(word);
+    if (preset) {
+      applyWordFamilyPreset(preset);
+      if (wfStatus) {
+        wfStatus.textContent = `✔ Word family sugerida por raiz: ${preset.root}`;
+        wfStatus.style.color = '#0b5fff';
+      }
       return;
     }
 
@@ -1164,6 +1237,7 @@ document.addEventListener('DOMContentLoaded', function() {
   const btnAddGrammar = document.getElementById("btnAddGrammar");
   if (btnAddGrammar) {
     btnAddGrammar.addEventListener("click", function() {
+      const sectionTitle = document.getElementById("g_title")?.value.trim();
       const sentence = document.getElementById("g_sentence").value.trim();
       const explanation = document.getElementById("g_explanation").value.trim();
       const preview = document.getElementById("grammarPreview");
@@ -1176,7 +1250,9 @@ document.addEventListener('DOMContentLoaded', function() {
       // Si hay tokenización en el preview, usarla; si no, usar texto plano
       const tokenizedContent = preview.innerHTML.trim() !== '' ? preview.innerHTML : sentence;
       
-      div.innerHTML = `<button class="delete-btn">×</button>` + tokenizedContent +
+      div.innerHTML = `<button class="delete-btn">×</button>` +
+        (sectionTitle ? `<div style='font-weight:600;color:#0b5fff;margin-bottom:6px;'>${sectionTitle}</div>` : "") +
+        tokenizedContent +
         (explanation ? ` | <span style='color:#16A085;font-weight:500;'>Explicación:</span> <i>${explanation}</i>` : "");
       
       document.getElementById("grammarList").appendChild(div);
@@ -1201,6 +1277,7 @@ document.addEventListener('DOMContentLoaded', function() {
   const btnAddParagraph = document.getElementById("btnAddParagraph");
   if (btnAddParagraph) {
     btnAddParagraph.addEventListener("click", function() {
+      const sectionTitle = document.getElementById("paragraph_title")?.value.trim();
       const text = document.getElementById("paragraphInput").value.trim();
       const preview = document.getElementById("paragraphPreview");
       
@@ -1210,7 +1287,9 @@ document.addEventListener('DOMContentLoaded', function() {
       div.className = "item";
       
       const tokenizedContent = preview.innerHTML.trim() !== '' ? preview.innerHTML : text;
-      div.innerHTML = `<button class="delete-btn">×</button>` + tokenizedContent;
+      div.innerHTML = `<button class="delete-btn">×</button>` +
+        (sectionTitle ? `<div style='font-weight:600;color:#0b5fff;margin-bottom:6px;'>${sectionTitle}</div>` : "") +
+        tokenizedContent;
       
       document.getElementById("paragraphList").appendChild(div);
       
@@ -1232,6 +1311,7 @@ document.addEventListener('DOMContentLoaded', function() {
   const btnAddConversation = document.getElementById("btnAddConversation");
   if (btnAddConversation) {
     btnAddConversation.addEventListener("click", function() {
+      const sectionTitle = document.getElementById("conversation_title")?.value.trim();
       const text = document.getElementById("conversationInput").value.trim();
       const preview = document.getElementById("conversationPreview");
       
@@ -1241,7 +1321,9 @@ document.addEventListener('DOMContentLoaded', function() {
       div.className = "item";
       
       const tokenizedContent = preview.innerHTML.trim() !== '' ? preview.innerHTML : text;
-      div.innerHTML = `<button class="delete-btn">×</button>` + tokenizedContent;
+      div.innerHTML = `<button class="delete-btn">×</button>` +
+        (sectionTitle ? `<div style='font-weight:600;color:#0b5fff;margin-bottom:6px;'>${sectionTitle}</div>` : "") +
+        tokenizedContent;
       
       document.getElementById("conversationList").appendChild(div);
       

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-B1",
-    "total_entries": 40,
+    "total_entries": 42,
     "structure": "Professional scalable architecture",
     "optimized_for": [
       "Web tokenization",
@@ -1181,6 +1181,60 @@
       "token_key": "take_up",
       "origin": "Old English 'tacan' + 'up'. To begin a hobby or occupy time and resources.",
       "definition_es": "Empezar un nuevo pasatiempo o actividad; u ocupar espacio o tiempo. Ejemplo: 'Ella empezó a practicar yoga después de mudarse a una nueva ciudad.'"
+    },
+    {
+      "base": "drop in",
+      "variants": [
+        "drop in",
+        "drops in",
+        "dropped in",
+        "dropping in"
+      ],
+      "examples": [
+        "Feel free to drop in anytime you're in the neighborhood.",
+        "I dropped in to see how she was doing.",
+        "My neighbor often drops in for coffee."
+      ],
+      "definition": "To visit someone casually and without prior arrangement.",
+      "category": {
+        "primary": "social",
+        "secondary": [
+          "relationships"
+        ]
+      },
+      "level": "B1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "drop_in",
+      "definition_es": "Visitar a alguien de manera informal y sin previo aviso. Ejemplo: 'No dudes en pasar cuando estÃ©s en el barrio.'"
+    },
+    {
+      "base": "show around",
+      "variants": [
+        "show around",
+        "shows around",
+        "showed around",
+        "showing around"
+      ],
+      "examples": [
+        "Let me show you around the office.",
+        "The tour guide showed us around the museum.",
+        "Can someone show the new student around the school?"
+      ],
+      "definition": "To give someone a tour of a place.",
+      "category": {
+        "primary": "social",
+        "secondary": [
+          "work_study"
+        ]
+      },
+      "level": "B1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "show_around",
+      "definition_es": "Dar un recorrido a alguien por un lugar. Ej emplo: 'Déjame mostrarte la oficina.'"
     }
   ]
 }

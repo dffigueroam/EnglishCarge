@@ -709,7 +709,7 @@ if (typeof require !== 'undefined') {
       adjective: { bg: "#a35768", text: "#ffffff" },
       adverb: { bg: "#16A085", text: "#ffffff" },
       pronoun: { bg: "#34495E", text: "#ffffff" },
-      preposition: { bg: "#FF8C42", text: "#ffffff" },
+      preposition: { bg: "#6fa8dc", text: "#0b1f33" },
       phrasal: { bg: "#39FF14", text: "#000000" },
       modal: { bg: "#b34e0b", text: "#ffffff" },
       interrogative: { bg: "#7B68EE", text: "#ffffff" },
@@ -1030,6 +1030,7 @@ if (typeof require !== 'undefined') {
 
     #colorGuideBar {
       display: flex;
+      flex-wrap: wrap;
       gap: 18px;
       align-items: center;
       justify-content: flex-start;
@@ -1037,13 +1038,12 @@ if (typeof require !== 'undefined') {
       margin: 0 0 10px 0;
       overflow-x: auto;
       border-bottom: 1.5px solid #e0e6f0;
-      flex-wrap: nowrap;
       position: sticky;
       top: 0;
       background: white;
       z-index: 999;
       box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-      white-space: nowrap;
+      white-space: normal;
     }
 
     #colorGuideBar .legend-item {
@@ -1721,6 +1721,47 @@ if (typeof require !== 'undefined') {
       transform: scale(0.95);
     }
 
+    .pronunciation-speed-control {
+      position: fixed;
+      right: 30px;
+      bottom: 104px;
+      z-index: 9998;
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid #d7deeb;
+      border-radius: 10px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+      padding: 10px 12px;
+      min-width: 220px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .pronunciation-speed-control label {
+      font-size: 12px;
+      font-weight: 600;
+      color: #1f2937;
+    }
+
+    .pronunciation-speed-control .speed-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pronunciation-speed-control input[type="range"] {
+      width: 100%;
+      cursor: pointer;
+    }
+
+    .pronunciation-speed-value {
+      min-width: 44px;
+      text-align: right;
+      font-size: 12px;
+      font-weight: 700;
+      color: #0b5fff;
+    }
+
     @keyframes pulseStop {
       0%, 100% { box-shadow: 0 4px 12px rgba(255, 68, 68, 0.4); }
       50% { box-shadow: 0 4px 20px rgba(255, 68, 68, 0.7); }
@@ -1732,6 +1773,20 @@ if (typeof require !== 'undefined') {
 
     body.dark-mode .stop-pronunciation-btn:hover {
       background: #ff4444;
+    }
+
+    body.dark-mode .pronunciation-speed-control {
+      background: rgba(13, 17, 23, 0.96);
+      border-color: #2f3a4b;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+    }
+
+    body.dark-mode .pronunciation-speed-control label {
+      color: #c9d1d9;
+    }
+
+    body.dark-mode .pronunciation-speed-value {
+      color: #79c0ff;
     }
 
     body.dark-mode .wf-root-section,
@@ -2199,7 +2254,7 @@ if (typeof require !== 'undefined') {
 
     <div class="content">
       <!-- COLOR GUIDE INTERACTIVO -->
-      <div id="colorGuideBar">
+      <div id="colorGuideBar" style="display:flex; flex-wrap:wrap; gap:18px; align-items:center; justify-content:flex-start; padding:10px 20px 6px 20px; margin:0 0 10px 0; overflow-x:auto; border-bottom:1.5px solid #e0e6f0;">
         <div class="legend-item"><label class="color-check noun"><input type="checkbox" class="color-toggle" data-type="noun" ${colorGuide.noun !== false ? 'checked' : ''}><span class="checkmark"></span></label>Nombre</div>
         <div class="legend-item"><label class="color-check verb"><input type="checkbox" class="color-toggle" data-type="verb" ${colorGuide.verb !== false ? 'checked' : ''}><span class="checkmark"></span></label>Verbo</div>
         <div class="legend-item"><label class="color-check adjective"><input type="checkbox" class="color-toggle" data-type="adjective" ${colorGuide.adjective !== false ? 'checked' : ''}><span class="checkmark"></span></label>Adjetivo</div>
@@ -2214,6 +2269,10 @@ if (typeof require !== 'undefined') {
         <div class="legend-item"><label class="color-check article"><input type="checkbox" class="color-toggle" data-type="article" ${colorGuide.article !== false ? 'checked' : ''}><span class="checkmark"></span></label>Artículo</div>
         <div class="legend-item"><label class="color-check interjection"><input type="checkbox" class="color-toggle" data-type="interjection" ${colorGuide.interjection !== false ? 'checked' : ''}><span class="checkmark"></span></label>Interjección</div>
         <div class="legend-item"><label class="color-check unknown"><input type="checkbox" class="color-toggle" data-type="unknown" ${colorGuide.unknown !== false ? 'checked' : ''}><span class="checkmark"></span></label>Otro</div>
+      </div>
+
+      <div style="margin:0 0 12px 0;padding:10px 12px;border-radius:8px;border:1px solid #f6c96f;background:#fff7e6;color:#8a5a00;font-size:.92rem;">
+        Advertencia: al activar un archivo recibido, este solo podra verse en ese mismo equipo.
       </div>
 
       ${resolvedDescription ? `<div class="description-text"><span class="desc-label">📝 Descripción / Alcance del Contenido:</span>${escapeHtml(resolvedDescription).replace(/\n/g, '<br>')}</div>` : ''}
@@ -2381,6 +2440,14 @@ if (typeof require !== 'undefined') {
     </div>
 
     <!-- Botón flotante para detener pronunciación -->
+    <div class="pronunciation-speed-control" title="Ajusta la velocidad de pronunciación en inglés">
+      <label for="pronunciationRate">Velocidad audio inglés</label>
+      <div class="speed-row">
+        <input id="pronunciationRate" type="range" min="0.6" max="1.1" step="0.05" value="0.75" />
+        <span id="pronunciationRateValue" class="pronunciation-speed-value">0.75x</span>
+      </div>
+    </div>
+
     <button id="stopPronunciationBtn" class="stop-pronunciation-btn" title="Detener pronunciación (Esc)">
       ⏹️
     </button>
@@ -2401,6 +2468,7 @@ if (typeof require !== 'undefined') {
       <ul>
         <li><strong>Alt+T</strong>: Activa o desactiva todos los colores de la guía.</li>
         <li><strong>Esc</strong>: Detiene la pronunciación en curso.</li>
+        <li><strong>Slider "Velocidad audio inglés"</strong>: Ajusta la velocidad de lectura.</li>
         <li><strong>Click</strong> en texto en inglés resaltado: Reproduce pronunciación.</li>
         <li><strong>Click</strong> en el botón flotante "Detener pronunciación": Detiene el audio.</li>
         <li><strong>Click</strong> en "Dark Mode / Light Mode": Cambia entre modo claro y oscuro.</li>
@@ -2885,6 +2953,27 @@ if (typeof require !== 'undefined') {
 
     // Referencia al botón de detener
     const stopBtn = document.getElementById('stopPronunciationBtn');
+    const pronunciationRateInput = document.getElementById('pronunciationRate');
+    const pronunciationRateValue = document.getElementById('pronunciationRateValue');
+
+    const clampRate = (rate) => Math.min(1.1, Math.max(0.6, rate));
+    const savedRate = Number(localStorage.getItem('chargelearn_pronunciation_rate'));
+    let pronunciationRate = clampRate(Number.isFinite(savedRate) ? savedRate : 0.75);
+
+    const renderPronunciationRate = () => {
+      if (pronunciationRateInput) pronunciationRateInput.value = String(pronunciationRate);
+      if (pronunciationRateValue) pronunciationRateValue.textContent = pronunciationRate.toFixed(2) + 'x';
+    };
+
+    if (pronunciationRateInput) {
+      pronunciationRateInput.addEventListener('input', function() {
+        pronunciationRate = clampRate(Number(this.value));
+        localStorage.setItem('chargelearn_pronunciation_rate', String(pronunciationRate));
+        renderPronunciationRate();
+      });
+    }
+
+    renderPronunciationRate();
 
     // Función para detener pronunciación
     window.stopPronunciation = function() {
@@ -2925,7 +3014,7 @@ if (typeof require !== 'undefined') {
       // Crear utterance
       const utterance = new SpeechSynthesisUtterance(cleanText);
       utterance.lang = 'en-US'; // Inglés estadounidense
-      utterance.rate = 0.9; // Velocidad ligeramente más lenta para aprendizaje
+      utterance.rate = pronunciationRate;
       utterance.pitch = 1.0;
       utterance.volume = 1.0;
 

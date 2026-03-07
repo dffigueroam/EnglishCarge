@@ -1,0 +1,1214 @@
+﻿{
+    "metadata":  {
+                     "version":  "2.1-B1",
+                     "total_entries":  42,
+                     "structure":  "Professional scalable architecture",
+                     "optimized_for":  [
+                                           "Web tokenization",
+                                           "Adaptive learning",
+                                           "Fast lookup"
+                                       ],
+                     "level":  "B1",
+                     "enriched":  true,
+                     "last_update":  "2026-03-04T00:00:00.000Z",
+                     "changelog":  "v2.1: Full rebuild. Original file contained 377 fabricated entries (e.g. \u0027ask away\u0027, \u0027kick for\u0027) with identical generic definitions and grammatically wrong examples. Replaced with 40 real high-frequency B1 phrasal verbs covering work, relationships, opinions, personal development and complex communication."
+                 },
+    "taxonomy":  {
+                     "categories":  [
+                                        "communication",
+                                        "movement",
+                                        "work_study",
+                                        "relationships",
+                                        "problem_solving",
+                                        "actions",
+                                        "emotional",
+                                        "health",
+                                        "social",
+                                        "planning"
+                                    ],
+                     "levels":  [
+                                    "A1",
+                                    "A2",
+                                    "B1"
+                                ],
+                     "frequency_scale":  {
+                                             "1":  "Very rare",
+                                             "2":  "Uncommon",
+                                             "3":  "Common",
+                                             "4":  "Very common",
+                                             "5":  "High frequency / everyday use"
+                                         },
+                     "fields_explained":  {
+                                              "separable":  "Whether object can appear between verb and particle.",
+                                              "transitivity":  "Whether verb requires an object.",
+                                              "token_key":  "Optimized key for fast matching in tokenization engines."
+                                          }
+                 },
+    "detection_engine":  {
+                             "matching_strategy":  "token_key_hash",
+                             "case_sensitive":  false,
+                             "ignore_punctuation":  true,
+                             "max_ngram":  4,
+                             "description":  "Uses normalized token_key for O(1) lookup after tokenization."
+                         },
+    "adaptive_system":  {
+                            "progress_tracking":  true,
+                            "track_by":  [
+                                             "category.primary",
+                                             "level",
+                                             "frequency"
+                                         ],
+                            "recommendation_logic":  "Prioritize high-frequency and weak categories.",
+                            "spaced_repetition":  true
+                        },
+    "phrasal_verbs":  [
+                          {
+                              "base":  "bring up",
+                              "variants":  [
+                                               "bring up",
+                                               "brings up",
+                                               "brought up",
+                                               "bringing up"
+                                           ],
+                              "examples":  [
+                                               "She brought up an interesting point in the meeting.",
+                                               "I don\u0027t want to bring up the subject again — it\u0027s too sensitive.",
+                                               "He was brought up in a small town in the countryside."
+                                           ],
+                              "definition":  "To mention or introduce a topic in conversation; or to raise a child.",
+                              "category":  {
+                                               "primary":  "communication",
+                                               "secondary":  [
+                                                                 "relationships"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "bring_up",
+                              "origin":  "Old English \u0027bringan\u0027 + \u0027up\u0027. Two distinct uses: introduce a topic, or raise a child.",
+                              "definition_es":  "Mencionar un tema en una conversación; o criar a un niño. Ejemplo: \u0027Ella sacó a relucir un punto interesante en la reunión.\u0027"
+                          },
+                          {
+                              "base":  "come across",
+                              "variants":  [
+                                               "come across",
+                                               "comes across",
+                                               "came across",
+                                               "coming across"
+                                           ],
+                              "examples":  [
+                                               "I came across an old photo while cleaning my room.",
+                                               "She comes across as very confident in interviews.",
+                                               "He came across a great deal on flights to Europe."
+                                           ],
+                              "definition":  "To find or encounter something by chance; or to give a particular impression to others.",
+                              "category":  {
+                                               "primary":  "actions",
+                                               "secondary":  [
+                                                                 "communication"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "come_across",
+                              "origin":  "Old English \u0027cuman\u0027 + \u0027across\u0027. To encounter unexpectedly or project an impression.",
+                              "definition_es":  "Encontrar algo por casualidad; o dar cierta impresión. Ejemplo: \u0027Encontré una foto antigua mientras limpiaba mi cuarto.\u0027"
+                          },
+                          {
+                              "base":  "deal with",
+                              "variants":  [
+                                               "deal with",
+                                               "deals with",
+                                               "dealt with",
+                                               "dealing with"
+                                           ],
+                              "examples":  [
+                                               "She deals with customer complaints every day.",
+                                               "How do you deal with stress at work?",
+                                               "We need to deal with this problem before it gets worse."
+                                           ],
+                              "definition":  "To handle, manage, or take action on a problem or situation.",
+                              "category":  {
+                                               "primary":  "problem_solving",
+                                               "secondary":  [
+                                                                 "work_study"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "deal_with",
+                              "origin":  "Old English \u0027dælan\u0027 + \u0027with\u0027. To handle or manage a matter or difficulty.",
+                              "definition_es":  "Manejar o hacer frente a un problema o situación. Ejemplo: \u0027Ella trata las quejas de los clientes todos los días.\u0027"
+                          },
+                          {
+                              "base":  "end up",
+                              "variants":  [
+                                               "end up",
+                                               "ends up",
+                                               "ended up",
+                                               "ending up"
+                                           ],
+                              "examples":  [
+                                               "We ended up staying at the party until midnight.",
+                                               "If you don\u0027t study, you\u0027ll end up failing the exam.",
+                                               "She ended up getting the job she always wanted."
+                                           ],
+                              "definition":  "To eventually reach a place, situation, or result, often unexpectedly.",
+                              "category":  {
+                                               "primary":  "actions",
+                                               "secondary":  [
+                                                                 "planning"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "intransitive",
+                              "frequency":  5,
+                              "token_key":  "end_up",
+                              "origin":  "Old English \u0027ende\u0027 + \u0027up\u0027. To arrive at a final state or outcome.",
+                              "definition_es":  "Terminar en una situación o lugar, a menudo inesperadamente. Ejemplo: \u0027Al final nos quedamos en la fiesta hasta la medianoche.\u0027"
+                          },
+                          {
+                              "base":  "figure out",
+                              "variants":  [
+                                               "figure out",
+                                               "figures out",
+                                               "figured out",
+                                               "figuring out"
+                                           ],
+                              "examples":  [
+                                               "Can you figure out how to fix this error?",
+                                               "She finally figured out why her computer was slow.",
+                                               "I can\u0027t figure out what he means."
+                                           ],
+                              "definition":  "To understand or find the solution to something after thinking about it.",
+                              "category":  {
+                                               "primary":  "problem_solving",
+                                               "secondary":  [
+                                                                 "work_study"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "figure_out",
+                              "origin":  "Old English \u0027figuren\u0027 + \u0027out\u0027. To reason through to a solution or understanding.",
+                              "definition_es":  "Entender o encontrar la solución a algo. Ejemplo: \u0027¿Puedes averiguar cómo corregir este error?\u0027"
+                          },
+                          {
+                              "base":  "get away with",
+                              "variants":  [
+                                               "get away with",
+                                               "gets away with",
+                                               "got away with",
+                                               "getting away with"
+                                           ],
+                              "examples":  [
+                                               "He got away with arriving late because the boss wasn\u0027t there.",
+                                               "You can\u0027t get away with lying forever.",
+                                               "She got away with wearing casual clothes to the meeting."
+                                           ],
+                              "definition":  "To do something wrong or risky without being caught or punished.",
+                              "category":  {
+                                               "primary":  "social",
+                                               "secondary":  [
+                                                                 "problem_solving"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "get_away_with",
+                              "origin":  "Old English \u0027gietan\u0027 + \u0027away\u0027 + \u0027with\u0027. To escape consequences for an action.",
+                              "definition_es":  "Hacer algo indebido sin ser descubierto ni castigado. Ejemplo: \u0027Se salió con la suya llegando tarde porque el jefe no estaba.\u0027"
+                          },
+                          {
+                              "base":  "get rid of",
+                              "variants":  [
+                                               "get rid of",
+                                               "gets rid of",
+                                               "got rid of",
+                                               "getting rid of"
+                                           ],
+                              "examples":  [
+                                               "It\u0027s time to get rid of those old magazines.",
+                                               "She got rid of her car when she moved to the city.",
+                                               "How can I get rid of this headache?"
+                                           ],
+                              "definition":  "To remove, throw away, or eliminate something you no longer want.",
+                              "category":  {
+                                               "primary":  "actions",
+                                               "secondary":  [
+                                                                 "planning"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "get_rid_of",
+                              "origin":  "Middle English \u0027rid\u0027 (to clear away) + \u0027get\u0027 + \u0027of\u0027. To remove or dispose of something.",
+                              "definition_es":  "Eliminar o deshacerse de algo que ya no quieres. Ejemplo: \u0027Es hora de deshacerse de esas revistas viejas.\u0027"
+                          },
+                          {
+                              "base":  "get used to",
+                              "variants":  [
+                                               "get used to",
+                                               "gets used to",
+                                               "got used to",
+                                               "getting used to"
+                                           ],
+                              "examples":  [
+                                               "It took me a while to get used to the new schedule.",
+                                               "She\u0027s getting used to living alone.",
+                                               "You\u0027ll get used to the noise — it\u0027s only for a week."
+                                           ],
+                              "definition":  "To become accustomed to something unfamiliar until it feels normal.",
+                              "category":  {
+                                               "primary":  "emotional",
+                                               "secondary":  [
+                                                                 "work_study"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "get_used_to",
+                              "origin":  "Old English \u0027gietan\u0027 + \u0027used\u0027 + \u0027to\u0027. To become familiar or comfortable with something.",
+                              "definition_es":  "Acostumbrarse a algo desconocido hasta que parezca normal. Ejemplo: \u0027Me tomó un tiempo acostumbrarme al nuevo horario.\u0027"
+                          },
+                          {
+                              "base":  "give in",
+                              "variants":  [
+                                               "give in",
+                                               "gives in",
+                                               "gave in",
+                                               "giving in"
+                                           ],
+                              "examples":  [
+                                               "She didn\u0027t want to give in to peer pressure.",
+                                               "After hours of arguing, he finally gave in.",
+                                               "Don\u0027t give in — keep fighting for what you believe in."
+                                           ],
+                              "definition":  "To surrender or yield to pressure; to stop resisting.",
+                              "category":  {
+                                               "primary":  "emotional",
+                                               "secondary":  [
+                                                                 "problem_solving"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "intransitive",
+                              "frequency":  4,
+                              "token_key":  "give_in",
+                              "origin":  "Old English \u0027giefan\u0027 + \u0027in\u0027. To surrender or yield after resistance.",
+                              "definition_es":  "Rendirse o ceder ante la presión. Ejemplo: \u0027Ella no quería ceder a la presión del grupo.\u0027"
+                          },
+                          {
+                              "base":  "go through",
+                              "variants":  [
+                                               "go through",
+                                               "goes through",
+                                               "went through",
+                                               "going through"
+                                           ],
+                              "examples":  [
+                                               "She\u0027s going through a very difficult time right now.",
+                                               "Can we go through the presentation one more time?",
+                                               "He went through his notes before the interview."
+                                           ],
+                              "definition":  "To experience a difficult situation; or to examine or review something carefully.",
+                              "category":  {
+                                               "primary":  "emotional",
+                                               "secondary":  [
+                                                                 "work_study"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "go_through",
+                              "origin":  "Old English \u0027gan\u0027 + \u0027through\u0027. To experience hardship or review thoroughly.",
+                              "definition_es":  "Pasar por una situación difícil; o revisar algo con detalle. Ejemplo: \u0027Ella está pasando por un momento muy difícil ahora mismo.\u0027"
+                          },
+                          {
+                              "base":  "keep up with",
+                              "variants":  [
+                                               "keep up with",
+                                               "keeps up with",
+                                               "kept up with",
+                                               "keeping up with"
+                                           ],
+                              "examples":  [
+                                               "It\u0027s hard to keep up with all the changes in technology.",
+                                               "She runs so fast — I can\u0027t keep up with her.",
+                                               "He reads the news every day to keep up with current events."
+                                           ],
+                              "definition":  "To maintain the same pace or level as someone or something; to stay informed.",
+                              "category":  {
+                                               "primary":  "work_study",
+                                               "secondary":  [
+                                                                 "social"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "keep_up_with",
+                              "origin":  "Old English \u0027cepan\u0027 + \u0027up\u0027 + \u0027with\u0027. To match pace or stay current.",
+                              "definition_es":  "Mantener el mismo ritmo que alguien o algo; mantenerse informado. Ejemplo: \u0027Es difícil seguirle el ritmo a todos los cambios tecnológicos.\u0027"
+                          },
+                          {
+                              "base":  "let down",
+                              "variants":  [
+                                               "let down",
+                                               "lets down",
+                                               "let down",
+                                               "letting down"
+                                           ],
+                              "examples":  [
+                                               "I promised I wouldn\u0027t let you down.",
+                                               "She felt let down when her friend cancelled at the last minute.",
+                                               "Don\u0027t let the team down — give it your best."
+                                           ],
+                              "definition":  "To disappoint someone by failing to meet their expectations.",
+                              "category":  {
+                                               "primary":  "relationships",
+                                               "secondary":  [
+                                                                 "emotional"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "let_down",
+                              "origin":  "Old English \u0027lætan\u0027 + \u0027down\u0027. To fail someone\u0027s trust or expectations.",
+                              "definition_es":  "Decepcionar a alguien al no cumplir sus expectativas. Ejemplo: \u0027Prometí que no te decepcionaría.\u0027"
+                          },
+                          {
+                              "base":  "look into",
+                              "variants":  [
+                                               "look into",
+                                               "looks into",
+                                               "looked into",
+                                               "looking into"
+                                           ],
+                              "examples":  [
+                                               "The police are looking into the matter.",
+                                               "I\u0027ll look into the flight options and get back to you.",
+                                               "She looked into the company before applying."
+                                           ],
+                              "definition":  "To investigate or research something in more detail.",
+                              "category":  {
+                                               "primary":  "problem_solving",
+                                               "secondary":  [
+                                                                 "work_study"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "look_into",
+                              "origin":  "Old English \u0027locian\u0027 + \u0027into\u0027. To investigate or examine more deeply.",
+                              "definition_es":  "Investigar o explorar algo con más detalle. Ejemplo: \u0027La policía está investigando el asunto.\u0027"
+                          },
+                          {
+                              "base":  "make up",
+                              "variants":  [
+                                               "make up",
+                                               "makes up",
+                                               "made up",
+                                               "making up"
+                                           ],
+                              "examples":  [
+                                               "They had a fight but made up the next day.",
+                                               "She made up an excuse for being late.",
+                                               "Don\u0027t make up stories — tell me what really happened."
+                                           ],
+                              "definition":  "To reconcile after an argument; or to invent a story or excuse.",
+                              "category":  {
+                                               "primary":  "relationships",
+                                               "secondary":  [
+                                                                 "communication"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "both",
+                              "frequency":  5,
+                              "token_key":  "make_up",
+                              "origin":  "Old English \u0027macian\u0027 + \u0027up\u0027. Multiple meanings: reconcile or fabricate.",
+                              "definition_es":  "Reconciliarse tras una pelea; o inventar una historia. Ejemplo: \u0027Tuvieron una pelea pero se reconciliaron al día siguiente.\u0027"
+                          },
+                          {
+                              "base":  "make up for",
+                              "variants":  [
+                                               "make up for",
+                                               "makes up for",
+                                               "made up for",
+                                               "making up for"
+                                           ],
+                              "examples":  [
+                                               "He worked overtime to make up for missing the meeting.",
+                                               "Nothing can make up for the lost time.",
+                                               "She brought flowers to make up for forgetting the anniversary."
+                                           ],
+                              "definition":  "To compensate for something negative or missing; to make amends.",
+                              "category":  {
+                                               "primary":  "relationships",
+                                               "secondary":  [
+                                                                 "emotional"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "make_up_for",
+                              "origin":  "Old English \u0027macian\u0027 + \u0027up\u0027 + \u0027for\u0027. To compensate or provide restitution.",
+                              "definition_es":  "Compensar algo negativo; enmendar. Ejemplo: \u0027Trabajó horas extra para compensar haberse perdido la reunión.\u0027"
+                          },
+                          {
+                              "base":  "move on",
+                              "variants":  [
+                                               "move on",
+                                               "moves on",
+                                               "moved on",
+                                               "moving on"
+                                           ],
+                              "examples":  [
+                                               "It\u0027s time to move on and forget what happened.",
+                                               "She moved on quickly after the breakup.",
+                                               "Let\u0027s move on to the next topic."
+                                           ],
+                              "definition":  "To stop focusing on the past and continue with life; or to progress to the next thing.",
+                              "category":  {
+                                               "primary":  "emotional",
+                                               "secondary":  [
+                                                                 "planning"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "intransitive",
+                              "frequency":  5,
+                              "token_key":  "move_on",
+                              "origin":  "Old English \u0027mufian\u0027 + \u0027on\u0027. To continue forward after an event or ending.",
+                              "definition_es":  "Dejar el pasado atrás y seguir adelante. Ejemplo: \u0027Es hora de seguir adelante y olvidar lo que pasó.\u0027"
+                          },
+                          {
+                              "base":  "point out",
+                              "variants":  [
+                                               "point out",
+                                               "points out",
+                                               "pointed out",
+                                               "pointing out"
+                                           ],
+                              "examples":  [
+                                               "She pointed out a mistake in my report.",
+                                               "He pointed out that the store was closed.",
+                                               "Can you point out which one is yours?"
+                                           ],
+                              "definition":  "To draw attention to something; to indicate or mention something important.",
+                              "category":  {
+                                               "primary":  "communication",
+                                               "secondary":  [
+                                                                 "work_study"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "point_out",
+                              "origin":  "Old French \u0027pointe\u0027 + \u0027out\u0027. To indicate or make someone aware of something.",
+                              "definition_es":  "Llamar la atención sobre algo; señalar algo importante. Ejemplo: \u0027Ella señaló un error en mi informe.\u0027"
+                          },
+                          {
+                              "base":  "put off",
+                              "variants":  [
+                                               "put off",
+                                               "puts off",
+                                               "put off",
+                                               "putting off"
+                                           ],
+                              "examples":  [
+                                               "Stop putting off your homework and do it now.",
+                                               "The meeting was put off until next week.",
+                                               "She keeps putting off making a decision."
+                                           ],
+                              "definition":  "To delay or postpone something; or to cause someone to feel discouraged.",
+                              "category":  {
+                                               "primary":  "planning",
+                                               "secondary":  [
+                                                                 "work_study"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "put_off",
+                              "origin":  "Old English \u0027putian\u0027 + \u0027off\u0027. To postpone or deter from action.",
+                              "definition_es":  "Posponer o aplazar algo. Ejemplo: \u0027Deja de postergar tu tarea y hazla ahora.\u0027"
+                          },
+                          {
+                              "base":  "put up with",
+                              "variants":  [
+                                               "put up with",
+                                               "puts up with",
+                                               "put up with",
+                                               "putting up with"
+                                           ],
+                              "examples":  [
+                                               "I can\u0027t put up with all this noise.",
+                                               "She puts up with a lot from her coworkers.",
+                                               "How do you put up with him?"
+                                           ],
+                              "definition":  "To tolerate or accept something unpleasant without complaining.",
+                              "category":  {
+                                               "primary":  "emotional",
+                                               "secondary":  [
+                                                                 "relationships"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "put_up_with",
+                              "origin":  "Old English \u0027putian\u0027 + \u0027up\u0027 + \u0027with\u0027. To endure or tolerate something difficult.",
+                              "definition_es":  "Tolerar o aguantar algo desagradable sin quejarse. Ejemplo: \u0027No puedo soportar todo este ruido.\u0027"
+                          },
+                          {
+                              "base":  "run into",
+                              "variants":  [
+                                               "run into",
+                                               "runs into",
+                                               "ran into",
+                                               "running into"
+                                           ],
+                              "examples":  [
+                                               "I ran into my old teacher at the supermarket.",
+                                               "She ran into some problems with her visa application.",
+                                               "We ran into traffic on the way to the airport."
+                                           ],
+                              "definition":  "To meet someone by chance; or to encounter an unexpected problem.",
+                              "category":  {
+                                               "primary":  "social",
+                                               "secondary":  [
+                                                                 "problem_solving"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "run_into",
+                              "origin":  "Old Norse \u0027renna\u0027 + \u0027into\u0027. To encounter unexpectedly — a person or obstacle.",
+                              "definition_es":  "Encontrarse con alguien por casualidad; o toparse con un problema. Ejemplo: \u0027Me encontré con mi antiguo profesor en el supermercado.\u0027"
+                          },
+                          {
+                              "base":  "sort out",
+                              "variants":  [
+                                               "sort out",
+                                               "sorts out",
+                                               "sorted out",
+                                               "sorting out"
+                                           ],
+                              "examples":  [
+                                               "Can you sort out this misunderstanding?",
+                                               "She sorted out the technical issues before the presentation.",
+                                               "I need to sort out my finances this month."
+                                           ],
+                              "definition":  "To resolve a problem or organize something that is in disorder.",
+                              "category":  {
+                                               "primary":  "problem_solving",
+                                               "secondary":  [
+                                                                 "work_study"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "sort_out",
+                              "origin":  "Old French \u0027sorte\u0027 + \u0027out\u0027. To resolve or organize a messy situation.",
+                              "definition_es":  "Resolver un problema u organizar algo en desorden. Ejemplo: \u0027¿Puedes aclarar este malentendido?\u0027"
+                          },
+                          {
+                              "base":  "stand for",
+                              "variants":  [
+                                               "stand for",
+                                               "stands for",
+                                               "stood for",
+                                               "standing for"
+                                           ],
+                              "examples":  [
+                                               "What does \u0027ASAP\u0027 stand for?",
+                                               "She stands for equality and justice.",
+                                               "I won\u0027t stand for that kind of behaviour."
+                                           ],
+                              "definition":  "To represent or mean something; or to support a value; or to tolerate.",
+                              "category":  {
+                                               "primary":  "communication",
+                                               "secondary":  [
+                                                                 "social"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "stand_for",
+                              "origin":  "Old English \u0027standan\u0027 + \u0027for\u0027. To represent, advocate for, or refuse to accept.",
+                              "definition_es":  "Representar o significar algo; o defender un valor. Ejemplo: \u0027¿Qué significa \u0027ASAP\u0027?\u0027"
+                          },
+                          {
+                              "base":  "take after",
+                              "variants":  [
+                                               "take after",
+                                               "takes after",
+                                               "took after",
+                                               "taking after"
+                                           ],
+                              "examples":  [
+                                               "She really takes after her mother — same eyes and personality.",
+                                               "He takes after his grandfather in the way he tells stories.",
+                                               "People say I take after my dad more than my mom."
+                                           ],
+                              "definition":  "To resemble a parent or older relative in appearance or personality.",
+                              "category":  {
+                                               "primary":  "relationships",
+                                               "secondary":  [
+                                                                 "social"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "take_after",
+                              "origin":  "Old English \u0027tacan\u0027 + \u0027after\u0027. To resemble an older family member.",
+                              "definition_es":  "Parecerse a un padre o familiar mayor en apariencia o personalidad. Ejemplo: \u0027Ella se parece mucho a su madre — los mismos ojos y personalidad.\u0027"
+                          },
+                          {
+                              "base":  "take on",
+                              "variants":  [
+                                               "take on",
+                                               "takes on",
+                                               "took on",
+                                               "taking on"
+                                           ],
+                              "examples":  [
+                                               "She took on extra responsibilities at work.",
+                                               "The company is taking on new employees.",
+                                               "Don\u0027t take on more than you can handle."
+                                           ],
+                              "definition":  "To accept a new task, responsibility, or challenge; or to employ someone.",
+                              "category":  {
+                                               "primary":  "work_study",
+                                               "secondary":  [
+                                                                 "planning"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "take_on",
+                              "origin":  "Old English \u0027tacan\u0027 + \u0027on\u0027. To accept responsibility or employ someone.",
+                              "definition_es":  "Aceptar una nueva tarea, responsabilidad o desafío. Ejemplo: \u0027Ella asumió responsabilidades adicionales en el trabajo.\u0027"
+                          },
+                          {
+                              "base":  "turn out",
+                              "variants":  [
+                                               "turn out",
+                                               "turns out",
+                                               "turned out",
+                                               "turning out"
+                                           ],
+                              "examples":  [
+                                               "It turned out she was right all along.",
+                                               "The event turned out to be a great success.",
+                                               "Turns out the meeting was cancelled."
+                                           ],
+                              "definition":  "To happen in a particular way; to have a certain result; to be discovered to be true.",
+                              "category":  {
+                                               "primary":  "actions",
+                                               "secondary":  [
+                                                                 "communication"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "intransitive",
+                              "frequency":  5,
+                              "token_key":  "turn_out",
+                              "origin":  "Old English \u0027turnian\u0027 + \u0027out\u0027. To result or be discovered to be the case.",
+                              "definition_es":  "Resultar o terminar de cierta manera. Ejemplo: \u0027Resultó que ella tenía razón desde el principio.\u0027"
+                          },
+                          {
+                              "base":  "wind up",
+                              "variants":  [
+                                               "wind up",
+                                               "winds up",
+                                               "wound up",
+                                               "winding up"
+                                           ],
+                              "examples":  [
+                                               "We wound up spending more than we planned.",
+                                               "She always winds up doing everything herself.",
+                                               "How did you wind up living in Colombia?"
+                                           ],
+                              "definition":  "To eventually be in a situation or place, often unintentionally; similar to \u0027end up\u0027.",
+                              "category":  {
+                                               "primary":  "actions",
+                                               "secondary":  [
+                                                                 "planning"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "intransitive",
+                              "frequency":  4,
+                              "token_key":  "wind_up",
+                              "origin":  "Old English \u0027windan\u0027 + \u0027up\u0027. To arrive at an unintended outcome or situation.",
+                              "definition_es":  "Terminar en una situación o lugar, a menudo sin planearlo. Ejemplo: \u0027Terminamos gastando más de lo planeado.\u0027"
+                          },
+                          {
+                              "base":  "work out",
+                              "variants":  [
+                                               "work out",
+                                               "works out",
+                                               "worked out",
+                                               "working out"
+                                           ],
+                              "examples":  [
+                                               "Things will work out in the end — don\u0027t worry.",
+                                               "She worked out the details of the contract carefully.",
+                                               "I work out at the gym four times a week."
+                                           ],
+                              "definition":  "To result well; to calculate or solve; or to exercise physically.",
+                              "category":  {
+                                               "primary":  "health",
+                                               "secondary":  [
+                                                                 "problem_solving"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "both",
+                              "frequency":  5,
+                              "token_key":  "work_out",
+                              "origin":  "Old English \u0027wyrcan\u0027 + \u0027out\u0027. Multiple meanings: exercise, calculate, or resolve satisfactorily.",
+                              "definition_es":  "Resultar bien; resolver en detalle; o hacer ejercicio. Ejemplo: \u0027Las cosas saldrán bien al final — no te preocupes.\u0027"
+                          },
+                          {
+                              "base":  "back up",
+                              "variants":  [
+                                               "back up",
+                                               "backs up",
+                                               "backed up",
+                                               "backing up"
+                                           ],
+                              "examples":  [
+                                               "Always back up your files before updating the system.",
+                                               "Can you back up that claim with evidence?",
+                                               "The traffic is backed up for miles."
+                                           ],
+                              "definition":  "To make a copy of data; to support a claim; or to reverse a vehicle.",
+                              "category":  {
+                                               "primary":  "work_study",
+                                               "secondary":  [
+                                                                 "communication"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "back_up",
+                              "origin":  "Old English \u0027bæc\u0027 + \u0027up\u0027. To support, duplicate data, or move in reverse.",
+                              "definition_es":  "Hacer una copia de seguridad; apoyar una afirmación; o dar marcha atrás. Ejemplo: \u0027Siempre haz una copia de seguridad de tus archivos antes de actualizar el sistema.\u0027"
+                          },
+                          {
+                              "base":  "break down",
+                              "variants":  [
+                                               "break down",
+                                               "breaks down",
+                                               "broke down",
+                                               "breaking down"
+                                           ],
+                              "examples":  [
+                                               "The car broke down on the highway.",
+                                               "She broke down crying when she heard the news.",
+                                               "Let\u0027s break down the problem into smaller steps."
+                                           ],
+                              "definition":  "To stop functioning; to lose emotional control; or to divide into smaller parts.",
+                              "category":  {
+                                               "primary":  "problem_solving",
+                                               "secondary":  [
+                                                                 "emotional"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "both",
+                              "frequency":  5,
+                              "token_key":  "break_down",
+                              "origin":  "Old English \u0027brecan\u0027 + \u0027down\u0027. To fail mechanically, collapse emotionally, or analyze in parts.",
+                              "definition_es":  "Dejar de funcionar; perder el control emocional; o dividir en partes. Ejemplo: \u0027El carro se averió en la autopista.\u0027"
+                          },
+                          {
+                              "base":  "bring about",
+                              "variants":  [
+                                               "bring about",
+                                               "brings about",
+                                               "brought about",
+                                               "bringing about"
+                                           ],
+                              "examples":  [
+                                               "The new policies brought about significant changes.",
+                                               "What brought about this sudden decision?",
+                                               "Technology has brought about major shifts in education."
+                                           ],
+                              "definition":  "To cause something to happen; to make something occur.",
+                              "category":  {
+                                               "primary":  "actions",
+                                               "secondary":  [
+                                                                 "work_study"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "bring_about",
+                              "origin":  "Old English \u0027bringan\u0027 + \u0027about\u0027. To cause or produce a change or result.",
+                              "definition_es":  "Causar que algo suceda. Ejemplo: \u0027Las nuevas políticas produjeron cambios significativos.\u0027"
+                          },
+                          {
+                              "base":  "carry out",
+                              "variants":  [
+                                               "carry out",
+                                               "carries out",
+                                               "carried out",
+                                               "carrying out"
+                                           ],
+                              "examples":  [
+                                               "The team carried out the plan without any problems.",
+                                               "She was asked to carry out a survey of the department.",
+                                               "Police carried out a search of the building."
+                                           ],
+                              "definition":  "To perform or complete a task, plan, or order.",
+                              "category":  {
+                                               "primary":  "work_study",
+                                               "secondary":  [
+                                                                 "planning"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "carry_out",
+                              "origin":  "Old French \u0027carier\u0027 + \u0027out\u0027. To execute or complete a plan or instruction.",
+                              "definition_es":  "Realizar o completar una tarea, plan u orden. Ejemplo: \u0027El equipo llevó a cabo el plan sin ningún problema.\u0027"
+                          },
+                          {
+                              "base":  "catch up on",
+                              "variants":  [
+                                               "catch up on",
+                                               "catches up on",
+                                               "caught up on",
+                                               "catching up on"
+                                           ],
+                              "examples":  [
+                                               "I need to catch up on my emails from last week.",
+                                               "She spent the weekend catching up on sleep.",
+                                               "Let\u0027s meet for coffee and catch up on everything."
+                                           ],
+                              "definition":  "To deal with something you have missed or fallen behind on.",
+                              "category":  {
+                                               "primary":  "work_study",
+                                               "secondary":  [
+                                                                 "social"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "catch_up_on",
+                              "origin":  "Old French \u0027cachier\u0027 + \u0027up\u0027 + \u0027on\u0027. To reach the same level after falling behind.",
+                              "definition_es":  "Ponerse al día con algo pendiente. Ejemplo: \u0027Necesito ponerme al día con mis correos de la semana pasada.\u0027"
+                          },
+                          {
+                              "base":  "draw up",
+                              "variants":  [
+                                               "draw up",
+                                               "draws up",
+                                               "drew up",
+                                               "drawing up"
+                                           ],
+                              "examples":  [
+                                               "The lawyer drew up a contract for both parties.",
+                                               "They drew up a list of candidates for the position.",
+                                               "Can you draw up a plan for the project?"
+                                           ],
+                              "definition":  "To prepare a formal document, plan, or list in writing.",
+                              "category":  {
+                                               "primary":  "work_study",
+                                               "secondary":  [
+                                                                 "planning"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "draw_up",
+                              "origin":  "Old English \u0027dragan\u0027 + \u0027up\u0027. To prepare or compose a formal written document.",
+                              "definition_es":  "Preparar un documento formal, plan o lista. Ejemplo: \u0027El abogado redactó un contrato para ambas partes.\u0027"
+                          },
+                          {
+                              "base":  "face up to",
+                              "variants":  [
+                                               "face up to",
+                                               "faces up to",
+                                               "faced up to",
+                                               "facing up to"
+                                           ],
+                              "examples":  [
+                                               "He finally faced up to his responsibilities.",
+                                               "It\u0027s time to face up to the truth.",
+                                               "She had to face up to the fact that she needed help."
+                                           ],
+                              "definition":  "To accept and deal honestly with a difficult situation or truth.",
+                              "category":  {
+                                               "primary":  "emotional",
+                                               "secondary":  [
+                                                                 "problem_solving"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "face_up_to",
+                              "origin":  "Old English \u0027face\u0027 + \u0027up\u0027 + \u0027to\u0027. To confront and accept something difficult.",
+                              "definition_es":  "Aceptar y enfrentar honestamente una situación o verdad difícil. Ejemplo: \u0027Por fin asumió sus responsabilidades.\u0027"
+                          },
+                          {
+                              "base":  "fall behind",
+                              "variants":  [
+                                               "fall behind",
+                                               "falls behind",
+                                               "fell behind",
+                                               "falling behind"
+                                           ],
+                              "examples":  [
+                                               "She fell behind in her studies after being sick.",
+                                               "Don\u0027t fall behind on your rent payments.",
+                                               "The project is falling behind schedule."
+                                           ],
+                              "definition":  "To fail to maintain the required pace; to be late or delayed in something.",
+                              "category":  {
+                                               "primary":  "work_study",
+                                               "secondary":  [
+                                                                 "problem_solving"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "intransitive",
+                              "frequency":  4,
+                              "token_key":  "fall_behind",
+                              "origin":  "Old English \u0027feallan\u0027 + \u0027behind\u0027. To lag or fail to keep pace with requirements.",
+                              "definition_es":  "No mantener el ritmo necesario; atrasarse en algo. Ejemplo: \u0027Ella se atrasó en sus estudios después de estar enferma.\u0027"
+                          },
+                          {
+                              "base":  "get through",
+                              "variants":  [
+                                               "get through",
+                                               "gets through",
+                                               "got through",
+                                               "getting through"
+                                           ],
+                              "examples":  [
+                                               "I finally got through to customer service after waiting 30 minutes.",
+                                               "How do you get through stressful days?",
+                                               "She got through the exam even though it was very difficult."
+                                           ],
+                              "definition":  "To survive a difficult experience; to succeed in contacting someone; to complete something.",
+                              "category":  {
+                                               "primary":  "emotional",
+                                               "secondary":  [
+                                                                 "communication"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "get_through",
+                              "origin":  "Old English \u0027gietan\u0027 + \u0027through\u0027. To manage to complete or survive something difficult.",
+                              "definition_es":  "Superar una experiencia difícil; lograr comunicarse con alguien. Ejemplo: \u0027Por fin pude comunicarme con el servicio al cliente después de esperar 30 minutos.\u0027"
+                          },
+                          {
+                              "base":  "look back on",
+                              "variants":  [
+                                               "look back on",
+                                               "looks back on",
+                                               "looked back on",
+                                               "looking back on"
+                                           ],
+                              "examples":  [
+                                               "Looking back on my childhood, I have many happy memories.",
+                                               "She looked back on her career with pride.",
+                                               "Don\u0027t look back on your mistakes — learn from them."
+                                           ],
+                              "definition":  "To think about or reflect on past events or experiences.",
+                              "category":  {
+                                               "primary":  "emotional",
+                                               "secondary":  [
+                                                                 "communication"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "look_back_on",
+                              "origin":  "Old English \u0027locian\u0027 + \u0027back\u0027 + \u0027on\u0027. To reflect on past experiences.",
+                              "definition_es":  "Reflexionar sobre eventos o experiencias pasadas. Ejemplo: \u0027Al mirar atrás en mi infancia, tengo muchos recuerdos felices.\u0027"
+                          },
+                          {
+                              "base":  "miss out on",
+                              "variants":  [
+                                               "miss out on",
+                                               "misses out on",
+                                               "missed out on",
+                                               "missing out on"
+                                           ],
+                              "examples":  [
+                                               "Don\u0027t miss out on this incredible opportunity.",
+                                               "She missed out on the promotion because she left early.",
+                                               "I feel like I\u0027m missing out on so much by staying home."
+                                           ],
+                              "definition":  "To lose the chance to experience or benefit from something.",
+                              "category":  {
+                                               "primary":  "social",
+                                               "secondary":  [
+                                                                 "emotional"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "transitive",
+                              "frequency":  4,
+                              "token_key":  "miss_out_on",
+                              "origin":  "Old English \u0027missan\u0027 + \u0027out\u0027 + \u0027on\u0027. To fail to benefit from an available opportunity.",
+                              "definition_es":  "Perder la oportunidad de experimentar o beneficiarse de algo. Ejemplo: \u0027No te pierdas esta increíble oportunidad.\u0027"
+                          },
+                          {
+                              "base":  "stand out",
+                              "variants":  [
+                                               "stand out",
+                                               "stands out",
+                                               "stood out",
+                                               "standing out"
+                                           ],
+                              "examples":  [
+                                               "Her work really stands out from the rest.",
+                                               "He stood out in every class he attended.",
+                                               "That red building stands out against the grey sky."
+                                           ],
+                              "definition":  "To be noticeably better, different, or more visible than others.",
+                              "category":  {
+                                               "primary":  "social",
+                                               "secondary":  [
+                                                                 "work_study"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "intransitive",
+                              "frequency":  5,
+                              "token_key":  "stand_out",
+                              "origin":  "Old English \u0027standan\u0027 + \u0027out\u0027. To be conspicuously better or more distinctive.",
+                              "definition_es":  "Destacarse o ser notablemente mejor o diferente a los demás. Ejemplo: \u0027Su trabajo realmente se destaca del resto.\u0027"
+                          },
+                          {
+                              "base":  "take up",
+                              "variants":  [
+                                               "take up",
+                                               "takes up",
+                                               "took up",
+                                               "taking up"
+                                           ],
+                              "examples":  [
+                                               "She took up yoga after moving to a new city.",
+                                               "This project is taking up all my time.",
+                                               "He took up the offer of a free trial."
+                                           ],
+                              "definition":  "To start a new hobby or activity; or to occupy space or time.",
+                              "category":  {
+                                               "primary":  "social",
+                                               "secondary":  [
+                                                                 "work_study"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  true,
+                              "transitivity":  "transitive",
+                              "frequency":  5,
+                              "token_key":  "take_up",
+                              "origin":  "Old English \u0027tacan\u0027 + \u0027up\u0027. To begin a hobby or occupy time and resources.",
+                              "definition_es":  "Empezar un nuevo pasatiempo o actividad; u ocupar espacio o tiempo. Ejemplo: \u0027Ella empezó a practicar yoga después de mudarse a una nueva ciudad.\u0027"
+                          },
+                          {
+                              "base":  "drop in",
+                              "variants":  [
+                                               "drop in",
+                                               "drops in",
+                                               "dropped in",
+                                               "dropping in"
+                                           ],
+                              "examples":  [
+                                               "Feel free to drop in anytime you\u0027re in the neighborhood.",
+                                               "I dropped in to see how she was doing.",
+                                               "My neighbor often drops in for coffee."
+                                           ],
+                              "definition":  "To visit someone casually and without prior arrangement.",
+                              "category":  {
+                                               "primary":  "social",
+                                               "secondary":  [
+                                                                 "relationships"
+                                                             ]
+                                           },
+                              "level":  "B1",
+                              "separable":  false,
+                              "transitivity":  "intransitive",
+                              "frequency":  3,
+                              "token_key":  "drop_in",
+                              "definition_es":  "Visitar a alguien de manera informal y sin previo aviso. Ejemplo: \u0027No dudes en pasar cuando estÃ©s en el barrio.\u0027"
+                          },
+                          null
+                      ]
+}
