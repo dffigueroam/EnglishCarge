@@ -150,15 +150,27 @@ if (typeof require !== 'undefined') {
         recipientEmail,
         generatedAt: now.toISOString()
       });
-      const encryptedHtml = await buildEncryptedExportShell(html, recipientEmail);
-
-      console.log("✅ HTML generado. Longitud:", html.length);
-      console.log("🔐 HTML encriptado. Longitud:", encryptedHtml.length);
+      
+      // Verificar si WebCrypto está disponible
+      const hasWebCrypto = window.crypto && window.crypto.subtle;
+      let finalHtml;
+      
+      if (hasWebCrypto) {
+        finalHtml = await buildEncryptedExportShell(html, recipientEmail);
+        console.log("✅ HTML generado. Longitud:", html.length);
+        console.log("🔐 HTML encriptado. Longitud:", finalHtml.length);
+      } else {
+        console.warn("⚠️ WebCrypto no disponible. Generando HTML sin cifrar.");
+        finalHtml = html;
+        console.log("✅ HTML generado sin cifrar. Longitud:", html.length);
+        alert("⚠️ IMPORTANTE: Para usar el cifrado, abre esta aplicación desde:\nhttp://localhost:8080/index.html\n\nEl archivo se generará sin cifrar.");
+      }
+      
       console.log("   Verificando si contiene 'summary-en-content':", html.includes('summary-en-content') ? "SÍ" : "NO");
       console.log("   Verificando si contiene traducción inglesa:", html.includes(content.summary_en_interactive) ? "SÍ" : "NO");
 
       // Descargar
-      downloadFile(encryptedHtml, fileName, "text/html");
+      downloadFile(finalHtml, fileName, "text/html");
       console.log("📥 Descarga iniciada");
       console.log("========== FIN EXPORTACIÓN ==========\n");
     } catch (error) {
@@ -1300,6 +1312,16 @@ if (typeof require !== 'undefined') {
       font-size: 1.4rem;
     }
 
+    .practice-subtitle {
+      color: #4a5568;
+      margin-bottom: 12px;
+      font-weight: 500;
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.55);
+      border-left: 3px solid #64b5f6;
+    }
+
     .practice-textarea {
       width: 100%;
       height: 120px;
@@ -1411,6 +1433,14 @@ if (typeof require !== 'undefined') {
 
     body.dark-mode .practice-title {
       color: #64b5f6;
+    }
+
+    body.dark-mode .practice-subtitle {
+      color: #eaf4ff;
+      font-weight: 600;
+      background: rgba(7, 20, 45, 0.72);
+      border-left-color: #9dd4ff;
+      box-shadow: 0 0 0 1px rgba(157, 212, 255, 0.22);
     }
 
     body.dark-mode .practice-textarea {
@@ -1721,35 +1751,45 @@ if (typeof require !== 'undefined') {
       transform: scale(0.95);
     }
 
-    .pronunciation-speed-control {
-      position: fixed;
-      right: 30px;
-      bottom: 104px;
-      z-index: 9998;
+    .section-header-with-control {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .section-header-with-control h2 {
+      margin: 0;
+      flex-shrink: 0;
+    }
+
+    .pronunciation-speed-control-inline {
       background: rgba(255, 255, 255, 0.95);
       border: 1px solid #d7deeb;
       border-radius: 10px;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
-      padding: 10px 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      padding: 8px 12px;
       min-width: 220px;
       display: flex;
       flex-direction: column;
       gap: 6px;
     }
 
-    .pronunciation-speed-control label {
+    .pronunciation-speed-control-inline label {
       font-size: 12px;
       font-weight: 600;
       color: #1f2937;
     }
 
-    .pronunciation-speed-control .speed-row {
+    .pronunciation-speed-control-inline .speed-row {
       display: flex;
       align-items: center;
       gap: 8px;
     }
 
-    .pronunciation-speed-control input[type="range"] {
+    .pronunciation-speed-control-inline input[type="range"] {
       width: 100%;
       cursor: pointer;
     }
@@ -1775,13 +1815,13 @@ if (typeof require !== 'undefined') {
       background: #ff4444;
     }
 
-    body.dark-mode .pronunciation-speed-control {
+    body.dark-mode .pronunciation-speed-control-inline {
       background: rgba(13, 17, 23, 0.96);
       border-color: #2f3a4b;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
     }
 
-    body.dark-mode .pronunciation-speed-control label {
+    body.dark-mode .pronunciation-speed-control-inline label {
       color: #c9d1d9;
     }
 
@@ -2279,7 +2319,16 @@ if (typeof require !== 'undefined') {
 
       <!-- VOCABULARIO -->
       <div class="section">
-        <h2>📚 Vocabulario</h2>
+        <div class="section-header-with-control">
+          <h2>📚 Vocabulario</h2>
+          <div class="pronunciation-speed-control-inline" title="Ajusta la velocidad de pronunciación en inglés">
+            <label for="pronunciationRate">Velocidad audio inglés</label>
+            <div class="speed-row">
+              <input id="pronunciationRate" type="range" min="0.6" max="1.1" step="0.05" value="0.75" />
+              <span id="pronunciationRateValue" class="pronunciation-speed-value">0.75x</span>
+            </div>
+          </div>
+        </div>
         ${content.vocabulary && content.vocabulary.length > 0 ? `
           ${content.vocabulary.map((item, idx) => `
             <div class="item" data-section="vocabulary" data-index="${idx}">
@@ -2424,7 +2473,7 @@ if (typeof require !== 'undefined') {
       <!-- PRÁCTICA DE ESCRITURA -->
       <div class="section practice-section">
         <h2 class="practice-title">✍️ Practica tu Escritura</h2>
-        <p style="color: #666; margin-bottom: 12px;">Escribe una frase en inglés y verifica su gramática y ortografía:</p>
+        <p class="practice-subtitle">Escribe una frase en inglés y verifica su gramática y ortografía:</p>
         <textarea id="practiceInput" class="practice-textarea" placeholder="Escribe tu frase en inglés aquí..." maxlength="500"></textarea>
         <button id="practiceBtn" class="practice-btn">🔍 Verificar Gramática</button>
         <div id="practiceResults" class="practice-results"></div>
@@ -2440,14 +2489,6 @@ if (typeof require !== 'undefined') {
     </div>
 
     <!-- Botón flotante para detener pronunciación -->
-    <div class="pronunciation-speed-control" title="Ajusta la velocidad de pronunciación en inglés">
-      <label for="pronunciationRate">Velocidad audio inglés</label>
-      <div class="speed-row">
-        <input id="pronunciationRate" type="range" min="0.6" max="1.1" step="0.05" value="0.75" />
-        <span id="pronunciationRateValue" class="pronunciation-speed-value">0.75x</span>
-      </div>
-    </div>
-
     <button id="stopPronunciationBtn" class="stop-pronunciation-btn" title="Detener pronunciación (Esc)">
       ⏹️
     </button>
