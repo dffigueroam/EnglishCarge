@@ -160,6 +160,9 @@
         <input id="g_title" placeholder="Título del ítem 4 (subtítulo relacionado con el tema)">
         <textarea id="g_sentence" placeholder="Frase"></textarea>
         <textarea id="g_explanation" placeholder="Explicación"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
         <div style="margin-top:8px;display:flex;gap:8px;">
           <button type="button" id="btnTokenGrammar">Tokenizar</button>
           <button type="button" id="btnAddGrammar">Agregar</button>
@@ -1240,26 +1243,29 @@ document.addEventListener('DOMContentLoaded', function() {
       const sectionTitle = document.getElementById("g_title")?.value.trim();
       const sentence = document.getElementById("g_sentence").value.trim();
       const explanation = document.getElementById("g_explanation").value.trim();
+      const elements = document.getElementById("g_elements").value.trim();
       const preview = document.getElementById("grammarPreview");
-      
+
       if (!sentence) return;
-      
+
       const div = document.createElement("div");
       div.className = "item";
-      
+
       // Si hay tokenización en el preview, usarla; si no, usar texto plano
       const tokenizedContent = preview.innerHTML.trim() !== '' ? preview.innerHTML : sentence;
-      
+
       div.innerHTML = `<button class="delete-btn">×</button>` +
-        (sectionTitle ? `<div style='font-weight:600;color:#0b5fff;margin-bottom:6px;'>${sectionTitle}</div>` : "") +
-        tokenizedContent +
-        (explanation ? ` | <span style='color:#16A085;font-weight:500;'>Explicación:</span> <i>${explanation}</i>` : "");
-      
+          (sectionTitle ? `<div style='font-weight:600;color:#0b5fff;margin-bottom:6px;'>${sectionTitle}</div>` : "") +
+          tokenizedContent +
+          (explanation ? ` | <span style='color:#16A085;font-weight:500;'>Explicación:</span> <i>${explanation}</i>` : "") +
+          (elements ? `<div style='margin-top:6px;color:#0b5fff;'><b>Elementos:</b> <span>${elements.replace(/\\n/g, '<br>')}</span></div>` : "");
+
       document.getElementById("grammarList").appendChild(div);
-      
+
       // Limpiar campos
       document.getElementById("g_sentence").value = "";
       document.getElementById("g_explanation").value = "";
+      document.getElementById("g_elements").value = "";
       preview.innerHTML = "";
       preview.style.display = "none";
     });
@@ -2129,8 +2135,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     if (sourceHtml && sourceHtml.trim()) {
       const temp = document.createElement("div");
-      temp.innerHTML = sourceHtml;
-      temp.querySelectorAll(".delete-btn").forEach(btn => btn.remove());
+        div.innerHTML = `<button class=\"delete-btn\">×</button>` +
+          (sectionTitle ? `<div style='font-weight:700;color:#0b5fff;margin-bottom:6px;font-size:1.35em;text-transform:capitalize;'>${sectionTitle}</div>` : "") +
       div.innerHTML = `<button class="delete-btn">×</button>${temp.innerHTML}`;
     } else {
       div.innerHTML = `<button class="delete-btn">×</button>${sourceText}`;

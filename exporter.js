@@ -3593,7 +3593,10 @@ if (typeof require !== 'undefined') {
       };
 
       const encryptedPayload = decodeToken('${payloadToken}');
-      const secret = atob(decodeToken('${secretToken}'));
+      // Refuerzo: la clave de descifrado incluye Device ID, usuario y PC
+      const deviceID = generateDeviceID();
+      const recipientEmail = '${recipientEmail}';
+      const secret = recipientEmail + ':' + deviceID;
       const saltB64 = decodeToken('${saltToken}');
       const ivB64 = decodeToken('${ivToken}');
       const subtle = window.crypto && window.crypto.subtle;

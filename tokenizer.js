@@ -28,15 +28,60 @@ function tokenizeToPreview(text, previewId) {
       tokens.push({ type: mapTag(current.terms[0].tags, current.text), text: current.text });
       i++;
     }
-    tokens.forEach(token => {
+    tokens.forEach((token, idx) => {
       const word = cleanWord(token.text);
-
-      if (!shouldRenderToken(token.text, token.type)) {
-        preview.appendChild(document.createTextNode(token.text));
+      // Special handling for 'a': only render as token if surrounded by English words
+      if (word === "a") {
+        // Check previous and next tokens
+        const prev = tokens[idx - 1] ? cleanWord(tokens[idx - 1].text) : null;
+        const next = tokens[idx + 1] ? cleanWord(tokens[idx + 1].text) : null;
+        const prevIsEnglish = prev && !isLikelySpanishWord(prev) && /^[a-zA-Z]+$/.test(prev);
+        const nextIsEnglish = next && !isLikelySpanishWord(next) && /^[a-zA-Z]+$/.test(next);
+        if (!prevIsEnglish && !nextIsEnglish) {
+          preview.appendChild(document.createTextNode(token.text + " "));
+          return;
+        }
+        // Force rendering as token if surrounded by English words
+        const span = document.createElement("span");
+        span.className = "token article";
+        span.textContent = token.text;
+        let meaning = null;
+        if (typeof getMeaning === 'function') {
+          meaning = getMeaning(word);
+        }
+        if (meaning) {
+          span.title = meaning;
+        } else {
+          span.title = "Article";
+        }
+        preview.appendChild(span);
         preview.appendChild(document.createTextNode(" "));
         return;
       }
-
+      // Always render English contractions like I'm, I've, you're, we'll, etc.
+      const contractionPattern = /^[a-zA-Z]+['’][a-zA-Z]+$/;
+      if (contractionPattern.test(token.text) && !isLikelySpanishWord(word)) {
+        const span = document.createElement("span");
+        span.className = "token contraction";
+        span.textContent = token.text;
+        let meaning = null;
+        if (typeof getMeaning === 'function') {
+          meaning = getMeaning(word);
+        }
+        if (meaning) {
+          span.title = meaning;
+        } else {
+          span.title = "Contraction";
+        }
+        preview.appendChild(span);
+        preview.appendChild(document.createTextNode(" "));
+        return;
+      }
+      // Only render as token if it's a valid English word (not Spanish, not punctuation, not number)
+      if (!shouldRenderToken(token.text, token.type) || /[^a-zA-Z]/.test(word) || isLikelySpanishWord(word) || word === "") {
+        preview.appendChild(document.createTextNode(token.text + " "));
+        return;
+      }
       const span = document.createElement("span");
       span.className = "token " + token.type;
       span.textContent = token.text;
@@ -220,7 +265,23 @@ function isLikelySpanishWord(word) {
   if (/[áéíóúñü¿¡]/i.test(word)) return true;
 
   // Coincidencia exacta por stopwords
-  if (spanishStopWords.has(word)) return true;
+    if (spanishStopWords.has(word)) return true;
+
+  // Lista ampliada de palabras comunes en español
+    const extraSpanishWords = new Set([
+      "estudiante", "cansado", "doctora", "felices", "feliz", "profesor", "profesora", "escuela", "trabajo", "amigo", "amiga", "familia", "ciudad", "país", "médico", "médica", "cansada", "estudiantes", "doctores", "felicidad", "cansancio",
+      // Pronombres y básicos
+      "yo", "soy", "ella", "es", "tú", "él", "nosotros", "nosotras", "vosotros", "vosotras", "ellos", "ellas", "usted", "ustedes", "ser", "estar", "fui", "fue", "eres", "somos", "sois", "son", "estoy", "estás", "está", "estamos", "estáis", "están",
+      // Verbos comunes
+      "estudiar", "trabajar", "vivir", "comer", "beber", "leer", "escribir", "hablar", "escuchar", "aprender", "enseñar", "ayudar", "buscar", "encontrar", "usar", "hacer", "tener", "ir", "venir", "ver", "mirar", "decir", "pensar", "sentir", "querer", "necesitar", "gustar", "llamar", "llevar", "dejar", "tomar", "dar", "poner", "salir", "entrar", "volver", "empezar", "terminar", "abrir", "cerrar", "comprar", "vender", "pagar", "cambiar", "seguir", "recordar", "olvidar", "esperar", "contar", "caminar", "correr", "jugar", "dormir", "despertar", "viajar", "quedarse", "sentarse", "levantarse", "caer", "subir", "bajar", "girar", "parar", "continuar", "mostrar", "explicar", "preguntar", "responder",
+      // User requested Spanish words
+      "estaba", "fondo", "mujer", "organizando", "antiguos", "mirada",
+      "raro", "libro", "buscando", "tarde", "hombre", "tranquila", "mostrador", "acercó", "sonrió", "señaló", "estantería", "miró", "alrededor", "tienda",
+      "momento", "sonrisa", "dijo", "mano", "extendiendo",
+      "respondió", "La", "asintió", "una", "al",
+      "estructura", "tiene", "tres", "partes"
+    ]);
+  if (extraSpanishWords.has(word)) return true;
 
   // Heuristica por sufijos frecuentes en espanol
   if (word.length >= 5 && spanishSuffixes.some(suffix => word.endsWith(suffix))) {

@@ -326,6 +326,25 @@
         }
       ]
     },
+      {
+        "word": "scorch",
+        "pos": "Verb",
+        "level": "B2",
+        "origin": "Middle English 'scorchen' (to burn superficially)",
+        "variants": ["scorch", "scorched", "scorching"],
+        "meanings": [
+          {
+            "context": "general",
+            "definition_en": "To burn the surface of something with heat, or to cause intense heat damage. Also used figuratively for harsh criticism or intense speed.",
+            "definition_es": "Quemar superficialmente o causar daño intenso por calor. También se usa figurativamente para crítica severa o velocidad intensa."
+          }
+        ],
+        "examples": [
+          "The sun can scorch the grass in summer.",
+          "He delivered a scorching critique of the policy.",
+          "The car scorched down the highway at incredible speed."
+        ]
+      },
     {
       "word": "ambiguous",
       "pos": "Adjective",

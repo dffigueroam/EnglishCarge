@@ -20,6 +20,51 @@
     }
   },
   "expressions": [
+          "id": "expr_000_scorch",
+          "phrase": "scorch",
+          "variants": ["scorch", "scorched", "scorching"],
+          "meanings": [
+            {
+              "spanish": "quemar superficialmente / abrasar",
+              "definition_en": "To burn the surface of something with heat, or to cause intense heat damage. Also used figuratively for harsh criticism or intense speed."
+            }
+          ],
+          "examples": [
+            "The sun can scorch the grass in summer.",
+            "He delivered a scorching critique of the policy.",
+            "The car scorched down the highway at incredible speed."
+          ],
+          "category": "idiomatic_formal",
+          "register": "neutral",
+          "frequency": 3,
+          "common_context": "Describing heat, speed, or harsh criticism",
+          "confusion_risk": "Not always literal; can refer to emotional or figurative intensity.",
+          "origin": "Middle English 'scorchen' (to burn superficially)",
+          "level": "B2"
+        },
+        // ...existing code...
+    {
+      "id": "expr_000_buzz",
+      "phrase": "get a buzz off",
+      "variants": ["get a buzz off", "get a buzz from"],
+      "meanings": [
+        {
+          "spanish": "Sentir emoción o placer por algo (especialmente por una actividad, bebida, etc.)",
+          "definition_en": "To feel excitement or pleasure from something, especially an activity or substance."
+        }
+      ],
+      "examples": [
+        "I get a buzz off drinking coffee in the morning.",
+        "He gets a buzz off winning games."
+      ],
+      "category": "idiomatic_formal",
+      "register": "neutral",
+      "frequency": 3,
+      "common_context": "Colloquial speech, informal writing, describing personal enjoyment",
+      "confusion_risk": "Not literal; refers to emotional or physical stimulation, not a sound.",
+      "origin": "Slang use of 'buzz' for stimulation or excitement; common in British and American English.",
+      "level": "B2"
+    },
     {
       "id": "expr_001",
       "phrase": "by the same token",

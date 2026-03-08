@@ -2,230 +2,1731 @@
   "program_name": "ChargeLearn English Mastery Roadmap",
   "currency": "COP",
   "bundle_discount_percentage": 20,
-  "total_deliveries": 200,
-
+  "total_deliveries": 212,
   "deliveries": [
-
-    { "_comment": "================= A1 (1–35) – 12.000 COP =================", "_type": "section_marker" },
-
-    { "delivery_id": 1, "level": "A1", "price_cop": 12000, "thematic_scope": "Greetings and introductions" },
-    { "delivery_id": 2, "level": "A1", "price_cop": 12000, "thematic_scope": "Personal pronouns and verb to be (affirmative)" },
-    { "delivery_id": 3, "level": "A1", "price_cop": 12000, "thematic_scope": "Verb to be (negative and questions)" },
-    { "delivery_id": 4, "level": "A1", "price_cop": 12000, "thematic_scope": "Numbers and ages" },
-    { "delivery_id": 5, "level": "A1", "price_cop": 12000, "thematic_scope": "Countries and nationalities" },
-    { "delivery_id": 6, "level": "A1", "price_cop": 12000, "thematic_scope": "Articles (a, an, the)" },
-    { "delivery_id": 7, "level": "A1", "price_cop": 12000, "thematic_scope": "Plural nouns" },
-    { "delivery_id": 8, "level": "A1", "price_cop": 12000, "thematic_scope": "Basic adjectives" },
-    { "delivery_id": 9, "level": "A1", "price_cop": 12000, "thematic_scope": "There is / There are" },
-    { "delivery_id": 10, "level": "A1", "price_cop": 12000, "thematic_scope": "Present simple structure" },
-    { "delivery_id": 11, "level": "A1", "price_cop": 12000, "thematic_scope": "Daily routines" },
-    { "delivery_id": 12, "level": "A1", "price_cop": 12000, "thematic_scope": "Adverbs of frequency" },
-    { "delivery_id": 13, "level": "A1", "price_cop": 12000, "thematic_scope": "Regular verbs introduction" },
-    { "delivery_id": 14, "level": "A1", "price_cop": 12000, "thematic_scope": "Common irregular verbs" },
-    { "delivery_id": 15, "level": "A1", "price_cop": 12000, "thematic_scope": "Family vocabulary" },
-    { "delivery_id": 16, "level": "A1", "price_cop": 12000, "thematic_scope": "Jobs and professions" },
-    { "delivery_id": 17, "level": "A1", "price_cop": 12000, "thematic_scope": "WH questions" },
-    { "delivery_id": 18, "level": "A1", "price_cop": 12000, "thematic_scope": "Prepositions of place" },
-    { "delivery_id": 19, "level": "A1", "price_cop": 12000, "thematic_scope": "Days, months and dates" },
-    { "delivery_id": 20, "level": "A1", "price_cop": 12000, "thematic_scope": "Weather vocabulary" },
-    { "delivery_id": 21, "level": "A1", "price_cop": 12000, "thematic_scope": "Modal can / can't" },
-    { "delivery_id": 22, "level": "A1", "price_cop": 12000, "thematic_scope": "Imperatives" },
-    { "delivery_id": 23, "level": "A1", "price_cop": 12000, "thematic_scope": "Food vocabulary" },
-    { "delivery_id": 24, "level": "A1", "price_cop": 12000, "thematic_scope": "Like + ing" },
-    { "delivery_id": 25, "level": "A1", "price_cop": 12000, "thematic_scope": "Basic connectors" },
-    { "delivery_id": 26, "level": "A1", "price_cop": 12000, "thematic_scope": "Possessive adjectives" },
-    { "delivery_id": 27, "level": "A1", "price_cop": 12000, "thematic_scope": "Have / Has" },
-    { "delivery_id": 28, "level": "A1", "price_cop": 12000, "thematic_scope": "Physical description" },
-    { "delivery_id": 29, "level": "A1", "price_cop": 12000, "thematic_scope": "Colors" },
-    { "delivery_id": 30, "level": "A1", "price_cop": 12000, "thematic_scope": "Telling the time" },
-    { "delivery_id": 31, "level": "A1", "price_cop": 12000, "thematic_scope": "Mini story integration" },
-    { "delivery_id": 32, "level": "A1", "price_cop": 12000, "thematic_scope": "Listening integration" },
-    { "delivery_id": 33, "level": "A1", "price_cop": 12000, "thematic_scope": "Reading integration" },
-    { "delivery_id": 34, "level": "A1", "price_cop": 12000, "thematic_scope": "Dialogue practice" },
-    { "delivery_id": 35, "level": "A1", "price_cop": 12000, "thematic_scope": "A1 final project" },
-
-    { "_comment": "================= A2 (36–70) – 15.000 COP =================", "_type": "section_marker" },
-
-    { "delivery_id": 36, "level": "A2", "price_cop": 15000, "thematic_scope": "Past simple regular verbs" },
-    { "delivery_id": 37, "level": "A2", "price_cop": 15000, "thematic_scope": "Past simple irregular verbs" },
-    { "delivery_id": 38, "level": "A2", "price_cop": 15000, "thematic_scope": "Past simple questions" },
-    { "delivery_id": 39, "level": "A2", "price_cop": 15000, "thematic_scope": "Future with will" },
-    { "delivery_id": 40, "level": "A2", "price_cop": 15000, "thematic_scope": "Future with going to" },
-    { "delivery_id": 41, "level": "A2", "price_cop": 15000, "thematic_scope": "Present continuous structure" },
-    { "delivery_id": 42, "level": "A2", "price_cop": 15000, "thematic_scope": "Present simple vs present continuous" },
-    { "delivery_id": 43, "level": "A2", "price_cop": 15000, "thematic_scope": "Past continuous introduction" },
-    { "delivery_id": 44, "level": "A2", "price_cop": 15000, "thematic_scope": "When/While with past actions" },
-    { "delivery_id": 45, "level": "A2", "price_cop": 15000, "thematic_scope": "Comparative adjectives" },
-    { "delivery_id": 46, "level": "A2", "price_cop": 15000, "thematic_scope": "Superlative adjectives" },
-    { "delivery_id": 47, "level": "A2", "price_cop": 15000, "thematic_scope": "Modal verbs: should, must, have to" },
-    { "delivery_id": 48, "level": "A2", "price_cop": 15000, "thematic_scope": "Quantifiers: much, many, few, little" },
-    { "delivery_id": 49, "level": "A2", "price_cop": 15000, "thematic_scope": "Some, any, no compounds" },
-    { "delivery_id": 50, "level": "A2", "price_cop": 15000, "thematic_scope": "Prepositions of time (at, in, on)" },
-    { "delivery_id": 51, "level": "A2", "price_cop": 15000, "thematic_scope": "Conjunctions: and, but, or, because, so" },
-    { "delivery_id": 52, "level": "A2", "price_cop": 15000, "thematic_scope": "Object pronouns" },
-    { "delivery_id": 53, "level": "A2", "price_cop": 15000, "thematic_scope": "Possessive pronouns" },
-    { "delivery_id": 54, "level": "A2", "price_cop": 15000, "thematic_scope": "Question tags basics" },
-    { "delivery_id": 55, "level": "A2", "price_cop": 15000, "thematic_scope": "Shopping and money vocabulary" },
-    { "delivery_id": 56, "level": "A2", "price_cop": 15000, "thematic_scope": "Travel and transportation" },
-    { "delivery_id": 57, "level": "A2", "price_cop": 15000, "thematic_scope": "Health and body parts" },
-    { "delivery_id": 58, "level": "A2", "price_cop": 15000, "thematic_scope": "Technology and devices basics" },
-    { "delivery_id": 59, "level": "A2", "price_cop": 15000, "thematic_scope": "House and furniture vocabulary" },
-    { "delivery_id": 60, "level": "A2", "price_cop": 15000, "thematic_scope": "Clothes and fashion" },
-    { "delivery_id": 61, "level": "A2", "price_cop": 15000, "thematic_scope": "Sports and hobbies" },
-    { "delivery_id": 62, "level": "A2", "price_cop": 15000, "thematic_scope": "Present perfect introduction" },
-    { "delivery_id": 63, "level": "A2", "price_cop": 15000, "thematic_scope": "Ever/Never experiences" },
-    { "delivery_id": 64, "level": "A2", "price_cop": 15000, "thematic_scope": "Storytelling in past tenses" },
-    { "delivery_id": 65, "level": "A2", "price_cop": 15000, "thematic_scope": "Making suggestions: Let's, How about, Why don't" },
-    { "delivery_id": 66, "level": "A2", "price_cop": 15000, "thematic_scope": "Directions and locations" },
-    { "delivery_id": 67, "level": "A2", "price_cop": 15000, "thematic_scope": "Restaurant and ordering food" },
-    { "delivery_id": 68, "level": "A2", "price_cop": 15000, "thematic_scope": "Mini dialogue creation" },
-    { "delivery_id": 69, "level": "A2", "price_cop": 15000, "thematic_scope": "A2 review and consolidation" },
-    { "delivery_id": 70, "level": "A2", "price_cop": 15000, "thematic_scope": "A2 final project" },
-
-    { "_comment": "================= B1 (71–105) – 20.000 COP =================", "_type": "section_marker" },
-
-    { "delivery_id": 71, "level": "B1", "price_cop": 20000, "thematic_scope": "Present perfect vs past simple" },
-    { "delivery_id": 72, "level": "B1", "price_cop": 20000, "thematic_scope": "Present perfect with for/since" },
-    { "delivery_id": 73, "level": "B1", "price_cop": 20000, "thematic_scope": "Present perfect continuous" },
-    { "delivery_id": 74, "level": "B1", "price_cop": 20000, "thematic_scope": "Past perfect introduction" },
-    { "delivery_id": 75, "level": "B1", "price_cop": 20000, "thematic_scope": "Reported speech: statements" },
-    { "delivery_id": 76, "level": "B1", "price_cop": 20000, "thematic_scope": "Reported speech: questions" },
-    { "delivery_id": 77, "level": "B1", "price_cop": 20000, "thematic_scope": "Zero and first conditional" },
-    { "delivery_id": 78, "level": "B1", "price_cop": 20000, "thematic_scope": "Second conditional" },
-    { "delivery_id": 79, "level": "B1", "price_cop": 20000, "thematic_scope": "Passive voice: present and past" },
-    { "delivery_id": 80, "level": "B1", "price_cop": 20000, "thematic_scope": "Used to and would for past habits" },
-    { "delivery_id": 81, "level": "B1", "price_cop": 20000, "thematic_scope": "Modal verbs: might, could, may for possibility" },
-    { "delivery_id": 82, "level": "B1", "price_cop": 20000, "thematic_scope": "Modal verbs: must, might, can't for deduction" },
-    { "delivery_id": 83, "level": "B1", "price_cop": 20000, "thematic_scope": "Relative pronouns: who, which, that, where" },
-    { "delivery_id": 84, "level": "B1", "price_cop": 20000, "thematic_scope": "Defining vs non-defining relative clauses" },
-    { "delivery_id": 85, "level": "B1", "price_cop": 20000, "thematic_scope": "Common phrasal verbs (separable/inseparable)" },
-    { "delivery_id": 86, "level": "B1", "price_cop": 20000, "thematic_scope": "Phrasal verbs in context" },
-    { "delivery_id": 87, "level": "B1", "price_cop": 20000, "thematic_scope": "Connecting words: although, however, despite" },
-    { "delivery_id": 88, "level": "B1", "price_cop": 20000, "thematic_scope": "Purpose clauses: to, in order to, so that" },
-    { "delivery_id": 89, "level": "B1", "price_cop": 20000, "thematic_scope": "Adjectives with -ed and -ing" },
-    { "delivery_id": 90, "level": "B1", "price_cop": 20000, "thematic_scope": "So, such, too, enough" },
-    { "delivery_id": 91, "level": "B1", "price_cop": 20000, "thematic_scope": "Environment and nature vocabulary" },
-    { "delivery_id": 92, "level": "B1", "price_cop": 20000, "thematic_scope": "Social issues and current events" },
-    { "delivery_id": 93, "level": "B1", "price_cop": 20000, "thematic_scope": "Education system vocabulary" },
-    { "delivery_id": 94, "level": "B1", "price_cop": 20000, "thematic_scope": "Media and entertainment" },
-    { "delivery_id": 95, "level": "B1", "price_cop": 20000, "thematic_scope": "Formal vs informal language" },
-    { "delivery_id": 96, "level": "B1", "price_cop": 20000, "thematic_scope": "Expressing opinions and arguments" },
-    { "delivery_id": 97, "level": "B1", "price_cop": 20000, "thematic_scope": "Describing processes and procedures" },
-    { "delivery_id": 98, "level": "B1", "price_cop": 20000, "thematic_scope": "Email and letter writing basics" },
-    { "delivery_id": 99, "level": "B1", "price_cop": 20000, "thematic_scope": "Storytelling with complex narratives" },
-    { "delivery_id": 100, "level": "B1", "price_cop": 20000, "thematic_scope": "Describing graphs and data" },
-    { "delivery_id": 101, "level": "B1", "price_cop": 20000, "thematic_scope": "Making predictions and speculations" },
-    { "delivery_id": 102, "level": "B1", "price_cop": 20000, "thematic_scope": "Agreeing and disagreeing politely" },
-    { "delivery_id": 103, "level": "B1", "price_cop": 20000, "thematic_scope": "Integrated skills practice" },
-    { "delivery_id": 104, "level": "B1", "price_cop": 20000, "thematic_scope": "B1 review and consolidation" },
-    { "delivery_id": 105, "level": "B1", "price_cop": 20000, "thematic_scope": "B1 final project" },
-
-    { "_comment": "================= B2 (106–140) – 28.000 COP =================", "_type": "section_marker" },
-
-    { "delivery_id": 106, "level": "B2", "price_cop": 28000, "thematic_scope": "Passive voice: all tenses" },
-    { "delivery_id": 107, "level": "B2", "price_cop": 28000, "thematic_scope": "Passive voice with modals" },
-    { "delivery_id": 108, "level": "B2", "price_cop": 28000, "thematic_scope": "Third conditional" },
-    { "delivery_id": 109, "level": "B2", "price_cop": 28000, "thematic_scope": "Mixed conditionals" },
-    { "delivery_id": 110, "level": "B2", "price_cop": 28000, "thematic_scope": "Wish and If only structures" },
-    { "delivery_id": 111, "level": "B2", "price_cop": 28000, "thematic_scope": "Causative: have/get something done" },
-    { "delivery_id": 112, "level": "B2", "price_cop": 28000, "thematic_scope": "Reported speech: advanced structures" },
-    { "delivery_id": 113, "level": "B2", "price_cop": 28000, "thematic_scope": "Reported speech: reporting verbs" },
-    { "delivery_id": 114, "level": "B2", "price_cop": 28000, "thematic_scope": "Future perfect and future continuous" },
-    { "delivery_id": 115, "level": "B2", "price_cop": 28000, "thematic_scope": "Past perfect continuous" },
-    { "delivery_id": 116, "level": "B2", "price_cop": 28000, "thematic_scope": "Modal verbs: advanced meanings" },
-    { "delivery_id": 117, "level": "B2", "price_cop": 28000, "thematic_scope": "Modal perfects: must have, might have, should have" },
-    { "delivery_id": 118, "level": "B2", "price_cop": 28000, "thematic_scope": "Cleft sentences: What, It, All" },
-    { "delivery_id": 119, "level": "B2", "price_cop": 28000, "thematic_scope": "Emphasis with inversion basics" },
-    { "delivery_id": 120, "level": "B2", "price_cop": 28000, "thematic_scope": "Participle clauses: present and past" },
-    { "delivery_id": 121, "level": "B2", "price_cop": 28000, "thematic_scope": "Advanced relative clauses" },
-    { "delivery_id": 122, "level": "B2", "price_cop": 28000, "thematic_scope": "Advanced phrasal verbs and idioms" },
-    { "delivery_id": 123, "level": "B2", "price_cop": 28000, "thematic_scope": "Collocation and fixed expressions" },
-    { "delivery_id": 124, "level": "B2", "price_cop": 28000, "thematic_scope": "Discourse markers: sequencing and contrast" },
-    { "delivery_id": 125, "level": "B2", "price_cop": 28000, "thematic_scope": "Formal and academic vocabulary" },
-    { "delivery_id": 126, "level": "B2", "price_cop": 28000, "thematic_scope": "Business English essentials" },
-    { "delivery_id": 127, "level": "B2", "price_cop": 28000, "thematic_scope": "Meeting and presentation language" },
-    { "delivery_id": 128, "level": "B2", "price_cop": 28000, "thematic_scope": "Negotiation and persuasion" },
-    { "delivery_id": 129, "level": "B2", "price_cop": 28000, "thematic_scope": "Essay writing structure" },
-    { "delivery_id": 130, "level": "B2", "price_cop": 28000, "thematic_scope": "Argumentation and thesis development" },
-    { "delivery_id": 131, "level": "B2", "price_cop": 28000, "thematic_scope": "Critical thinking expressions" },
-    { "delivery_id": 132, "level": "B2", "price_cop": 28000, "thematic_scope": "Review and article writing" },
-    { "delivery_id": 133, "level": "B2", "price_cop": 28000, "thematic_scope": "Report writing techniques" },
-    { "delivery_id": 134, "level": "B2", "price_cop": 28000, "thematic_scope": "Abstract and complex concepts" },
-    { "delivery_id": 135, "level": "B2", "price_cop": 28000, "thematic_scope": "Debate language and counter-arguments" },
-    { "delivery_id": 136, "level": "B2", "price_cop": 28000, "thematic_scope": "Advanced listening: lectures and talks" },
-    { "delivery_id": 137, "level": "B2", "price_cop": 28000, "thematic_scope": "Nuanced meaning and connotation" },
-    { "delivery_id": 138, "level": "B2", "price_cop": 28000, "thematic_scope": "Integrated project work" },
-    { "delivery_id": 139, "level": "B2", "price_cop": 28000, "thematic_scope": "B2 review and consolidation" },
-    { "delivery_id": 140, "level": "B2", "price_cop": 28000, "thematic_scope": "B2 final project" },
-
-    { "_comment": "================= C1 (141–170) – 38.000 COP =================", "_type": "section_marker" },
-
-    { "delivery_id": 141, "level": "C1", "price_cop": 38000, "thematic_scope": "Inversion structures" },
-    { "delivery_id": 142, "level": "C1", "price_cop": 38000, "thematic_scope": "Advanced inversion: negative adverbials" },
-    { "delivery_id": 143, "level": "C1", "price_cop": 38000, "thematic_scope": "Fronting for emphasis" },
-    { "delivery_id": 144, "level": "C1", "price_cop": 38000, "thematic_scope": "Ellipsis and substitution" },
-    { "delivery_id": 145, "level": "C1", "price_cop": 38000, "thematic_scope": "Advanced conditional forms" },
-    { "delivery_id": 146, "level": "C1", "price_cop": 38000, "thematic_scope": "Subjunctive mood usage" },
-    { "delivery_id": 147, "level": "C1", "price_cop": 38000, "thematic_scope": "Participle clauses: advanced" },
-    { "delivery_id": 148, "level": "C1", "price_cop": 38000, "thematic_scope": "Nominalisation techniques" },
-    { "delivery_id": 149, "level": "C1", "price_cop": 38000, "thematic_scope": "Hedging and tentative language" },
-    { "delivery_id": 150, "level": "C1", "price_cop": 38000, "thematic_scope": "Boosting and intensifying language" },
-    { "delivery_id": 151, "level": "C1", "price_cop": 38000, "thematic_scope": "Complex discourse markers" },
-    { "delivery_id": 152, "level": "C1", "price_cop": 38000, "thematic_scope": "Register variation: formal to colloquial" },
-    { "delivery_id": 153, "level": "C1", "price_cop": 38000, "thematic_scope": "Metaphor and figurative language" },
-    { "delivery_id": 154, "level": "C1", "price_cop": 38000, "thematic_scope": "Idiomatic expressions and advanced phrasal verbs" },
-    { "delivery_id": 155, "level": "C1", "price_cop": 38000, "thematic_scope": "Academic writing: research papers" },
-    { "delivery_id": 156, "level": "C1", "price_cop": 38000, "thematic_scope": "Literature analysis techniques" },
-    { "delivery_id": 157, "level": "C1", "price_cop": 38000, "thematic_scope": "Critical discourse analysis" },
-    { "delivery_id": 158, "level": "C1", "price_cop": 38000, "thematic_scope": "Rhetorical devices and persuasion" },
-    { "delivery_id": 159, "level": "C1", "price_cop": 38000, "thematic_scope": "Complex argumentation strategies" },
-    { "delivery_id": 160, "level": "C1", "price_cop": 38000, "thematic_scope": "Technical and specialized vocabulary" },
-    { "delivery_id": 161, "level": "C1", "price_cop": 38000, "thematic_scope": "Professional presentation skills" },
-    { "delivery_id": 162, "level": "C1", "price_cop": 38000, "thematic_scope": "Negotiation and diplomacy language" },
-    { "delivery_id": 163, "level": "C1", "price_cop": 38000, "thematic_scope": "Academic discussion and seminar language" },
-    { "delivery_id": 164, "level": "C1", "price_cop": 38000, "thematic_scope": "Writing abstracts and summaries" },
-    { "delivery_id": 165, "level": "C1", "price_cop": 38000, "thematic_scope": "Grant and proposal writing" },
-    { "delivery_id": 166, "level": "C1", "price_cop": 38000, "thematic_scope": "Peer review and critique language" },
-    { "delivery_id": 167, "level": "C1", "price_cop": 38000, "thematic_scope": "Conference and symposium language" },
-    { "delivery_id": 168, "level": "C1", "price_cop": 38000, "thematic_scope": "Advanced listening: authentic lectures" },
-    { "delivery_id": 169, "level": "C1", "price_cop": 38000, "thematic_scope": "C1 review and consolidation" },
-    { "delivery_id": 170, "level": "C1", "price_cop": 38000, "thematic_scope": "C1 final project" },
-
-    { "_comment": "================= C2 (171–190) – 50.000 COP =================", "_type": "section_marker" },
-
-    { "delivery_id": 171, "level": "C2", "price_cop": 50000, "thematic_scope": "Advanced syntax variation" },
-    { "delivery_id": 172, "level": "C2", "price_cop": 50000, "thematic_scope": "Subtle meaning distinctions" },
-    { "delivery_id": 173, "level": "C2", "price_cop": 50000, "thematic_scope": "Pragmatics and implicature" },
-    { "delivery_id": 174, "level": "C2", "price_cop": 50000, "thematic_scope": "Advanced stylistic devices" },
-    { "delivery_id": 175, "level": "C2", "price_cop": 50000, "thematic_scope": "Complex sentence transformation" },
-    { "delivery_id": 176, "level": "C2", "price_cop": 50000, "thematic_scope": "Historical and dialectal variation" },
-    { "delivery_id": 177, "level": "C2", "price_cop": 50000, "thematic_scope": "Literary criticism and theory" },
-    { "delivery_id": 178, "level": "C2", "price_cop": 50000, "thematic_scope": "Philosophical discourse language" },
-    { "delivery_id": 179, "level": "C2", "price_cop": 50000, "thematic_scope": "Research methodology writing" },
-    { "delivery_id": 180, "level": "C2", "price_cop": 50000, "thematic_scope": "Publishing and peer review process" },
-    { "delivery_id": 181, "level": "C2", "price_cop": 50000, "thematic_scope": "Advanced academic genres" },
-    { "delivery_id": 182, "level": "C2", "price_cop": 50000, "thematic_scope": "Thesis and dissertation language" },
-    { "delivery_id": 183, "level": "C2", "price_cop": 50000, "thematic_scope": "Professional conference presentations" },
-    { "delivery_id": 184, "level": "C2", "price_cop": 50000, "thematic_scope": "Policy and white paper writing" },
-    { "delivery_id": 185, "level": "C2", "price_cop": 50000, "thematic_scope": "Executive communication mastery" },
-    { "delivery_id": 186, "level": "C2", "price_cop": 50000, "thematic_scope": "Legal and contract language" },
-    { "delivery_id": 187, "level": "C2", "price_cop": 50000, "thematic_scope": "Media and journalism mastery" },
-    { "delivery_id": 188, "level": "C2", "price_cop": 50000, "thematic_scope": "Cultural and intercultural nuances" },
-    { "delivery_id": 189, "level": "C2", "price_cop": 50000, "thematic_scope": "C2 review and consolidation" },
-    { "delivery_id": 190, "level": "C2", "price_cop": 50000, "thematic_scope": "C2 mastery project" },
-
-    { "_comment": "================= C3 (191–200) – 75.000 COP =================", "_type": "section_marker" },
-
-    { "delivery_id": 191, "level": "C3", "price_cop": 75000, "thematic_scope": "Business English foundations" },
-    { "delivery_id": 192, "level": "C3", "price_cop": 75000, "thematic_scope": "Financial and trading terminology" },
-    { "delivery_id": 193, "level": "C3", "price_cop": 75000, "thematic_scope": "Market analysis language" },
-    { "delivery_id": 194, "level": "C3", "price_cop": 75000, "thematic_scope": "Technical software English" },
-    { "delivery_id": 195, "level": "C3", "price_cop": 75000, "thematic_scope": "DevOps vocabulary" },
-    { "delivery_id": 196, "level": "C3", "price_cop": 75000, "thematic_scope": "Professional documentation writing" },
-    { "delivery_id": 197, "level": "C3", "price_cop": 75000, "thematic_scope": "Academic research writing" },
-    { "delivery_id": 198, "level": "C3", "price_cop": 75000, "thematic_scope": "White paper construction" },
-    { "delivery_id": 199, "level": "C3", "price_cop": 75000, "thematic_scope": "Executive communication strategies" },
-    { "delivery_id": 200, "level": "C3", "price_cop": 75000, "thematic_scope": "Final expert integration project" }
-
+    {
+      "_comment": "================= A1 (1–36) – 12,000 COP =================",
+      "_type": "section_marker"
+    },
+    {
+      "delivery_id": 1,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Greetings and introductions",
+      "vocab_count": 21,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 2,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Personal pronouns and verb to be (affirmative)",
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 3,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Verb to be (negative and questions)",
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Do / Does vs. Verb to Be (contrast)",
+      "delivery_id": 4,
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 5,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Numbers and ages",
+      "vocab_count": 29,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 6,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Countries and nationalities",
+      "vocab_count": 29,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 7,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Articles (a, an, the)",
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 8,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Plural nouns",
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 9,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Basic adjectives",
+      "vocab_count": 29,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 10,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "There is / There are",
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 11,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Present simple structure",
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 12,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Daily routines",
+      "vocab_count": 21,
+      "phrasal_count": 7
+    },
+    {
+      "delivery_id": 13,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Adverbs of frequency",
+      "vocab_count": 21,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 14,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Regular verbs introduction",
+      "vocab_count": 15,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 15,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Common irregular verbs",
+      "vocab_count": 15,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 16,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Family vocabulary",
+      "vocab_count": 29,
+      "phrasal_count": 5
+    },
+    {
+      "delivery_id": 17,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Jobs and professions",
+      "vocab_count": 29,
+      "phrasal_count": 5
+    },
+    {
+      "delivery_id": 18,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "WH questions",
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 19,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Prepositions of place",
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 20,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Days, months and dates",
+      "vocab_count": 21,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 21,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Weather vocabulary",
+      "vocab_count": 29,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 22,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Modal can / can't",
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 23,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Imperatives",
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 24,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Food vocabulary",
+      "vocab_count": 29,
+      "phrasal_count": 5
+    },
+    {
+      "delivery_id": 25,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Like + ing",
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 26,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Basic connectors",
+      "vocab_count": 15,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 27,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Possessive adjectives",
+      "vocab_count": 29,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 28,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Have / Has",
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 29,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Physical description",
+      "vocab_count": 29,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 30,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Colors",
+      "vocab_count": 29,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 31,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Telling the time",
+      "vocab_count": 15,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 32,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Mini story integration",
+      "vocab_count": 10,
+      "phrasal_count": 3
+    },
+    {
+      "delivery_id": 33,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Listening integration",
+      "vocab_count": 10,
+      "phrasal_count": 3
+    },
+    {
+      "delivery_id": 34,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Reading integration",
+      "vocab_count": 10,
+      "phrasal_count": 3
+    },
+    {
+      "delivery_id": 35,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "Dialogue practice",
+      "vocab_count": 10,
+      "phrasal_count": 7
+    },
+    {
+      "delivery_id": 36,
+      "level": "A1",
+      "price_cop": 12000,
+      "thematic_scope": "A1 final project",
+      "vocab_count": 10,
+      "phrasal_count": 3
+    },
+    {
+      "_comment": "================= A2 (37–73) – 15,000 COP =================",
+      "_type": "section_marker"
+    },
+    {
+      "delivery_id": 37,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Past simple regular verbs",
+      "vocab_count": 13,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 38,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Past simple irregular verbs",
+      "vocab_count": 13,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 39,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Past simple questions",
+      "vocab_count": 13,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 40,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Future with will",
+      "vocab_count": 18,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 41,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Future with going to",
+      "vocab_count": 18,
+      "phrasal_count": 4
+    },
+    {
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Was / Were going to: unfulfilled past intentions",
+      "delivery_id": 42,
+      "vocab_count": 18,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 43,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Present continuous structure",
+      "vocab_count": 13,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 44,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Present simple vs present continuous",
+      "vocab_count": 13,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 45,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Past continuous introduction",
+      "vocab_count": 13,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 46,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "When/While with past actions",
+      "vocab_count": 18,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 47,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Comparative adjectives",
+      "vocab_count": 25,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 48,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Superlative adjectives",
+      "vocab_count": 25,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 49,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Modal verbs: should, must, have to",
+      "vocab_count": 13,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 50,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Quantifiers: much, many, few, little",
+      "vocab_count": 18,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 51,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Some, any, no compounds",
+      "vocab_count": 18,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 52,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Prepositions of time (at, in, on)",
+      "vocab_count": 13,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 53,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Conjunctions: and, but, or, because, so",
+      "vocab_count": 18,
+      "phrasal_count": 2
+    },
+    {
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "But for negation and contrast: not X but Y, anything but",
+      "delivery_id": 54,
+      "vocab_count": 18,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 55,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Object pronouns",
+      "vocab_count": 13,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 56,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Possessive pronouns",
+      "vocab_count": 13,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 57,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Question tags basics",
+      "vocab_count": 13,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 58,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Shopping and money vocabulary",
+      "vocab_count": 25,
+      "phrasal_count": 7
+    },
+    {
+      "delivery_id": 59,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Travel and transportation",
+      "vocab_count": 25,
+      "phrasal_count": 7
+    },
+    {
+      "delivery_id": 60,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Health and body parts",
+      "vocab_count": 25,
+      "phrasal_count": 5
+    },
+    {
+      "delivery_id": 61,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Technology and devices basics",
+      "vocab_count": 25,
+      "phrasal_count": 5
+    },
+    {
+      "delivery_id": 62,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "House and furniture vocabulary",
+      "vocab_count": 25,
+      "phrasal_count": 5
+    },
+    {
+      "delivery_id": 63,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Clothes and fashion",
+      "vocab_count": 25,
+      "phrasal_count": 5
+    },
+    {
+      "delivery_id": 64,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Sports and hobbies",
+      "vocab_count": 25,
+      "phrasal_count": 7
+    },
+    {
+      "delivery_id": 65,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Present perfect introduction",
+      "vocab_count": 13,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 66,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Ever/Never experiences",
+      "vocab_count": 18,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 67,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Storytelling in past tenses",
+      "vocab_count": 13,
+      "phrasal_count": 7
+    },
+    {
+      "delivery_id": 68,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Making suggestions: Let's, How about, Why don't",
+      "vocab_count": 18,
+      "phrasal_count": 4
+    },
+    {
+      "delivery_id": 69,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Directions and locations",
+      "vocab_count": 18,
+      "phrasal_count": 5
+    },
+    {
+      "delivery_id": 70,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Restaurant and ordering food",
+      "vocab_count": 25,
+      "phrasal_count": 5
+    },
+    {
+      "delivery_id": 71,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "Mini dialogue creation",
+      "vocab_count": 18,
+      "phrasal_count": 7
+    },
+    {
+      "delivery_id": 72,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "A2 review and consolidation",
+      "vocab_count": 9,
+      "phrasal_count": 3
+    },
+    {
+      "delivery_id": 73,
+      "level": "A2",
+      "price_cop": 15000,
+      "thematic_scope": "A2 final project",
+      "vocab_count": 9,
+      "phrasal_count": 3
+    },
+    {
+      "_comment": "================= B1 (74–116) – 20,000 COP =================",
+      "_type": "section_marker"
+    },
+    {
+      "delivery_id": 74,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Present perfect vs past simple",
+      "vocab_count": 27,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 75,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Present perfect with for/since",
+      "vocab_count": 27,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 76,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Present perfect continuous",
+      "vocab_count": 27,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 77,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Past perfect introduction",
+      "vocab_count": 27,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 78,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Reported speech: statements",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 79,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Reported speech: questions",
+      "vocab_count": 27,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 80,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Zero and first conditional",
+      "vocab_count": 27,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 81,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Second conditional",
+      "vocab_count": 27,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 82,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Passive voice: present and past",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 83,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Used to and would for past habits",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 84,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Modal verbs: might, could, may for possibility",
+      "vocab_count": 27,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 85,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Modal verbs: must, might, can't for deduction",
+      "vocab_count": 27,
+      "phrasal_count": 2
+    },
+    {
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "The verb OWE: debt, gratitude and moral obligation",
+      "delivery_id": 86,
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 87,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Relative pronouns: who, which, that, where",
+      "vocab_count": 27,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 88,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Defining vs non-defining relative clauses",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 89,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Common phrasal verbs (separable/inseparable)",
+      "vocab_count": 43,
+      "phrasal_count": 11
+    },
+    {
+      "delivery_id": 90,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Phrasal verbs in context",
+      "vocab_count": 43,
+      "phrasal_count": 11
+    },
+    {
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Phrasal verbs with OFF: cut off, turn off, take off, give off",
+      "delivery_id": 91,
+      "vocab_count": 43,
+      "phrasal_count": 11
+    },
+    {
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Phrasal verbs with OUT: find out, run out, carry out, point out",
+      "delivery_id": 92,
+      "vocab_count": 43,
+      "phrasal_count": 11
+    },
+    {
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Phrasal verbs with UP: give up, pick up, bring up, set up",
+      "delivery_id": 93,
+      "vocab_count": 43,
+      "phrasal_count": 11
+    },
+    {
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Phrasal verbs with ON: carry on, hold on, move on, take on",
+      "delivery_id": 94,
+      "vocab_count": 43,
+      "phrasal_count": 11
+    },
+    {
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Phrasal verbs with WITH: put up with, come up with, go along with",
+      "delivery_id": 95,
+      "vocab_count": 43,
+      "phrasal_count": 11
+    },
+    {
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Emphatic do / does / did for affirmation and insistence",
+      "delivery_id": 96,
+      "vocab_count": 27,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 97,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Connecting words: although, however, despite",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 98,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Purpose clauses: to, in order to, so that",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 99,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Adjectives with -ed and -ing",
+      "vocab_count": 55,
+      "phrasal_count": 2
+    },
+    {
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Gerund (-ing) after prepositions: in, on, about, without, before, after",
+      "delivery_id": 100,
+      "vocab_count": 27,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 101,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "So, such, too, enough",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 102,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Environment and nature vocabulary",
+      "vocab_count": 55,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 103,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Social issues and current events",
+      "vocab_count": 39,
+      "phrasal_count": 11
+    },
+    {
+      "delivery_id": 104,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Education system vocabulary",
+      "vocab_count": 55,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 105,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Media and entertainment",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 106,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Formal vs informal language",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 107,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Expressing opinions and arguments",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 108,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Describing processes and procedures",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 109,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Email and letter writing basics",
+      "vocab_count": 39,
+      "phrasal_count": 5
+    },
+    {
+      "delivery_id": 110,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Storytelling with complex narratives",
+      "vocab_count": 39,
+      "phrasal_count": 11
+    },
+    {
+      "delivery_id": 111,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Describing graphs and data",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 112,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Making predictions and speculations",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 113,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Agreeing and disagreeing politely",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 114,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "Integrated skills practice",
+      "vocab_count": 39,
+      "phrasal_count": 6
+    },
+    {
+      "delivery_id": 115,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "B1 review and consolidation",
+      "vocab_count": 20,
+      "phrasal_count": 5
+    },
+    {
+      "delivery_id": 116,
+      "level": "B1",
+      "price_cop": 20000,
+      "thematic_scope": "B1 final project",
+      "vocab_count": 20,
+      "phrasal_count": 5
+    },
+    {
+      "_comment": "================= B2 (117–152) – 28,000 COP =================",
+      "_type": "section_marker"
+    },
+    {
+      "delivery_id": 117,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Passive voice: all tenses",
+      "vocab_count": 46,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 118,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Passive voice with modals",
+      "vocab_count": 46,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 119,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Third conditional",
+      "vocab_count": 46,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 120,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Mixed conditionals",
+      "vocab_count": 46,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 121,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Wish and If only structures",
+      "vocab_count": 46,
+      "phrasal_count": 2
+    },
+    {
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Subjunctive were: If I were, Were I to, as if / as though",
+      "delivery_id": 122,
+      "vocab_count": 46,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 123,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Causative: have/get something done",
+      "vocab_count": 66,
+      "phrasal_count": 9
+    },
+    {
+      "delivery_id": 124,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Reported speech: advanced structures",
+      "vocab_count": 46,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 125,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Reported speech: reporting verbs",
+      "vocab_count": 66,
+      "phrasal_count": 9
+    },
+    {
+      "delivery_id": 126,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Future perfect and future continuous",
+      "vocab_count": 46,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 127,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Past perfect continuous",
+      "vocab_count": 46,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 128,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Modal verbs: advanced meanings",
+      "vocab_count": 46,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 129,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Modal perfects: must have, might have, should have",
+      "vocab_count": 46,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 130,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Cleft sentences: What, It, All",
+      "vocab_count": 66,
+      "phrasal_count": 9
+    },
+    {
+      "delivery_id": 131,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Emphasis with inversion basics",
+      "vocab_count": 46,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 132,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Participle clauses: present and past",
+      "vocab_count": 46,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 133,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Advanced relative clauses",
+      "vocab_count": 66,
+      "phrasal_count": 9
+    },
+    {
+      "delivery_id": 134,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Advanced phrasal verbs and idioms",
+      "vocab_count": 73,
+      "phrasal_count": 16
+    },
+    {
+      "delivery_id": 135,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Collocation and fixed expressions",
+      "vocab_count": 73,
+      "phrasal_count": 16
+    },
+    {
+      "delivery_id": 136,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Discourse markers: sequencing and contrast",
+      "vocab_count": 66,
+      "phrasal_count": 9
+    },
+    {
+      "delivery_id": 137,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Formal and academic vocabulary",
+      "vocab_count": 92,
+      "phrasal_count": 9
+    },
+    {
+      "delivery_id": 138,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Business English essentials",
+      "vocab_count": 66,
+      "phrasal_count": 16
+    },
+    {
+      "delivery_id": 139,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Meeting and presentation language",
+      "vocab_count": 66,
+      "phrasal_count": 9
+    },
+    {
+      "delivery_id": 140,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Negotiation and persuasion",
+      "vocab_count": 66,
+      "phrasal_count": 9
+    },
+    {
+      "delivery_id": 141,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Essay writing structure",
+      "vocab_count": 46,
+      "phrasal_count": 7
+    },
+    {
+      "delivery_id": 142,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Argumentation and thesis development",
+      "vocab_count": 66,
+      "phrasal_count": 9
+    },
+    {
+      "delivery_id": 143,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Critical thinking expressions",
+      "vocab_count": 73,
+      "phrasal_count": 16
+    },
+    {
+      "delivery_id": 144,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Review and article writing",
+      "vocab_count": 33,
+      "phrasal_count": 7
+    },
+    {
+      "delivery_id": 145,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Report writing techniques",
+      "vocab_count": 66,
+      "phrasal_count": 7
+    },
+    {
+      "delivery_id": 146,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Abstract and complex concepts",
+      "vocab_count": 66,
+      "phrasal_count": 9
+    },
+    {
+      "delivery_id": 147,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Debate language and counter-arguments",
+      "vocab_count": 66,
+      "phrasal_count": 9
+    },
+    {
+      "delivery_id": 148,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Advanced listening: lectures and talks",
+      "vocab_count": 33,
+      "phrasal_count": 7
+    },
+    {
+      "delivery_id": 149,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Nuanced meaning and connotation",
+      "vocab_count": 66,
+      "phrasal_count": 9
+    },
+    {
+      "delivery_id": 150,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "Integrated project work",
+      "vocab_count": 66,
+      "phrasal_count": 16
+    },
+    {
+      "delivery_id": 151,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "B2 review and consolidation",
+      "vocab_count": 33,
+      "phrasal_count": 7
+    },
+    {
+      "delivery_id": 152,
+      "level": "B2",
+      "price_cop": 28000,
+      "thematic_scope": "B2 final project",
+      "vocab_count": 33,
+      "phrasal_count": 7
+    },
+    {
+      "_comment": "================= C1 (153–182) – 38,000 COP =================",
+      "_type": "section_marker"
+    },
+    {
+      "delivery_id": 153,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Inversion structures",
+      "vocab_count": 76,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 154,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Advanced inversion: negative adverbials",
+      "vocab_count": 76,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 155,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Fronting for emphasis",
+      "vocab_count": 109,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 156,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Ellipsis and substitution",
+      "vocab_count": 76,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 157,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Advanced conditional forms",
+      "vocab_count": 76,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 158,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Subjunctive mood usage",
+      "vocab_count": 76,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 159,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Participle clauses: advanced",
+      "vocab_count": 76,
+      "phrasal_count": 2
+    },
+    {
+      "delivery_id": 160,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Nominalisation techniques",
+      "vocab_count": 76,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 161,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Hedging and tentative language",
+      "vocab_count": 109,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 162,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Boosting and intensifying language",
+      "vocab_count": 109,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 163,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Complex discourse markers",
+      "vocab_count": 109,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 164,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Register variation: formal to colloquial",
+      "vocab_count": 120,
+      "phrasal_count": 23
+    },
+    {
+      "delivery_id": 165,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Metaphor and figurative language",
+      "vocab_count": 120,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 166,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Idiomatic expressions and advanced phrasal verbs",
+      "vocab_count": 120,
+      "phrasal_count": 23
+    },
+    {
+      "delivery_id": 167,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Academic writing: research papers",
+      "vocab_count": 109,
+      "phrasal_count": 10
+    },
+    {
+      "delivery_id": 168,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Literature analysis techniques",
+      "vocab_count": 109,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 169,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Critical discourse analysis",
+      "vocab_count": 109,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 170,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Rhetorical devices and persuasion",
+      "vocab_count": 109,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 171,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Complex argumentation strategies",
+      "vocab_count": 109,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 172,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Technical and specialized vocabulary",
+      "vocab_count": 153,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 173,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Professional presentation skills",
+      "vocab_count": 109,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 174,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Negotiation and diplomacy language",
+      "vocab_count": 109,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 175,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Academic discussion and seminar language",
+      "vocab_count": 109,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 176,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Writing abstracts and summaries",
+      "vocab_count": 109,
+      "phrasal_count": 10
+    },
+    {
+      "delivery_id": 177,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Grant and proposal writing",
+      "vocab_count": 109,
+      "phrasal_count": 10
+    },
+    {
+      "delivery_id": 178,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Peer review and critique language",
+      "vocab_count": 54,
+      "phrasal_count": 10
+    },
+    {
+      "delivery_id": 179,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Conference and symposium language",
+      "vocab_count": 109,
+      "phrasal_count": 13
+    },
+    {
+      "delivery_id": 180,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "Advanced listening: authentic lectures",
+      "vocab_count": 54,
+      "phrasal_count": 10
+    },
+    {
+      "delivery_id": 181,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "C1 review and consolidation",
+      "vocab_count": 54,
+      "phrasal_count": 10
+    },
+    {
+      "delivery_id": 182,
+      "level": "C1",
+      "price_cop": 38000,
+      "thematic_scope": "C1 final project",
+      "vocab_count": 54,
+      "phrasal_count": 10
+    },
+    {
+      "_comment": "================= C2 (183–202) – 50,000 COP =================",
+      "_type": "section_marker"
+    },
+    {
+      "delivery_id": 183,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Advanced syntax variation",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 184,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Subtle meaning distinctions",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 185,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Pragmatics and implicature",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 186,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Advanced stylistic devices",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 187,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Complex sentence transformation",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 188,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Historical and dialectal variation",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 189,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Literary criticism and theory",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 190,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Philosophical discourse language",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 191,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Research methodology writing",
+      "vocab_count": 273,
+      "phrasal_count": 24
+    },
+    {
+      "delivery_id": 192,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Publishing and peer review process",
+      "vocab_count": 136,
+      "phrasal_count": 24
+    },
+    {
+      "delivery_id": 193,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Advanced academic genres",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 194,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Thesis and dissertation language",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 195,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Professional conference presentations",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 196,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Policy and white paper writing",
+      "vocab_count": 273,
+      "phrasal_count": 24
+    },
+    {
+      "delivery_id": 197,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Executive communication mastery",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 198,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Legal and contract language",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 199,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Media and journalism mastery",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 200,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "Cultural and intercultural nuances",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "delivery_id": 201,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "C2 review and consolidation",
+      "vocab_count": 136,
+      "phrasal_count": 24
+    },
+    {
+      "delivery_id": 202,
+      "level": "C2",
+      "price_cop": 50000,
+      "thematic_scope": "C2 mastery project",
+      "vocab_count": 273,
+      "phrasal_count": 30
+    },
+    {
+      "_comment": "================= C3 (203–212) – 75,000 COP =================",
+      "_type": "section_marker"
+    },
+    {
+      "delivery_id": 203,
+      "level": "C3",
+      "price_cop": 75000,
+      "thematic_scope": "Business English foundations",
+      "vocab_count": 417,
+      "phrasal_count": 126
+    },
+    {
+      "delivery_id": 204,
+      "level": "C3",
+      "price_cop": 75000,
+      "thematic_scope": "Financial and trading terminology",
+      "vocab_count": 417,
+      "phrasal_count": 70
+    },
+    {
+      "delivery_id": 205,
+      "level": "C3",
+      "price_cop": 75000,
+      "thematic_scope": "Market analysis language",
+      "vocab_count": 417,
+      "phrasal_count": 70
+    },
+    {
+      "delivery_id": 206,
+      "level": "C3",
+      "price_cop": 75000,
+      "thematic_scope": "Technical software English",
+      "vocab_count": 417,
+      "phrasal_count": 70
+    },
+    {
+      "delivery_id": 207,
+      "level": "C3",
+      "price_cop": 75000,
+      "thematic_scope": "DevOps vocabulary",
+      "vocab_count": 584,
+      "phrasal_count": 70
+    },
+    {
+      "delivery_id": 208,
+      "level": "C3",
+      "price_cop": 75000,
+      "thematic_scope": "Professional documentation writing",
+      "vocab_count": 417,
+      "phrasal_count": 56
+    },
+    {
+      "delivery_id": 209,
+      "level": "C3",
+      "price_cop": 75000,
+      "thematic_scope": "Academic research writing",
+      "vocab_count": 417,
+      "phrasal_count": 56
+    },
+    {
+      "delivery_id": 210,
+      "level": "C3",
+      "price_cop": 75000,
+      "thematic_scope": "White paper construction",
+      "vocab_count": 417,
+      "phrasal_count": 70
+    },
+    {
+      "delivery_id": 211,
+      "level": "C3",
+      "price_cop": 75000,
+      "thematic_scope": "Executive communication strategies",
+      "vocab_count": 417,
+      "phrasal_count": 70
+    },
+    {
+      "delivery_id": 212,
+      "level": "C3",
+      "price_cop": 75000,
+      "thematic_scope": "Final expert integration project",
+      "vocab_count": 208,
+      "phrasal_count": 56
+    }
   ]
 }
