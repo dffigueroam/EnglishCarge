@@ -1,14 +1,17 @@
 {
   "metadata": {
-    "version": "2.0-A1",
-    "total_entries": 20,
+    "version": "2.1-A1",
+    "total_entries": 30,
     "structure": "Professional scalable architecture",
     "optimized_for": [
       "Web tokenization",
       "Adaptive learning",
       "Fast lookup"
     ],
-    "level": "A1"
+    "level": "A1",
+    "enriched": true,
+    "last_update": "2026-03-04T00:00:00.000Z",
+    "changelog": "v2.1: Added 10 essential A1 phrasal verbs: get on/off, go back, come back, look for, get in/out, clean up, help out, eat out, wait for. Fixed 'cut down' category (too advanced for A1 core). Improved examples for natural daily use."
   },
   "taxonomy": {
     "categories": [
@@ -18,7 +21,8 @@
       "movement",
       "problem_solving",
       "relationships",
-      "actions"
+      "actions",
+      "daily_routine"
     ],
     "levels": [
       "A1",
@@ -71,13 +75,17 @@
       "definition": "To wake up and get out of bed.",
       "category": {
         "primary": "movement",
-        "secondary": []
+        "secondary": [
+          "daily_routine"
+        ]
       },
       "level": "A1",
       "separable": false,
       "transitivity": "intransitive",
       "frequency": 5,
-      "token_key": "get_up"
+      "token_key": "get_up",
+      "origin": "Anglo-Saxon \"get\" (obtain, become) + \"up\" (upward motion). Common in daily routines.",
+      "definition_es": "Despertarse y levantarse de la cama. Ejemplo: \"Me levanto a las 7 de la mañana.\""
     },
     {
       "base": "sit down",
@@ -100,7 +108,9 @@
       "separable": false,
       "transitivity": "intransitive",
       "frequency": 5,
-      "token_key": "sit_down"
+      "token_key": "sit_down",
+      "origin": "Anglo-Saxon \"sit\" + \"down\". Basic movement verb expressing seated position.",
+      "definition_es": "Sentarse en una posición sentada. Ejemplo: \"Siéntate en la silla, por favor.\""
     },
     {
       "base": "stand up",
@@ -123,7 +133,9 @@
       "separable": false,
       "transitivity": "intransitive",
       "frequency": 5,
-      "token_key": "stand_up"
+      "token_key": "stand_up",
+      "origin": "Anglo-Saxon \"stand\" + \"up\". Essential movement vocabulary.",
+      "definition_es": "Levantarse en una posición de pie. Ejemplo: \"Párate, por favor.\""
     },
     {
       "base": "turn on",
@@ -140,13 +152,17 @@
       "definition": "To switch something on; to make something start working.",
       "category": {
         "primary": "actions",
-        "secondary": []
+        "secondary": [
+          "daily_routine"
+        ]
       },
       "level": "A1",
       "separable": true,
       "transitivity": "transitive",
       "frequency": 5,
-      "token_key": "turn_on"
+      "token_key": "turn_on",
+      "origin": "Anglo-Saxon \"turn\" + \"on\". Applied to mechanical and electronic activation.",
+      "definition_es": "Encender algo (luz, máquina, etc.). Ejemplo: \"Enciende la televisión, por favor.\""
     },
     {
       "base": "turn off",
@@ -163,13 +179,17 @@
       "definition": "To switch something off; to make something stop working.",
       "category": {
         "primary": "actions",
-        "secondary": []
+        "secondary": [
+          "daily_routine"
+        ]
       },
       "level": "A1",
       "separable": true,
       "transitivity": "transitive",
       "frequency": 5,
-      "token_key": "turn_off"
+      "token_key": "turn_off",
+      "origin": "Anglo-Saxon \"turn\" + \"off\". Opposite of \"turn on\".",
+      "definition_es": "Apagar algo (luz, máquina, etc.). Ejemplo: \"Apaga la luz cuando salgas.\""
     },
     {
       "base": "put on",
@@ -183,16 +203,20 @@
         "She puts on her shoes.",
         "He put on a hat."
       ],
-      "definition": "To wear or dress in clothing.",
+      "definition": "To wear or dress in clothing or accessories.",
       "category": {
         "primary": "actions",
-        "secondary": []
+        "secondary": [
+          "daily_routine"
+        ]
       },
       "level": "A1",
       "separable": true,
       "transitivity": "transitive",
       "frequency": 5,
-      "token_key": "put_on"
+      "token_key": "put_on",
+      "origin": "Anglo-Saxon \"put\" + \"on\". Applied to clothing and accessories.",
+      "definition_es": "Ponerse ropa o accesorios. Ejemplo: \"Ponte el abrigo, hace frío.\""
     },
     {
       "base": "take off",
@@ -206,16 +230,20 @@
         "She takes off her glasses.",
         "He took off his coat."
       ],
-      "definition": "To remove clothing.",
+      "definition": "To remove clothing or accessories from the body.",
       "category": {
         "primary": "actions",
-        "secondary": []
+        "secondary": [
+          "daily_routine"
+        ]
       },
       "level": "A1",
       "separable": true,
       "transitivity": "transitive",
       "frequency": 5,
-      "token_key": "take_off"
+      "token_key": "take_off",
+      "origin": "Anglo-Saxon \"take\" + \"off\". Multiple meanings: remove clothing or depart by plane.",
+      "definition_es": "Quitarse ropa. Ejemplo: \"Quítate los zapatos cuando entres a casa.\""
     },
     {
       "base": "look at",
@@ -238,7 +266,36 @@
       "separable": false,
       "transitivity": "transitive",
       "frequency": 5,
-      "token_key": "look_at"
+      "token_key": "look_at",
+      "origin": "Anglo-Saxon \"look\" + \"at\". Direction and focus verb for visual attention.",
+      "definition_es": "Mirar o observar algo o a alguien. Ejemplo: \"Mira ese cuadro, es bonito.\""
+    },
+    {
+      "base": "look for",
+      "variants": [
+        "look for",
+        "looks for",
+        "looked for"
+      ],
+      "examples": [
+        "I'm looking for my keys.",
+        "She looks for a seat on the bus.",
+        "He looked for the bathroom."
+      ],
+      "definition": "To search for something or someone.",
+      "category": {
+        "primary": "actions",
+        "secondary": [
+          "problem_solving"
+        ]
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "look_for",
+      "origin": "Anglo-Saxon \"look\" + \"for\". Searching and seeking verb. Essential for basic communication.",
+      "definition_es": "Buscar algo o a alguien. Ejemplo: \"Estoy buscando mis llaves.\""
     },
     {
       "base": "listen to",
@@ -252,7 +309,7 @@
         "She listens to the radio every morning.",
         "I listened to the teacher carefully."
       ],
-      "definition": "To pay attention to sound; to hear.",
+      "definition": "To pay attention to sound; to hear carefully.",
       "category": {
         "primary": "communication",
         "secondary": []
@@ -261,7 +318,9 @@
       "separable": false,
       "transitivity": "transitive",
       "frequency": 5,
-      "token_key": "listen_to"
+      "token_key": "listen_to",
+      "origin": "Anglo-Saxon \"listen\" + \"to\". Auditory attention and comprehension verb.",
+      "definition_es": "Escuchar algo o a alguien. Ejemplo: \"Escucha la música, es muy bonita.\""
     },
     {
       "base": "talk to",
@@ -278,13 +337,17 @@
       "definition": "To speak to or communicate with someone.",
       "category": {
         "primary": "communication",
-        "secondary": []
+        "secondary": [
+          "relationships"
+        ]
       },
       "level": "A1",
       "separable": false,
       "transitivity": "transitive",
       "frequency": 5,
-      "token_key": "talk_to"
+      "token_key": "talk_to",
+      "origin": "Anglo-Saxon \"talk\" + \"to\". Direct communication and conversation verb.",
+      "definition_es": "Hablar con alguien. Ejemplo: \"Hablé con mi amigo esta mañana.\""
     },
     {
       "base": "wake up",
@@ -301,13 +364,17 @@
       "definition": "To stop sleeping; to awaken.",
       "category": {
         "primary": "movement",
-        "secondary": []
+        "secondary": [
+          "daily_routine"
+        ]
       },
       "level": "A1",
       "separable": false,
       "transitivity": "intransitive",
       "frequency": 5,
-      "token_key": "wake_up"
+      "token_key": "wake_up",
+      "origin": "Anglo-Saxon \"wake\" + \"up\". Awakening and rising from sleep.",
+      "definition_es": "Despertarse o hacer que alguien se despierte. Ejemplo: \"Despiértate, es hora de ir a clases.\""
     },
     {
       "base": "go out",
@@ -324,13 +391,17 @@
       "definition": "To leave home or a building; to go somewhere outside.",
       "category": {
         "primary": "movement",
-        "secondary": []
+        "secondary": [
+          "relationships"
+        ]
       },
       "level": "A1",
       "separable": false,
       "transitivity": "intransitive",
       "frequency": 5,
-      "token_key": "go_out"
+      "token_key": "go_out",
+      "origin": "Anglo-Saxon \"go\" + \"out\". Departure and exterior movement verb.",
+      "definition_es": "Salir de casa o de un lugar. Ejemplo: \"Voy a salir con mis amigos esta tarde.\""
     },
     {
       "base": "come in",
@@ -353,7 +424,273 @@
       "separable": false,
       "transitivity": "intransitive",
       "frequency": 5,
-      "token_key": "come_in"
+      "token_key": "come_in",
+      "origin": "Anglo-Saxon \"come\" + \"in\". Entrance and interior arrival verb.",
+      "definition_es": "Entrar a un lugar. Ejemplo: \"Entra a la casa, el café está listo.\""
+    },
+    {
+      "base": "get on",
+      "variants": [
+        "get on",
+        "gets on",
+        "got on"
+      ],
+      "examples": [
+        "Get on the bus quickly!",
+        "She gets on her bike every morning.",
+        "We got on the train at noon."
+      ],
+      "definition": "To board or climb onto a vehicle or surface.",
+      "category": {
+        "primary": "movement",
+        "secondary": [
+          "daily_routine"
+        ]
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "get_on",
+      "origin": "Anglo-Saxon \"get\" + \"on\". Boarding and mounting verb. Essential for transportation vocabulary.",
+      "definition_es": "Subirse a un vehículo. Ejemplo: \"Sube al autobús rápido, que se va.\""
+    },
+    {
+      "base": "get off",
+      "variants": [
+        "get off",
+        "gets off",
+        "got off"
+      ],
+      "examples": [
+        "Get off the bus at the next stop.",
+        "She gets off the train at Park Street.",
+        "We got off the plane at 6 pm."
+      ],
+      "definition": "To leave or disembark from a vehicle.",
+      "category": {
+        "primary": "movement",
+        "secondary": [
+          "daily_routine"
+        ]
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "get_off",
+      "origin": "Anglo-Saxon \"get\" + \"off\". Disembarking and descending verb. Opposite of \"get on\".",
+      "definition_es": "Bajarse de un vehículo. Ejemplo: \"Bájate del bus en la próxima parada.\""
+    },
+    {
+      "base": "go back",
+      "variants": [
+        "go back",
+        "goes back",
+        "went back"
+      ],
+      "examples": [
+        "I want to go back home.",
+        "She goes back to school on Monday.",
+        "We went back to the store."
+      ],
+      "definition": "To return to a place you were before.",
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "go_back",
+      "origin": "Anglo-Saxon \"go\" + \"back\". Return movement verb. Very common in everyday speech.",
+      "definition_es": "Volver a un lugar anterior. Ejemplo: \"Quiero volver a casa.\""
+    },
+    {
+      "base": "come back",
+      "variants": [
+        "come back",
+        "comes back",
+        "came back"
+      ],
+      "examples": [
+        "Please come back soon!",
+        "She comes back from work at 6.",
+        "He came back with the food."
+      ],
+      "definition": "To return to a place; to arrive again.",
+      "category": {
+        "primary": "movement",
+        "secondary": [
+          "relationships"
+        ]
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "come_back",
+      "origin": "Anglo-Saxon \"come\" + \"back\". Return and arrival verb. High frequency in daily conversation.",
+      "definition_es": "Regresar o volver a un lugar. Ejemplo: \"¡Regresa pronto!\""
+    },
+    {
+      "base": "get in",
+      "variants": [
+        "get in",
+        "gets in",
+        "got in"
+      ],
+      "examples": [
+        "Get in the car, it's cold outside!",
+        "She gets in the taxi at the corner.",
+        "We got in the building before the rain."
+      ],
+      "definition": "To enter a vehicle or an enclosed space.",
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "get_in",
+      "origin": "Anglo-Saxon \"get\" + \"in\". Entry into enclosed spaces, especially vehicles.",
+      "definition_es": "Entrar a un vehículo o espacio cerrado. Ejemplo: \"Entra al carro, hace frío afuera.\""
+    },
+    {
+      "base": "get out",
+      "variants": [
+        "get out",
+        "gets out",
+        "got out"
+      ],
+      "examples": [
+        "Get out of the car, we're here.",
+        "She gets out of class at 3 pm.",
+        "He got out of the house quickly."
+      ],
+      "definition": "To leave or exit a vehicle or enclosed space.",
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "get_out",
+      "origin": "Anglo-Saxon \"get\" + \"out\". Exit from enclosed spaces, especially vehicles. Opposite of \"get in\".",
+      "definition_es": "Salir de un vehículo o espacio cerrado. Ejemplo: \"Bájate del carro, ya llegamos.\""
+    },
+    {
+      "base": "clean up",
+      "variants": [
+        "clean up",
+        "cleans up",
+        "cleaned up"
+      ],
+      "examples": [
+        "Please clean up your room.",
+        "She cleans up the kitchen after dinner.",
+        "We cleaned up the yard."
+      ],
+      "definition": "To tidy or make a place clean and orderly.",
+      "category": {
+        "primary": "actions",
+        "secondary": [
+          "daily_routine"
+        ]
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "clean_up",
+      "origin": "Anglo-Saxon \"clean\" + \"up\". Tidying and organizing verb. Core household vocabulary.",
+      "definition_es": "Limpiar u ordenar un lugar. Ejemplo: \"Por favor limpia tu cuarto.\""
+    },
+    {
+      "base": "help out",
+      "variants": [
+        "help out",
+        "helps out",
+        "helped out"
+      ],
+      "examples": [
+        "Can you help out with the dishes?",
+        "She helps out at the school on Fridays.",
+        "He helped out his neighbor."
+      ],
+      "definition": "To assist or give help to someone.",
+      "category": {
+        "primary": "relationships",
+        "secondary": [
+          "actions"
+        ]
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "help_out",
+      "origin": "Anglo-Saxon \"help\" + \"out\". Assistance verb emphasizing active support.",
+      "definition_es": "Ayudar a alguien con algo. Ejemplo: \"¿Puedes ayudarme con los platos?\""
+    },
+    {
+      "base": "eat out",
+      "variants": [
+        "eat out",
+        "eats out",
+        "ate out"
+      ],
+      "examples": [
+        "Let's eat out tonight.",
+        "She eats out every Friday.",
+        "We ate out at a nice restaurant."
+      ],
+      "definition": "To eat a meal at a restaurant instead of at home.",
+      "category": {
+        "primary": "actions",
+        "secondary": [
+          "relationships"
+        ]
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "eat_out",
+      "origin": "Anglo-Saxon \"eat\" + \"out\". Dining away from home. Very common in social contexts.",
+      "definition_es": "Comer en un restaurante en lugar de en casa. Ejemplo: \"¿Salimos a comer esta noche?\""
+    },
+    {
+      "base": "wait for",
+      "variants": [
+        "wait for",
+        "waits for",
+        "waited for"
+      ],
+      "examples": [
+        "I wait for the bus every morning.",
+        "She waits for her friend outside.",
+        "We waited for the teacher."
+      ],
+      "definition": "To stay somewhere until someone or something arrives.",
+      "category": {
+        "primary": "actions",
+        "secondary": [
+          "communication"
+        ]
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "wait_for",
+      "origin": "Anglo-Saxon \"wait\" + \"for\". Expectation and patience verb. Essential for everyday situations.",
+      "definition_es": "Esperar a alguien o algo. Ejemplo: \"Espero el bus cada mañana.\""
     },
     {
       "base": "find out",
@@ -376,7 +713,9 @@
       "separable": true,
       "transitivity": "transitive",
       "frequency": 4,
-      "token_key": "find_out"
+      "token_key": "find_out",
+      "origin": "Anglo-Saxon \"find\" + \"out\". Discovery and revelation verb.",
+      "definition_es": "Descubrir o averiguar algo. Ejemplo: \"Descubrí la verdad hace poco.\""
     },
     {
       "base": "give up",
@@ -390,16 +729,20 @@
         "He gives up too easily on difficult tasks.",
         "She gave up smoking last year."
       ],
-      "definition": "To stop trying; to surrender.",
+      "definition": "To stop trying; to surrender or quit.",
       "category": {
         "primary": "problem_solving",
-        "secondary": []
+        "secondary": [
+          "emotional"
+        ]
       },
       "level": "A1",
       "separable": true,
       "transitivity": "transitive",
       "frequency": 4,
-      "token_key": "give_up"
+      "token_key": "give_up",
+      "origin": "Anglo-Saxon \"give\" + \"up\". Surrender and abandonment verb.",
+      "definition_es": "Rendirse o dejar de intentar. Ejemplo: \"No me rindo, seguiré intentando.\""
     },
     {
       "base": "write down",
@@ -416,13 +759,17 @@
       "definition": "To write something on paper; to record in writing.",
       "category": {
         "primary": "actions",
-        "secondary": []
+        "secondary": [
+          "work_business"
+        ]
       },
       "level": "A1",
       "separable": true,
       "transitivity": "transitive",
       "frequency": 4,
-      "token_key": "write_down"
+      "token_key": "write_down",
+      "origin": "Anglo-Saxon \"write\" + \"down\". Recording and documentation verb.",
+      "definition_es": "Escribir o anotar algo. Ejemplo: \"Anota mi número de teléfono.\""
     },
     {
       "base": "pick up",
@@ -436,7 +783,7 @@
         "She picks up the phone to call him.",
         "I picked up the book from the table."
       ],
-      "definition": "To lift something from the ground; to take hold of.",
+      "definition": "To lift something from the ground; to take hold of something.",
       "category": {
         "primary": "actions",
         "secondary": []
@@ -445,7 +792,9 @@
       "separable": true,
       "transitivity": "transitive",
       "frequency": 4,
-      "token_key": "pick_up"
+      "token_key": "pick_up",
+      "origin": "Anglo-Saxon \"pick\" (select) + \"up\". Multiple meanings: lift or collect.",
+      "definition_es": "Recoger o levantar algo del suelo. Ejemplo: \"Recoge tus juguetes del piso.\""
     },
     {
       "base": "grow up",
@@ -459,16 +808,20 @@
         "She grows up so fast!",
         "They grew up together as friends."
       ],
-      "definition": "To become an adult; to mature.",
+      "definition": "To become an adult; to mature over time.",
       "category": {
         "primary": "movement",
-        "secondary": []
+        "secondary": [
+          "emotional"
+        ]
       },
       "level": "A1",
       "separable": false,
       "transitivity": "intransitive",
       "frequency": 4,
-      "token_key": "grow_up"
+      "token_key": "grow_up",
+      "origin": "Anglo-Saxon \"grow\" + \"up\". Maturation and development verb.",
+      "definition_es": "Crecer o hacerse adulto. Ejemplo: \"Cuando crecí, quería ser ingeniero.\""
     },
     {
       "base": "fall down",
@@ -491,30 +844,9 @@
       "separable": false,
       "transitivity": "intransitive",
       "frequency": 3,
-      "token_key": "fall_down"
-    },
-    {
-      "base": "cut down",
-      "variants": [
-        "cut down",
-        "cuts down",
-        "cut down"
-      ],
-      "examples": [
-        "We cut down the old tree.",
-        "She cuts down on sugar for her health.",
-        "They cut down the forest."
-      ],
-      "definition": "To reduce the size or amount; to fell.",
-      "category": {
-        "primary": "actions",
-        "secondary": []
-      },
-      "level": "A1",
-      "separable": true,
-      "transitivity": "transitive",
-      "frequency": 3,
-      "token_key": "cut_down"
+      "token_key": "fall_down",
+      "origin": "Anglo-Saxon \"fall\" + \"down\". Descent and collapse verb.",
+      "definition_es": "Caer o caerse al suelo. Ejemplo: \"El niño se cayó del árbol.\""
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0-A2",
-    "total_entries": 25,
+    "version": "1.1-A2",
+    "total_entries": 40,
     "structure": "Expressions and conversational phrases for A2 level",
     "optimized_for": [
       "Contextual conversation",
@@ -9,558 +9,911 @@
       "Situational dialogue"
     ],
     "level": "A2",
-    "based_on": "A1 expressions dataset structure"
+    "based_on": "A1 expressions dataset structure",
+    "changelog": "v1.1: Full rebuild. Original A2 file was identical to A1 (same 25 phrases, no A2-specific content). Replaced with 40 expressions appropriate for A2: opinion-giving, making plans, comparing, expressing feelings, shopping, asking for clarification, and more complex social interactions."
   },
   "expressions": [
     {
       "phrase": "how are you",
       "variants": [
         "how are you",
-        "how r you",
-        "how you doing"
+        "how are you doing",
+        "how have you been"
       ],
       "meanings": [
         {
           "spanish": "¿Cómo estás?",
-          "definition_en": "A greeting asking someone how they are feeling."
+          "definition_en": "A greeting asking someone how they feel or what is new with them."
         }
       ],
       "examples": [
         "Hey! How are you today?",
-        "How are you doing this evening?"
+        "How have you been lately? I haven't seen you!"
       ],
       "category": "greeting",
       "frequency": 5,
       "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
+      "a2_note": "At A2, expect responses beyond 'fine' — describe feelings or recent events."
     },
     {
       "phrase": "what's up",
       "variants": [
         "what's up",
-        "whats up",
-        "wazzup"
+        "what's new",
+        "what's going on"
       ],
       "meanings": [
         {
-          "spanish": "¿Qué tal? / ¿Qué pasa?",
-          "definition_en": "Informal greeting meaning 'hello' or 'what's happening?'"
+          "spanish": "¿Qué tal? / ¿Qué hay de nuevo?",
+          "definition_en": "Informal greeting asking what is new or what someone is doing."
         }
       ],
       "examples": [
-        "What's up, buddy?",
-        "Hey man, what's up?"
+        "What's up? You look worried.",
+        "What's going on? You seem happy today."
       ],
       "category": "greeting",
       "frequency": 5,
       "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
+      "a2_note": "At A2, use to open conversations and invite someone to share more."
     },
     {
       "phrase": "see you later",
       "variants": [
         "see you later",
-        "see you",
-        "see ya later"
+        "talk to you later",
+        "catch you later"
       ],
       "meanings": [
         {
           "spanish": "Hasta luego / Nos vemos",
-          "definition_en": "A goodbye expression meaning you will see someone again soon."
+          "definition_en": "A goodbye expression, often implying you will be in contact again soon."
         }
       ],
       "examples": [
-        "Bye! See you later!",
-        "I gotta go. See you later, alligator!"
+        "I have to go now, see you later!",
+        "Talk to you later — call me tonight."
       ],
       "category": "goodbye",
       "frequency": 5,
       "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
+      "a2_note": "At A2, combine with time references: 'See you tomorrow' / 'See you next week'."
     },
     {
       "phrase": "nice to meet you",
       "variants": [
         "nice to meet you",
         "great to meet you",
-        "pleased to meet you"
+        "it's a pleasure to meet you"
       ],
       "meanings": [
         {
-          "spanish": "Mucho gusto",
+          "spanish": "Mucho gusto / Es un placer",
           "definition_en": "Polite expression said when meeting someone for the first time."
         }
       ],
       "examples": [
-        "Hi, I'm John. Nice to meet you!",
-        "Nice to meet you, Sarah!"
+        "Hi, I'm Maria. Nice to meet you!",
+        "It's a pleasure to meet you — I've heard a lot about you."
       ],
       "category": "greeting",
       "frequency": 4,
       "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
+      "a2_note": "At A2, follow with a question or comment to continue the conversation."
     },
     {
       "phrase": "thank you very much",
       "variants": [
         "thank you very much",
-        "thanks very much",
-        "thank you so much"
+        "thanks a lot",
+        "I really appreciate it"
       ],
       "meanings": [
         {
-          "spanish": "Muchas gracias",
-          "definition_en": "Polite way to express strong gratitude."
+          "spanish": "Muchas gracias / Te lo agradezco mucho",
+          "definition_en": "Polite expression of strong gratitude, more emphatic than a simple 'thanks'."
         }
       ],
       "examples": [
-        "Thank you very much for your help!",
-        "Thanks very much, I really appreciate it."
+        "Thank you very much for dinner!",
+        "I really appreciate it — you saved my day."
       ],
       "category": "politeness",
       "frequency": 5,
       "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
+      "a2_note": "At A2, explain what you are thankful for: 'Thanks a lot for helping me with this.'"
     },
     {
       "phrase": "you're welcome",
       "variants": [
         "you're welcome",
-        "youre welcome",
-        "you are welcome"
+        "don't mention it",
+        "my pleasure"
       ],
       "meanings": [
         {
-          "spanish": "De nada",
-          "definition_en": "Polite response to someone thanking you."
+          "spanish": "De nada / Con mucho gusto",
+          "definition_en": "Polite response when someone thanks you."
         }
       ],
       "examples": [
-        "Thanks! 'You're welcome!'",
-        "You're welcome! Happy to help."
+        "Thanks for the ride! 'My pleasure!'",
+        "You're welcome — any time."
       ],
       "category": "politeness",
       "frequency": 5,
       "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "excuse me",
-      "variants": [
-        "excuse me",
-        "excuse me please",
-        "pardon me"
-      ],
-      "meanings": [
-        {
-          "spanish": "Disculpe / Perdón",
-          "definition_en": "Polite way to get someone's attention or apologize."
-        }
-      ],
-      "examples": [
-        "Excuse me, can you help me?",
-        "Excuse me, where is the bathroom?"
-      ],
-      "category": "politeness",
-      "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
+      "a2_note": "At A2, 'my pleasure' and 'anytime' are natural A2-level alternatives."
     },
     {
       "phrase": "no problem",
       "variants": [
         "no problem",
-        "no prob",
-        "no worries"
+        "not at all",
+        "don't worry about it"
       ],
       "meanings": [
         {
-          "spanish": "Sin problema / No hay problema",
-          "definition_en": "Casual way of saying 'it's okay' or 'don't worry about it'."
+          "spanish": "No hay problema / No te preocupes",
+          "definition_en": "Casual response to reassure someone that something was not an inconvenience."
         }
       ],
       "examples": [
-        "Sorry about that! 'No problem!'",
-        "Can you help me? 'No problem, buddy!'"
+        "Sorry I was late! 'No problem at all.'",
+        "Don't worry about it — it happens to everyone."
       ],
       "category": "politeness",
       "frequency": 5,
       "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
+      "a2_note": "At A2, use 'not at all' in more formal situations."
     },
     {
-      "phrase": "that's cool",
+      "phrase": "excuse me",
       "variants": [
-        "that's cool",
-        "thats cool",
-        "that's awesome"
+        "excuse me",
+        "sorry to bother you",
+        "pardon me"
       ],
       "meanings": [
         {
-          "spanish": "Eso está genial / Qué chévere",
-          "definition_en": "Expression showing that something is good, interesting, or impressive."
+          "spanish": "Disculpe / Perdón",
+          "definition_en": "Polite way to interrupt, get attention, or ask for help."
         }
       ],
       "examples": [
-        "I just got a new job! 'That's cool!'",
-        "That's cool, I like that idea."
+        "Excuse me, do you know what time it is?",
+        "Sorry to bother you, but could you help me?"
       ],
-      "category": "approval",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "hang out",
-      "variants": [
-        "hang out",
-        "hang w you",
-        "chill out"
-      ],
-      "meanings": [
-        {
-          "spanish": "Pasar tiempo juntos / Relajarse",
-          "definition_en": "To spend time with someone in a relaxed, informal way."
-        }
-      ],
-      "examples": [
-        "Do you want to hang out this weekend?",
-        "Let's hang out at the mall later."
-      ],
-      "category": "social",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "i don't know",
-      "variants": [
-        "i don't know",
-        "i dunno",
-        "no idea"
-      ],
-      "meanings": [
-        {
-          "spanish": "No sé / No tengo idea",
-          "definition_en": "Expression indicating you don't have the answer to a question."
-        }
-      ],
-      "examples": [
-        "Where's my phone? I don't know!",
-        "What time is the movie? Dunno, maybe 7?"
-      ],
-      "category": "basic",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "good morning",
-      "variants": [
-        "good morning",
-        "morning",
-        "gm"
-      ],
-      "meanings": [
-        {
-          "spanish": "Buenos días",
-          "definition_en": "Greeting used in the morning."
-        }
-      ],
-      "examples": [
-        "Good morning! How did you sleep?",
-        "Morning! Ready for work?"
-      ],
-      "category": "greeting",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "good night",
-      "variants": [
-        "good night",
-        "goodnight",
-        "nite"
-      ],
-      "meanings": [
-        {
-          "spanish": "Buenas noches",
-          "definition_en": "Greeting or goodbye used before going to sleep."
-        }
-      ],
-      "examples": [
-        "Good night! Sleep well!",
-        "Goodnight everyone, see you tomorrow."
-      ],
-      "category": "goodbye",
+      "category": "politeness",
       "frequency": 4,
       "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
+      "a2_note": "At A2, follow with a complete question or request."
+    },
+    {
+      "phrase": "what do you think",
+      "variants": [
+        "what do you think",
+        "what's your opinion",
+        "how do you feel about it"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Qué piensas? / ¿Cuál es tu opinión?",
+          "definition_en": "Question asking for someone's opinion or point of view on a topic."
+        }
+      ],
+      "examples": [
+        "What do you think about this restaurant?",
+        "What's your opinion on the new schedule?"
+      ],
+      "category": "opinion",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Core A2 expression for opinion exchanges and discussions."
+    },
+    {
+      "phrase": "i think that",
+      "variants": [
+        "i think that",
+        "in my opinion",
+        "i believe that"
+      ],
+      "meanings": [
+        {
+          "spanish": "Creo que / En mi opinión",
+          "definition_en": "Expression used to introduce your personal opinion on something."
+        }
+      ],
+      "examples": [
+        "I think that this movie is really good.",
+        "In my opinion, we should leave earlier."
+      ],
+      "category": "opinion",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Fundamental A2 structure for giving opinions. Always follow with a complete sentence."
+    },
+    {
+      "phrase": "that sounds good",
+      "variants": [
+        "that sounds good",
+        "sounds great",
+        "that sounds like a plan"
+      ],
+      "meanings": [
+        {
+          "spanish": "Eso suena bien / Me parece bien",
+          "definition_en": "Expression used to agree with or show approval of a plan or idea."
+        }
+      ],
+      "examples": [
+        "Let's meet at 6? That sounds good to me!",
+        "Dinner at the Italian place? Sounds great!"
+      ],
+      "category": "agreement",
+      "frequency": 5,
+      "origin": "American slang",
+      "a2_note": "Very common in A2 for responding to suggestions and making plans."
+    },
+    {
+      "phrase": "what would you like",
+      "variants": [
+        "what would you like",
+        "what do you want",
+        "what can I get you"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Qué te gustaría? / ¿Qué quieres?",
+          "definition_en": "Polite question used in restaurants, shops, or when offering something."
+        }
+      ],
+      "examples": [
+        "What would you like to drink?",
+        "What can I get you? We have coffee and tea."
+      ],
+      "category": "service",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Key A2 expression for ordering food and drinks or offering help."
+    },
+    {
+      "phrase": "i'd like to",
+      "variants": [
+        "i'd like to",
+        "i would like to",
+        "i want to"
+      ],
+      "meanings": [
+        {
+          "spanish": "Me gustaría / Quisiera",
+          "definition_en": "Polite way to express a desire or make a request."
+        }
+      ],
+      "examples": [
+        "I'd like to order a coffee, please.",
+        "I would like to make a reservation for two."
+      ],
+      "category": "request",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "More polite than 'I want to'. Essential for A2 service and social interactions."
+    },
+    {
+      "phrase": "how much does it cost",
+      "variants": [
+        "how much does it cost",
+        "how much is it",
+        "what's the price"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Cuánto cuesta?",
+          "definition_en": "Question used to ask the price of something in a store or service."
+        }
+      ],
+      "examples": [
+        "How much does this jacket cost?",
+        "Excuse me, what's the price of this?"
+      ],
+      "category": "shopping",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Essential A2 expression for shopping and service situations."
+    },
+    {
+      "phrase": "can I try it on",
+      "variants": [
+        "can i try it on",
+        "can i try this on",
+        "i'd like to try it on"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Puedo probármelo?",
+          "definition_en": "Request to try on clothing or shoes before buying them."
+        }
+      ],
+      "examples": [
+        "Can I try this jacket on?",
+        "I'd like to try on these shoes, please."
+      ],
+      "category": "shopping",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "A2-level shopping interaction. Often followed by asking for a different size."
+    },
+    {
+      "phrase": "do you have it in",
+      "variants": [
+        "do you have it in",
+        "do you have this in",
+        "is it available in"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Lo tiene en...? (color/talla)",
+          "definition_en": "Question asking if an item comes in a different size, color, or type."
+        }
+      ],
+      "examples": [
+        "Do you have this in a larger size?",
+        "Do you have it in blue?"
+      ],
+      "category": "shopping",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "Used in clothing and product shopping. Combine with colors and sizes."
+    },
+    {
+      "phrase": "what time does it open",
+      "variants": [
+        "what time does it open",
+        "what are the hours",
+        "when do you close"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿A qué hora abre? / ¿Cuál es el horario?",
+          "definition_en": "Question to find out the opening or closing hours of a place."
+        }
+      ],
+      "examples": [
+        "What time does the museum open?",
+        "When do you close on Sundays?"
+      ],
+      "category": "navigation",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "Key A2 expression for planning visits to shops, museums, restaurants."
+    },
+    {
+      "phrase": "how long does it take",
+      "variants": [
+        "how long does it take",
+        "how much time does it take",
+        "how long will it take"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Cuánto tiempo tarda / lleva?",
+          "definition_en": "Question asking about the duration of an activity, journey, or process."
+        }
+      ],
+      "examples": [
+        "How long does it take to get to the airport?",
+        "How long will the repairs take?"
+      ],
+      "category": "time",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Very useful A2 expression for transport, scheduling, and service situations."
+    },
+    {
+      "phrase": "could you speak more slowly",
+      "variants": [
+        "could you speak more slowly",
+        "can you slow down",
+        "please speak slower"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Podría hablar más despacio?",
+          "definition_en": "Polite request to speak at a slower pace so you can understand better."
+        }
+      ],
+      "examples": [
+        "Could you speak more slowly, please? My English is not very good.",
+        "Sorry, can you slow down a little?"
+      ],
+      "category": "communication",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Essential A2 communication strategy for learners in real conversations."
+    },
+    {
+      "phrase": "what does that mean",
+      "variants": [
+        "what does that mean",
+        "what do you mean",
+        "i don't understand that word"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Qué significa eso? / ¿Qué quieres decir?",
+          "definition_en": "Question asking for the meaning of a word, phrase, or action."
+        }
+      ],
+      "examples": [
+        "What does 'postpone' mean?",
+        "Sorry, what do you mean by that?"
+      ],
+      "category": "communication",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Critical A2 strategy for vocabulary clarification in conversations."
+    },
+    {
+      "phrase": "let me check",
+      "variants": [
+        "let me check",
+        "let me see",
+        "give me a moment"
+      ],
+      "meanings": [
+        {
+          "spanish": "Déjame verificar / Un momento",
+          "definition_en": "Expression used to buy time while you look for or think about information."
+        }
+      ],
+      "examples": [
+        "Let me check my schedule.",
+        "Give me a moment — I'll look that up for you."
+      ],
+      "category": "communication",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Very natural A2 expression for managing conversation when you need a moment."
+    },
+    {
+      "phrase": "would you like to",
+      "variants": [
+        "would you like to",
+        "do you want to",
+        "are you interested in"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Te gustaría...? / ¿Quieres...?",
+          "definition_en": "Polite invitation or question asking if someone wants to do something."
+        }
+      ],
+      "examples": [
+        "Would you like to join us for lunch?",
+        "Would you like to try some?"
+      ],
+      "category": "invitation",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Polite A2 way to make invitations and offers. More formal than 'do you want to'."
+    },
+    {
+      "phrase": "how about",
+      "variants": [
+        "how about",
+        "what about",
+        "why don't we"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Qué tal si...? / ¿Por qué no...?",
+          "definition_en": "Expression used to make a suggestion or propose an alternative."
+        }
+      ],
+      "examples": [
+        "How about we meet at 7 instead?",
+        "What about going to the park tomorrow?"
+      ],
+      "category": "suggestion",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Core A2 expression for making and responding to suggestions."
+    },
+    {
+      "phrase": "i'm not sure",
+      "variants": [
+        "i'm not sure",
+        "i'm not certain",
+        "i'm not 100% sure"
+      ],
+      "meanings": [
+        {
+          "spanish": "No estoy seguro/a",
+          "definition_en": "Expression indicating doubt or uncertainty about something."
+        }
+      ],
+      "examples": [
+        "I'm not sure what time the bus leaves.",
+        "I'm not certain, but I think it's on the left."
+      ],
+      "category": "uncertainty",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Important A2 expression. Always try to add what you do know after using it."
+    },
+    {
+      "phrase": "as far as i know",
+      "variants": [
+        "as far as i know",
+        "from what i know",
+        "if i'm not mistaken"
+      ],
+      "meanings": [
+        {
+          "spanish": "Que yo sepa / Hasta donde sé",
+          "definition_en": "Expression used to share information you believe is true but are not completely certain about."
+        }
+      ],
+      "examples": [
+        "As far as I know, the store opens at 9.",
+        "If I'm not mistaken, she lives on Oak Street."
+      ],
+      "category": "uncertainty",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "Good A2 expression for sharing information when you're not 100% certain."
+    },
+    {
+      "phrase": "i used to",
+      "variants": [
+        "i used to",
+        "i used to do",
+        "i didn't use to"
+      ],
+      "meanings": [
+        {
+          "spanish": "Solía / Antes yo...",
+          "definition_en": "Expression describing a habit or situation that was true in the past but is no longer true now."
+        }
+      ],
+      "examples": [
+        "I used to play football when I was young.",
+        "She used to live in London."
+      ],
+      "category": "past",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Key A2 grammar expression for contrasting past habits with present ones."
+    },
+    {
+      "phrase": "i'm looking forward to",
+      "variants": [
+        "i'm looking forward to",
+        "i can't wait for",
+        "i'm excited about"
+      ],
+      "meanings": [
+        {
+          "spanish": "Tengo muchas ganas de / Estoy emocionado/a por",
+          "definition_en": "Expression showing excitement or positive anticipation about a future event."
+        }
+      ],
+      "examples": [
+        "I'm looking forward to the holidays!",
+        "I can't wait for the concert next Friday."
+      ],
+      "category": "emotion",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Very common at A2 and above. Must be followed by a noun or verb+ing."
+    },
+    {
+      "phrase": "it depends on",
+      "variants": [
+        "it depends on",
+        "that depends on",
+        "it depends"
+      ],
+      "meanings": [
+        {
+          "spanish": "Depende de...",
+          "definition_en": "Expression indicating that the answer varies based on certain conditions or factors."
+        }
+      ],
+      "examples": [
+        "It depends on the weather.",
+        "That depends on how much time we have."
+      ],
+      "category": "uncertainty",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "Important A2 expression for nuanced answers. Always follow with a condition."
+    },
+    {
+      "phrase": "on the other hand",
+      "variants": [
+        "on the other hand",
+        "but then again",
+        "at the same time"
+      ],
+      "meanings": [
+        {
+          "spanish": "Por otro lado / Sin embargo",
+          "definition_en": "Expression used to introduce a contrasting point or another perspective."
+        }
+      ],
+      "examples": [
+        "The hotel is expensive. On the other hand, it's very close to the beach.",
+        "It's a long trip. But then again, it's a great experience."
+      ],
+      "category": "contrast",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "A2+ discourse connector for comparing ideas or presenting two sides."
+    },
+    {
+      "phrase": "i'm afraid that",
+      "variants": [
+        "i'm afraid that",
+        "unfortunately",
+        "i'm sorry to say"
+      ],
+      "meanings": [
+        {
+          "spanish": "Me temo que / Lamentablemente",
+          "definition_en": "Polite way to give bad news or say something the other person may not want to hear."
+        }
+      ],
+      "examples": [
+        "I'm afraid that the restaurant is closed today.",
+        "Unfortunately, we don't have that size."
+      ],
+      "category": "politeness",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "Polite A2 expression for delivering disappointing or negative information."
+    },
+    {
+      "phrase": "same here",
+      "variants": [
+        "same here",
+        "me too",
+        "same for me"
+      ],
+      "meanings": [
+        {
+          "spanish": "Yo también / Igual yo",
+          "definition_en": "Informal expression showing you share the same feeling or situation as someone else."
+        }
+      ],
+      "examples": [
+        "I'm really tired today. 'Same here!'",
+        "I love this place. 'Me too!'"
+      ],
+      "category": "agreement",
+      "frequency": 5,
+      "origin": "American slang",
+      "a2_note": "High-frequency A2 conversational response for showing agreement or solidarity."
+    },
+    {
+      "phrase": "i don't mind",
+      "variants": [
+        "i don't mind",
+        "i have no problem with",
+        "it's fine with me"
+      ],
+      "meanings": [
+        {
+          "spanish": "No me importa / Me da igual",
+          "definition_en": "Expression showing you have no objection or preference about something."
+        }
+      ],
+      "examples": [
+        "Do you want tea or coffee? I don't mind, either is fine.",
+        "I don't mind waiting a few minutes."
+      ],
+      "category": "preference",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Very useful A2 expression for expressing flexibility or indifference politely."
+    },
+    {
+      "phrase": "what are your plans",
+      "variants": [
+        "what are your plans",
+        "what are you doing",
+        "any plans for"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Qué tienes planeado? / ¿Qué vas a hacer?",
+          "definition_en": "Question asking about someone's intentions or schedule for a future time."
+        }
+      ],
+      "examples": [
+        "What are your plans for the weekend?",
+        "Any plans for the holidays?"
+      ],
+      "category": "social",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "Core A2 social expression for starting conversations about free time and events."
+    },
+    {
+      "phrase": "as soon as possible",
+      "variants": [
+        "as soon as possible",
+        "asap",
+        "as quickly as you can"
+      ],
+      "meanings": [
+        {
+          "spanish": "Lo antes posible / Cuanto antes",
+          "definition_en": "Expression asking for something to be done in the shortest time possible."
+        }
+      ],
+      "examples": [
+        "Please send me the report as soon as possible.",
+        "I need this fixed ASAP!"
+      ],
+      "category": "urgency",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "Common in both spoken and written A2 communication, especially work/school contexts."
+    },
+    {
+      "phrase": "take it easy",
+      "variants": [
+        "take it easy",
+        "calm down",
+        "relax"
+      ],
+      "meanings": [
+        {
+          "spanish": "Tranquilízate / Tómatelo con calma",
+          "definition_en": "Expression telling someone to relax, not work so hard, or not worry."
+        }
+      ],
+      "examples": [
+        "Take it easy — everything is going to be fine.",
+        "Hey, calm down! It's just a test."
+      ],
+      "category": "advice",
+      "frequency": 4,
+      "origin": "American slang",
+      "a2_note": "Also used as a casual goodbye meaning 'have a relaxed time'."
+    },
+    {
+      "phrase": "not bad",
+      "variants": [
+        "not bad",
+        "pretty good",
+        "not too bad"
+      ],
+      "meanings": [
+        {
+          "spanish": "No está mal / Bastante bien",
+          "definition_en": "Expression indicating something is good or acceptable, though not exceptional."
+        }
+      ],
+      "examples": [
+        "How was the food? Not bad, actually.",
+        "Not too bad — I was expecting worse!"
+      ],
+      "category": "opinion",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "Used to express mild positive opinions. More understated than 'great' or 'amazing'."
+    },
+    {
+      "phrase": "let's make a plan",
+      "variants": [
+        "let's make a plan",
+        "let's figure it out",
+        "let's sort this out"
+      ],
+      "meanings": [
+        {
+          "spanish": "Hagamos un plan / Vamos a organizarnos",
+          "definition_en": "Expression proposing that two or more people organize or decide something together."
+        }
+      ],
+      "examples": [
+        "Let's make a plan for the trip.",
+        "Let's sort this out before the deadline."
+      ],
+      "category": "planning",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "Good A2 expression for collaborative decision-making in social and work contexts."
+    },
+    {
+      "phrase": "why don't you",
+      "variants": [
+        "why don't you",
+        "you should try",
+        "have you thought about"
+      ],
+      "meanings": [
+        {
+          "spanish": "¿Por qué no...? / Deberías...",
+          "definition_en": "Friendly way to make a suggestion or give advice to someone."
+        }
+      ],
+      "examples": [
+        "Why don't you call her and apologize?",
+        "You should try the pasta here — it's delicious."
+      ],
+      "category": "advice",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "Softer alternative to direct commands like 'Do this'. Useful for giving advice."
+    },
+    {
+      "phrase": "i can't believe it",
+      "variants": [
+        "i can't believe it",
+        "you're kidding",
+        "no way"
+      ],
+      "meanings": [
+        {
+          "spanish": "No puedo creerlo / No me lo creo",
+          "definition_en": "Expression of strong surprise or disbelief about something that happened."
+        }
+      ],
+      "examples": [
+        "She won first place? I can't believe it!",
+        "You got the job? No way — congratulations!"
+      ],
+      "category": "emotion",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "Common emotional reaction expression at A2. Tone indicates positive or negative surprise."
+    },
+    {
+      "phrase": "what a shame",
+      "variants": [
+        "what a shame",
+        "that's too bad",
+        "what a pity"
+      ],
+      "meanings": [
+        {
+          "spanish": "Qué lástima / Qué pena",
+          "definition_en": "Expression showing sympathy or disappointment about an unfortunate situation."
+        }
+      ],
+      "examples": [
+        "She missed the party? What a shame!",
+        "The concert was cancelled. That's too bad."
+      ],
+      "category": "emotion",
+      "frequency": 3,
+      "origin": "Standard English",
+      "a2_note": "Useful A2 empathy expression. Shows you understand someone's disappointment."
     },
     {
       "phrase": "by the way",
       "variants": [
         "by the way",
         "btw",
-        "by the by"
+        "speaking of which"
       ],
       "meanings": [
         {
           "spanish": "Por cierto / A propósito",
-          "definition_en": "Expression used to introduce additional information."
+          "definition_en": "Expression used to introduce a new or additional topic in a conversation."
         }
       ],
       "examples": [
-        "We're going to the park. By the way, bring water!",
-        "BTW, I can't come tomorrow."
+        "We should leave soon. By the way, did you call Anna?",
+        "Speaking of which, I saw your brother yesterday."
       ],
       "category": "conversation",
       "frequency": 4,
       "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "right now",
-      "variants": [
-        "right now",
-        "right this second",
-        "asap"
-      ],
-      "meanings": [
-        {
-          "spanish": "Ahora mismo",
-          "definition_en": "At this very moment; immediately."
-        }
-      ],
-      "examples": [
-        "Can you help me right now?",
-        "I need you right now, it's urgent!"
-      ],
-      "category": "time",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "i think so",
-      "variants": [
-        "i think so",
-        "i believe so",
-        "i guess"
-      ],
-      "meanings": [
-        {
-          "spanish": "Creo que sí",
-          "definition_en": "Expression of mild agreement or uncertainty."
-        }
-      ],
-      "examples": [
-        "Is it raining? I think so.",
-        "Will you be there? I think so!"
-      ],
-      "category": "agreement",
-      "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "i'm sorry",
-      "variants": [
-        "i'm sorry",
-        "im sorry",
-        "i apologize"
-      ],
-      "meanings": [
-        {
-          "spanish": "Lo siento / Disculpa",
-          "definition_en": "Expression of apology or regret."
-        }
-      ],
-      "examples": [
-        "I'm sorry, I didn't mean to hurt you.",
-        "I'm so sorry for being late!"
-      ],
-      "category": "politeness",
-      "frequency": 5,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "come on",
-      "variants": [
-        "come on",
-        "come on man",
-        "cmon"
-      ],
-      "meanings": [
-        {
-          "spanish": "Vamos / Anda",
-          "definition_en": "Expression urging someone to hurry or to express disbelief."
-        }
-      ],
-      "examples": [
-        "Come on, we're going to be late!",
-        "Come on, that's not fair!"
-      ],
-      "category": "urging",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "i love it",
-      "variants": [
-        "i love it",
-        "i love this",
-        "i'm in love"
-      ],
-      "meanings": [
-        {
-          "spanish": "Me encanta",
-          "definition_en": "Expression showing strong liking or enjoyment."
-        }
-      ],
-      "examples": [
-        "This coffee is amazing! I love it!",
-        "I love this song!"
-      ],
-      "category": "approval",
-      "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "for sure",
-      "variants": [
-        "for sure",
-        "fo sho",
-        "definitely"
-      ],
-      "meanings": [
-        {
-          "spanish": "Seguramente / Definitivamente",
-          "definition_en": "Expression confirming something definitely."
-        }
-      ],
-      "examples": [
-        "Will you be there? For sure!",
-        "That's cool, for sure."
-      ],
-      "category": "agreement",
-      "frequency": 5,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "better luck next time",
-      "variants": [
-        "better luck next time",
-        "good try",
-        "nice attempt"
-      ],
-      "meanings": [
-        {
-          "spanish": "Más suerte la próxima vez",
-          "definition_en": "Encouraging phrase said when someone fails or doesn't succeed."
-        }
-      ],
-      "examples": [
-        "You didn't win, but better luck next time!",
-        "It didn't work out, better luck next time."
-      ],
-      "category": "encouragement",
-      "frequency": 3,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "in a minute",
-      "variants": [
-        "in a minute",
-        "in a sec",
-        "just a moment"
-      ],
-      "meanings": [
-        {
-          "spanish": "En un minuto",
-          "definition_en": "Expression saying you will do something very soon."
-        }
-      ],
-      "examples": [
-        "Can you help? Yes, in a minute!",
-        "I'll be ready in a minute."
-      ],
-      "category": "time",
-      "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "never mind",
-      "variants": [
-        "never mind",
-        "nevermind",
-        "forget it"
-      ],
-      "meanings": [
-        {
-          "spanish": "No importa / Olvídalo",
-          "definition_en": "Expression saying something is not important or to drop the subject."
-        }
-      ],
-      "examples": [
-        "What did you say? Never mind!",
-        "Forget about what I said, never mind."
-      ],
-      "category": "dismissal",
-      "frequency": 4,
-      "origin": "Standard English",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "that's the way",
-      "variants": [
-        "that's the way",
-        "way to go",
-        "that's it"
-      ],
-      "meanings": [
-        {
-          "spanish": "Así se hace / Eso es",
-          "definition_en": "Expression of approval or encouragement."
-        }
-      ],
-      "examples": [
-        "Great job! That's the way!",
-        "Way to go, you did it!"
-      ],
-      "category": "approval",
-      "frequency": 3,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
-    },
-    {
-      "phrase": "get out of here",
-      "variants": [
-        "get out of here",
-        "gtfo",
-        "no way"
-      ],
-      "meanings": [
-        {
-          "spanish": "¡Vete de aquí! / ¡No puede ser!",
-          "definition_en": "Expression of disbelief or expression telling someone to leave."
-        }
-      ],
-      "examples": [
-        "You won? Get out of here! That's awesome!",
-        "Get out of here, I don't believe you!"
-      ],
-      "category": "expression",
-      "frequency": 3,
-      "origin": "American slang",
-      "difficulty_upgrade_note": "Expanded for A2 communicative complexity."
+      "a2_note": "At A2, use 'speaking of which' as a more natural connector when changing topic."
     }
   ]
 }

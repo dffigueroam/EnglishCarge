@@ -1,0 +1,69 @@
+{
+  "theme": "Greetings and introductions",
+  "description": "Este delivery introduce saludos y presentaciones básicas en inglés, permitiendo a los estudiantes interactuar en situaciones cotidianas. Se cubren expresiones esenciales, vocabulario clave y estructuras gramaticales para iniciar conversaciones y presentarse de manera efectiva.",
+  "level": "A1",
+  "author": "ChargeLearn System",
+  "generatedAt": "2026-03-07T00:00:00.000Z",
+  "color_guide": {},
+  "vocabulary": [
+    {"word": "hello", "type": "Interjection", "meaning": "hola", "origin": "Del inglés antiguo 'hǣl', usado como saludo.", "examples": ["Hello! How are you?", "Say hello to your teacher."]},
+    {"word": "goodbye", "type": "Interjection", "meaning": "adiós", "origin": "Del inglés 'God be with ye', usado para despedirse.", "examples": ["Goodbye! See you tomorrow.", "Say goodbye before you leave."]},
+    {"word": "name", "type": "Noun", "meaning": "nombre", "origin": "Del inglés antiguo 'nama', derivado del proto-germánico.", "examples": ["My name is John.", "What is your name?"]},
+    {"word": "meet", "type": "Verb", "meaning": "conocer", "origin": "Del inglés antiguo 'mētan', encontrarse.", "examples": ["Nice to meet you!", "I want to meet new people."]},
+    {"word": "introduce", "type": "Verb", "meaning": "presentar", "origin": "Del latín 'introducere', llevar dentro.", "examples": ["Let me introduce myself.", "Can you introduce your friend?"]},
+    {"word": "friend", "type": "Noun", "meaning": "amigo", "origin": "Del inglés antiguo 'frēond', persona cercana.", "examples": ["This is my friend.", "I have many friends."]},
+    {"word": "teacher", "type": "Noun", "meaning": "profesor", "origin": "Del inglés medio 'techer', persona que enseña.", "examples": ["My teacher is very kind.", "Ask your teacher for help."]},
+    {"word": "student", "type": "Noun", "meaning": "estudiante", "origin": "Del latín 'studium', persona que aprende.", "examples": ["I am a student.", "The students are in the classroom."]},
+    {"word": "classroom", "type": "Noun", "meaning": "aula", "origin": "Del inglés 'class' + 'room', lugar de aprendizaje.", "examples": ["The classroom is big.", "We meet in the classroom."]},
+    {"word": "morning", "type": "Noun", "meaning": "mañana", "origin": "Del inglés antiguo 'morgen', parte del día.", "examples": ["Good morning!", "I study in the morning."]},
+    {"word": "afternoon", "type": "Noun", "meaning": "tarde", "origin": "Del inglés 'after' + 'noon', parte del día.", "examples": ["Good afternoon!", "See you this afternoon."]},
+    {"word": "evening", "type": "Noun", "meaning": "noche", "origin": "Del inglés antiguo 'ǣfnung', parte del día.", "examples": ["Good evening!", "We meet in the evening."]},
+    {"word": "please", "type": "Interjection", "meaning": "por favor", "origin": "Del inglés medio 'plese', expresión de cortesía.", "examples": ["Please sit down.", "Can you help me, please?"]},
+    {"word": "thanks", "type": "Interjection", "meaning": "gracias", "origin": "Del inglés 'thank', expresión de gratitud.", "examples": ["Thanks for your help.", "Say thanks to your friend."]},
+    {"word": "welcome", "type": "Interjection", "meaning": "bienvenido", "origin": "Del inglés antiguo 'wilcuma', saludo a un invitado.", "examples": ["Welcome to the class.", "You are welcome here."]},
+    {"word": "how", "type": "Interrogative", "meaning": "cómo", "origin": "Del inglés antiguo 'hū', pregunta sobre manera.", "examples": ["How are you?", "How do you spell your name?"]},
+    {"word": "who", "type": "Interrogative", "meaning": "quién", "origin": "Del inglés antiguo 'hwā', pregunta sobre persona.", "examples": ["Who is your teacher?", "Who are you?"]},
+    {"word": "where", "type": "Interrogative", "meaning": "dónde", "origin": "Del inglés antiguo 'hwǣr', pregunta sobre lugar.", "examples": ["Where are you from?", "Where is the classroom?"]},
+    {"word": "from", "type": "Preposition", "meaning": "de", "origin": "Del inglés antiguo 'fram', indica origen.", "examples": ["I am from Colombia.", "Where are you from?"]},
+    {"word": "is", "type": "Verb", "meaning": "es/está", "origin": "Del inglés antiguo 'is', forma de 'be'.", "examples": ["He is my friend.", "She is a teacher."]},
+    {"word": "are", "type": "Verb", "meaning": "son/están", "origin": "Del inglés antiguo 'ar', forma de 'be'.", "examples": ["You are happy.", "They are students.", "We are friends."]},
+    {"word": "am", "type": "Verb", "meaning": "soy/estoy", "origin": "Del inglés antiguo 'am', forma de 'be'.", "examples": ["I am a student.", "I am from Mexico."]}
+  ],
+  "phrasal_verbs": [
+    {"phrase": "get up", "example": "I get up at 7 o'clock every morning.", "meaning": "Despertarse y levantarse de la cama.", "context": "daily routine"},
+    {"phrase": "sit down", "example": "Please sit down on the chair.", "meaning": "Sentarse en una posición sentada.", "context": "classroom instruction"},
+    {"phrase": "stand up", "example": "Please stand up and say hello.", "meaning": "Levantarse en una posición de pie.", "context": "classroom instruction"},
+    {"phrase": "turn on", "example": "Turn on the light please.", "meaning": "Encender algo; hacer que algo funcione.", "context": "daily routine"}
+  ],
+  "grammar": [
+    {"title": "Present simple of 'to be'", "sentence": "I am a student.", "explanation": "El verbo 'to be' se usa para identificar y describir personas, lugares y cosas."},
+    {"title": "Questions with 'to be'", "sentence": "Are you a teacher?", "explanation": "Las preguntas con 'to be' se forman invirtiendo el sujeto y el verbo."},
+    {"title": "Greetings structure", "sentence": "Hello, my name is Ana.", "explanation": "La estructura básica de saludo incluye un saludo y una presentación."},
+    {"title": "Polite expressions", "sentence": "Please sit down.", "explanation": "Las expresiones de cortesía como 'please' y 'thanks' son esenciales en conversaciones."}
+  ],
+  "paragraph": [{
+    "title": "First day in class",
+    "text": "Hello! My name is Maria. I am from Colombia. Today is my first day in class. I am happy to meet new friends. The teacher is very kind. We sit down and listen. In the morning, we say 'Good morning!' and in the afternoon, 'Good afternoon!'."
+  }],
+  "modal_verbs": [
+    {"modal": "can", "example": "I can speak English.", "meaning": "habilidad", "context": "habilidad"},
+    {"modal": "may", "example": "May I come in?", "meaning": "permiso", "context": "permiso"},
+    {"modal": "must", "example": "You must be polite.", "meaning": "obligación", "context": "obligación"}
+  ],
+  "verb_tenses": [
+    {"present": "be", "past": "was/were", "participle": "been"},
+    {"present": "have", "past": "had", "participle": "had"},
+    {"present": "do", "past": "did", "participle": "done"},
+    {"present": "go", "past": "went", "participle": "gone"},
+    {"present": "get", "past": "got", "participle": "gotten"}
+  ],
+  "conversation": [{
+    "title": "Meeting someone new",
+    "text": "A: Hello!\nB: Hi! Nice to meet you.\nA: Where are you from?\nB: I am from Mexico.\nA: Welcome to the class!"
+  }],
+  "word_family": [
+    {"root": "meet", "noun": "meeting", "noun_context": "encuentro", "noun_meaning": "reunión", "verb": "meet", "verb_context": "conocer", "verb_meaning": "encontrar", "adjective": "meetable", "adj_context": "posible de conocer", "adj_meaning": "conocible", "adverb": "meetly", "adv_context": "de manera adecuada", "adv_meaning": "apropiadamente"},
+    {"root": "introduce", "noun": "introduction", "noun_context": "presentación", "noun_meaning": "acto de presentar", "verb": "introduce", "verb_context": "presentar", "verb_meaning": "dar a conocer", "adjective": "introductory", "adj_context": "inicial", "adj_meaning": "de introducción", "adverb": "introductorily", "adv_context": "de manera introductoria", "adv_meaning": "de forma introductoria"},
+    {"root": "friend", "noun": "friendship", "noun_context": "amistad", "noun_meaning": "relación de amigos", "verb": "befriend", "verb_context": "hacerse amigo", "verb_meaning": "entablar amistad", "adjective": "friendly", "adj_context": "amigable", "adj_meaning": "que muestra amistad", "adverb": "friendly", "adv_context": "de manera amigable", "adv_meaning": "amablemente"}
+  ]
+}

@@ -1,0 +1,67 @@
+# ============================================================
+# GIT IGNORE - Archivos y carpetas a ignorar
+# ============================================================
+
+# 🔐 CREDENCIALES Y SECRETOS
+# ============================================================
+credentials/
+credentials/*.json
+**/users-credentials.json
+.env
+.env.local
+.env.*.local
+secrets.json
+
+# 🔧 NODE Y DEPENDENCIAS
+# ============================================================
+node_modules/
+package-lock.json
+yarn.lock
+npm-debug.log
+
+# 💾 ARCHIVOS TEMPORALES
+# ============================================================
+*.tmp
+*.temp
+*.log
+.DS_Store
+Thumbs.db
+
+# 🎯 ARCHIVOS DE CONFIGURACIÓN LOCAL
+# ============================================================
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# 📦 BUILD Y DISTRIBUCIÓN
+# ============================================================
+dist/
+build/
+out/
+
+# 🧪 TESTING
+# ============================================================
+coverage/
+.nyc_output/
+
+# ============================================================
+# DESCRIPCIÓN
+# ============================================================
+# Este archivo gitignore protege:
+# 
+# 1. Carpeta 'credentials/' 
+#    - Contiene users-credentials.json con API keys
+#    - NUNCA debe subirse a GitHub
+#    - Es específica de cada usuario/máquina
+#
+# 2. Variables de entorno (.env)
+#    - Contiene API_KEYs sensibles
+#    - Configuración local
+#
+# 3. node_modules/
+#    - Se reinstalan con npm install
+#
+# Para agregar nuevos archivos sensibles:
+# credentials/
+# my-secret-file.json

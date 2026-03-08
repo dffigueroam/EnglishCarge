@@ -28,8 +28,60 @@ function tokenizeToPreview(text, previewId) {
       tokens.push({ type: mapTag(current.terms[0].tags, current.text), text: current.text });
       i++;
     }
-    tokens.forEach(token => {
+    tokens.forEach((token, idx) => {
       const word = cleanWord(token.text);
+      // Special handling for 'a': only render as token if surrounded by English words
+      if (word === "a") {
+        // Check previous and next tokens
+        const prev = tokens[idx - 1] ? cleanWord(tokens[idx - 1].text) : null;
+        const next = tokens[idx + 1] ? cleanWord(tokens[idx + 1].text) : null;
+        const prevIsEnglish = prev && !isLikelySpanishWord(prev) && /^[a-zA-Z]+$/.test(prev);
+        const nextIsEnglish = next && !isLikelySpanishWord(next) && /^[a-zA-Z]+$/.test(next);
+        if (!prevIsEnglish && !nextIsEnglish) {
+          preview.appendChild(document.createTextNode(token.text + " "));
+          return;
+        }
+        // Force rendering as token if surrounded by English words
+        const span = document.createElement("span");
+        span.className = "token article";
+        span.textContent = token.text;
+        let meaning = null;
+        if (typeof getMeaning === 'function') {
+          meaning = getMeaning(word);
+        }
+        if (meaning) {
+          span.title = meaning;
+        } else {
+          span.title = "Article";
+        }
+        preview.appendChild(span);
+        preview.appendChild(document.createTextNode(" "));
+        return;
+      }
+      // Always render English contractions like I'm, I've, you're, we'll, etc.
+      const contractionPattern = /^[a-zA-Z]+['’][a-zA-Z]+$/;
+      if (contractionPattern.test(token.text) && !isLikelySpanishWord(word)) {
+        const span = document.createElement("span");
+        span.className = "token contraction";
+        span.textContent = token.text;
+        let meaning = null;
+        if (typeof getMeaning === 'function') {
+          meaning = getMeaning(word);
+        }
+        if (meaning) {
+          span.title = meaning;
+        } else {
+          span.title = "Contraction";
+        }
+        preview.appendChild(span);
+        preview.appendChild(document.createTextNode(" "));
+        return;
+      }
+      // Only render as token if it's a valid English word (not Spanish, not punctuation, not number)
+      if (!shouldRenderToken(token.text, token.type) || /[^a-zA-Z]/.test(word) || isLikelySpanishWord(word) || word === "") {
+        preview.appendChild(document.createTextNode(token.text + " "));
+        return;
+      }
       const span = document.createElement("span");
       span.className = "token " + token.type;
       span.textContent = token.text;
@@ -51,6 +103,10 @@ function tokenizeToPreview(text, previewId) {
     }
   });
 }
+
+// Exponer tokenizeToPreview globalmente
+window.tokenizeToPreview = tokenizeToPreview;
+
 // ==============================
 // TOKENIZER - ChargeLearn
 // Versión estable optimizada
@@ -67,9 +123,10 @@ let phrasalBase = null;
 const modalVerbs = ["can", "could", "may", "might", "must", "shall", "should", "will", "would", "ought"];
 
 // Interjecciones
-const interjections = ["hello", "hi", "hey", "wow", "oh", "ah", "oops", "thank", "thanks", "cheers", "blast", "damn", "hell", "goodness", "gracious", "yay", "hooray", "hurray", "alas", "bye", "goodbye", "gosh", "huh", "hmm", "shh", "psst", "ouch", "ow", "ugh", "yuck", "phew", "whew"];
+const interjections = ["hello", "hi", "hey", "well", "wow", "oh", "ah", "oops", "thank", "thanks", "cheers", "blast", "damn", "hell", "goodness", "gracious", "yay", "hooray", "hurray", "alas", "bye", "goodbye", "gosh", "huh", "hmm", "shh", "psst", "ouch", "ow", "ugh", "yuck", "phew", "whew"];
 
-// Cargar phrasal-data.json por nivel
+// Conjunciones
+const conjunctions = ["and", "or", "but", "nor", "yet", "so", "because", "unless", "until", "while", "since", "although", "though", "whereas", "if", "where"];
 let currentPhrasalLevel = 'A1';
 
 async function loadPhrasalData(level = 'A1') {
@@ -148,8 +205,104 @@ function buildPhrasalSet(){
 function cleanWord(word){
   return (word || "")
     .toLowerCase()
-    .replace(/[.,!?;:]/g,"")
-    .trim();
+    .trim()
+    .replace(/^[\s"'`“”‘’¿¡()\[\]{}<>.,!?;:]+/, "")
+    .replace(/[\s"'`“”‘’¿¡()\[\]{}<>.,!?;:]+$/, "");
+}
+function mapVocabularyPosToTokenType(pos) {
+  const normalized = (pos || "").toLowerCase().trim();
+  if (!normalized) return null;
+
+  if (normalized === "phrasal verbs" || normalized === "phrasal") return "phrasal";
+  if (normalized === "noun") return "noun";
+  if (normalized === "verb") return "verb";
+  if (normalized === "adjective") return "adjective";
+  if (normalized === "adverb") return "adverb";
+  if (normalized === "pronoun") return "pronoun";
+  if (normalized === "preposition") return "preposition";
+  if (normalized === "modal") return "modal";
+  if (normalized === "interrogative") return "interrogative";
+  if (normalized === "quantifier") return "quantifier";
+  if (normalized === "demonstrative") return "demonstrative";
+  if (normalized === "article") return "article";
+  if (normalized === "interjection") return "interjection";
+  if (normalized === "conjunction") return "conjunction";
+  return null;
+}
+
+function inferTokenTypeFromVocabulary(word) {
+  if (!word) return null;
+  if (typeof window.findVocabularyEntry !== "function" || typeof window.detectWordType !== "function") {
+    return null;
+  }
+
+  const entry = window.findVocabularyEntry(word);
+  if (!entry) return null;
+
+  const detectedPos = window.detectWordType(word, entry) || entry.pos || "";
+  return mapVocabularyPosToTokenType(detectedPos);
+}
+
+const spanishStopWords = new Set([
+  "de","la","que","el","en","y","a","los","del","se","las","por","un","para","con","no","una","su","al","lo",
+  "como","mas","pero","sus","le","ya","o","este","si","porque","esta","entre","cuando","muy","sin","sobre","tambien",
+  "me","hasta","hay","donde","quien","desde","todo","nos","durante","todos","uno","les","ni","contra","otros","ese",
+  "eso","ante","ellos","e","esto","mi","antes","algunos","como","donde","cuando","hola","adios","gracias","buenos",
+  "dias","buenas","tardes","noches","porfavor","favor","entonces","aunque","mientras","ademas","solo","mis","tus",
+  "nuestro","nuestra","vuestro","vuestra","estoy","estas","esta","estamos","estan","fue","fueron","era","eran",
+  "ser","estar","tener","hacer","decir","poder","quiero","puedo","debo"
+]);
+
+const spanishSuffixes = [
+  "cion","ciones","sion","siones","dad","dades","mente","anza","eza","amiento","imientos","imiento",
+  "adora","ador","adores","adoras","acion","aciones","oso","osa","osos","osas","ico","ica","icos","icas"
+];
+
+function isLikelySpanishWord(word) {
+  if (!word) return false;
+
+  // Caracteres tipicos del espanol
+  if (/[áéíóúñü¿¡]/i.test(word)) return true;
+
+  // Coincidencia exacta por stopwords
+    if (spanishStopWords.has(word)) return true;
+
+  // Lista ampliada de palabras comunes en español
+    const extraSpanishWords = new Set([
+      "estudiante", "cansado", "doctora", "felices", "feliz", "profesor", "profesora", "escuela", "trabajo", "amigo", "amiga", "familia", "ciudad", "país", "médico", "médica", "cansada", "estudiantes", "doctores", "felicidad", "cansancio",
+      // Pronombres y básicos
+      "yo", "soy", "ella", "es", "tú", "él", "nosotros", "nosotras", "vosotros", "vosotras", "ellos", "ellas", "usted", "ustedes", "ser", "estar", "fui", "fue", "eres", "somos", "sois", "son", "estoy", "estás", "está", "estamos", "estáis", "están",
+      // Verbos comunes
+      "estudiar", "trabajar", "vivir", "comer", "beber", "leer", "escribir", "hablar", "escuchar", "aprender", "enseñar", "ayudar", "buscar", "encontrar", "usar", "hacer", "tener", "ir", "venir", "ver", "mirar", "decir", "pensar", "sentir", "querer", "necesitar", "gustar", "llamar", "llevar", "dejar", "tomar", "dar", "poner", "salir", "entrar", "volver", "empezar", "terminar", "abrir", "cerrar", "comprar", "vender", "pagar", "cambiar", "seguir", "recordar", "olvidar", "esperar", "contar", "caminar", "correr", "jugar", "dormir", "despertar", "viajar", "quedarse", "sentarse", "levantarse", "caer", "subir", "bajar", "girar", "parar", "continuar", "mostrar", "explicar", "preguntar", "responder",
+      // User requested Spanish words
+      "estaba", "fondo", "mujer", "organizando", "antiguos", "mirada",
+      "raro", "libro", "buscando", "tarde", "hombre", "tranquila", "mostrador", "acercó", "sonrió", "señaló", "estantería", "miró", "alrededor", "tienda",
+      "momento", "sonrisa", "dijo", "mano", "extendiendo",
+      "respondió", "La", "asintió", "una", "al",
+      "estructura", "tiene", "tres", "partes"
+    ]);
+  if (extraSpanishWords.has(word)) return true;
+
+  // Heuristica por sufijos frecuentes en espanol
+  if (word.length >= 5 && spanishSuffixes.some(suffix => word.endsWith(suffix))) {
+    return true;
+  }
+
+  return false;
+}
+
+function shouldRenderToken(tokenText, tokenType) {
+  const cleaned = cleanWord(tokenText);
+  if (!cleaned) return false;
+
+  // Si no conocemos el tipo, no tokenizamos.
+  if (tokenType === "other" || tokenType === "unknown") return false;
+
+  // En frases multi-palabra, si alguna palabra parece espanol, no tokenizar.
+  const words = cleaned.split(/\s+/).filter(Boolean);
+  if (words.some(isLikelySpanishWord)) return false;
+
+  return true;
 }
 
 // ==============================
@@ -215,6 +368,8 @@ function mapTag(tags, word) {
   
   if (interjections.includes(word)) return "interjection";
   
+  if (conjunctions.includes(word)) return "conjunction";
+  
   const demonstratives = ["that","these","this","those"];
   if (demonstratives.includes(word)) return "demonstrative";
 
@@ -224,8 +379,8 @@ function mapTag(tags, word) {
     return "verb";
   }
 
-  if (tags.includes("Noun")) return "noun";
   if (tags.includes("Pronoun") || pronouns.includes(word)) return "pronoun";
+  if (tags.includes("Noun")) return "noun";
   if (tags.includes("Adverb")) return "adverb";
   if (tags.includes("Adjective")) return "adjective";
   if (tags.includes("Preposition")) return "preposition";
@@ -236,6 +391,10 @@ function mapTag(tags, word) {
     if (["some","any","much","many","few","little","several","all","both","each","every","either","neither","no","enough","less","more","most","none","plenty","such"].includes(word)) return "quantifier";
     return "other";
   }
+
+  // Fallback: si la palabra existe en el vocabulario cargado, usar su POS detectado.
+  const vocabType = inferTokenTypeFromVocabulary(word);
+  if (vocabType) return vocabType;
 
   return "other";
 }
@@ -324,16 +483,9 @@ function tokenize(){
     window.lastTokens = tokens;
     tokens.forEach(token => {
       const word = cleanWord(token.text);
-      if (
-        spanishWords.includes(word) &&
-        !spanishExceptions.includes(word)
-      ) {
-        // Mark Spanish words with strikethrough
-        const span = document.createElement("span");
-        span.className = "token strikethrough";
-        span.textContent = token.text;
-        preview.appendChild(span);
-        preview.appendChild(document.createTextNode(" "));
+
+      if (!shouldRenderToken(token.text, token.type)) {
+        preview.appendChild(document.createTextNode(token.text + " "));
         return;
       }
 

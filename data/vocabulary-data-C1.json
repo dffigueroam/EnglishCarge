@@ -11,3404 +11,435 @@
   },
   "vocabulary": [
     {
-      "word": "c1_word_1",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_2",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_3",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_4",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_5",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_6",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_7",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_8",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_9",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_10",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_11",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_12",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_13",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_14",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_15",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_16",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_17",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_18",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_19",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_20",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_21",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_22",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_23",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_24",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_25",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_26",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_27",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_28",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_29",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_30",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_31",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_32",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_33",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_34",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_35",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_36",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_37",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_38",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_39",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_40",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_41",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_42",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_43",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_44",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_45",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_46",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_47",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_48",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_49",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_50",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_51",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_52",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_53",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_54",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_55",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_56",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_57",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_58",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_59",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_60",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_61",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_62",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_63",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_64",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_65",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_66",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_67",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_68",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_69",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_70",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_71",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_72",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_73",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_74",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_75",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_76",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_77",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_78",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_79",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_80",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_81",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_82",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_83",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_84",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_85",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_86",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_87",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_88",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_89",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_90",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_91",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_92",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_93",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_94",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_95",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_96",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_97",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_98",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_99",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_100",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_101",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_102",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_103",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_104",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_105",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_106",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_107",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_108",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_109",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_110",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_111",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_112",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_113",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_114",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_115",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_116",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_117",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_118",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_119",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_120",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_121",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_122",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_123",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_124",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_125",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_126",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_127",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_128",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_129",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_130",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_131",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_132",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_133",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_134",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_135",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_136",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_137",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_138",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_139",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_140",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_141",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_142",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_143",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_144",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_145",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_146",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_147",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_148",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_149",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_150",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_151",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_152",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_153",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_154",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_155",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_156",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_157",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_158",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_159",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_160",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_161",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_162",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_163",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_164",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_165",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_166",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_167",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_168",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_169",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_170",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_171",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_172",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_173",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_174",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_175",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_176",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_177",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_178",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_179",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_180",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_181",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_182",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_183",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_184",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_185",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_186",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_187",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_188",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_189",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_190",
-      "pos": "General",
-      "level": "C1",
+      "word": "Phrasal Verb",
+      "pos": "phrasal",
+      "origin": "Coined in English grammar studies, 20th century. Formed by combining a verb with a preposition or adverb.",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
+          "context": "grammar",
+          "definition_en": "A phrase made of a verb and one or more particles (prepositions/adverbs) that together have a specific meaning. Example: 'get up', 'look after', 'run into'.",
+          "definition_es": "Una frase formada por un verbo y una o más partículas (preposiciones/adverbios) que juntas tienen un significado específico. Ejemplo: 'get up', 'look after', 'run into'."
         },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
-    },
-    {
-      "word": "c1_word_191",
-      "pos": "General",
-      "level": "C1",
-      "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
+          "context": "usage",
+          "definition_en": "Used widely in spoken and written English. Essential for understanding native speakers. Example: 'She looked after her brother.'",
+          "definition_es": "Usado ampliamente en inglés hablado y escrito. Esencial para entender hablantes nativos. Ejemplo: 'Ella cuidó de su hermano.'"
         },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
+          "context": "origin",
+          "definition_en": "The term 'phrasal verb' was popularized in grammar books in the 20th century to describe verb-particle combinations unique to English.",
+          "definition_es": "El término 'phrasal verb' se popularizó en libros de gramática en el siglo XX para describir combinaciones de verbo y partícula únicas del inglés."
         }
-      ]
-    },
-    {
-      "word": "c1_word_192",
-      "pos": "General",
+      ],
       "level": "C1",
-      "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
+      "categories": ["grammar", "expression"],
+      "frequency": 5,
+      "examples": ["get up", "look after", "run into", "She looked after her brother."]
     },
     {
-      "word": "c1_word_193",
-      "pos": "General",
-      "level": "C1",
+      "word": "elucidate",
+      "pos": "verb",
+      "origin": "From Latin \"elucidare\", to make clear",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
+          "context": "formal",
+          "definition_en": "To explain or make something clear and easy to understand",
+          "definition_es": "Explicar o aclarar algo de manera fácil de entender"
         }
-      ]
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "c1_word_194",
-      "pos": "General",
-      "level": "C1",
+      "word": "substantiate",
+      "pos": "verb",
+      "origin": "From Latin \"substantiare\", to give substance to",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
+          "context": "formal",
+          "definition_en": "To provide evidence or proof for something",
+          "definition_es": "Proporcionar evidencia o prueba de algo"
         }
-      ]
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "c1_word_195",
-      "pos": "General",
-      "level": "C1",
+      "word": "pernicious",
+      "pos": "adjective",
+      "origin": "From Latin \"perniciosus\", harmful or destructive",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
+          "context": "formal",
+          "definition_en": "Seriously harmful or destructive in a subtle way",
+          "definition_es": "Seriamente dañino o destructivo de manera sutil"
         }
-      ]
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "c1_word_196",
-      "pos": "General",
-      "level": "C1",
+      "word": "obfuscate",
+      "pos": "verb",
+      "origin": "From Latin \"obfuscare\", to darken",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
+          "context": "formal",
+          "definition_en": "To deliberately make unclear or hard to understand",
+          "definition_es": "Deliberadamente hacer algo poco claro o difícil de entender"
         }
-      ]
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "c1_word_197",
-      "pos": "General",
-      "level": "C1",
+      "word": "superfluous",
+      "pos": "adjective",
+      "origin": "From Latin \"superfluus\", overflowing",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
+          "context": "formal",
+          "definition_en": "More than needed; unnecessary",
+          "definition_es": "Más de lo necesario; innecesario"
         }
-      ]
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "c1_word_198",
-      "pos": "General",
-      "level": "C1",
+      "word": "dichotomy",
+      "pos": "noun",
+      "origin": "From Greek \"dichotomia\", division in two",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
+          "context": "academic",
+          "definition_en": "A division into two conflicting or contrasting groups",
+          "definition_es": "Una división en dos grupos conflictivos o contrastantes"
         }
-      ]
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "c1_word_199",
-      "pos": "General",
-      "level": "C1",
+      "word": "ontology",
+      "pos": "noun",
+      "origin": "From Greek \"on\", being, and \"logia\", study",
       "meanings": [
-        {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
         {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
+          "context": "academic",
+          "definition_en": "The philosophical study of the nature of being or existence",
+          "definition_es": "El estudio filosófico de la naturaleza del ser o existencia"
         }
-      ]
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
     },
     {
-      "word": "c1_word_200",
-      "pos": "General",
-      "level": "C1",
+      "word": "epistemology",
+      "pos": "noun",
+      "origin": "From Greek \"episteme\", knowledge",
       "meanings": [
         {
-          "context": "general_use",
-          "definition_en": "Representative C1 level vocabulary item used in typical contexts.",
-          "definition_es": "Palabra representativa del nivel C1 usada en contextos típicos."
-        },
-        {
-          "context": "advanced_context",
-          "definition_en": "Extended meaning of this C1 word depending on academic, professional, or abstract usage.",
-          "definition_es": "Significado extendido de esta palabra C1 según uso académico, profesional o abstracto."
-        }
-      ]
+          "context": "academic",
+          "definition_en": "The study of the nature and limits of human knowledge",
+          "definition_es": "El estudio de la naturaleza y límites del conocimiento humano"
+        }
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
+    },
+    {
+      "word": "juxtapose",
+      "pos": "verb",
+      "origin": "From Latin \"iuxta\", near, and \"ponere\", place",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To place two things side by side for comparison",
+          "definition_es": "Colocar dos cosas una al lado de otra para comparar"
+        }
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
+    },
+    {
+      "word": "equivocal",
+      "pos": "adjective",
+      "origin": "From Latin \"aequivocus\", of equal voice",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Open to more than one interpretation; ambiguous",
+          "definition_es": "Abierto a más de una interpretación; ambiguo"
+        }
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
+    },
+    {
+      "word": "circumvent",
+      "pos": "verb",
+      "origin": "From Latin \"circumvenire\", to surround",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To avoid or get around a problem or obstacle",
+          "definition_es": "Evitar o rodear un problema u obstáculo"
+        }
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
+    },
+    {
+      "word": "propitious",
+      "pos": "adjective",
+      "origin": "From Latin \"propitius\", favorable",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Giving or indicating a good chance of success",
+          "definition_es": "Que da o indica una buena probabilidad de éxito"
+        }
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
+    },
+
+      {
+        "id": "v018",
+        "word": "pragmatic",
+        "pos": "adjective",
+        "origin": "Greek 'pragmatikos' — relating to action, from 'pragma' (deed, act)",
+        "meanings": [
+          {
+            "context": "general",
+            "definition_en": "Dealing with things in a practical, results-focused way rather than being guided by abstract ideals or theories",
+            "definition_es": "Tratar las cosas de manera práctica y orientada a resultados, en lugar de guiarse por ideales o teorías abstractas"
+          }
+        ],
+        "level": "C1",
+        "frequency": 5,
+        "categories": ["description", "analytical"],
+        "collocations": ["pragmatic approach", "pragmatic solution", "be pragmatic about", "pragmatic rather than ideological"],
+        "examples": [
+          "A pragmatic approach to criminal justice focuses on reducing reoffending rather than satisfying abstract notions of punishment.",
+          "The negotiators took a deliberately pragmatic stance, trading longer-term principles for short-term stability."
+        ],
+        "usage_note": "Implies a willingness to accept imperfect solutions if they work. In politics, often used positively (sensible) or negatively (unprincipled) depending on perspective.",
+        "common_error": "Do not use as a synonym for 'practical' in a general sense — pragmatic specifically implies acting on what works rather than what is theoretically correct."
+      },
+      {
+        "id": "v019",
+        "word": "nuance",
+        "pos": "noun / verb",
+        "origin": "French 'nuance' — shade of colour, from Latin 'nubes' (cloud)",
+        "meanings": [
+          {
+            "context": "general",
+            "definition_en": "A subtle difference in meaning, expression, tone, or understanding that is important but not immediately obvious",
+            "definition_es": "Una diferencia sutil en significado, expresión, tono o comprensión que es importante pero no inmediatamente obvia"
+          }
+        ],
+        "level": "C1",
+        "frequency": 5,
+        "categories": ["academic", "critical analysis"],
+        "collocations": ["nuance and complexity", "lack nuance", "acknowledge the nuance", "a nuanced account", "miss the nuance"],
+        "examples": [
+          "The policy debate lacked nuance — both sides reduced a highly complex issue to simple slogans.",
+          "Her interpretation of the poem nuanced the standard reading by attending to the economic context of its composition."
+        ],
+        "usage_note": "As a verb, 'to nuance' is common in academic writing to mean 'to qualify or add subtlety to a position'. Some purists avoid this usage.",
+        "common_error": "Do not use 'nuanced' as empty praise — it should specifically refer to a text or argument that genuinely recognizes complexity."
+      },
+
+      {
+        "id": "v020",
+        "word": "proliferate",
+        "pos": "verb",
+        "origin": "Latin 'proliferare' — to bear offspring, from 'proles' (offspring) + 'ferre' (to bear)",
+        "meanings": [
+          {
+            "context": "formal",
+            "definition_en": "To increase rapidly and widely in number or amount, often to a degree that becomes difficult to control",
+            "definition_es": "Aumentar rápida y ampliamente en número o cantidad, a menudo hasta un grado difícil de controlar"
+          }
+        ],
+        "level": "C1",
+        "frequency": 4,
+        "categories": ["formal", "academic"],
+        "collocations": ["proliferate rapidly", "proliferate across", "prevent proliferation", "nuclear proliferation", "disinformation proliferating"],
+        "examples": [
+          "Fake news websites have proliferated at a rate that existing regulatory frameworks are unable to address.",
+          "As smartphones proliferated in the early 2010s, entire industries were disrupted within years rather than decades."
+        ],
+        "usage_note": "Implies rapid, organic growth that is difficult to contain. Often carries a slightly negative connotation — things that proliferate are sometimes hard to manage.",
+        "common_error": "Not just 'increase' — proliferate implies a rapid, spreading expansion, often of something that replicates itself."
+      }
+      
+     ],
+      
+        "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
+    },
+
+    {
+      "word": "denouement",
+      "pos": "noun",
+      "origin": "From French, unknotting or solution",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "The final outcome or resolution of a narrative",
+          "definition_es": "El resultado final o resolución de una narrativa"
+        }
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
+    },
+    {
+      "word": "synthesis",
+      "pos": "noun",
+      "origin": "From Greek \"synthesis\", combination",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "The combination of elements to form a unified whole",
+          "definition_es": "La combinación de elementos para formar un todo unificado"
+        }
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
+    },
+    {
+      "word": "anomaly",
+      "pos": "noun",
+      "origin": "From Greek \"anomalia\", irregularity",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "Something that differs from the norm or pattern",
+          "definition_es": "Algo que difiere de la norma o patrón"
+        }
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
+    },
+    {
+      "word": "antithesis",
+      "pos": "noun",
+      "origin": "From Greek \"antithesis\", opposition",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "The direct opposite; a contrasting idea",
+          "definition_es": "Lo opuesto directo; una idea contrastante"
+        }
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
+    },
+    {
+      "word": "meticulously",
+      "pos": "adverb",
+      "origin": "From Latin \"meticulosus\", timid or careful",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "With extreme care and precision",
+          "definition_es": "Con cuidado extremo y precisión"
+        }
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
+    },
+    {
+      "word": "ubiquitous",
+      "pos": "adjective",
+      "origin": "From Latin \"ubique\", everywhere",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Present or found everywhere; widespread",
+          "definition_es": "Presente o encontrado en todas partes; generalizado"
+        }
+      ],
+      "level": "c1",
+      "categories": [
+        "general"
+      ],
+      "frequency": 3,
+      "examples": []
     }
-  ]
-}
+  

@@ -1,540 +1,942 @@
 {
-  "metadata": {
-    "version": "1.0-A1",
-    "total_entries": 25,
-    "structure": "Expressions and American slang for A1 level",
-    "optimized_for": [
-      "Common expressions",
-      "American slang",
-      "Everyday phrases"
-    ],
-    "level": "A1"
-  },
-  "expressions": [
-    {
-      "phrase": "how are you",
-      "variants": [
-        "how are you",
-        "how r you",
-        "how you doing"
-      ],
-      "meanings": [
-        {
-          "spanish": "¿Cómo estás?",
-          "definition_en": "A greeting asking someone how they are feeling."
-        }
-      ],
-      "examples": [
-        "Hey! How are you today?",
-        "How are you doing this evening?"
-      ],
-      "category": "greeting",
-      "frequency": 5,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "what's up",
-      "variants": [
-        "what's up",
-        "whats up",
-        "wazzup"
-      ],
-      "meanings": [
-        {
-          "spanish": "¿Qué tal? / ¿Qué pasa?",
-          "definition_en": "Informal greeting meaning 'hello' or 'what's happening?'"
-        }
-      ],
-      "examples": [
-        "What's up, buddy?",
-        "Hey man, what's up?"
-      ],
-      "category": "greeting",
-      "frequency": 5,
-      "origin": "American slang"
-    },
-    {
-      "phrase": "see you later",
-      "variants": [
-        "see you later",
-        "see you",
-        "see ya later"
-      ],
-      "meanings": [
-        {
-          "spanish": "Hasta luego / Nos vemos",
-          "definition_en": "A goodbye expression meaning you will see someone again soon."
-        }
-      ],
-      "examples": [
-        "Bye! See you later!",
-        "I gotta go. See you later, alligator!"
-      ],
-      "category": "goodbye",
-      "frequency": 5,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "nice to meet you",
-      "variants": [
-        "nice to meet you",
-        "great to meet you",
-        "pleased to meet you"
-      ],
-      "meanings": [
-        {
-          "spanish": "Mucho gusto",
-          "definition_en": "Polite expression said when meeting someone for the first time."
-        }
-      ],
-      "examples": [
-        "Hi, I'm John. Nice to meet you!",
-        "Nice to meet you, Sarah!"
-      ],
-      "category": "greeting",
-      "frequency": 4,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "thank you very much",
-      "variants": [
-        "thank you very much",
-        "thanks very much",
-        "thank you so much"
-      ],
-      "meanings": [
-        {
-          "spanish": "Muchas gracias",
-          "definition_en": "Polite way to express strong gratitude."
-        }
-      ],
-      "examples": [
-        "Thank you very much for your help!",
-        "Thanks very much, I really appreciate it."
-      ],
-      "category": "politeness",
-      "frequency": 5,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "you're welcome",
-      "variants": [
-        "you're welcome",
-        "youre welcome",
-        "you are welcome"
-      ],
-      "meanings": [
-        {
-          "spanish": "De nada",
-          "definition_en": "Polite response to someone thanking you."
-        }
-      ],
-      "examples": [
-        "Thanks! 'You're welcome!'",
-        "You're welcome! Happy to help."
-      ],
-      "category": "politeness",
-      "frequency": 5,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "excuse me",
-      "variants": [
-        "excuse me",
-        "excuse me please",
-        "pardon me"
-      ],
-      "meanings": [
-        {
-          "spanish": "Disculpe / Perdón",
-          "definition_en": "Polite way to get someone's attention or apologize."
-        }
-      ],
-      "examples": [
-        "Excuse me, can you help me?",
-        "Excuse me, where is the bathroom?"
-      ],
-      "category": "politeness",
-      "frequency": 4,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "no problem",
-      "variants": [
-        "no problem",
-        "no prob",
-        "no worries"
-      ],
-      "meanings": [
-        {
-          "spanish": "Sin problema / No hay problema",
-          "definition_en": "Casual way of saying 'it's okay' or 'don't worry about it'."
-        }
-      ],
-      "examples": [
-        "Sorry about that! 'No problem!'",
-        "Can you help me? 'No problem, buddy!'"
-      ],
-      "category": "politeness",
-      "frequency": 5,
-      "origin": "American slang"
-    },
-    {
-      "phrase": "that's cool",
-      "variants": [
-        "that's cool",
-        "thats cool",
-        "that's awesome"
-      ],
-      "meanings": [
-        {
-          "spanish": "Eso está genial / Qué chévere",
-          "definition_en": "Expression showing that something is good, interesting, or impressive."
-        }
-      ],
-      "examples": [
-        "I just got a new job! 'That's cool!'",
-        "That's cool, I like that idea."
-      ],
-      "category": "approval",
-      "frequency": 5,
-      "origin": "American slang"
-    },
-    {
-      "phrase": "hang out",
-      "variants": [
-        "hang out",
-        "hang w you",
-        "chill out"
-      ],
-      "meanings": [
-        {
-          "spanish": "Pasar tiempo juntos / Relajarse",
-          "definition_en": "To spend time with someone in a relaxed, informal way."
-        }
-      ],
-      "examples": [
-        "Do you want to hang out this weekend?",
-        "Let's hang out at the mall later."
-      ],
-      "category": "social",
-      "frequency": 5,
-      "origin": "American slang"
-    },
-    {
-      "phrase": "i don't know",
-      "variants": [
-        "i don't know",
-        "i dunno",
-        "no idea"
-      ],
-      "meanings": [
-        {
-          "spanish": "No sé / No tengo idea",
-          "definition_en": "Expression indicating you don't have the answer to a question."
-        }
-      ],
-      "examples": [
-        "Where's my phone? I don't know!",
-        "What time is the movie? Dunno, maybe 7?"
-      ],
-      "category": "basic",
-      "frequency": 5,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "good morning",
-      "variants": [
-        "good morning",
-        "morning",
-        "gm"
-      ],
-      "meanings": [
-        {
-          "spanish": "Buenos días",
-          "definition_en": "Greeting used in the morning."
-        }
-      ],
-      "examples": [
-        "Good morning! How did you sleep?",
-        "Morning! Ready for work?"
-      ],
-      "category": "greeting",
-      "frequency": 5,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "good night",
-      "variants": [
-        "good night",
-        "goodnight",
-        "nite"
-      ],
-      "meanings": [
-        {
-          "spanish": "Buenas noches",
-          "definition_en": "Greeting or goodbye used before going to sleep."
-        }
-      ],
-      "examples": [
-        "Good night! Sleep well!",
-        "Goodnight everyone, see you tomorrow."
-      ],
-      "category": "goodbye",
-      "frequency": 4,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "by the way",
-      "variants": [
-        "by the way",
-        "btw",
-        "by the by"
-      ],
-      "meanings": [
-        {
-          "spanish": "Por cierto / A propósito",
-          "definition_en": "Expression used to introduce additional information."
-        }
-      ],
-      "examples": [
-        "We're going to the park. By the way, bring water!",
-        "BTW, I can't come tomorrow."
-      ],
-      "category": "conversation",
-      "frequency": 4,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "right now",
-      "variants": [
-        "right now",
-        "right this second",
-        "asap"
-      ],
-      "meanings": [
-        {
-          "spanish": "Ahora mismo",
-          "definition_en": "At this very moment; immediately."
-        }
-      ],
-      "examples": [
-        "Can you help me right now?",
-        "I need you right now, it's urgent!"
-      ],
-      "category": "time",
-      "frequency": 5,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "i think so",
-      "variants": [
-        "i think so",
-        "i believe so",
-        "i guess"
-      ],
-      "meanings": [
-        {
-          "spanish": "Creo que sí",
-          "definition_en": "Expression of mild agreement or uncertainty."
-        }
-      ],
-      "examples": [
-        "Is it raining? I think so.",
-        "Will you be there? I think so!"
-      ],
-      "category": "agreement",
-      "frequency": 4,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "i'm sorry",
-      "variants": [
-        "i'm sorry",
-        "im sorry",
-        "i apologize"
-      ],
-      "meanings": [
-        {
-          "spanish": "Lo siento / Disculpa",
-          "definition_en": "Expression of apology or regret."
-        }
-      ],
-      "examples": [
-        "I'm sorry, I didn't mean to hurt you.",
-        "I'm so sorry for being late!"
-      ],
-      "category": "politeness",
-      "frequency": 5,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "come on",
-      "variants": [
-        "come on",
-        "come on man",
-        "cmon"
-      ],
-      "meanings": [
-        {
-          "spanish": "Vamos / Anda",
-          "definition_en": "Expression urging someone to hurry or to express disbelief."
-        }
-      ],
-      "examples": [
-        "Come on, we're going to be late!",
-        "Come on, that's not fair!"
-      ],
-      "category": "urging",
-      "frequency": 5,
-      "origin": "American slang"
-    },
-    {
-      "phrase": "i love it",
-      "variants": [
-        "i love it",
-        "i love this",
-        "i'm in love"
-      ],
-      "meanings": [
-        {
-          "spanish": "Me encanta",
-          "definition_en": "Expression showing strong liking or enjoyment."
-        }
-      ],
-      "examples": [
-        "This coffee is amazing! I love it!",
-        "I love this song!"
-      ],
-      "category": "approval",
-      "frequency": 4,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "for sure",
-      "variants": [
-        "for sure",
-        "fo sho",
-        "definitely"
-      ],
-      "meanings": [
-        {
-          "spanish": "Seguramente / Definitivamente",
-          "definition_en": "Expression confirming something definitely."
-        }
-      ],
-      "examples": [
-        "Will you be there? For sure!",
-        "That's cool, for sure."
-      ],
-      "category": "agreement",
-      "frequency": 5,
-      "origin": "American slang"
-    },
-    {
-      "phrase": "better luck next time",
-      "variants": [
-        "better luck next time",
-        "good try",
-        "nice attempt"
-      ],
-      "meanings": [
-        {
-          "spanish": "Más suerte la próxima vez",
-          "definition_en": "Encouraging phrase said when someone fails or doesn't succeed."
-        }
-      ],
-      "examples": [
-        "You didn't win, but better luck next time!",
-        "It didn't work out, better luck next time."
-      ],
-      "category": "encouragement",
-      "frequency": 3,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "in a minute",
-      "variants": [
-        "in a minute",
-        "in a sec",
-        "just a moment"
-      ],
-      "meanings": [
-        {
-          "spanish": "En un minuto",
-          "definition_en": "Expression saying you will do something very soon."
-        }
-      ],
-      "examples": [
-        "Can you help? Yes, in a minute!",
-        "I'll be ready in a minute."
-      ],
-      "category": "time",
-      "frequency": 4,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "never mind",
-      "variants": [
-        "never mind",
-        "nevermind",
-        "forget it"
-      ],
-      "meanings": [
-        {
-          "spanish": "No importa / Olvídalo",
-          "definition_en": "Expression saying something is not important or to drop the subject."
-        }
-      ],
-      "examples": [
-        "What did you say? Never mind!",
-        "Forget about what I said, never mind."
-      ],
-      "category": "dismissal",
-      "frequency": 4,
-      "origin": "Standard English"
-    },
-    {
-      "phrase": "that's the way",
-      "variants": [
-        "that's the way",
-        "way to go",
-        "that's it"
-      ],
-      "meanings": [
-        {
-          "spanish": "Así se hace / Eso es",
-          "definition_en": "Expression of approval or encouragement."
-        }
-      ],
-      "examples": [
-        "Great job! That's the way!",
-        "Way to go, you did it!"
-      ],
-      "category": "approval",
-      "frequency": 3,
-      "origin": "American slang"
-    },
-    {
-      "phrase": "get out of here",
-      "variants": [
-        "get out of here",
-        "gtfo",
-        "no way"
-      ],
-      "meanings": [
-        {
-          "spanish": "¡Vete de aquí! / ¡No puede ser!",
-          "definition_en": "Expression of disbelief or expression telling someone to leave."
-        }
-      ],
-      "examples": [
-        "You won? Get out of here! That's awesome!",
-        "Get out of here, I don't believe you!"
-      ],
-      "category": "expression",
-      "frequency": 3,
-      "origin": "American slang"
-    }
-  ]
+    "metadata":  {
+                     "version":  "1.1-A1",
+                     "total_entries":  44,
+                     "structure":  "Expressions and American slang for A1 level",
+                     "optimized_for":  [
+                                           "Common expressions",
+                                           "American slang",
+                                           "Everyday phrases"
+                                       ],
+                     "level":  "A1",
+                     "changelog":  "v1.1: Added 10 essential A1 expressions: I don\u0027t understand, can you repeat that?, what does X mean?, how much is it?, where is...?, I need help, I\u0027m hungry/tired, let\u0027s go, I\u0027m fine. These cover basic comprehension, shopping, directions, and daily needs — gaps in the original set."
+                 },
+    "expressions":  [
+                        {
+                            "phrase":  "how are you",
+                            "variants":  [
+                                             "how are you",
+                                             "how r you",
+                                             "how you doing"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "¿Cómo estás?",
+                                                 "definition_en":  "A greeting asking someone how they are feeling."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Hey! How are you today?",
+                                             "How are you doing this evening?"
+                                         ],
+                            "category":  "greeting",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "what\u0027s up",
+                            "variants":  [
+                                             "what\u0027s up",
+                                             "whats up",
+                                             "wazzup"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "¿Qué tal? / ¿Qué pasa?",
+                                                 "definition_en":  "Informal greeting meaning \u0027hello\u0027 or \u0027what is happening?\u0027"
+                                             }
+                                         ],
+                            "examples":  [
+                                             "What\u0027s up, buddy?",
+                                             "Hey man, what\u0027s up?"
+                                         ],
+                            "category":  "greeting",
+                            "frequency":  5,
+                            "origin":  "American slang"
+                        },
+                        {
+                            "phrase":  "see you later",
+                            "variants":  [
+                                             "see you later",
+                                             "see you",
+                                             "see ya later"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Hasta luego / Nos vemos",
+                                                 "definition_en":  "A goodbye expression meaning you will see someone again soon."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Bye! See you later!",
+                                             "I gotta go. See you later, alligator!"
+                                         ],
+                            "category":  "goodbye",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "nice to meet you",
+                            "variants":  [
+                                             "nice to meet you",
+                                             "great to meet you",
+                                             "pleased to meet you"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Mucho gusto",
+                                                 "definition_en":  "Polite expression said when meeting someone for the first time."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Hi, I\u0027m John. Nice to meet you!",
+                                             "Nice to meet you, Sarah!"
+                                         ],
+                            "category":  "greeting",
+                            "frequency":  4,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "thank you very much",
+                            "variants":  [
+                                             "thank you very much",
+                                             "thanks very much",
+                                             "thank you so much"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Muchas gracias",
+                                                 "definition_en":  "Polite way to express strong gratitude."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Thank you very much for your help!",
+                                             "Thanks very much, I really appreciate it."
+                                         ],
+                            "category":  "politeness",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "you\u0027re welcome",
+                            "variants":  [
+                                             "you\u0027re welcome",
+                                             "youre welcome",
+                                             "you are welcome"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "De nada",
+                                                 "definition_en":  "Polite response to someone thanking you."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Thanks! You\u0027re welcome!",
+                                             "You\u0027re welcome! Happy to help."
+                                         ],
+                            "category":  "politeness",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "excuse me",
+                            "variants":  [
+                                             "excuse me",
+                                             "excuse me please",
+                                             "pardon me"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Disculpe / Perdón",
+                                                 "definition_en":  "Polite way to get someone\u0027s attention or to apologize for a minor inconvenience."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Excuse me, can you help me?",
+                                             "Excuse me, where is the bathroom?"
+                                         ],
+                            "category":  "politeness",
+                            "frequency":  4,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "no problem",
+                            "variants":  [
+                                             "no problem",
+                                             "no prob",
+                                             "no worries"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Sin problema / No hay problema",
+                                                 "definition_en":  "Casual way of saying \u0027it is okay\u0027 or \u0027do not worry about it\u0027."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Sorry about that! No problem!",
+                                             "Can you help me? No problem, buddy!"
+                                         ],
+                            "category":  "politeness",
+                            "frequency":  5,
+                            "origin":  "American slang"
+                        },
+                        {
+                            "phrase":  "that\u0027s cool",
+                            "variants":  [
+                                             "that\u0027s cool",
+                                             "thats cool",
+                                             "that\u0027s awesome"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Eso está genial / Qué chévere",
+                                                 "definition_en":  "Expression showing that something is good, interesting, or impressive."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "I just got a new job! That\u0027s cool!",
+                                             "That\u0027s cool, I like that idea."
+                                         ],
+                            "category":  "approval",
+                            "frequency":  5,
+                            "origin":  "American slang"
+                        },
+                        {
+                            "phrase":  "hang out",
+                            "variants":  [
+                                             "hang out",
+                                             "hang w you",
+                                             "chill out"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Pasar tiempo juntos / Relajarse",
+                                                 "definition_en":  "To spend time with someone in a relaxed, informal way."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Do you want to hang out this weekend?",
+                                             "Let\u0027s hang out at the mall later."
+                                         ],
+                            "category":  "social",
+                            "frequency":  5,
+                            "origin":  "American slang"
+                        },
+                        {
+                            "phrase":  "i don\u0027t know",
+                            "variants":  [
+                                             "i don\u0027t know",
+                                             "i dunno",
+                                             "no idea"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "No sé / No tengo idea",
+                                                 "definition_en":  "Expression indicating you do not have the answer to a question."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Where\u0027s my phone? I don\u0027t know!",
+                                             "What time is the movie? Dunno, maybe 7?"
+                                         ],
+                            "category":  "basic",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "good morning",
+                            "variants":  [
+                                             "good morning",
+                                             "morning",
+                                             "gm"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Buenos días",
+                                                 "definition_en":  "Greeting used in the morning hours."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Good morning! How did you sleep?",
+                                             "Morning! Ready for work?"
+                                         ],
+                            "category":  "greeting",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "good afternoon",
+                            "variants":  [
+                                             "good afternoon",
+                                             "afternoon"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Buenas tardes",
+                                                 "definition_en":  "Greeting used in the afternoon hours, typically from noon to early evening."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Good afternoon! How is your day going?",
+                                             "Good afternoon, class. Please sit down."
+                                         ],
+                            "category":  "greeting",
+                            "frequency":  4,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "good night",
+                            "variants":  [
+                                             "good night",
+                                             "goodnight",
+                                             "nite"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Buenas noches",
+                                                 "definition_en":  "Greeting or farewell used before going to sleep or late at night."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Good night! Sleep well!",
+                                             "Goodnight everyone, see you tomorrow."
+                                         ],
+                            "category":  "goodbye",
+                            "frequency":  4,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "by the way",
+                            "variants":  [
+                                             "by the way",
+                                             "btw",
+                                             "by the by"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Por cierto / A propósito",
+                                                 "definition_en":  "Expression used to introduce additional or unrelated information."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "We\u0027re going to the park. By the way, bring water!",
+                                             "BTW, I can\u0027t come tomorrow."
+                                         ],
+                            "category":  "conversation",
+                            "frequency":  4,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "right now",
+                            "variants":  [
+                                             "right now",
+                                             "right this second",
+                                             "asap"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Ahora mismo",
+                                                 "definition_en":  "At this very moment; immediately."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Can you help me right now?",
+                                             "I need you right now, it\u0027s urgent!"
+                                         ],
+                            "category":  "time",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "i think so",
+                            "variants":  [
+                                             "i think so",
+                                             "i believe so",
+                                             "i guess"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Creo que sí",
+                                                 "definition_en":  "Expression of mild agreement or slight uncertainty."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Is it raining? I think so.",
+                                             "Will you be there? I think so!"
+                                         ],
+                            "category":  "agreement",
+                            "frequency":  4,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "i\u0027m sorry",
+                            "variants":  [
+                                             "i\u0027m sorry",
+                                             "im sorry",
+                                             "i apologize"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Lo siento / Disculpa",
+                                                 "definition_en":  "Expression of apology or regret for something you did."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "I\u0027m sorry, I didn\u0027t mean to hurt you.",
+                                             "I\u0027m so sorry for being late!"
+                                         ],
+                            "category":  "politeness",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "come on",
+                            "variants":  [
+                                             "come on",
+                                             "come on man",
+                                             "cmon"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Vamos / Anda",
+                                                 "definition_en":  "Expression urging someone to hurry or to express disbelief."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Come on, we\u0027re going to be late!",
+                                             "Come on, that\u0027s not fair!"
+                                         ],
+                            "category":  "urging",
+                            "frequency":  5,
+                            "origin":  "American slang"
+                        },
+                        {
+                            "phrase":  "i love it",
+                            "variants":  [
+                                             "i love it",
+                                             "i love this",
+                                             "i\u0027m in love"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Me encanta",
+                                                 "definition_en":  "Expression showing strong liking or enjoyment of something."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "This coffee is amazing! I love it!",
+                                             "I love this song!"
+                                         ],
+                            "category":  "approval",
+                            "frequency":  4,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "for sure",
+                            "variants":  [
+                                             "for sure",
+                                             "fo sho",
+                                             "definitely"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Seguramente / Definitivamente",
+                                                 "definition_en":  "Expression confirming something with certainty."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Will you be there? For sure!",
+                                             "That\u0027s cool, for sure."
+                                         ],
+                            "category":  "agreement",
+                            "frequency":  5,
+                            "origin":  "American slang"
+                        },
+                        {
+                            "phrase":  "better luck next time",
+                            "variants":  [
+                                             "better luck next time",
+                                             "good try",
+                                             "nice attempt"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Más suerte la próxima vez",
+                                                 "definition_en":  "Encouraging phrase said when someone fails or does not succeed."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "You didn\u0027t win, but better luck next time!",
+                                             "It didn\u0027t work out, better luck next time."
+                                         ],
+                            "category":  "encouragement",
+                            "frequency":  3,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "in a minute",
+                            "variants":  [
+                                             "in a minute",
+                                             "in a sec",
+                                             "just a moment"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "En un minuto",
+                                                 "definition_en":  "Expression saying you will do something very soon."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Can you help? Yes, in a minute!",
+                                             "I\u0027ll be ready in a minute."
+                                         ],
+                            "category":  "time",
+                            "frequency":  4,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "never mind",
+                            "variants":  [
+                                             "never mind",
+                                             "nevermind",
+                                             "forget it"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "No importa / Olvídalo",
+                                                 "definition_en":  "Expression saying something is not important or to drop the subject."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "What did you say? Never mind!",
+                                             "Forget about what I said, never mind."
+                                         ],
+                            "category":  "dismissal",
+                            "frequency":  4,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "that\u0027s the way",
+                            "variants":  [
+                                             "that\u0027s the way",
+                                             "way to go",
+                                             "that\u0027s it"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Así se hace / Eso es",
+                                                 "definition_en":  "Expression of approval or encouragement for doing something correctly."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Great job! That\u0027s the way!",
+                                             "Way to go, you did it!"
+                                         ],
+                            "category":  "approval",
+                            "frequency":  3,
+                            "origin":  "American slang"
+                        },
+                        {
+                            "phrase":  "get out of here",
+                            "variants":  [
+                                             "get out of here",
+                                             "gtfo",
+                                             "no way"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "¡Vete de aquí! / ¡No puede ser!",
+                                                 "definition_en":  "Expression of disbelief, or a command telling someone to leave."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "You won? Get out of here! That\u0027s awesome!",
+                                             "Get out of here, I don\u0027t believe you!"
+                                         ],
+                            "category":  "expression",
+                            "frequency":  3,
+                            "origin":  "American slang"
+                        },
+                        {
+                            "phrase":  "i don\u0027t understand",
+                            "variants":  [
+                                             "i don\u0027t understand",
+                                             "i don\u0027t get it",
+                                             "i\u0027m confused"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "No entiendo",
+                                                 "definition_en":  "Expression used when you do not comprehend something that was said or explained."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "I don\u0027t understand, can you explain again?",
+                                             "Sorry, I don\u0027t understand. Can you speak slower?"
+                                         ],
+                            "category":  "communication",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "can you repeat that",
+                            "variants":  [
+                                             "can you repeat that",
+                                             "say that again",
+                                             "come again"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "¿Puedes repetirlo? / ¿Cómo dices?",
+                                                 "definition_en":  "Polite request to say something again because you did not hear or understand."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Can you repeat that? I didn\u0027t hear you.",
+                                             "Sorry, can you repeat that more slowly?"
+                                         ],
+                            "category":  "communication",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "what does it mean",
+                            "variants":  [
+                                             "what does it mean",
+                                             "what does that mean",
+                                             "what\u0027s the meaning"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "¿Qué significa?",
+                                                 "definition_en":  "Question asked when you want to know the meaning of a word or phrase."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "What does \u0027umbrella\u0027 mean?",
+                                             "I don\u0027t know this word. What does it mean?"
+                                         ],
+                            "category":  "communication",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "how much is it",
+                            "variants":  [
+                                             "how much is it",
+                                             "how much does it cost",
+                                             "what\u0027s the price"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "¿Cuánto cuesta?",
+                                                 "definition_en":  "Question used when asking the price of something in a store or market."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "How much is this shirt?",
+                                             "Excuse me, how much is it?"
+                                         ],
+                            "category":  "shopping",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "where is",
+                            "variants":  [
+                                             "where is",
+                                             "where\u0027s",
+                                             "do you know where"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "¿Dónde está?",
+                                                 "definition_en":  "Question used to ask for the location of a person or place."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Where is the nearest bathroom?",
+                                             "Excuse me, where is the bus stop?"
+                                         ],
+                            "category":  "navigation",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "i need help",
+                            "variants":  [
+                                             "i need help",
+                                             "can you help me",
+                                             "help me please"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Necesito ayuda",
+                                                 "definition_en":  "Expression used to ask for assistance from someone."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "I need help with this homework.",
+                                             "Excuse me, I need help. I\u0027m lost."
+                                         ],
+                            "category":  "basic",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "i\u0027m hungry",
+                            "variants":  [
+                                             "i\u0027m hungry",
+                                             "i\u0027m starving",
+                                             "i could eat"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Tengo hambre",
+                                                 "definition_en":  "Expression indicating you want or need to eat food."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "I\u0027m hungry. What\u0027s for dinner?",
+                                             "I\u0027m so hungry! Let\u0027s eat."
+                                         ],
+                            "category":  "basic",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "i\u0027m tired",
+                            "variants":  [
+                                             "i\u0027m tired",
+                                             "i\u0027m exhausted",
+                                             "i\u0027m sleepy"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Estoy cansado/a",
+                                                 "definition_en":  "Expression indicating you feel a need to rest or sleep."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "I\u0027m tired. I want to go to bed.",
+                                             "I\u0027m so tired after work today."
+                                         ],
+                            "category":  "basic",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "let\u0027s go",
+                            "variants":  [
+                                             "let\u0027s go",
+                                             "let\u0027s get going",
+                                             "let\u0027s move"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Vamos / ¡Vámonos!",
+                                                 "definition_en":  "Expression urging others to start moving or begin an activity."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Let\u0027s go! The movie starts soon.",
+                                             "Let\u0027s go to the park!"
+                                         ],
+                            "category":  "urging",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "i\u0027m fine",
+                            "variants":  [
+                                             "i\u0027m fine",
+                                             "i\u0027m okay",
+                                             "i\u0027m good"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Estoy bien",
+                                                 "definition_en":  "Common response to \u0027how are you?\u0027 meaning you feel well or acceptable."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "How are you? I\u0027m fine, thanks!",
+                                             "Don\u0027t worry, I\u0027m fine."
+                                         ],
+                            "category":  "greeting",
+                            "frequency":  5,
+                            "origin":  "Standard English"
+                        },
+                        {
+                            "phrase":  "hi",
+                            "variants":  [
+                                             "hi"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Hola",
+                                                 "definition_en":  "Informal greeting used with friends or in casual situations."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Hi! Nice to see you.",
+                                             "Hi, I am Ana."
+                                         ],
+                            "category":  "greeting",
+                            "frequency":  5
+                        },
+                        {
+                            "phrase":  "hello",
+                            "variants":  [
+                                             "hello",
+                                             "hello there"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Hola",
+                                                 "definition_en":  "Common greeting used in formal and informal situations."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Hello, how are you?",
+                                             "Hello everyone!"
+                                         ],
+                            "category":  "greeting",
+                            "frequency":  5
+                        },
+                        {
+                            "phrase":  "good evening",
+                            "variants":  [
+                                             "good evening",
+                                             "evening"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Buenas noches (al saludar por la tarde-noche)",
+                                                 "definition_en":  "Greeting used in the evening."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Good evening, Mr. Lopez.",
+                                             "Good evening! Welcome."
+                                         ],
+                            "category":  "greeting",
+                            "frequency":  4
+                        },
+                        {
+                            "phrase":  "goodbye",
+                            "variants":  [
+                                             "goodbye",
+                                             "good-bye"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Adiós",
+                                                 "definition_en":  "Polite expression used when leaving."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Goodbye! Have a nice day.",
+                                             "Goodbye, see you next class."
+                                         ],
+                            "category":  "goodbye",
+                            "frequency":  5
+                        },
+                        {
+                            "phrase":  "bye",
+                            "variants":  [
+                                             "bye",
+                                             "bye-bye"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Chao / Adiós",
+                                                 "definition_en":  "Informal way to say goodbye."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Bye! See you later.",
+                                             "Bye-bye!"
+                                         ],
+                            "category":  "goodbye",
+                            "frequency":  5
+                        },
+                        {
+                            "phrase":  "farewell",
+                            "variants":  [
+                                             "farewell",
+                                             "farewall"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Despedida / Adiós formal",
+                                                 "definition_en":  "Formal expression used to say goodbye."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Farewell, my friend.",
+                                             "They gave him a farewell message."
+                                         ],
+                            "category":  "goodbye",
+                            "frequency":  2
+                        },
+                        {
+                            "phrase":  "what\u0027s your name",
+                            "variants":  [
+                                             "what\u0027s your name",
+                                             "your name?"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "¿Cómo te llamas?",
+                                                 "definition_en":  "Question used to ask someone for their name."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Hi! What\u0027s your name?",
+                                             "Excuse me, what is your name?"
+                                         ],
+                            "category":  "introduction",
+                            "frequency":  5
+                        },
+                        {
+                            "phrase":  "my name is",
+                            "variants":  [
+                                             "my name is",
+                                             "i am",
+                                             "i\u0027m"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "Mi nombre es...",
+                                                 "definition_en":  "Expression used to introduce your name."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "My name is Carlos.",
+                                             "Hi, I\u0027m Sofia."
+                                         ],
+                            "category":  "introduction",
+                            "frequency":  5
+                        },
+                        {
+                            "phrase":  "where are you from",
+                            "variants":  [
+                                             "where are you from",
+                                             "where do you come from"
+                                         ],
+                            "meanings":  [
+                                             {
+                                                 "spanish":  "¿De dónde eres?",
+                                                 "definition_en":  "Question used to ask someone about their country or city of origin."
+                                             }
+                                         ],
+                            "examples":  [
+                                             "Where are you from?",
+                                             "I\u0027m from Colombia."
+                                         ],
+                            "category":  "introduction",
+                            "frequency":  4
+                        }
+                    ]
 }

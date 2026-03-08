@@ -13,7 +13,7 @@
   --color-adjective: #a35768;
   --color-adverb: #16A085;
   --color-pronoun: #F39C12;
-  --color-preposition: #34495E;
+  --color-preposition: #6fa8dc;
   --color-unknown: #81bfc4;
   --color-article-bg: #d1d4d6;
   --color-article-text: #34597e;
@@ -24,6 +24,7 @@
   --color-interrogative: #FF00AA;
   --color-number: #e7f157;
   --color-interjection: #FF6B6B;
+  --color-conjunction: #d946ef;
   
   /* Variables de tema - Light mode por defecto */
   --bg-body: #f4f7fc;
@@ -80,6 +81,7 @@ body.dark-mode {
 .color-check.demonstrative .checkmark { border-color: var(--color-demonstrative); }
 .color-check.article .checkmark { border-color: var(--color-article-bg); }
 .color-check.interjection .checkmark { border-color: var(--color-interjection); }
+.color-check.conjunction .checkmark { border-color: var(--color-conjunction); }
 .legend-item .color-check .checkmark,
 #colorGuideBar .color-check .checkmark {
   border-color: #000 !important;
@@ -177,6 +179,24 @@ textarea {
   height: auto;
 }
 
+/* Campo de palabra en vocabulario con tamaño mayor */
+#v_word {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+/* Campo de phrasal verb con tamaño mayor */
+#p_phrase {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+/* Campo de modal verb con tamaño mayor */
+#m_modal {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
 button {
   margin-top: 10px;
   padding: 8px 14px;
@@ -193,6 +213,15 @@ button:hover {
   opacity: 0.9;
 }
 
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button:disabled:hover {
+  opacity: 0.5;
+}
+
 .preview {
   margin-top: 10px;
   padding: 10px;
@@ -205,22 +234,49 @@ button:hover {
 
 .token {
   display: inline-block;
-  margin: 4px;
-  padding: 4px 8px;
-  border-radius: 6px;
+  margin: 1px 2px;
+  padding: 2px 6px;
+  border-radius: 4px;
   font-weight: 600;
   color: #000;
   background: var(--color-noun);
   opacity: 0.8;
 }
 
+.token.hidden {
+  background: transparent !important;
+  color: var(--text-primary) !important;
+  opacity: 1 !important;
+}
+
 .item {
   background: var(--bg-preview);
-  padding: 6px;
+  padding: 6px 30px 6px 6px;
   margin-top: 6px;
   border-radius: 6px;
   border: 1px solid var(--border-color);
   color: var(--text-primary);
+  position: relative;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 2px 6px;
+  line-height: 1;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+.delete-btn:hover {
+  opacity: 1;
+  color: #d32f2f;
 }
 
 .academic .noun { background: var(--color-noun); }
@@ -231,6 +287,7 @@ button:hover {
 .academic .preposition { background: var(--color-preposition); }
 .academic .unknown { background: var(--color-unknown); }
 .academic .interjection { background: var(--color-interjection); color: #fff; }
+.academic .conjunction { background: var(--color-conjunction); color: #fff; }
 
 .academic .article {
   background: var(--color-article-bg);
@@ -414,4 +471,200 @@ body.dark-mode #guideSection code {
   color: #c9d1d9;
   padding: 1px 4px;
   border-radius: 4px;
+}
+/* Estilos para Word Family (Item 9) con soporte para dark mode */
+.wf-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  gap: 12px;
+  align-items: center;
+  padding: 15px;
+  background: var(--bg-preview);
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.wf-root-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100%;
+  padding: 15px;
+  border-radius: 6px;
+  gap: 12px;
+}
+
+.wf-root-value {
+  font-size: 1.6em;
+  font-weight: bold;
+  color: var(--text-primary);
+  text-align: center;
+  word-break: break-word;
+  line-height: 1.2;
+}
+
+.wf-arrow {
+  font-size: 2.5em;
+  color: #0b5fff;
+  font-weight: bold;
+  margin-right: auto;
+}
+
+.wf-column {
+  border: 2px solid;
+  padding: 10px;
+  border-radius: 6px;
+  background: var(--bg-section);
+}
+
+.wf-column-label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  font-size: 0.95em;
+}
+
+.wf-column-word {
+  font-size: 1.4em;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.wf-column-context {
+  font-size: 0.85em;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.wf-column-meaning {
+  font-size: 0.85em;
+  color: var(--text-secondary);
+  margin-top: 4px;
+  font-style: italic;
+}
+
+.wf-example {
+  grid-column: 1 / -1;
+  margin-top: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background: var(--bg-section);
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.wf-example-label {
+  font-weight: 600;
+  color: #678dd3;
+}/*#0b5fff*/
+
+.wf-highlight {
+  background-color: #FFD700;
+  color: #000;
+  font-weight: bold;
+  padding: 1px 3px;
+  border-radius: 2px;
+}
+
+/* Modal de Borradores */
+#draftModal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+}
+
+#draftModal.active {
+  display: flex;
+}
+
+.draft-modal-content {
+  background: var(--bg-section);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+.draft-modal-content h3 {
+  margin: 0 0 16px 0;
+  color: var(--text-primary);
+  font-size: 1.25rem;
+}
+
+.draft-item {
+  background: var(--bg-preview);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.draft-item:hover {
+  background: var(--bg-section);
+  border-color: var(--link-color);
+}
+
+.draft-item-info {
+  flex-grow: 1;
+}
+
+.draft-item-title {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.draft-item-meta {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.draft-item-buttons {
+  display: flex;
+  gap: 6px;
+  margin-left: 12px;
+}
+
+.draft-item-buttons button {
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  margin-top: 0;
+}
+
+.draft-modal-close {
+  text-align: right;
+  margin-top: 16px;
+}
+
+.draft-modal-close button {
+  margin-top: 0;
+}
+
+.draft-empty {
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 24px;
+  font-style: italic;
+}
+
+body.dark-mode .draft-modal-content {
+  background: var(--bg-section);
+  border-color: var(--border-color);
 }
