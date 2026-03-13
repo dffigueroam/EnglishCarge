@@ -30,6 +30,9 @@ function tokenizeToPreview(text, previewId) {
     }
     tokens.forEach((token, idx) => {
       const word = cleanWord(token.text);
+      if (shouldSkipInPreview(token.text)) {
+        return;
+      }
       // Special handling for 'a': only render as token if surrounded by English words
       if (word === "a") {
         // Check previous and next tokens
@@ -38,7 +41,6 @@ function tokenizeToPreview(text, previewId) {
         const prevIsEnglish = prev && !isLikelySpanishWord(prev) && /^[a-zA-Z]+$/.test(prev);
         const nextIsEnglish = next && !isLikelySpanishWord(next) && /^[a-zA-Z]+$/.test(next);
         if (!prevIsEnglish && !nextIsEnglish) {
-          preview.appendChild(document.createTextNode(token.text + " "));
           return;
         }
         // Force rendering as token if surrounded by English words
@@ -79,7 +81,6 @@ function tokenizeToPreview(text, previewId) {
       }
       // Only render as token if it's a valid English word (not Spanish, not punctuation, not number)
       if (!shouldRenderToken(token.text, token.type) || /[^a-zA-Z]/.test(word) || isLikelySpanishWord(word) || word === "") {
-        preview.appendChild(document.createTextNode(token.text + " "));
         return;
       }
       const span = document.createElement("span");
@@ -258,6 +259,16 @@ const spanishSuffixes = [
   "adora","ador","adores","adoras","acion","aciones","oso","osa","osos","osas","ico","ica","icos","icas"
 ];
 
+const explicitSpanishIgnoreWords = new Set([
+  "escena",
+  "famosa",
+  "cuando",
+  "los",
+  "personajes",
+  "se",
+  "presentan"
+]);
+
 function isLikelySpanishWord(word) {
   if (!word) return false;
 
@@ -303,6 +314,18 @@ function shouldRenderToken(tokenText, tokenType) {
   if (words.some(isLikelySpanishWord)) return false;
 
   return true;
+}
+
+function shouldSkipInPreview(tokenText) {
+  const cleaned = cleanWord(tokenText);
+  if (!cleaned) return true;
+  if (explicitSpanishIgnoreWords.has(cleaned)) return true;
+  if (isLikelySpanishWord(cleaned)) return true;
+
+  // Omitir símbolos y fragmentos sin letras, por ejemplo + - . , ;
+  if (!/[a-zA-Z]/.test(cleaned)) return true;
+
+  return false;
 }
 
 // ==============================

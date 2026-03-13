@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>ChargeLearn – NLP Completo</title>
+<title>Charging for Learning – English</title>
 
 
 <link rel="stylesheet" href="styles.css?v=9">
@@ -88,6 +88,10 @@
               <option value="C2">C2</option>
               <option value="C3">C3 (Profesional/Especializado)</option>
             </select>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:4px;font-weight:500;">N° Entrega (Contents)</label>
+            <input id="deliveryNumber" type="text" placeholder="Ej: 1" style="margin-top:0;" />
           </div>
           <div>
             <label style="display:block;margin-bottom:4px;font-weight:500;">Fecha</label>
@@ -1366,6 +1370,7 @@ document.addEventListener('DOMContentLoaded', function() {
       description: document.getElementById('themeDescription')?.value || '',
       author: document.getElementById('author')?.value || '',
       level: document.getElementById('level')?.value || 'A1',
+      deliveryNumber: document.getElementById('deliveryNumber')?.value || '',
       recipientName: document.getElementById('recipientName')?.value || '',
       recipientEmail: document.getElementById('recipientEmail')?.value || '',
       
@@ -1600,6 +1605,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('themeDescription').value = draft.description || '';
     document.getElementById('author').value = draft.author || '';
     document.getElementById('level').value = draft.level || 'A1';
+    document.getElementById('deliveryNumber').value = draft.deliveryNumber || '';
     document.getElementById('recipientName').value = draft.recipientName || '';
     document.getElementById('recipientEmail').value = draft.recipientEmail || '';
 
@@ -1822,6 +1828,7 @@ document.addEventListener('DOMContentLoaded', function() {
           description: source.description || parsedData.description || parsedData.metadata?.description || '',
           author: source.author || parsedData.author || parsedData.metadata?.author || '',
           level: source.level || parsedData.level || parsedData.metadata?.level || 'A1',
+          deliveryNumber: source.deliveryNumber || parsedData.deliveryNumber || parsedData.metadata?.deliveryNumber || '',
           recipientName: source.recipientName || parsedData.recipientName || '',
           recipientEmail: source.recipientEmail || parsedData.recipientEmail || '',
           vocabulary: Array.isArray(source.vocabulary) ? source.vocabulary : [],
@@ -1844,6 +1851,7 @@ document.addEventListener('DOMContentLoaded', function() {
         setFieldValue('themeDescription', draftData.description || '');
         setFieldValue('author', draftData.author || '');
         setFieldValue('level', draftData.level || 'A1');
+        setFieldValue('deliveryNumber', draftData.deliveryNumber || '');
         setFieldValue('recipientName', draftData.recipientName || '');
         setFieldValue('recipientEmail', draftData.recipientEmail || '');
 
@@ -2160,6 +2168,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const descriptionField = document.getElementById("themeDescription");
     const authorField = document.getElementById("author");
     const levelField = document.getElementById("level");
+    const deliveryNumberField = document.getElementById("deliveryNumber");
 
     if (themeField) themeField.value = metadata.theme || data.theme || "";
     if (descriptionField) descriptionField.value = metadata.description || data.description || "";
@@ -2168,6 +2177,7 @@ document.addEventListener('DOMContentLoaded', function() {
       levelField.value = metadata.level || data.level;
       levelField.dispatchEvent(new Event("change"));
     }
+    if (deliveryNumberField) deliveryNumberField.value = metadata.deliveryNumber || data.deliveryNumber || "";
 
     const sectionTitles = data.section_titles || {};
     const grammarTitle = document.getElementById("g_title");

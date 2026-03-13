@@ -78,10 +78,11 @@ if (typeof require !== 'undefined') {
     const description = (document.getElementById("themeDescription")?.value || "").trim();
     const author = (document.getElementById("author")?.value || "").trim();
     const level = (document.getElementById("level")?.value || "A1").trim();
+    const deliveryNumber = (document.getElementById("deliveryNumber")?.value || "").trim();
     const recipientName = (document.getElementById("recipientName")?.value || "").trim();
     const recipientEmail = (document.getElementById("recipientEmail")?.value || "").trim();
 
-    console.log("Datos:", { theme, description, author, level });
+    console.log("Datos:", { theme, description, author, level, deliveryNumber });
     console.log("Datos del destinatario:", { recipientName, recipientEmail });
 
     if (!theme) {
@@ -101,9 +102,9 @@ if (typeof require !== 'undefined') {
     console.log("Formato seleccionado:", formatType);
 
     if (formatType === "html") {
-      await exportAsHTML({ theme, description, author, level, recipientName, recipientEmail });
+      await exportAsHTML({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail });
     } else if (formatType === "json") {
-      exportAsJSON({ theme, description, author, level, recipientName, recipientEmail });
+      exportAsJSON({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail });
     }
 
     // Generar entregables después de exportar
@@ -114,7 +115,7 @@ if (typeof require !== 'undefined') {
   // ============================================================
   // 2. EXPORTAR COMO HTML INTERACTIVO
   // ============================================================
-  async function exportAsHTML({ theme, description, author, level, recipientName, recipientEmail }) {
+  async function exportAsHTML({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail }) {
     console.log("========== INICIO EXPORTACIÓN ==========");
     
     const now = new Date();
@@ -145,6 +146,7 @@ if (typeof require !== 'undefined') {
         description,
         author,
         level,
+        deliveryNumber,
         content,
         recipientName,
         recipientEmail,
@@ -182,7 +184,7 @@ if (typeof require !== 'undefined') {
   // ============================================================
   // 3. EXPORTAR COMO JSON ESTRUCTURADO
   // ============================================================
-  function exportAsJSON({ theme, description, author, level, recipientName, recipientEmail }) {
+  function exportAsJSON({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail }) {
     const now = new Date();
     const ddMmYyyy = `${String(now.getDate()).padStart(2, '0')}_${String(now.getMonth() + 1).padStart(2, '0')}_${now.getFullYear()}`;
     const fileName = `contenido_${slugify(theme)}_${ddMmYyyy}.json`;
@@ -195,6 +197,7 @@ if (typeof require !== 'undefined') {
         description,
         author,
         level,
+        deliveryNumber,
         generatedAt: now.toISOString(),
         format: "json_estruturado"
       },
@@ -636,7 +639,7 @@ if (typeof require !== 'undefined') {
   // ============================================================
   // 6. GENERAR HTML INTERACTIVO
   // ============================================================
-  function generateInteractiveHTML({ theme, description, author, level, content, recipientName, recipientEmail, generatedAt }) {
+  function generateInteractiveHTML({ theme, description, author, level, deliveryNumber, content, recipientName, recipientEmail, generatedAt }) {
     console.log('🔧 GENERANDO HTML INTERACTIVO');
     console.log('   summary_en_interactive recibido:', content.summary_en_interactive ? `${content.summary_en_interactive.length} chars` : '(no existe)');
     console.log('   summary_en recibido:', content.summary_en ? `${content.summary_en.length} chars` : '(no existe)');
@@ -653,6 +656,7 @@ if (typeof require !== 'undefined') {
     
     const colorGuide = getColorGuideState();
     const resolvedDescription = (description || document.getElementById("themeDescription")?.value || "").toString().trim();
+    const safeDeliveryNumber = String(deliveryNumber || "").trim();
     
     // Crear índice de referencias
     const refIndex = createRefIndex(content);
@@ -1429,6 +1433,17 @@ if (typeof require !== 'undefined') {
       display: block;
     }
 
+    .practice-image-tips {
+      margin-top: 8px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #d6e7fb;
+      background: #f8fbff;
+      color: #365778;
+      font-size: 0.86rem;
+      line-height: 1.35;
+    }
+
     .practice-results {
       margin-top: 12px;
       padding: 14px;
@@ -1493,7 +1508,8 @@ if (typeof require !== 'undefined') {
       margin-top: 10px;
       width: 100%;
       max-height: 280px;
-      object-fit: cover;
+      object-fit: contain;
+      background: #ffffff;
       border-radius: 10px;
       border: 1px solid #dbe9f7;
     }
@@ -1572,6 +1588,12 @@ if (typeof require !== 'undefined') {
       background: #0c1726;
       color: #e6f2ff;
       border-color: #336792;
+    }
+
+    body.dark-mode .practice-image-tips {
+      border-color: #31577d;
+      background: #12243a;
+      color: #c7e3ff;
     }
 
     body.dark-mode .practice-input:focus,
@@ -2459,6 +2481,7 @@ if (typeof require !== 'undefined') {
         <span>Tema: <strong>${escapeHtml(theme)}</strong></span> |
         ${author ? `<span>Autor: <strong>${escapeHtml(author)}</strong></span> |` : ''}
         <span>Nivel: <strong>${escapeHtml(level)}</strong></span> | 
+        ${safeDeliveryNumber ? `<span>Entrega: <strong>${escapeHtml(safeDeliveryNumber)}</strong></span> |` : ''}
         <span>Generado: <strong>${generatedDateHeader}</strong></span>
       </div>
     </div>
@@ -2648,7 +2671,7 @@ if (typeof require !== 'undefined') {
           <div class="practice-panel">
             <p class="practice-subtitle">Redacta una descripción aplicando la gramática aprendida y guarda tus notas.</p>
             <input id="practiceTitle" class="practice-input" type="text" maxlength="120" placeholder="Título de tu descripción" />
-            <textarea id="practiceInput" class="practice-textarea" placeholder="Escribe tu descripción en inglés aquí..." maxlength="1200"></textarea>
+            <textarea id="practiceInput" class="practice-textarea" placeholder="Escribe tu descripción en inglés o español aquí..." maxlength="1200"></textarea>
             <div class="practice-btn-row">
               <button id="practiceBtn" class="practice-btn">🔍 Verificar Gramática</button>
               <button id="practiceSaveBtn" class="practice-btn secondary">💾 Guardar</button>
@@ -2659,6 +2682,9 @@ if (typeof require !== 'undefined') {
             <p class="practice-subtitle">Imagen de apoyo (columna derecha)</p>
             <input id="practiceImage" class="practice-file" type="file" accept="image/*" />
             <div id="practiceImagePreview" class="practice-image-preview">Selecciona una imagen para previsualizarla</div>
+            <div class="practice-image-tips">
+              Recomendaciones: usa imagen nítida, con buena luz y texto grande. El sistema la ajusta automáticamente para mantenerla legible (encuadre completo, fondo neutro y mejora suave de contraste).
+            </div>
           </div>
         </div>
         <div class="practice-cards-wrap">
@@ -3352,6 +3378,7 @@ if (typeof require !== 'undefined') {
       const practiceResults = document.getElementById('practiceResults');
       const practiceCards = document.getElementById('practiceCards');
       let selectedImageData = '';
+      let selectedImageSource = '';
 
       if (!practiceBtn || !practiceInput || !practiceResults || !practiceCards) {
         console.warn('⚠️ Grammar checker: elementos no encontrados en el DOM');
@@ -3382,6 +3409,48 @@ if (typeof require !== 'undefined') {
         localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(cards));
       }
 
+      function normalizeImageDataUrl(dataUrl, targetWidth = 1280, targetHeight = 720) {
+        return new Promise((resolve) => {
+          const img = new Image();
+          img.onload = function() {
+            const isPortrait = img.height > (img.width * 1.12);
+            const canvasWidth = isPortrait ? 1080 : targetWidth;
+            const canvasHeight = isPortrait ? 1350 : targetHeight;
+
+            const canvas = document.createElement('canvas');
+            canvas.width = canvasWidth;
+            canvas.height = canvasHeight;
+            const ctx = canvas.getContext('2d');
+            if (!ctx) {
+              resolve(dataUrl);
+              return;
+            }
+
+            ctx.imageSmoothingEnabled = true;
+            ctx.imageSmoothingQuality = 'high';
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(0, 0, canvasWidth, canvasHeight);
+
+            const scale = Math.min(canvasWidth / img.width, canvasHeight / img.height);
+            const drawWidth = Math.max(1, Math.round(img.width * scale));
+            const drawHeight = Math.max(1, Math.round(img.height * scale));
+            const offsetX = Math.round((canvasWidth - drawWidth) / 2);
+            const offsetY = Math.round((canvasHeight - drawHeight) / 2);
+
+            // Mejora suave para legibilidad sin alterar demasiado la foto.
+            ctx.filter = 'contrast(1.06) saturate(1.03)';
+            ctx.drawImage(img, offsetX, offsetY, drawWidth, drawHeight);
+            ctx.filter = 'none';
+
+            resolve(canvas.toDataURL('image/jpeg', 0.9));
+          };
+          img.onerror = function() {
+            resolve(dataUrl);
+          };
+          img.src = dataUrl;
+        });
+      }
+
       function renderCards(cards) {
         if (!cards.length) {
           practiceCards.innerHTML = '<div class="practice-empty">Aun no hay textos guardados. Escribe tu primera descripcion y pulsa Guardar.</div>';
@@ -3391,10 +3460,12 @@ if (typeof require !== 'undefined') {
         practiceCards.innerHTML = cards.slice().reverse().map((card) => {
           const imageMarkup = card.imageData ? '<img class="practice-card-image" src="' + card.imageData + '" alt="Imagen de apoyo" />' : '';
           const dateLabel = card.createdAt ? new Date(card.createdAt).toLocaleString('es-ES') : '';
+          const sourceLabel = card.imageSource ? '<div class="practice-card-meta">Fuente foto: ' + escapeHtml(card.imageSource) + '</div>' : '';
           return '<article class="practice-card">' +
             '<h4 class="practice-card-title">' + escapeHtml(card.title || 'Sin titulo') + '</h4>' +
             '<p class="practice-card-body">' + escapeHtml(card.body || '') + '</p>' +
             imageMarkup +
+            sourceLabel +
             '<div class="practice-card-meta">Guardado: ' + escapeHtml(dateLabel) + '</div>' +
           '</article>';
         }).join('');
@@ -3408,6 +3479,7 @@ if (typeof require !== 'undefined') {
         } else {
           practiceImagePreview.textContent = 'Selecciona una imagen para previsualizarla';
           selectedImageData = '';
+          selectedImageSource = '';
         }
       }
 
@@ -3418,9 +3490,23 @@ if (typeof require !== 'undefined') {
             setPreview('');
             return;
           }
+
+          if (!/^image\//i.test(file.type || '')) {
+            practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ El archivo seleccionado no es una imagen válida.</strong></div>';
+            practiceResults.classList.add('show');
+            setPreview('');
+            return;
+          }
+
           const reader = new FileReader();
-          reader.onload = function(loadEvent) {
-            setPreview(loadEvent.target && loadEvent.target.result ? String(loadEvent.target.result) : '');
+          reader.onload = async function(loadEvent) {
+            const loadedData = loadEvent.target && loadEvent.target.result ? String(loadEvent.target.result) : '';
+            const normalizedData = loadedData ? await normalizeImageDataUrl(loadedData) : '';
+            setPreview(normalizedData);
+            selectedImageSource = file.name || 'Imagen subida por usuario';
+
+            practiceResults.innerHTML = '<div class="practice-results success show">🖼️ Imagen optimizada para legibilidad y lista para usar en tu descripción.</div>';
+            practiceResults.classList.add('show');
           };
           reader.readAsDataURL(file);
         });
@@ -3444,6 +3530,7 @@ if (typeof require !== 'undefined') {
             title,
             body,
             imageData: selectedImageData || '',
+            imageSource: selectedImageSource || '',
             createdAt: new Date().toISOString()
           });
 
@@ -3472,6 +3559,12 @@ if (typeof require !== 'undefined') {
 
         if (!activeUserEmail) {
           practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Debes activar el archivo para usar la revision de escritura.</strong></div>';
+          practiceResults.classList.add('show');
+          return;
+        }
+
+        if (isLikelySpanishText(text)) {
+          practiceResults.innerHTML = '<div class="practice-results success show">✅ Se detectó texto en español. En esta sección se permite español, por lo que no se marcarán errores gramaticales.</div>';
           practiceResults.classList.add('show');
           return;
         }
@@ -3570,6 +3663,22 @@ if (typeof require !== 'undefined') {
       }
 
       return errors;
+    }
+
+    function isLikelySpanishText(text) {
+      const normalized = String(text || '').toLowerCase();
+      if (!normalized.trim()) return false;
+
+      if (/[áéíóúñü¿¡]/.test(normalized)) return true;
+
+      const spanishMarkers = [
+        ' el ', ' la ', ' los ', ' las ', ' de ', ' que ', ' y ', ' por ', ' para ',
+        ' una ', ' un ', ' en ', ' con ', ' se ', ' del ', ' al ', ' como ', ' pero '
+      ];
+
+      const padded = ' ' + normalized + ' ';
+      const markerHits = spanishMarkers.reduce((acc, marker) => acc + (padded.includes(marker) ? 1 : 0), 0);
+      return markerHits >= 3;
     }
 
     // Traducir categorías de errores al español
@@ -3890,10 +3999,7 @@ if (typeof require !== 'undefined') {
       };
 
       const encryptedPayload = decodeToken('${payloadToken}');
-      // Refuerzo: la clave de descifrado incluye Device ID, usuario y PC
-      const deviceID = generateDeviceID();
-      const recipientEmail = '${recipientEmail}';
-      const secret = recipientEmail + ':' + deviceID;
+      const secret = atob(decodeToken('${secretToken}'));
       const saltB64 = decodeToken('${saltToken}');
       const ivB64 = decodeToken('${ivToken}');
       const subtle = window.crypto && window.crypto.subtle;

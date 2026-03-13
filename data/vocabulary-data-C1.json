@@ -1,445 +1,1809 @@
 {
   "metadata": {
-    "level": "C1",
-    "total_words": 200,
+    "version": "2.1-C1",
+    "total_words": 50,
     "language": "English",
     "definitions": [
       "English",
       "Spanish"
     ],
-    "description": "Structured vocabulary dataset for CEFR level C1."
+    "level": "C1",
+    "description": "Curated C1 vocabulary focused on academic, formal, and analytical English. Entries prioritise high-transfer words that are useful in essays, presentations, literary discussion, and nuanced argumentation.",
+    "last_updated": "2026-03-13",
+    "selection_criteria": "Words selected for strong utility in upper-intermediate to advanced communication, especially when explaining, contrasting, qualifying, analysing, or evaluating ideas.",
+    "changelog": "v2.1 — Added 'register' field; expanded collocations to 6 per word; refined usage notes; improved common_error with contrastive examples; added 30 new entries (v_c1_021 to v_c1_050) covering high-utility C1 vocabulary across academic, analytical, political, and literary registers."
+  },
+  "taxonomy": {
+    "pos_labels": {
+      "noun": "noun",
+      "verb": "verb",
+      "adjective": "adjective",
+      "adverb": "adverb"
+    },
+    "frequency_scale": {
+      "2": "Less common outside formal or specialist contexts",
+      "3": "Common in formal, academic, and educated discourse",
+      "4": "High-value C1 vocabulary with frequent exposure in advanced input",
+      "5": "Core advanced vocabulary used across many registers"
+    },
+    "register_labels": {
+      "formal": "Appropriate in academic writing, official reports, and professional contexts",
+      "literary": "Primarily found in literary criticism, fiction, or elevated prose",
+      "academic": "Standard in scholarly discourse across disciplines",
+      "neutral-formal": "Acceptable in both formal writing and educated conversation",
+      "specialist": "Associated with a specific field but understood by educated general readers"
+    }
   },
   "vocabulary": [
     {
-      "word": "Phrasal Verb",
-      "pos": "phrasal",
-      "origin": "Coined in English grammar studies, 20th century. Formed by combining a verb with a preposition or adverb.",
+      "id": "v_c1_001",
+      "word": "elucidate",
+      "pos": "verb",
+      "register": "formal",
+      "origin": "Latin 'elucidare' — to make clear or illuminate",
       "meanings": [
         {
-          "context": "grammar",
-          "definition_en": "A phrase made of a verb and one or more particles (prepositions/adverbs) that together have a specific meaning. Example: 'get up', 'look after', 'run into'.",
-          "definition_es": "Una frase formada por un verbo y una o más partículas (preposiciones/adverbios) que juntas tienen un significado específico. Ejemplo: 'get up', 'look after', 'run into'."
-        },
-        {
-          "context": "usage",
-          "definition_en": "Used widely in spoken and written English. Essential for understanding native speakers. Example: 'She looked after her brother.'",
-          "definition_es": "Usado ampliamente en inglés hablado y escrito. Esencial para entender hablantes nativos. Ejemplo: 'Ella cuidó de su hermano.'"
-        },
-        {
-          "context": "origin",
-          "definition_en": "The term 'phrasal verb' was popularized in grammar books in the 20th century to describe verb-particle combinations unique to English.",
-          "definition_es": "El término 'phrasal verb' se popularizó en libros de gramática en el siglo XX para describir combinaciones de verbo y partícula únicas del inglés."
+          "context": "formal",
+          "definition_en": "To make something clearer by explaining it in detail, especially when it is complex or obscure",
+          "definition_es": "Aclarar algo explicándolo en detalle, especialmente cuando es complejo u oscuro"
         }
       ],
       "level": "C1",
-      "categories": ["grammar", "expression"],
-      "frequency": 5,
-      "examples": ["get up", "look after", "run into", "She looked after her brother."]
-    },
-    {
-      "word": "elucidate",
-      "pos": "verb",
-      "origin": "From Latin \"elucidare\", to make clear",
-      "meanings": [
-        {
-          "context": "formal",
-          "definition_en": "To explain or make something clear and easy to understand",
-          "definition_es": "Explicar o aclarar algo de manera fácil de entender"
-        }
-      ],
-      "level": "c1",
-      "categories": [
-        "general"
-      ],
       "frequency": 3,
-      "examples": []
+      "categories": [
+        "academic",
+        "communication"
+      ],
+      "collocations": [
+        "elucidate a concept",
+        "elucidate the mechanism",
+        "further elucidate",
+        "help elucidate",
+        "elucidate the relationship between",
+        "elucidate one's position"
+      ],
+      "examples": [
+        "The lecturer paused to elucidate the distinction between correlation and causation before moving to the next section.",
+        "Her follow-up remarks did little to elucidate the policy, which remained frustratingly vague in practice.",
+        "Could you elucidate what you mean by 'structural inequality' in this context?"
+      ],
+      "usage_note": "Used when a speaker or writer actively works to remove obscurity from something. It implies that the material was unclear to begin with — unlike 'explain', which is neutral, elucidate signals a deliberate effort to illuminate something difficult. Common in academic lectures, written responses, and formal Q&A.",
+      "common_error": "Do not use 'elucidate' for simple or routine explanations. Compare: ✗ 'She elucidated how to fill in the form.' ✓ 'She elucidated the philosophical implications of the ruling.' The word carries weight — it is wasted on the trivial."
     },
     {
+      "id": "v_c1_002",
       "word": "substantiate",
       "pos": "verb",
-      "origin": "From Latin \"substantiare\", to give substance to",
+      "register": "formal",
+      "origin": "Latin 'substantiare' — to give substance to",
       "meanings": [
         {
           "context": "formal",
-          "definition_en": "To provide evidence or proof for something",
-          "definition_es": "Proporcionar evidencia o prueba de algo"
+          "definition_en": "To support a claim, allegation, or theory with concrete evidence or verifiable proof",
+          "definition_es": "Respaldar una afirmación, acusación o teoría con evidencia concreta o pruebas verificables"
         }
       ],
-      "level": "c1",
+      "level": "C1",
+      "frequency": 4,
       "categories": [
-        "general"
+        "academic",
+        "evidence"
       ],
-      "frequency": 3,
-      "examples": []
+      "collocations": [
+        "substantiate a claim",
+        "substantiate allegations",
+        "substantiate the argument",
+        "be substantiated by evidence",
+        "fail to substantiate",
+        "substantiate one's position"
+      ],
+      "examples": [
+        "The report failed to substantiate its central accusation, relying instead on inference and speculation.",
+        "To substantiate the hypothesis, the researchers compared responses across three separate cohorts.",
+        "Before publishing, the editor asked her to substantiate every statistic with a primary source."
+      ],
+      "usage_note": "Central to academic writing, legal language, and investigative reporting. It foregrounds evidence as the mechanism of proof. Often appears in negative constructions ('fails to substantiate', 'unsubstantiated claims') when criticising weak arguments. Pair it with strong nouns: claims, allegations, findings, hypotheses.",
+      "common_error": "Do not confuse with 'justify'. Justifying gives reasons; substantiating provides evidence. Compare: ✗ 'He substantiated his decision to leave by saying he was unhappy.' ✓ 'He substantiated the allegation with internal documents.' Feelings and motivations are justified, not substantiated."
     },
     {
+      "id": "v_c1_003",
       "word": "pernicious",
       "pos": "adjective",
-      "origin": "From Latin \"perniciosus\", harmful or destructive",
+      "register": "formal",
+      "origin": "Latin 'perniciosus' — destructive, ruinous",
       "meanings": [
         {
           "context": "formal",
-          "definition_en": "Seriously harmful or destructive in a subtle way",
-          "definition_es": "Seriamente dañino o destructivo de manera sutil"
+          "definition_en": "Causing serious harm in a way that is subtle, gradual, or difficult to detect; insidiously destructive",
+          "definition_es": "Que causa daño grave de forma sutil, gradual o difícil de detectar; destructivo de manera insidiosa"
         }
       ],
-      "level": "c1",
-      "categories": [
-        "general"
-      ],
+      "level": "C1",
       "frequency": 3,
-      "examples": []
+      "categories": [
+        "evaluation",
+        "social criticism"
+      ],
+      "collocations": [
+        "pernicious effects",
+        "pernicious influence",
+        "a pernicious myth",
+        "socially pernicious",
+        "pernicious habit",
+        "the most pernicious form of"
+      ],
+      "examples": [
+        "The article examines the pernicious effects of disinformation on public trust in democratic institutions.",
+        "What made the stereotype so pernicious was not its visibility, but the fact that many people accepted it unconsciously.",
+        "Unchecked optimism bias can be pernicious in high-stakes decision-making environments."
+      ],
+      "usage_note": "Stronger and more formal than 'harmful' or 'damaging'. The key connotation is insidiousness — the harm is real but not immediately obvious. Especially effective in critiquing ideological myths, institutional practices, or slow-acting social forces. Rarely used for physical or direct harm.",
+      "common_error": "Do not use for straightforward, visible harm. Compare: ✗ 'The crash had pernicious effects on the passengers.' ✓ 'The crash had pernicious effects on public willingness to invest in rail infrastructure.' Pernicious describes harm that works quietly and over time."
     },
     {
+      "id": "v_c1_004",
       "word": "obfuscate",
       "pos": "verb",
-      "origin": "From Latin \"obfuscare\", to darken",
+      "register": "formal",
+      "origin": "Latin 'obfuscare' — to darken or obscure",
       "meanings": [
         {
           "context": "formal",
-          "definition_en": "To deliberately make unclear or hard to understand",
-          "definition_es": "Deliberadamente hacer algo poco claro o difícil de entender"
+          "definition_en": "To make something unclear, confusing, or difficult to understand, often intentionally; to cloud or muddy an issue",
+          "definition_es": "Hacer algo poco claro, confuso o difícil de entender, a menudo intencionalmente; nublar o enturbiar un asunto"
         }
       ],
-      "level": "c1",
-      "categories": [
-        "general"
-      ],
+      "level": "C1",
       "frequency": 3,
-      "examples": []
+      "categories": [
+        "communication",
+        "critical analysis"
+      ],
+      "collocations": [
+        "obfuscate the issue",
+        "deliberately obfuscate",
+        "obfuscating language",
+        "obfuscate responsibility",
+        "obfuscate the truth",
+        "obfuscate rather than clarify"
+      ],
+      "examples": [
+        "The spokesperson used technical jargon to obfuscate what was, in reality, a fairly simple accounting error.",
+        "Poorly designed charts can obfuscate trends that should be immediately visible to the reader.",
+        "Critics accused the administration of deliberately obfuscating the timeline of events."
+      ],
+      "usage_note": "Used critically — typically to call out language or design choices that reduce rather than improve understanding. Common in political analysis, media criticism, and technical writing discussions. Often implies agency: someone is (deliberately) making things harder to understand. The noun form 'obfuscation' is equally common.",
+      "common_error": "Do not use as a simple synonym for 'hide' or 'conceal'. Compare: ✗ 'He obfuscated the documents in the filing cabinet.' ✓ 'He obfuscated the findings by burying them in an appendix.' Obfuscate is specifically about reducing clarity, not about physically concealing."
     },
     {
+      "id": "v_c1_005",
       "word": "superfluous",
       "pos": "adjective",
-      "origin": "From Latin \"superfluus\", overflowing",
+      "register": "formal",
+      "origin": "Latin 'superfluus' — overflowing, unnecessary",
       "meanings": [
         {
           "context": "formal",
-          "definition_en": "More than needed; unnecessary",
-          "definition_es": "Más de lo necesario; innecesario"
+          "definition_en": "More than is needed or useful; unnecessary because it adds nothing of value to what is already present",
+          "definition_es": "Más de lo necesario o útil; innecesario porque no aporta nada de valor a lo que ya está presente"
         }
       ],
-      "level": "c1",
-      "categories": [
-        "general"
-      ],
+      "level": "C1",
       "frequency": 3,
-      "examples": []
+      "categories": [
+        "evaluation",
+        "writing"
+      ],
+      "collocations": [
+        "superfluous detail",
+        "render something superfluous",
+        "avoid superfluous words",
+        "wholly superfluous",
+        "strip out the superfluous",
+        "superfluous to the argument"
+      ],
+      "examples": [
+        "The editor removed several superfluous paragraphs that distracted from the main argument.",
+        "Once the system was automated, the old approval stage became superfluous.",
+        "In precise scientific writing, any qualifier that adds no information is considered superfluous."
+      ],
+      "usage_note": "Particularly valued in discussions of writing craft, system design, and process efficiency. Its force comes from implying not just 'extra' but 'completely without function'. The phrase 'render something superfluous' is a useful collocation: new technology often renders old processes superfluous.",
+      "common_error": "Do not use for something that is extra but still useful. Compare: ✗ 'The dessert was superfluous after such a filling meal.' (subjective, not a function failure) ✓ 'The footnote repeats information already given in the main text — it is entirely superfluous.' Superfluous means zero added value."
     },
     {
+      "id": "v_c1_006",
       "word": "dichotomy",
       "pos": "noun",
-      "origin": "From Greek \"dichotomia\", division in two",
+      "register": "academic",
+      "origin": "Greek 'dichotomia' — division into two parts",
       "meanings": [
         {
           "context": "academic",
-          "definition_en": "A division into two conflicting or contrasting groups",
-          "definition_es": "Una división en dos grupos conflictivos o contrastantes"
+          "definition_en": "A division between two things that are presented or understood as fundamentally different or mutually exclusive",
+          "definition_es": "Una división entre dos cosas que se presentan o comprenden como fundamentalmente diferentes o mutuamente excluyentes"
         }
       ],
-      "level": "c1",
+      "level": "C1",
+      "frequency": 4,
       "categories": [
-        "general"
+        "academic",
+        "critical analysis"
       ],
-      "frequency": 3,
-      "examples": []
+      "collocations": [
+        "false dichotomy",
+        "sharp dichotomy",
+        "create a dichotomy",
+        "the dichotomy between",
+        "challenge the dichotomy",
+        "reinforce a dichotomy"
+      ],
+      "examples": [
+        "The debate rests on a false dichotomy between economic growth and environmental responsibility.",
+        "She challenges the traditional dichotomy between reason and emotion in moral decision-making.",
+        "The report collapses a complex spectrum into a simplistic dichotomy that distorts the findings."
+      ],
+      "usage_note": "One of the most useful terms in analytical and argumentative writing. The phrase 'false dichotomy' is especially important: it identifies a rhetorical fallacy in which two options are presented as the only possibilities when others exist. Also useful when challenging oversimplified arguments in political or ethical debate.",
+      "common_error": "Do not use for any contrast or comparison. A dichotomy specifically involves a two-part split that implies mutual exclusivity. Compare: ✗ 'There is a dichotomy between the three candidates' positions.' ✓ 'There is a dichotomy between those who favour intervention and those who oppose it.'"
     },
     {
+      "id": "v_c1_007",
       "word": "ontology",
       "pos": "noun",
-      "origin": "From Greek \"on\", being, and \"logia\", study",
+      "register": "specialist",
+      "origin": "Greek 'on' (being) + 'logia' (study of)",
       "meanings": [
         {
-          "context": "academic",
-          "definition_en": "The philosophical study of the nature of being or existence",
-          "definition_es": "El estudio filosófico de la naturaleza del ser o existencia"
+          "context": "philosophy",
+          "definition_en": "The branch of philosophy concerned with the fundamental nature of being, existence, and reality — what kinds of things exist and what it means for something to exist at all",
+          "definition_es": "La rama de la filosofía que se ocupa de la naturaleza fundamental del ser, la existencia y la realidad: qué tipos de cosas existen y qué significa que algo exista"
+        },
+        {
+          "context": "information science",
+          "definition_en": "A formal, structured representation of a set of concepts, categories, and the relationships between them within a specific domain",
+          "definition_es": "Una representación formal y estructurada de un conjunto de conceptos, categorías y las relaciones entre ellos dentro de un dominio específico"
         }
       ],
-      "level": "c1",
+      "level": "C1",
+      "frequency": 2,
       "categories": [
-        "general"
+        "philosophy",
+        "academic"
       ],
-      "frequency": 3,
-      "examples": []
+      "collocations": [
+        "social ontology",
+        "ontological question",
+        "ontological status",
+        "ontology of",
+        "shared ontology",
+        "ontological commitment"
+      ],
+      "examples": [
+        "The seminar introduced basic questions of ontology before turning to ethics and political theory.",
+        "In digital knowledge systems, a formal ontology is used to classify entities and relationships in machine-readable form.",
+        "Her central ontological claim is that social structures exist independently of any individual's awareness of them."
+      ],
+      "usage_note": "In philosophy, ontology addresses questions like 'What is real?' and 'Does the mind exist independently of the body?' In information science and AI, it refers to a structured vocabulary of categories and relationships used to organise data. When reading academic texts across disciplines, check which sense is intended.",
+      "common_error": "Do not confuse ontology with epistemology. Ontology asks what exists; epistemology asks how we can know it. They are related but distinct. Also, 'ontology' is not a synonym for 'worldview' in casual use — it has a precise philosophical meaning."
     },
     {
+      "id": "v_c1_008",
       "word": "epistemology",
       "pos": "noun",
-      "origin": "From Greek \"episteme\", knowledge",
+      "register": "specialist",
+      "origin": "Greek 'episteme' (knowledge) + 'logia' (study of)",
       "meanings": [
         {
           "context": "academic",
-          "definition_en": "The study of the nature and limits of human knowledge",
-          "definition_es": "El estudio de la naturaleza y límites del conocimiento humano"
+          "definition_en": "The branch of philosophy concerned with the nature, scope, sources, and justification of knowledge — how we know what we know, and what counts as valid knowledge",
+          "definition_es": "La rama de la filosofía que estudia la naturaleza, el alcance, las fuentes y la justificación del conocimiento: cómo sabemos lo que sabemos y qué cuenta como conocimiento válido"
         }
       ],
-      "level": "c1",
+      "level": "C1",
+      "frequency": 2,
       "categories": [
-        "general"
+        "philosophy",
+        "academic"
       ],
-      "frequency": 3,
-      "examples": []
+      "collocations": [
+        "feminist epistemology",
+        "epistemological framework",
+        "questions of epistemology",
+        "epistemology of science",
+        "epistemological assumptions",
+        "challenge received epistemology"
+      ],
+      "examples": [
+        "Their disagreement was not merely political; it reflected a deeper clash of epistemology about what counts as reliable evidence.",
+        "The course links epistemology to scientific method and the limits of observation.",
+        "Indigenous epistemologies challenge the assumption that empirical science is the only legitimate form of knowledge."
+      ],
+      "usage_note": "Appears in research methodology, philosophy of science, and social theory. The adjective form 'epistemological' is extremely common in academic writing: 'epistemological assumptions', 'epistemological challenges'. Knowing this term helps you engage critically with how different disciplines construct and validate knowledge.",
+      "common_error": "Avoid using 'epistemology' as a synonym for 'knowledge' itself. Compare: ✗ 'His epistemology of chemistry is extensive.' ✓ 'His epistemological commitments led him to distrust purely qualitative methods.' Epistemology is the study of knowledge, not knowledge itself."
     },
     {
+      "id": "v_c1_009",
       "word": "juxtapose",
       "pos": "verb",
-      "origin": "From Latin \"iuxta\", near, and \"ponere\", place",
+      "register": "neutral-formal",
+      "origin": "Latin 'iuxta' (near) + 'ponere' (to place)",
       "meanings": [
         {
           "context": "general",
-          "definition_en": "To place two things side by side for comparison",
-          "definition_es": "Colocar dos cosas una al lado de otra para comparar"
+          "definition_en": "To place two or more things side by side in order to highlight their differences, similarities, or contrasting qualities",
+          "definition_es": "Colocar dos o más cosas una junto a la otra para resaltar sus diferencias, similitudes o cualidades contrastantes"
         }
       ],
-      "level": "c1",
+      "level": "C1",
+      "frequency": 4,
       "categories": [
-        "general"
+        "analysis",
+        "writing"
       ],
-      "frequency": 3,
-      "examples": []
+      "collocations": [
+        "juxtapose images",
+        "juxtapose two perspectives",
+        "starkly juxtaposed",
+        "juxtapose tradition and modernity",
+        "deliberately juxtaposed",
+        "juxtapose the personal and the political"
+      ],
+      "examples": [
+        "The documentary juxtaposes archival footage with present-day interviews to expose how memory changes over time.",
+        "In the essay, the writer juxtaposes personal experience and statistical evidence to strengthen the argument.",
+        "The poem's final stanza is starkly juxtaposed with its gentle opening, creating a jarring tonal shift."
+      ],
+      "usage_note": "A versatile term used across literature, film studies, visual analysis, and essay writing. Juxtaposition is a deliberate compositional choice — the placement is meaningful, not accidental. The noun 'juxtaposition' appears just as frequently as the verb in analytical prose. Useful as an alternative to 'contrast', especially when the spatial or structural arrangement matters.",
+      "common_error": "Juxtaposing is not simply listing things together. The placement must highlight a meaningful contrast or relationship. Compare: ✗ 'The report juxtaposes three different policy options.' ✓ 'The report juxtaposes the policy's stated aims with its measurable outcomes, exposing a significant gap.'"
     },
     {
+      "id": "v_c1_010",
       "word": "equivocal",
       "pos": "adjective",
-      "origin": "From Latin \"aequivocus\", of equal voice",
+      "register": "formal",
+      "origin": "Latin 'aequivocus' — of equal voice, uncertain",
       "meanings": [
         {
           "context": "formal",
-          "definition_en": "Open to more than one interpretation; ambiguous",
-          "definition_es": "Abierto a más de una interpretación; ambiguo"
+          "definition_en": "Open to more than one interpretation; ambiguous, unclear, or deliberately non-committal",
+          "definition_es": "Abierto a más de una interpretación; ambiguo, poco claro o deliberadamente no comprometido"
         }
       ],
-      "level": "c1",
-      "categories": [
-        "general"
-      ],
+      "level": "C1",
       "frequency": 3,
-      "examples": []
+      "categories": [
+        "communication",
+        "analysis"
+      ],
+      "collocations": [
+        "equivocal response",
+        "equivocal evidence",
+        "remain equivocal",
+        "deliberately equivocal",
+        "an equivocal signal",
+        "the results are equivocal"
+      ],
+      "examples": [
+        "The witness gave an equivocal answer that raised more questions than it settled.",
+        "Although the early findings are promising, the evidence remains equivocal and should not yet guide policy.",
+        "Her equivocal statement on the matter left journalists uncertain whether to interpret it as support or quiet opposition."
+      ],
+      "usage_note": "Applies to language, evidence, signals, and responses that do not point clearly in one direction. It can describe genuine ambiguity ('the results are equivocal') or a deliberate communication strategy ('a carefully equivocal statement'). Opposite: unequivocal. Knowing both terms is important for academic and professional reading.",
+      "common_error": "Do not confuse the adjective 'equivocal' with the verb 'equivocate'. Compare: ✓ 'His answer was equivocal.' (ambiguous content) ✓ 'He equivocated when asked directly.' (act of speaking ambiguously) They are related but grammatically and functionally different."
     },
     {
+      "id": "v_c1_011",
       "word": "circumvent",
       "pos": "verb",
-      "origin": "From Latin \"circumvenire\", to surround",
+      "register": "formal",
+      "origin": "Latin 'circumvenire' — to come around, to outmanoeuvre",
       "meanings": [
         {
           "context": "formal",
-          "definition_en": "To avoid or get around a problem or obstacle",
-          "definition_es": "Evitar o rodear un problema u obstáculo"
+          "definition_en": "To find a way around a rule, restriction, problem, or obstacle — often by indirect, clever, or barely permissible means",
+          "definition_es": "Encontrar la manera de rodear una regla, restricción, problema u obstáculo, a menudo por medios indirectos, ingeniosos o apenas permisibles"
         }
       ],
-      "level": "c1",
+      "level": "C1",
+      "frequency": 4,
       "categories": [
-        "general"
+        "strategy",
+        "problem solving"
       ],
-      "frequency": 3,
-      "examples": []
+      "collocations": [
+        "circumvent restrictions",
+        "circumvent the rules",
+        "circumvent an obstacle",
+        "attempt to circumvent",
+        "circumvent due process",
+        "circumvent existing safeguards"
+      ],
+      "examples": [
+        "Some companies tried to circumvent the regulation by reclassifying workers under a different legal category.",
+        "Rather than confront the issue directly, he attempted to circumvent it through procedural delays.",
+        "The new software was designed specifically to circumvent the platform's content filtering system."
+      ],
+      "usage_note": "Frequently used in legal, regulatory, political, and technical contexts. Unlike simply 'avoiding' something, circumventing implies a calculated approach — exploiting gaps, loopholes, or technicalities. Often used critically, implying the spirit of a rule has been violated even if the letter has not.",
+      "common_error": "Do not use as a neutral synonym for 'avoid'. Compare: ✗ 'She circumvented the long queue by arriving early.' (merely practical, not strategic enough) ✓ 'She circumvented the vetting process by applying through a subsidiary.' The word implies strategy and often a grey area."
     },
     {
+      "id": "v_c1_012",
       "word": "propitious",
       "pos": "adjective",
-      "origin": "From Latin \"propitius\", favorable",
+      "register": "formal",
+      "origin": "Latin 'propitius' — favourable, gracious",
       "meanings": [
         {
           "context": "formal",
-          "definition_en": "Giving or indicating a good chance of success",
-          "definition_es": "Que da o indica una buena probabilidad de éxito"
+          "definition_en": "Giving a favourable indication of likely success; describing conditions, timing, or circumstances that make a good outcome more probable",
+          "definition_es": "Que da una indicación favorable del probable éxito; que describe condiciones, momento o circunstancias que hacen más probable un buen resultado"
         }
       ],
-      "level": "c1",
+      "level": "C1",
+      "frequency": 2,
       "categories": [
-        "general"
+        "evaluation",
+        "formal"
       ],
-      "frequency": 3,
-      "examples": []
-    },
-
-      {
-        "id": "v018",
-        "word": "pragmatic",
-        "pos": "adjective",
-        "origin": "Greek 'pragmatikos' — relating to action, from 'pragma' (deed, act)",
-        "meanings": [
-          {
-            "context": "general",
-            "definition_en": "Dealing with things in a practical, results-focused way rather than being guided by abstract ideals or theories",
-            "definition_es": "Tratar las cosas de manera práctica y orientada a resultados, en lugar de guiarse por ideales o teorías abstractas"
-          }
-        ],
-        "level": "C1",
-        "frequency": 5,
-        "categories": ["description", "analytical"],
-        "collocations": ["pragmatic approach", "pragmatic solution", "be pragmatic about", "pragmatic rather than ideological"],
-        "examples": [
-          "A pragmatic approach to criminal justice focuses on reducing reoffending rather than satisfying abstract notions of punishment.",
-          "The negotiators took a deliberately pragmatic stance, trading longer-term principles for short-term stability."
-        ],
-        "usage_note": "Implies a willingness to accept imperfect solutions if they work. In politics, often used positively (sensible) or negatively (unprincipled) depending on perspective.",
-        "common_error": "Do not use as a synonym for 'practical' in a general sense — pragmatic specifically implies acting on what works rather than what is theoretically correct."
-      },
-      {
-        "id": "v019",
-        "word": "nuance",
-        "pos": "noun / verb",
-        "origin": "French 'nuance' — shade of colour, from Latin 'nubes' (cloud)",
-        "meanings": [
-          {
-            "context": "general",
-            "definition_en": "A subtle difference in meaning, expression, tone, or understanding that is important but not immediately obvious",
-            "definition_es": "Una diferencia sutil en significado, expresión, tono o comprensión que es importante pero no inmediatamente obvia"
-          }
-        ],
-        "level": "C1",
-        "frequency": 5,
-        "categories": ["academic", "critical analysis"],
-        "collocations": ["nuance and complexity", "lack nuance", "acknowledge the nuance", "a nuanced account", "miss the nuance"],
-        "examples": [
-          "The policy debate lacked nuance — both sides reduced a highly complex issue to simple slogans.",
-          "Her interpretation of the poem nuanced the standard reading by attending to the economic context of its composition."
-        ],
-        "usage_note": "As a verb, 'to nuance' is common in academic writing to mean 'to qualify or add subtlety to a position'. Some purists avoid this usage.",
-        "common_error": "Do not use 'nuanced' as empty praise — it should specifically refer to a text or argument that genuinely recognizes complexity."
-      },
-
-      {
-        "id": "v020",
-        "word": "proliferate",
-        "pos": "verb",
-        "origin": "Latin 'proliferare' — to bear offspring, from 'proles' (offspring) + 'ferre' (to bear)",
-        "meanings": [
-          {
-            "context": "formal",
-            "definition_en": "To increase rapidly and widely in number or amount, often to a degree that becomes difficult to control",
-            "definition_es": "Aumentar rápida y ampliamente en número o cantidad, a menudo hasta un grado difícil de controlar"
-          }
-        ],
-        "level": "C1",
-        "frequency": 4,
-        "categories": ["formal", "academic"],
-        "collocations": ["proliferate rapidly", "proliferate across", "prevent proliferation", "nuclear proliferation", "disinformation proliferating"],
-        "examples": [
-          "Fake news websites have proliferated at a rate that existing regulatory frameworks are unable to address.",
-          "As smartphones proliferated in the early 2010s, entire industries were disrupted within years rather than decades."
-        ],
-        "usage_note": "Implies rapid, organic growth that is difficult to contain. Often carries a slightly negative connotation — things that proliferate are sometimes hard to manage.",
-        "common_error": "Not just 'increase' — proliferate implies a rapid, spreading expansion, often of something that replicates itself."
-      }
-      
-     ],
-      
-        "level": "c1",
-      "categories": [
-        "general"
+      "collocations": [
+        "propitious moment",
+        "propitious conditions",
+        "propitious start",
+        "not propitious",
+        "a propitious environment",
+        "hardly propitious for"
       ],
-      "frequency": 3,
-      "examples": []
+      "examples": [
+        "The economic climate was not especially propitious for launching a small luxury brand.",
+        "They waited for a more propitious moment to introduce the more controversial part of the proposal.",
+        "Despite the inauspicious weather, the organiser insisted the conditions were propitious for record attendance."
+      ],
+      "usage_note": "Formal and somewhat literary. It applies to external circumstances rather than people's intentions — the timing, the climate, the environment. A useful pair: 'propitious' vs 'inauspicious' (unfavourable). Both appear in formal analytical prose when evaluating whether conditions are right for something.",
+      "common_error": "Propitious is about conditions favouring an outcome, not about something being inherently good or positive. Compare: ✗ 'The speech was propitious.' (propitious describes circumstances, not content) ✓ 'The timing of the speech was propitious, coming just before the election.'"
     },
-
     {
+      "id": "v_c1_013",
+      "word": "perspicacious",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Latin 'perspicax' — sharp-sighted, perceptive",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Having a keenly accurate and insightful understanding of things; exceptionally perceptive in judgment or analysis",
+          "definition_es": "Que tiene una comprensión aguda y perspicaz de las cosas; excepcionalmente perceptivo en el juicio o el análisis"
+        }
+      ],
+      "level": "C1",
+      "frequency": 2,
+      "categories": [
+        "character",
+        "intellect"
+      ],
+      "collocations": [
+        "perspicacious observer",
+        "perspicacious analysis",
+        "remarkably perspicacious",
+        "politically perspicacious",
+        "a perspicacious reading",
+        "perspicacious enough to see"
+      ],
+      "examples": [
+        "Her perspicacious reading of the interview revealed tensions that most viewers had missed entirely.",
+        "A perspicacious editor can often detect structural weaknesses long before a manuscript reaches publication.",
+        "The investor's perspicacious assessment of the market had already anticipated the correction by several weeks."
+      ],
+      "usage_note": "A formal, elevated alternative to 'insightful' or 'perceptive'. Particularly at home in book reviews, academic evaluations, and analytical prose. The related noun 'perspicacity' is equally useful. Unlike 'intelligent', perspicacious specifically highlights the ability to see what others overlook.",
+      "common_error": "Avoid using this word in casual contexts — it will sound affected. In formal writing, it is precise and impressive. Do not confuse with 'perspicuous', which means 'clearly expressed' (about language), not 'perceptive' (about people). These are related but distinct words."
+    },
+    {
+      "id": "v_c1_014",
+      "word": "cacophony",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "origin": "Greek 'kakophonia' — bad sound",
+      "meanings": [
+        {
+          "context": "literal",
+          "definition_en": "A harsh, dissonant, and unpleasant mixture of sounds, typically loud and discordant",
+          "definition_es": "Una mezcla áspera, disonante y desagradable de sonidos, normalmente fuertes y discordantes"
+        },
+        {
+          "context": "figurative",
+          "definition_en": "A confused and overwhelming mixture of voices, opinions, or signals — used metaphorically for public discourse or information overload",
+          "definition_es": "Una mezcla confusa y abrumadora de voces, opiniones o señales — usado metafóricamente para el discurso público o la sobrecarga de información"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "sound",
+        "literary"
+      ],
+      "collocations": [
+        "cacophony of voices",
+        "traffic cacophony",
+        "a cacophony of sound",
+        "descend into cacophony",
+        "a cacophony of competing demands",
+        "above the cacophony"
+      ],
+      "examples": [
+        "Outside the station, a cacophony of horns, engines, and shouted instructions filled the air.",
+        "The playwright turns the scene into a cacophony of overlapping dialogue to convey panic and confusion.",
+        "Lost in the cacophony of social media commentary, the original study was entirely misrepresented."
+      ],
+      "usage_note": "Works both literally (sound) and metaphorically (information overload, political noise, overlapping debate). The metaphorical use is increasingly common in media and cultural criticism. Its opposite is 'harmony' (literal) or 'consensus' (figurative). The word itself, with its hard 'k' sounds, phonetically mirrors its meaning.",
+      "common_error": "Do not use for any loud sound. Cacophony implies harshness and dissonance — a clash, not just volume. Compare: ✗ 'The applause was a cacophony.' (applause is loud but not dissonant) ✓ 'The competing sound systems created a cacophony that made speech impossible.'"
+    },
+    {
+      "id": "v_c1_015",
       "word": "denouement",
       "pos": "noun",
-      "origin": "From French, unknotting or solution",
+      "register": "literary",
+      "origin": "French 'dénouement' — unknotting, resolution",
       "meanings": [
         {
           "context": "literary",
-          "definition_en": "The final outcome or resolution of a narrative",
-          "definition_es": "El resultado final o resolución de una narrativa"
+          "definition_en": "The final part of a narrative or sequence of events in which all tensions are resolved and the outcome of the plot becomes clear",
+          "definition_es": "La parte final de una narración o secuencia de eventos en la que se resuelven todas las tensiones y el desenlace de la trama queda claro"
         }
       ],
-      "level": "c1",
+      "level": "C1",
+      "frequency": 2,
       "categories": [
-        "general"
+        "literature",
+        "narrative"
       ],
-      "frequency": 3,
-      "examples": []
+      "collocations": [
+        "dramatic denouement",
+        "reach its denouement",
+        "the novel's denouement",
+        "unexpected denouement",
+        "a satisfying denouement",
+        "the denouement reveals"
+      ],
+      "examples": [
+        "The film's denouement is quieter than expected, but emotionally more persuasive because of that restraint.",
+        "In the final chapter, the political subplot reaches its denouement just as the family conflict is resolved.",
+        "The denouement of the scandal came not in court, but in a brief statement released on a Friday afternoon."
+      ],
+      "usage_note": "Used primarily in literary criticism, film analysis, and reviews. Can also be applied metaphorically to real-world events — scandals, negotiations, or crises — when they have a narrative-like resolution. In plot structure, it follows the climax and falling action, clearing up remaining questions. Note the French origin: some writers italicise it, others do not.",
+      "common_error": "Do not confuse denouement with the climax. The climax is the moment of greatest tension; the denouement is what follows — the untangling. Compare: ✗ 'The chase scene was the film's denouement.' ✓ 'The chase scene was the climax; the denouement came in the quiet conversation that followed.'"
     },
     {
+      "id": "v_c1_016",
       "word": "synthesis",
       "pos": "noun",
-      "origin": "From Greek \"synthesis\", combination",
+      "register": "academic",
+      "origin": "Greek 'synthesis' — composition, putting together",
       "meanings": [
         {
           "context": "academic",
-          "definition_en": "The combination of elements to form a unified whole",
-          "definition_es": "La combinación de elementos para formar un todo unificado"
+          "definition_en": "The process of combining different ideas, sources, elements, or arguments into a coherent, unified whole that goes beyond mere summary",
+          "definition_es": "El proceso de combinar diferentes ideas, fuentes, elementos o argumentos en un todo coherente y unificado que va más allá del mero resumen"
         }
       ],
-      "level": "c1",
+      "level": "C1",
+      "frequency": 4,
       "categories": [
-        "general"
+        "academic",
+        "thinking"
       ],
-      "frequency": 3,
-      "examples": []
+      "collocations": [
+        "critical synthesis",
+        "synthesis of ideas",
+        "achieve a synthesis",
+        "the synthesis of theory and practice",
+        "offer a synthesis",
+        "defy synthesis"
+      ],
+      "examples": [
+        "The strongest essays do more than summarise sources; they offer a genuine synthesis of competing perspectives.",
+        "Her work represents a synthesis of historical research, statistical modelling, and close textual analysis.",
+        "The final chapter attempts a synthesis of the book's three main arguments, not always successfully."
+      ],
+      "usage_note": "In academic writing, synthesis is a higher-order skill — it involves combining material from multiple sources into a new, coherent argument, as opposed to summarising each source separately. Very common in instructions for essay writing and in research methodology. Also appears in chemistry and music theory with distinct but structurally similar meanings.",
+      "common_error": "Synthesis is not the same as a summary. A summary condenses; a synthesis integrates and creates something new. Compare: ✗ 'The introduction provides a synthesis of each chapter.' ✓ 'The introduction offers a synthesis that traces how all three arguments converge on a single conclusion.'"
     },
     {
+      "id": "v_c1_017",
       "word": "anomaly",
       "pos": "noun",
-      "origin": "From Greek \"anomalia\", irregularity",
+      "register": "academic",
+      "origin": "Greek 'anomalia' — irregularity, deviation from rule",
       "meanings": [
         {
           "context": "academic",
-          "definition_en": "Something that differs from the norm or pattern",
-          "definition_es": "Algo que difiere de la norma o patrón"
+          "definition_en": "Something that deviates noticeably from what is standard, expected, or normal within a given system or pattern",
+          "definition_es": "Algo que se desvía notablemente de lo que es estándar, esperado o normal dentro de un sistema o patrón dado"
         }
       ],
-      "level": "c1",
+      "level": "C1",
+      "frequency": 4,
       "categories": [
-        "general"
+        "analysis",
+        "science"
       ],
-      "frequency": 3,
-      "examples": []
+      "collocations": [
+        "statistical anomaly",
+        "an apparent anomaly",
+        "treat as an anomaly",
+        "identify an anomaly",
+        "explain away as an anomaly",
+        "anomaly in the data"
+      ],
+      "examples": [
+        "At first the data point looked like an anomaly, but repeated testing suggested a real shift in the pattern.",
+        "The historian treats the event not as an anomaly but as evidence that the prevailing model is incomplete.",
+        "Rather than dismissing the result as an anomaly, the team ran the experiment under three different conditions."
+      ],
+      "usage_note": "Common in scientific, statistical, historical, and analytical writing. Often used in the phrase 'explain away as an anomaly' — implying a flawed strategy of dismissing inconvenient data. A key move in critical thinking is deciding whether something is a true anomaly or a challenge to the existing framework.",
+      "common_error": "Do not use for any surprising or unusual event. An anomaly is specifically a deviation from an expected pattern or norm. Compare: ✗ 'The surprise party was a complete anomaly.' ✓ 'The spike in July sales was an anomaly — no prior seasonal data predicted it.' The word requires a baseline to deviate from."
     },
     {
+      "id": "v_c1_018",
       "word": "antithesis",
       "pos": "noun",
-      "origin": "From Greek \"antithesis\", opposition",
+      "register": "formal",
+      "origin": "Greek 'antithesis' — opposition, setting against",
       "meanings": [
         {
-          "context": "literary",
-          "definition_en": "The direct opposite; a contrasting idea",
-          "definition_es": "Lo opuesto directo; una idea contrastante"
+          "context": "general",
+          "definition_en": "The direct opposite of something in character, meaning, or effect",
+          "definition_es": "Lo opuesto directo de algo en carácter, significado o efecto"
+        },
+        {
+          "context": "rhetoric",
+          "definition_en": "A rhetorical device in which two contrasting or opposite ideas are placed in parallel structure for emphasis",
+          "definition_es": "Un recurso retórico en el que dos ideas contrastantes u opuestas se colocan en estructura paralela para dar énfasis"
         }
       ],
-      "level": "c1",
-      "categories": [
-        "general"
-      ],
+      "level": "C1",
       "frequency": 3,
-      "examples": []
+      "categories": [
+        "literature",
+        "rhetoric"
+      ],
+      "collocations": [
+        "the antithesis of",
+        "stark antithesis",
+        "rhetorical antithesis",
+        "present as antithesis",
+        "stand as the antithesis",
+        "the antithesis of what was promised"
+      ],
+      "examples": [
+        "For the reformers, secrecy was the antithesis of democratic accountability.",
+        "The speech uses antithesis effectively, setting privilege against responsibility in a memorable sequence of contrasts.",
+        "His behaviour in office proved to be the antithesis of what he had promised during the campaign."
+      ],
+      "usage_note": "Two uses: (1) the general sense — 'X is the antithesis of Y' — meaning direct opposite; (2) the rhetorical device in which contrasting pairs are balanced for effect (e.g. 'Ask not what your country can do for you…'). Both senses are useful in analytical and literary writing. The adjective 'antithetical' is common and often more flexible.",
+      "common_error": "Antithesis implies a strong, categorical opposition — not just a difference. Compare: ✗ 'His answer was the antithesis of what I was hoping for.' (too casual, overstates the opposition) ✓ 'His methods were the antithesis of transparent governance.' Use it when the opposition is fundamental, not merely disappointing."
     },
     {
+      "id": "v_c1_019",
       "word": "meticulously",
       "pos": "adverb",
-      "origin": "From Latin \"meticulosus\", timid or careful",
+      "register": "neutral-formal",
+      "origin": "Latin 'meticulosus' — fearful or careful; later associated with extreme precision",
       "meanings": [
         {
           "context": "general",
-          "definition_en": "With extreme care and precision",
-          "definition_es": "Con cuidado extremo y precisión"
+          "definition_en": "In an extremely careful, precise, and thorough manner, with close attention to every detail",
+          "definition_es": "De una manera extremadamente cuidadosa, precisa y minuciosa, prestando atención a cada detalle"
         }
       ],
-      "level": "c1",
+      "level": "C1",
+      "frequency": 4,
       "categories": [
-        "general"
+        "description",
+        "process"
       ],
-      "frequency": 3,
-      "examples": []
+      "collocations": [
+        "meticulously researched",
+        "meticulously planned",
+        "meticulously detailed",
+        "work meticulously",
+        "meticulously documented",
+        "meticulously crafted"
+      ],
+      "examples": [
+        "The archive was meticulously organised, with every document dated, labelled, and cross-referenced.",
+        "She had meticulously prepared for the interview, anticipating even the most difficult questions.",
+        "The restoration team meticulously documented every stage of the process before touching the original canvas."
+      ],
+      "usage_note": "Conveys high praise for precision and thoroughness. Very common in professional, academic, and journalistic writing to describe research, planning, preparation, and craft. The collocations 'meticulously researched' and 'meticulously documented' appear frequently in academic reviews and journalism. The adjective 'meticulous' and noun 'meticulousness' are equally useful.",
+      "common_error": "Meticulously implies exceptional, painstaking detail — stronger than 'carefully' or 'thoroughly'. Avoid overusing it for ordinary precision. Compare: ✗ 'She meticulously checked her shopping list.' ✓ 'She meticulously cross-referenced every primary source against the archival record.' Reserve it for genuinely demanding or impressive levels of care."
     },
     {
+      "id": "v_c1_020",
       "word": "ubiquitous",
       "pos": "adjective",
-      "origin": "From Latin \"ubique\", everywhere",
+      "register": "neutral-formal",
+      "origin": "Latin 'ubique' — everywhere",
       "meanings": [
         {
           "context": "general",
-          "definition_en": "Present or found everywhere; widespread",
-          "definition_es": "Presente o encontrado en todas partes; generalizado"
+          "definition_en": "Appearing, found, or present everywhere simultaneously or in great abundance — so common as to seem inescapable",
+          "definition_es": "Que aparece, se encuentra o está presente en todas partes simultáneamente o en gran abundancia — tan común que parece inevitable"
         }
       ],
-      "level": "c1",
+      "level": "C1",
+      "frequency": 4,
       "categories": [
-        "general"
+        "description",
+        "society"
       ],
+      "collocations": [
+        "ubiquitous presence",
+        "now ubiquitous",
+        "ubiquitous technology",
+        "become ubiquitous",
+        "seemingly ubiquitous",
+        "the ubiquitous smartphone"
+      ],
+      "examples": [
+        "Smartphones are now so ubiquitous that many services assume constant mobile access by default.",
+        "The novel captures a period when television had become a ubiquitous presence in domestic life.",
+        "Management jargon has become so ubiquitous in corporate culture that it is now largely invisible to those who use it."
+      ],
+      "usage_note": "A high-frequency C1 word that is genuinely useful across many contexts — technology, culture, language, and social analysis. Often used with 'seemingly', 'now', or 'become' to highlight a shift: 'It has become ubiquitous'. Note that overusing it risks diluting its impact — apply it when near-universal presence is genuinely what you mean.",
+      "common_error": "Ubiquitous means present everywhere, not merely common or popular. Compare: ✗ 'Coffee shops are ubiquitous in this neighbourhood.' (unless you genuinely mean on every corner) ✓ 'The platform has become ubiquitous — a third of the world's population uses it daily.' The word implies saturation, not just frequency."
+    },
+    {
+      "id": "v_c1_021",
+      "word": "nuance",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "origin": "French 'nuance' — shade, subtle distinction",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A subtle difference in meaning, tone, expression, or feeling that is not immediately obvious",
+          "definition_es": "Una diferencia sutil en significado, tono, expresión o sentimiento que no es inmediatamente obvia"
+        }
+      ],
+      "level": "C1",
+      "frequency": 5,
+      "categories": [
+        "analysis",
+        "communication"
+      ],
+      "collocations": [
+        "miss the nuance",
+        "capture the nuance",
+        "a nuance of meaning",
+        "with great nuance",
+        "lack nuance",
+        "the nuances of"
+      ],
+      "examples": [
+        "The translation captures the literal meaning but loses the emotional nuance of the original.",
+        "Any serious policy discussion requires nuance — binary framings rarely reflect the complexity of real situations.",
+        "His performance lacked nuance in the early scenes, though it gained depth as the film progressed."
+      ],
+      "usage_note": "One of the most versatile C1 words, equally at home in literary criticism, political commentary, and everyday educated conversation. The plural 'nuances' is equally common. The adjective 'nuanced' — meaning attentive to subtle distinctions — is extremely frequent in academic and journalistic writing: 'a nuanced reading', 'a nuanced position'.",
+      "common_error": "Nuance is not simply detail or complexity. Compare: ✗ 'The report contained a lot of nuance about the budget.' ✓ 'The report's strength lay in its nuanced treatment of competing fiscal priorities.' Nuance refers specifically to subtle distinctions, not to thoroughness or complexity in general."
+    },
+    {
+      "id": "v_c1_022",
+      "word": "recalcitrant",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Latin 'recalcitrare' — to kick back, to resist",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Stubbornly resistant to authority, instruction, or control; unwilling to cooperate or comply despite pressure",
+          "definition_es": "Que se resiste obstinadamente a la autoridad, instrucción o control; que no está dispuesto a cooperar o cumplir a pesar de la presión"
+        }
+      ],
+      "level": "C1",
       "frequency": 3,
-      "examples": []
+      "categories": [
+        "character",
+        "politics"
+      ],
+      "collocations": [
+        "recalcitrant member",
+        "recalcitrant behaviour",
+        "prove recalcitrant",
+        "recalcitrant government",
+        "deal with recalcitrant",
+        "increasingly recalcitrant"
+      ],
+      "examples": [
+        "A handful of recalcitrant members refused to back the compromise, stalling the vote for a second week.",
+        "The commission warned that recalcitrant states would face financial penalties if they failed to comply.",
+        "Despite years of negotiation, the most recalcitrant suppliers remained unwilling to disclose their supply chains."
+      ],
+      "usage_note": "Used in political, institutional, and disciplinary contexts where someone is expected to comply but actively refuses. It implies a degree of wilfulness — not mere disagreement, but stubborn non-cooperation. Common in diplomatic and organisational language when describing resistance to reform or agreement.",
+      "common_error": "Do not use for simple disagreement or independent thinking. Compare: ✗ 'She was recalcitrant about choosing a different career path.' ✓ 'The contractor proved recalcitrant in meeting the revised safety requirements, despite repeated warnings.' Recalcitrance implies obligation and deliberate refusal."
+    },
+    {
+      "id": "v_c1_023",
+      "word": "mitigate",
+      "pos": "verb",
+      "register": "formal",
+      "origin": "Latin 'mitigare' — to soften, to appease",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To make something less severe, harmful, or serious in its effects; to reduce the impact of something negative",
+          "definition_es": "Hacer que algo sea menos grave, dañino o serio en sus efectos; reducir el impacto de algo negativo"
+        }
+      ],
+      "level": "C1",
+      "frequency": 5,
+      "categories": [
+        "strategy",
+        "academic"
+      ],
+      "collocations": [
+        "mitigate the risk",
+        "mitigate the effects",
+        "mitigate against",
+        "measures to mitigate",
+        "partially mitigate",
+        "mitigate the damage"
+      ],
+      "examples": [
+        "The new drainage system was installed to mitigate the risk of flooding in low-lying areas.",
+        "Early intervention can significantly mitigate the long-term effects of childhood trauma.",
+        "The company introduced flexible working to mitigate the impact of the commute on employee wellbeing."
+      ],
+      "usage_note": "Extremely common in policy, law, risk management, environmental science, and academic writing. Note: 'mitigate against' is widely used but technically debated — purists prefer 'militate against' for 'work against something'. In practice, 'mitigate the risk/impact/effects' are the safest and most frequent patterns.",
+      "common_error": "Do not confuse mitigate with eliminate or resolve. Mitigating reduces severity; it does not remove the problem. Compare: ✗ 'The insurance policy will mitigate any losses.' ✓ 'The insurance policy will mitigate the financial impact of any losses, though it cannot prevent them.'"
+    },
+    {
+      "id": "v_c1_024",
+      "word": "pragmatic",
+      "pos": "adjective",
+      "register": "neutral-formal",
+      "origin": "Greek 'pragmatikos' — relating to facts or practical matters",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Dealing with things in a practical, realistic way rather than following fixed theories, ideals, or principles",
+          "definition_es": "Que aborda las cosas de manera práctica y realista en lugar de seguir teorías, ideales o principios fijos"
+        }
+      ],
+      "level": "C1",
+      "frequency": 5,
+      "categories": [
+        "character",
+        "analysis"
+      ],
+      "collocations": [
+        "pragmatic approach",
+        "pragmatic solution",
+        "purely pragmatic",
+        "pragmatic compromise",
+        "take a pragmatic view",
+        "pragmatic rather than ideological"
+      ],
+      "examples": [
+        "The minister defended the decision as a pragmatic response to budget constraints rather than an ideological shift.",
+        "Her pragmatic approach to negotiation — focusing on achievable gains — proved more effective than principled refusal.",
+        "Critics argued the policy was pragmatic in the short term but stored up serious problems for the future."
+      ],
+      "usage_note": "Commonly contrasted with 'ideological', 'principled', or 'idealistic'. In politics, calling something pragmatic can be both praise (realistic) and criticism (unprincipled). The noun 'pragmatism' and the noun form 'pragmatist' are equally common. In linguistics, 'pragmatics' refers to the study of language in context — a distinct but related meaning.",
+      "common_error": "Pragmatic is not simply a synonym for 'practical'. It specifically means prioritising what works over what is theoretically correct or morally consistent. Compare: ✗ 'She took a pragmatic decision to bring an umbrella.' ✓ 'She took a pragmatic decision to abandon the original plan when circumstances changed.'"
+    },
+    {
+      "id": "v_c1_025",
+      "word": "tenuous",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Latin 'tenuis' — thin, slight, weak",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Very weak, slight, or insubstantial; used for connections, arguments, or positions that are barely held together",
+          "definition_es": "Muy débil, leve o poco sólido; se usa para conexiones, argumentos o posiciones que apenas se sostienen"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "evaluation",
+        "critical analysis"
+      ],
+      "collocations": [
+        "tenuous connection",
+        "tenuous link",
+        "tenuous grasp",
+        "a tenuous argument",
+        "tenuous at best",
+        "increasingly tenuous"
+      ],
+      "examples": [
+        "The prosecution's case rested on a tenuous connection between the defendant and the scene of the crime.",
+        "Her hold on the party leadership was already tenuous before the latest scandal broke.",
+        "The analogy between the two situations is tenuous at best — the contexts are fundamentally different."
+      ],
+      "usage_note": "Particularly useful for critiquing weak arguments, fragile relationships, or poorly supported claims. The phrase 'tenuous at best' is a common critical formulation in academic writing and reviews. Also used literally for thin physical connections, though the figurative use is more common at C1.",
+      "common_error": "Tenuous implies fragility or weakness, not simply smallness. Compare: ✗ 'There is a tenuous difference between the two models.' ✓ 'The link between the two findings is tenuous — the studies used incompatible methodologies.'"
+    },
+    {
+      "id": "v_c1_026",
+      "word": "paramount",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Old French 'par amont' — above all, at the top",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "More important than anything else; of the highest priority or significance",
+          "definition_es": "Más importante que cualquier otra cosa; de la mayor prioridad o importancia"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "evaluation",
+        "priority"
+      ],
+      "collocations": [
+        "of paramount importance",
+        "paramount concern",
+        "be paramount",
+        "remain paramount",
+        "paramount in any discussion",
+        "safety is paramount"
+      ],
+      "examples": [
+        "Patient safety is paramount, and no operational efficiency target should override it.",
+        "In this analysis, the question of consent is paramount — all other considerations are secondary.",
+        "The committee agreed that transparency should be paramount in any future procurement process."
+      ],
+      "usage_note": "A strong superlative — use it when you want to assert that one thing clearly outranks all others. Very common in policy documents, ethical frameworks, and professional guidelines. The phrase 'of paramount importance' is the most frequent collocation and can sometimes feel formulaic; 'be paramount' is often more elegant in formal writing.",
+      "common_error": "Paramount means above all else — it implies a clear hierarchy. Do not use it casually as a synonym for 'very important'. Compare: ✗ 'Cost efficiency is a paramount concern among several.' ✓ 'Cost efficiency is a significant concern, but long-term viability is paramount.'"
+    },
+    {
+      "id": "v_c1_027",
+      "word": "extrapolate",
+      "pos": "verb",
+      "register": "academic",
+      "origin": "Latin 'extra' (outside) + 'polire' (to polish, extend)",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "To extend known data, trends, or conclusions beyond the observed range in order to infer what is likely in unknown territory",
+          "definition_es": "Extender datos, tendencias o conclusiones conocidas más allá del rango observado para inferir lo que es probable en territorio desconocido"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "analysis",
+        "science"
+      ],
+      "collocations": [
+        "extrapolate from the data",
+        "extrapolate to the general case",
+        "dangerous to extrapolate",
+        "extrapolate trends",
+        "cannot be extrapolated",
+        "extrapolate beyond the sample"
+      ],
+      "examples": [
+        "It would be premature to extrapolate from this single study to the population as a whole.",
+        "The model extrapolates current emissions trends to project temperatures by the end of the century.",
+        "Economists were cautious about extrapolating the quarterly growth figures into a long-term recovery narrative."
+      ],
+      "usage_note": "Common in academic writing, research, data journalism, and policy analysis. Often appears in cautionary formulations: 'it is dangerous to extrapolate', 'we cannot extrapolate from such a small sample'. Knowing when not to extrapolate is as important as the technique itself. Contrast with 'interpolate' — estimating values within a known range.",
+      "common_error": "Extrapolating always moves beyond what is known. Do not use it for conclusions drawn from sufficient evidence. Compare: ✗ 'From the survey responses, we can extrapolate that customers are satisfied.' ✓ 'From this limited pilot, we might cautiously extrapolate broader trends, but a larger study is needed.'"
+    },
+    {
+      "id": "v_c1_028",
+      "word": "unequivocal",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Latin 'unus' (one) + 'aequivocus' (of equal voice) — leaving no room for doubt",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Leaving absolutely no doubt; completely clear and direct, with no ambiguity or possibility of misinterpretation",
+          "definition_es": "Que no deja absolutamente ninguna duda; completamente claro y directo, sin ambigüedad ni posibilidad de malinterpretación"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "communication",
+        "argument"
+      ],
+      "collocations": [
+        "unequivocal statement",
+        "unequivocal support",
+        "unequivocal evidence",
+        "be unequivocal",
+        "make it unequivocal",
+        "an unequivocal condemnation"
+      ],
+      "examples": [
+        "The committee's report was unequivocal: the procedure had been carried out without proper authorisation.",
+        "She gave her unequivocal support to the candidate at the press conference.",
+        "The scientific consensus on the issue is unequivocal, despite what some commentators have suggested."
+      ],
+      "usage_note": "The opposite of 'equivocal' (entry v_c1_010). Where equivocal signals ambiguity, unequivocal signals absolute clarity. Used to add force to statements, evidence, or positions that are meant to be final and non-negotiable. The adverb 'unequivocally' is extremely common in formal declarations and scientific writing.",
+      "common_error": "Unequivocal is a strong claim. Applying it loosely weakens your writing. Compare: ✗ 'The results were unequivocal — there was a slight improvement.' ✓ 'The results were unequivocal: the treatment group showed a statistically significant reduction in symptoms across all measures.'"
+    },
+    {
+      "id": "v_c1_029",
+      "word": "proliferate",
+      "pos": "verb",
+      "register": "neutral-formal",
+      "origin": "Latin 'proles' (offspring) + 'ferre' (to bear) — to produce rapidly",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To increase rapidly in number, spread quickly, or multiply in a short period of time",
+          "definition_es": "Aumentar rápidamente en número, extenderse rápidamente o multiplicarse en un corto período de tiempo"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "description",
+        "society"
+      ],
+      "collocations": [
+        "proliferate rapidly",
+        "continue to proliferate",
+        "platforms proliferate",
+        "misinformation proliferates",
+        "weapons proliferation",
+        "the proliferation of"
+      ],
+      "examples": [
+        "Misinformation tends to proliferate most rapidly in the hours immediately following a major event.",
+        "As online platforms proliferate, the task of regulating content becomes increasingly complex.",
+        "The report warned that without stronger oversight, AI applications would proliferate faster than governance frameworks could adapt."
+      ],
+      "usage_note": "Common in journalism, policy, and social analysis when describing the rapid spread of something — technologies, ideas, regulations, misinformation. The noun 'proliferation' is equally important: 'nuclear proliferation', 'the proliferation of platforms'. Both forms should be learned together.",
+      "common_error": "Proliferate implies rapid, uncontrolled growth — not just increase. Compare: ✗ 'Sales gradually proliferated over the year.' ✓ 'Imitation products proliferated within months of the original launch.' The word suggests multiplication rather than steady linear growth."
+    },
+    {
+      "id": "v_c1_030",
+      "word": "infer",
+      "pos": "verb",
+      "register": "neutral-formal",
+      "origin": "Latin 'inferre' — to bring in, to conclude",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To reach a conclusion by reasoning from evidence or indirect information, rather than from explicit statement",
+          "definition_es": "Llegar a una conclusión mediante el razonamiento a partir de evidencia o información indirecta, en lugar de una declaración explícita"
+        }
+      ],
+      "level": "C1",
+      "frequency": 5,
+      "categories": [
+        "analysis",
+        "communication"
+      ],
+      "collocations": [
+        "infer from the evidence",
+        "infer that",
+        "it can be inferred",
+        "what can we infer",
+        "infer meaning",
+        "infer causation from correlation"
+      ],
+      "examples": [
+        "From the absence of any response, we can infer that the proposal was not well received.",
+        "The data allow us to infer a correlation, but not to establish causation.",
+        "Readers are expected to infer the protagonist's emotional state from her actions rather than from direct description."
+      ],
+      "usage_note": "A key term in logic, academic writing, research, and literary analysis. Knowing the difference between 'infer' and 'imply' is essential at C1: the speaker or writer implies; the listener or reader infers. One encodes, the other decodes. In scientific writing, it is critical to specify whether a conclusion is directly stated or inferred from indirect evidence.",
+      "common_error": "Do not use 'infer' when you mean 'imply'. Compare: ✗ 'Are you inferring that I made an error?' ✓ 'Are you implying that I made an error?' / ✓ 'From your comment, I infer that you think I made an error.' The speaker implies; the listener infers."
+    },
+    {
+      "id": "v_c1_031",
+      "word": "ambivalent",
+      "pos": "adjective",
+      "register": "neutral-formal",
+      "origin": "Latin 'ambi' (both) + 'valentia' (strength) — pulled in two directions",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Having mixed or contradictory feelings about something; simultaneously attracted to and repelled by the same thing",
+          "definition_es": "Que tiene sentimientos mixtos o contradictorios sobre algo; simultáneamente atraído y repelido por la misma cosa"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "character",
+        "analysis"
+      ],
+      "collocations": [
+        "deeply ambivalent",
+        "feel ambivalent about",
+        "ambivalent response",
+        "ambivalent attitude",
+        "remain ambivalent",
+        "an ambivalent relationship with"
+      ],
+      "examples": [
+        "Many voters were ambivalent about the candidate — admiring her competence while distrusting her judgment.",
+        "The novel explores its protagonist's ambivalent relationship with success and public recognition.",
+        "He remained ambivalent about returning to his hometown: it meant family, but also unfinished conversations."
+      ],
+      "usage_note": "Describes a genuine internal conflict — not indifference or uncertainty, but the simultaneous pull of opposing feelings. Common in psychological, literary, and political analysis. The noun 'ambivalence' is equally important. Often misused to mean 'indifferent' — but ambivalence involves active competing feelings, not absence of feeling.",
+      "common_error": "Ambivalent does not mean indifferent or undecided. Compare: ✗ 'She was ambivalent about which film to watch.' (simple preference, not emotional conflict) ✓ 'She was ambivalent about accepting the promotion — excited by the opportunity but unwilling to leave her team.' The tension must be genuine and emotionally loaded."
+    },
+    {
+      "id": "v_c1_032",
+      "word": "complicit",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Latin 'complicare' — to fold together, to involve",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Involved in or sharing responsibility for wrongdoing, especially by failing to act or by passive participation",
+          "definition_es": "Involucrado en o que comparte responsabilidad por actos indebidos, especialmente al no actuar o por participación pasiva"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "ethics",
+        "critical analysis"
+      ],
+      "collocations": [
+        "complicit in",
+        "become complicit",
+        "morally complicit",
+        "complicit silence",
+        "render someone complicit",
+        "complicit in the harm"
+      ],
+      "examples": [
+        "By continuing to profit from the arrangement, the company became complicit in the exploitation it claimed to oppose.",
+        "The report argued that bystander silence makes witnesses complicit in institutional abuse.",
+        "She was troubled by the idea that using the platform made her complicit in its data practices."
+      ],
+      "usage_note": "A powerful word in ethical, political, and social criticism. Complicity can be active or passive — one can be complicit through silence, inaction, or indirect benefit, not only through deliberate participation. This makes it particularly useful for critiquing systems and institutions, not just individuals.",
+      "common_error": "Complicit implies shared moral responsibility, not just involvement. Compare: ✗ 'The witness was complicit in the accident by standing nearby.' ✓ 'The auditors were complicit in the fraud by signing off on figures they knew were false.' There must be a failure of responsibility, not mere proximity."
+    },
+    {
+      "id": "v_c1_033",
+      "word": "invoke",
+      "pos": "verb",
+      "register": "formal",
+      "origin": "Latin 'invocare' — to call upon",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To cite or appeal to something — a law, principle, authority, or feeling — as justification or support for an action or argument",
+          "definition_es": "Citar o apelar a algo — una ley, principio, autoridad o sentimiento — como justificación o apoyo para una acción o argumento"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "argument",
+        "law"
+      ],
+      "collocations": [
+        "invoke a law",
+        "invoke the right to",
+        "invoke a precedent",
+        "invoke emergency powers",
+        "invoke the memory of",
+        "invoke Article 50"
+      ],
+      "examples": [
+        "The defence invoked the principle of self-determination to challenge the legitimacy of the charges.",
+        "Politicians frequently invoke national security to justify restrictions that would otherwise face legal challenge.",
+        "The speech invoked the memory of earlier struggles to build emotional resonance with the audience."
+      ],
+      "usage_note": "Used in legal, political, rhetorical, and literary contexts. You can invoke a law (activate it formally), invoke a principle (appeal to it as justification), or invoke an emotion or memory (call it up as a rhetorical strategy). All three patterns are important. The noun 'invocation' is common in formal and religious contexts.",
+      "common_error": "Do not confuse with 'evoke', which means to bring forth a feeling or memory in the audience. Compare: ✗ 'The poem invoked a sense of loss.' ✓ 'The poem evoked a sense of loss.' / ✓ 'The lawyer invoked the right to silence.' Invoke = cite/appeal to; evoke = call forth a feeling."
+    },
+    {
+      "id": "v_c1_034",
+      "word": "cogent",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Latin 'cogere' — to drive together, to compel",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Clear, logical, and convincingly argued; impossible to refute because of the strength and coherence of the reasoning",
+          "definition_es": "Claro, lógico y convincentemente argumentado; imposible de refutar por la solidez y coherencia del razonamiento"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "argument",
+        "academic"
+      ],
+      "collocations": [
+        "cogent argument",
+        "cogent analysis",
+        "cogent explanation",
+        "a cogent case for",
+        "present a cogent defence",
+        "cogent and well-supported"
+      ],
+      "examples": [
+        "The barrister presented a cogent argument that dismantled each of the prosecution's key assumptions.",
+        "Despite its brevity, the essay offers the most cogent explanation of the paradox I have encountered.",
+        "To write persuasively at C1, you need to move beyond listing points and develop a cogent, sustained argument."
+      ],
+      "usage_note": "Cogent combines clarity with logical force — it is not enough for something to be clear; it must also be compelling. Common in academic evaluation: a 'cogent argument' is one that is hard to disagree with because of how well-structured and evidenced it is. Useful both as praise and as a target in your own writing.",
+      "common_error": "Cogent is not just another word for 'good' or 'clear'. It specifically combines logical structure with persuasive force. Compare: ✗ 'She gave a cogent speech about her holiday.' ✓ 'She presented a cogent case for revising the grading criteria, drawing on three years of student outcome data.'"
+    },
+    {
+      "id": "v_c1_035",
+      "word": "exacerbate",
+      "pos": "verb",
+      "register": "formal",
+      "origin": "Latin 'exacerbare' — to make harsh or bitter",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To make an already bad or difficult situation worse, more intense, or more severe",
+          "definition_es": "Hacer que una situación ya mala o difícil sea peor, más intensa o más grave"
+        }
+      ],
+      "level": "C1",
+      "frequency": 5,
+      "categories": [
+        "evaluation",
+        "academic"
+      ],
+      "collocations": [
+        "exacerbate the problem",
+        "exacerbate tensions",
+        "exacerbate inequality",
+        "further exacerbate",
+        "exacerbate an existing condition",
+        "risk exacerbating"
+      ],
+      "examples": [
+        "The austerity measures, rather than stabilising the economy, exacerbated the underlying structural weaknesses.",
+        "Prolonged drought is expected to exacerbate existing food insecurity across the region.",
+        "Social isolation can exacerbate mental health conditions that might otherwise be manageable with routine support."
+      ],
+      "usage_note": "A very high-utility word in academic, policy, and journalistic writing. It always implies that the situation was already negative — you cannot exacerbate something neutral or positive. Extremely common in analysis of social, medical, environmental, and political problems. The adverb 'further' frequently precedes it for emphasis.",
+      "common_error": "Exacerbate only works when something is already bad. Compare: ✗ 'The new policy exacerbated the company's strong performance.' ✓ 'The new policy exacerbated the company's already fragile financial position.' Also avoid confusing it with 'cause' — exacerbating makes things worse, not creates them from scratch."
+    },
+    {
+      "id": "v_c1_036",
+      "word": "tacit",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Latin 'tacitus' — silent, unspoken",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Understood or implied without being stated directly; existing through shared understanding without explicit expression",
+          "definition_es": "Comprendido o implicado sin ser declarado directamente; que existe a través de un entendimiento compartido sin expresión explícita"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "communication",
+        "analysis"
+      ],
+      "collocations": [
+        "tacit agreement",
+        "tacit approval",
+        "tacit understanding",
+        "tacit consent",
+        "tacit knowledge",
+        "a tacit acknowledgement"
+      ],
+      "examples": [
+        "There was a tacit agreement among the team to avoid raising the issue in front of senior management.",
+        "By not objecting, the board gave its tacit approval to the revised strategy.",
+        "Much professional expertise consists of tacit knowledge that is difficult to articulate or transfer formally."
+      ],
+      "usage_note": "A precise and elegant word for what is communicated without being said. Common in political analysis ('tacit support'), philosophy ('tacit knowledge'), and legal reasoning ('tacit consent'). The concept of tacit knowledge — know-how that experts cannot fully verbalise — is particularly important in education and knowledge management.",
+      "common_error": "Tacit applies to shared understanding, not to private thoughts. Compare: ✗ 'He had a tacit belief that things would improve.' ✓ 'There was a tacit understanding between the parties that the matter would not be raised again.' Tacit always implies that the unspoken thing is mutually understood."
+    },
+    {
+      "id": "v_c1_037",
+      "word": "rhetoric",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "origin": "Greek 'rhetorike' — the art of oratory",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "The art of effective or persuasive communication, especially in speech or writing; also used critically for language that is impressive-sounding but lacks substance",
+          "definition_es": "El arte de la comunicación efectiva o persuasiva, especialmente en el discurso o la escritura; también se usa críticamente para el lenguaje que suena impresionante pero carece de sustancia"
+        }
+      ],
+      "level": "C1",
+      "frequency": 5,
+      "categories": [
+        "communication",
+        "politics"
+      ],
+      "collocations": [
+        "political rhetoric",
+        "empty rhetoric",
+        "inflammatory rhetoric",
+        "the rhetoric of",
+        "mere rhetoric",
+        "rhetoric and reality"
+      ],
+      "examples": [
+        "The candidate's rhetoric was powerful, but her policy platform remained frustratingly vague.",
+        "The report exposes the gap between the company's rhetoric on sustainability and its actual emissions record.",
+        "Understanding the rhetoric of a text means analysing not just what it says, but how it is designed to persuade."
+      ],
+      "usage_note": "Two distinct uses: (1) the classical sense — rhetoric as the craft of persuasive language, studied and valued; (2) the modern critical sense — rhetoric as language that sounds good but lacks substance ('empty rhetoric', 'mere rhetoric'). Context usually determines which sense is intended. At C1, being able to analyse rhetoric as a technique is as important as recognising it critically.",
+      "common_error": "Do not assume rhetoric always means 'dishonest language'. In academic contexts, it often refers to legitimate argumentative craft. Compare: ✗ 'The speech was full of rhetoric.' (vague — positive or negative?) ✓ 'The speech deployed the rhetoric of national unity to pre-empt criticism of the policy.' (specific and analytical)"
+    },
+    {
+      "id": "v_c1_038",
+      "word": "polarise",
+      "pos": "verb",
+      "register": "neutral-formal",
+      "origin": "From 'pole' — Latin 'polus', Greek 'polos' — axis or extreme point",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To divide people, opinion, or debate into two sharply contrasting and opposed groups, with little middle ground",
+          "definition_es": "Dividir a personas, opiniones o debates en dos grupos fuertemente contrastantes y opuestos, con poco terreno intermedio"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "politics",
+        "society"
+      ],
+      "collocations": [
+        "polarise opinion",
+        "polarise society",
+        "deeply polarised",
+        "politically polarised",
+        "polarise the debate",
+        "a polarising figure"
+      ],
+      "examples": [
+        "The documentary polarised viewers — some found it revelatory, others deeply irresponsible.",
+        "Social media algorithms are widely thought to polarise political debate by reinforcing existing views.",
+        "She is a polarising figure in the movement: celebrated by some, resented by others."
+      ],
+      "usage_note": "Very common in contemporary political, social, and media analysis. The adjective 'polarising' is especially useful for describing people, topics, or events that reliably produce strong and divided reactions. The related noun 'polarisation' appears frequently in sociology and political science to describe the widening gap between ideological positions.",
+      "common_error": "Polarise implies a split into two extreme camps with a weakening centre. Do not use it for any divisive topic. Compare: ✗ 'The new seating plan polarised the class.' ✓ 'The referendum polarised the country along lines that have barely shifted in the years since.'"
+    },
+    {
+      "id": "v_c1_039",
+      "word": "catalyst",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "origin": "Greek 'katalysis' — dissolution, from 'katalyein' — to dissolve",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person, event, or thing that triggers or accelerates a significant change or process — without necessarily being the root cause",
+          "definition_es": "Una persona, evento o cosa que desencadena o acelera un cambio o proceso significativo, sin ser necesariamente la causa raíz"
+        }
+      ],
+      "level": "C1",
+      "frequency": 5,
+      "categories": [
+        "analysis",
+        "change"
+      ],
+      "collocations": [
+        "act as a catalyst",
+        "catalyst for change",
+        "serve as a catalyst",
+        "a catalyst for reform",
+        "the catalyst was",
+        "provide the catalyst"
+      ],
+      "examples": [
+        "The financial crisis acted as a catalyst for a wave of regulatory reform that had stalled for years.",
+        "Her speech served as a catalyst, transforming a diffuse sense of frustration into organised action.",
+        "The invention of the printing press is often cited as the catalyst for the spread of the Reformation."
+      ],
+      "usage_note": "Originally a chemistry term — a substance that speeds up a reaction without being consumed. Its figurative use in social, political, and historical analysis is extremely common. The key nuance: a catalyst triggers or accelerates change but is not necessarily the underlying cause. This distinction is important in analytical writing.",
+      "common_error": "A catalyst accelerates or triggers — it does not cause from nothing. Compare: ✗ 'The new law was the catalyst for the economy.' (vague — triggered what?) ✓ 'The new law acted as a catalyst for a broader conversation about workers' rights that had been building for years.'"
+    },
+    {
+      "id": "v_c1_040",
+      "word": "insidious",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Latin 'insidiosus' — cunning, treacherous, from 'insidiae' — ambush",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Proceeding gradually and harmlessly in appearance, but actually causing serious harm; harmful in a way that is slow, subtle, and difficult to detect",
+          "definition_es": "Que avanza gradualmente y aparentemente sin causar daño, pero que en realidad causa un daño grave; dañino de una manera lenta, sutil y difícil de detectar"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "evaluation",
+        "social criticism"
+      ],
+      "collocations": [
+        "insidious effect",
+        "insidious nature",
+        "insidious form of",
+        "particularly insidious",
+        "the most insidious aspect",
+        "insidious erosion of"
+      ],
+      "examples": [
+        "Unconscious bias is particularly insidious because those who hold it are genuinely unaware of its influence.",
+        "The most insidious aspect of the policy was not its visible failures but the expectations it quietly shaped.",
+        "Chronic underfunding can have an insidious effect on institutional culture, normalising low expectations over time."
+      ],
+      "usage_note": "Often used in social criticism, medical writing, and analysis of ideological or systemic harm. The key quality is concealment — insidious harm presents itself as benign or goes unnoticed. Compare with 'pernicious' (entry v_c1_003): both describe serious harm, but insidious specifically emphasises deception and gradual progression.",
+      "common_error": "Insidious is not simply a strong synonym for 'harmful'. The deceptive, hidden quality is essential. Compare: ✗ 'The storm had an insidious effect on the coastline.' ✓ 'The long-term insidious effect of low-level noise pollution on cognitive development has only recently been studied.'"
+    },
+    {
+      "id": "v_c1_041",
+      "word": "reconcile",
+      "pos": "verb",
+      "register": "neutral-formal",
+      "origin": "Latin 'reconciliare' — to restore friendship, bring back together",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To make two apparently conflicting ideas, positions, or facts compatible; to restore harmony between opposing parties or elements",
+          "definition_es": "Hacer que dos ideas, posiciones o hechos aparentemente contradictorios sean compatibles; restablecer la armonía entre partes u elementos opuestos"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "analysis",
+        "argument"
+      ],
+      "collocations": [
+        "reconcile with",
+        "reconcile two positions",
+        "difficult to reconcile",
+        "reconcile competing demands",
+        "be reconciled with the evidence",
+        "reconcile oneself to"
+      ],
+      "examples": [
+        "It is difficult to reconcile the government's stated commitment to equality with its recent cuts to welfare provision.",
+        "The philosopher attempts to reconcile individual freedom with collective responsibility — a tension that runs through the book.",
+        "Over time, she reconciled herself to the fact that some questions would remain unanswered."
+      ],
+      "usage_note": "Two main patterns: (1) reconcile X with Y — making ideas or facts compatible; (2) reconcile oneself to something — accepting a difficult reality. Both are common at C1. In academic writing, the first pattern is especially useful when analysing apparent contradictions in evidence or theory.",
+      "common_error": "Reconcile does not always mean resolving a conflict between people. More often at C1, it means making two ideas logically consistent. Compare: ✗ 'They reconciled after the argument.' (interpersonal, informal) ✓ 'The theory is difficult to reconcile with the empirical data collected over the past decade.' (intellectual, analytical)"
+    },
+    {
+      "id": "v_c1_042",
+      "word": "scrupulous",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Latin 'scrupulosus' — precise, troubled by small difficulties",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Diligently attentive to doing what is right or correct in every detail; characterised by careful and principled attention to accuracy and ethical standards",
+          "definition_es": "Diligentemente atento a hacer lo correcto en cada detalle; caracterizado por una atención cuidadosa y fundamentada en la precisión y las normas éticas"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "character",
+        "ethics"
+      ],
+      "collocations": [
+        "scrupulous attention",
+        "scrupulous honesty",
+        "scrupulously fair",
+        "scrupulous in",
+        "not entirely scrupulous",
+        "scrupulous care"
+      ],
+      "examples": [
+        "The auditors were scrupulous in their documentation of every financial transaction.",
+        "She was scrupulously fair in her grading, applying the same criteria regardless of how well she knew the student.",
+        "His reputation rested on a scrupulous honesty that made him trusted even by those who disagreed with him."
+      ],
+      "usage_note": "Combines moral integrity with meticulous precision — a person who is scrupulous is both ethical and thorough. The adverb 'scrupulously' is very common: 'scrupulously honest', 'scrupulously fair'. Its antonym 'unscrupulous' — meaning willing to act dishonestly — is equally important at C1.",
+      "common_error": "Scrupulous has both a precision sense and an ethics sense. Do not use it for thoroughness alone without the moral dimension. Compare: ✗ 'She was scrupulous in her approach to interior design.' ✓ 'She was scrupulous in her approach to sourcing materials, refusing suppliers with poor labour records.'"
+    },
+    {
+      "id": "v_c1_043",
+      "word": "implicit",
+      "pos": "adjective",
+      "register": "neutral-formal",
+      "origin": "Latin 'implicitus' — entangled, involved, implied",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Suggested or understood without being directly stated; present but not explicitly expressed",
+          "definition_es": "Sugerido o entendido sin ser declarado directamente; presente pero no expresado explícitamente"
+        }
+      ],
+      "level": "C1",
+      "frequency": 5,
+      "categories": [
+        "communication",
+        "analysis"
+      ],
+      "collocations": [
+        "implicit assumption",
+        "implicit message",
+        "implicit bias",
+        "implicit in",
+        "implicit threat",
+        "the implicit logic of"
+      ],
+      "examples": [
+        "The implicit assumption behind the proposal is that current levels of public spending are unsustainable.",
+        "Her silence was taken as implicit approval by those who wanted to proceed.",
+        "Implicit bias refers to attitudes or stereotypes that influence judgement without conscious awareness."
+      ],
+      "usage_note": "The opposite of 'explicit'. What is implicit is present but unstated — carried in tone, structure, or context rather than in direct statement. The phrase 'implicit assumption' is especially important in critical reading: identifying what a text takes for granted without saying so is a key analytical skill. The noun 'implication' is closely related and equally common.",
+      "common_error": "Implicit and implied are closely related but not identical. 'Implicit' describes something already contained or built in; 'implied' describes something the speaker or writer suggests intentionally. Compare: ✓ 'The implicit logic of the policy is that economic growth justifies social cost.' ✓ 'The speaker implied that the decision had already been made.'"
+    },
+    {
+      "id": "v_c1_044",
+      "word": "ostensibly",
+      "pos": "adverb",
+      "register": "formal",
+      "origin": "Latin 'ostendere' — to show, to display",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Apparently or seemingly, according to what is visible or stated — but in a way that suggests the reality may be different",
+          "definition_es": "Aparentemente o en apariencia, según lo que es visible o declarado, pero de una manera que sugiere que la realidad puede ser diferente"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "critical analysis",
+        "communication"
+      ],
+      "collocations": [
+        "ostensibly neutral",
+        "ostensibly for",
+        "ostensibly in support of",
+        "what is ostensibly",
+        "ostensibly about",
+        "ostensibly designed to"
+      ],
+      "examples": [
+        "The mission was ostensibly a humanitarian operation, but its strategic value was evident from the outset.",
+        "The committee, ostensibly independent, had been stacked with appointees loyal to the ruling party.",
+        "The document is ostensibly a policy paper, but it functions primarily as a political argument."
+      ],
+      "usage_note": "Signals a critical gap between official appearance and underlying reality. It is a concise way to introduce scepticism without being blunt. Common in political analysis, investigative journalism, and critical academic writing. Close in meaning to 'supposedly' or 'nominally', but more formal and analytical.",
+      "common_error": "Ostensibly implies you doubt the surface appearance. Do not use it neutrally. Compare: ✗ 'She was ostensibly happy with the result.' (just use 'apparently' or 'seemed') ✓ 'He was ostensibly there to offer support, but his interventions consistently undermined the process.'"
+    },
+    {
+      "id": "v_c1_045",
+      "word": "inexorable",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Latin 'inexorabilis' — not to be moved by prayer or persuasion",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Impossible to stop, slow down, or persuade to change; relentlessly continuing regardless of opposition or circumstance",
+          "definition_es": "Imposible de detener, frenar o persuadir para que cambie; que continúa implacablemente independientemente de la oposición o las circunstancias"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "description",
+        "formal"
+      ],
+      "collocations": [
+        "inexorable rise",
+        "inexorable logic",
+        "inexorable progress",
+        "inexorable decline",
+        "the inexorable march of",
+        "seemingly inexorable"
+      ],
+      "examples": [
+        "The inexorable rise of streaming services transformed the economics of broadcast television within a decade.",
+        "Despite political resistance, the transition to renewable energy seems inexorable given current investment trends.",
+        "The play dramatises the inexorable logic of a system that punishes honesty and rewards complicity."
+      ],
+      "usage_note": "Conveys a sense of unstoppable force or progression — events that unfold with a kind of grim inevitability. Common in historical and analytical writing, particularly in phrases like 'the inexorable march of time' or 'the inexorable logic of the market'. The adverb 'inexorably' is equally useful.",
+      "common_error": "Inexorable means impossible to stop — not just difficult to stop. Compare: ✗ 'The progress of the negotiations was inexorable despite setbacks.' ✓ 'The consolidation of market power among a handful of platforms has proved inexorable despite decades of antitrust scrutiny.'"
+    },
+    {
+      "id": "v_c1_046",
+      "word": "corroborate",
+      "pos": "verb",
+      "register": "formal",
+      "origin": "Latin 'corroborare' — to strengthen",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To confirm or give support to a statement, theory, or finding using additional evidence from an independent source",
+          "definition_es": "Confirmar o dar apoyo a una declaración, teoría o hallazgo utilizando evidencia adicional de una fuente independiente"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "evidence",
+        "academic"
+      ],
+      "collocations": [
+        "corroborate the findings",
+        "corroborate a claim",
+        "corroborating evidence",
+        "independently corroborated",
+        "fail to corroborate",
+        "corroborate the testimony"
+      ],
+      "examples": [
+        "Two independent studies corroborated the original findings, strengthening the case for a causal link.",
+        "The witness's account was corroborated by CCTV footage from the scene.",
+        "The team sought corroborating evidence before publishing the results of the preliminary trial."
+      ],
+      "usage_note": "Key in legal, scientific, and academic writing. The emphasis is on independent confirmation — corroborating evidence comes from a separate source, not from restating the same claim. The word 'independently' frequently appears alongside it. The noun 'corroboration' is equally common, especially in legal contexts.",
+      "common_error": "Corroborating evidence must be independent. Do not confuse with simply repeating or reinforcing. Compare: ✗ 'The second paragraph of the report corroborates the first.' ✓ 'The satellite data corroborates the ground-level measurements collected by the field team.' The sources must be separate."
+    },
+    {
+      "id": "v_c1_047",
+      "word": "stringent",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Latin 'stringere' — to bind tightly",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Extremely strict, precise, and demanding in requirements, standards, or controls; allowing very little flexibility or deviation",
+          "definition_es": "Extremadamente estricto, preciso y exigente en cuanto a requisitos, normas o controles; que no permite mucha flexibilidad ni desviación"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "regulation",
+        "evaluation"
+      ],
+      "collocations": [
+        "stringent requirements",
+        "stringent regulations",
+        "stringent criteria",
+        "stringent standards",
+        "impose stringent controls",
+        "less stringent than"
+      ],
+      "examples": [
+        "The clinical trial was subject to stringent protocols to ensure the validity of the results.",
+        "Critics argued that the proposed regulations were not stringent enough to deter corporate misconduct.",
+        "New applicants must meet stringent eligibility criteria before being considered for the programme."
+      ],
+      "usage_note": "Common in regulatory, legal, academic, and medical contexts wherever standards and controls matter. Stringent implies both strictness and precision — the rules are not just demanding but specifically formulated. Frequently contrasted with 'lax' or 'lenient' when evaluating whether rules are adequate.",
+      "common_error": "Stringent is about formally demanding standards, not personal severity. Compare: ✗ 'She was stringent with her children about bedtime.' ✓ 'The agency introduced more stringent reporting requirements following the audit failures.' Use 'strict' for personal behaviour and 'stringent' for rules, criteria, and standards."
+    },
+    {
+      "id": "v_c1_048",
+      "word": "paradigm",
+      "pos": "noun",
+      "register": "academic",
+      "origin": "Greek 'paradeigma' — pattern or example",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "A typical example, model, or pattern that defines a framework of understanding within a field or period of thought",
+          "definition_es": "Un ejemplo típico, modelo o patrón que define un marco de comprensión dentro de un campo o período de pensamiento"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "academic",
+        "theory"
+      ],
+      "collocations": [
+        "paradigm shift",
+        "dominant paradigm",
+        "challenge the paradigm",
+        "within this paradigm",
+        "a new paradigm",
+        "the prevailing paradigm"
+      ],
+      "examples": [
+        "The discovery challenged the dominant paradigm and forced researchers to rethink foundational assumptions.",
+        "Thomas Kuhn argued that science advances not smoothly but through sudden paradigm shifts.",
+        "The gig economy represents a paradigm shift in the relationship between employers and workers."
+      ],
+      "usage_note": "Popularised by philosopher Thomas Kuhn, who used 'paradigm shift' to describe moments when a scientific framework is replaced by a new one. 'Paradigm shift' is now very widely used — and overused — in business and popular culture. In academic writing, use it precisely: a paradigm shift involves a deep restructuring of assumptions, not just a change in practice.",
+      "common_error": "Paradigm shift is often used loosely for any significant change. Compare: ✗ 'The new app represents a paradigm shift in how we order food.' ✓ 'The move from print to digital media represents a genuine paradigm shift in how information is produced, distributed, and consumed.' Reserve it for fundamental reorganisations of thought or practice."
+    },
+    {
+      "id": "v_c1_049",
+      "word": "nuanced",
+      "pos": "adjective",
+      "register": "neutral-formal",
+      "origin": "French 'nuancé' — shaded, subtly differentiated",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Characterised by subtle distinctions and careful attention to complexity; not simplistic or absolute in approach",
+          "definition_es": "Caracterizado por distinciones sutiles y una atención cuidadosa a la complejidad; no simplista ni absoluto en su enfoque"
+        }
+      ],
+      "level": "C1",
+      "frequency": 5,
+      "categories": [
+        "analysis",
+        "description"
+      ],
+      "collocations": [
+        "nuanced reading",
+        "nuanced approach",
+        "nuanced understanding",
+        "a more nuanced view",
+        "nuanced analysis",
+        "nuanced portrayal"
+      ],
+      "examples": [
+        "A nuanced reading of the text reveals tensions that a surface-level analysis would miss entirely.",
+        "The debate deserves a more nuanced approach than the media's binary framing allows.",
+        "Her portrayal of the character was nuanced — she refused to make her simply sympathetic or simply villainous."
+      ],
+      "usage_note": "Extremely common in academic writing, literary criticism, and journalism as a term of both praise and instruction. To describe something as 'nuanced' is to say it honours complexity rather than flattening it. Listed separately from 'nuance' (v_c1_021) because as an adjective it functions differently and has its own collocational profile.",
+      "common_error": "Nuanced is often used as vague praise without specifying what subtle distinction is being honoured. In your own writing, show the nuance rather than merely labelling it. Compare: ✗ 'Her argument was nuanced.' ✓ 'Her argument was nuanced in its refusal to assign blame exclusively to either institution.'"
+    },
+    {
+      "id": "v_c1_050",
+      "word": "imperative",
+      "pos": "noun / adjective",
+      "register": "formal",
+      "origin": "Latin 'imperativus' — commanding, from 'imperare' — to command",
+      "meanings": [
+        {
+          "context": "formal — adjective",
+          "definition_en": "Vitally necessary and urgently required; too important to be ignored or delayed",
+          "definition_es": "Vitalmente necesario y urgentemente requerido; demasiado importante para ser ignorado o aplazado"
+        },
+        {
+          "context": "formal — noun",
+          "definition_en": "An urgent, compelling necessity or requirement that must be addressed",
+          "definition_es": "Una necesidad o exigencia urgente y apremiante que debe atenderse"
+        }
+      ],
+      "level": "C1",
+      "frequency": 5,
+      "categories": [
+        "argument",
+        "priority"
+      ],
+      "collocations": [
+        "moral imperative",
+        "it is imperative that",
+        "economic imperative",
+        "a strategic imperative",
+        "imperative to act",
+        "driven by a political imperative"
+      ],
+      "examples": [
+        "It is imperative that governments act collectively on climate change before key tipping points are reached.",
+        "The moral imperative to reduce preventable suffering should outweigh short-term economic considerations.",
+        "Cost-cutting had become an imperative rather than a preference as the company's reserves fell."
+      ],
+      "usage_note": "Functions as both adjective ('it is imperative that') and noun ('a moral imperative'). The adjective is usually followed by 'that' + subjunctive: 'it is imperative that action be taken'. The noun form is common in political and ethical discourse: 'moral imperative', 'strategic imperative'. Both forms signal urgency and non-negotiability.",
+      "common_error": "Imperative implies necessity, not just strong preference. Compare: ✗ 'It is imperative that we choose a pleasant venue for the meeting.' ✓ 'It is imperative that all parties sign the agreement before the deadline or the process collapses.' Reserve it for genuine urgency with real consequences."
     }
-  
+  ]
+}
