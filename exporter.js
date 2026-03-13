@@ -1299,67 +1299,99 @@ if (typeof require !== 'undefined') {
 
     /* Estilos para Práctica de Escritura */
     .practice-section {
-      background: linear-gradient(135deg, #e3f2fd, #bbdefb);
-      border: 2px solid #2196f3;
+      background: linear-gradient(140deg, #eef7ff 0%, #d9ecff 100%);
+      border: 1px solid #a7d0fb;
       padding: 24px;
-      border-radius: 8px;
+      border-radius: 14px;
       margin: 30px 0;
     }
 
     .practice-title {
-      color: #1976d2;
-      margin-bottom: 12px;
+      color: #0d47a1;
+      margin-bottom: 14px;
       font-size: 1.4rem;
     }
 
+    .practice-layout {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .practice-panel {
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid #cbe5ff;
+      border-radius: 12px;
+      padding: 14px;
+    }
+
     .practice-subtitle {
-      color: #4a5568;
-      margin-bottom: 12px;
+      color: #2f4b66;
+      margin-bottom: 10px;
       font-weight: 500;
       padding: 8px 10px;
-      border-radius: 6px;
-      background: rgba(255, 255, 255, 0.55);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.8);
       border-left: 3px solid #64b5f6;
     }
 
-    .practice-textarea {
+    .practice-input,
+    .practice-textarea,
+    .practice-file {
       width: 100%;
-      height: 120px;
-      padding: 12px;
+      padding: 11px 12px;
       border: 1px solid #90caf9;
-      border-radius: 6px;
+      border-radius: 8px;
       font-family: inherit;
       font-size: 0.95rem;
-      resize: vertical;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       background: #ffffff;
-      color: #333;
+      color: #1f2937;
       transition: border-color 0.2s, box-shadow 0.2s;
+      box-sizing: border-box;
     }
 
-    .practice-textarea:focus {
+    .practice-textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    .practice-input:focus,
+    .practice-textarea:focus,
+    .practice-file:focus {
       outline: none;
       border-color: #1976d2;
-      box-shadow: 0 0 8px rgba(25, 118, 210, 0.2);
+      box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.15);
+    }
+
+    .practice-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 2px;
     }
 
     .practice-btn {
       background: linear-gradient(135deg, #1976d2, #1565c0);
       color: white;
       border: none;
-      padding: 12px 24px;
-      border-radius: 6px;
-      font-size: 0.95rem;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 0.92rem;
       font-weight: 600;
       cursor: pointer;
       transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
       display: inline-block;
     }
 
+    .practice-btn.secondary {
+      background: linear-gradient(135deg, #0f766e, #115e59);
+    }
+
     .practice-btn:hover {
-      background: linear-gradient(135deg, #1565c0, #1565c0);
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(25, 118, 210, 0.3);
+      transform: translateY(-1px);
+      box-shadow: 0 3px 10px rgba(25, 118, 210, 0.25);
     }
 
     .practice-btn:active {
@@ -1372,16 +1404,104 @@ if (typeof require !== 'undefined') {
       transform: none;
     }
 
+    .practice-image-preview {
+      width: 100%;
+      min-height: 180px;
+      border: 1px dashed #90caf9;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #f6fbff;
+      color: #5f7a94;
+      font-size: 0.9rem;
+      text-align: center;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+
+    .practice-image-preview img {
+      width: 100%;
+      max-height: 260px;
+      object-fit: contain;
+      border-radius: 8px;
+      display: block;
+    }
+
     .practice-results {
-      margin-top: 16px;
-      padding: 16px;
-      border-radius: 6px;
+      margin-top: 12px;
+      padding: 14px;
+      border-radius: 8px;
       display: none;
-      animation: slideIn 0.3s ease;
+      animation: slideIn 0.25s ease;
+      font-size: 0.94rem;
     }
 
     .practice-results.show {
       display: block;
+    }
+
+    .practice-cards-wrap {
+      margin-top: 18px;
+    }
+
+    .practice-cards-title {
+      font-size: 1.05rem;
+      color: #0f3e74;
+      margin: 0 0 10px 0;
+    }
+
+    .practice-cards {
+      display: grid;
+      gap: 12px;
+    }
+
+    .practice-empty {
+      border: 1px dashed #9ec8f4;
+      border-radius: 10px;
+      padding: 14px;
+      color: #4d6b86;
+      background: #f6fbff;
+      font-size: 0.93rem;
+    }
+
+    .practice-card {
+      background: #ffffff;
+      border: 1px solid #d8e6f4;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(16, 42, 67, 0.08);
+      padding: 14px;
+    }
+
+    .practice-card-title {
+      margin: 0 0 6px 0;
+      font-size: 1rem;
+      color: #143b63;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .practice-card-body {
+      margin: 0;
+      color: #1f2937;
+      white-space: pre-wrap;
+      line-height: 1.5;
+    }
+
+    .practice-card-image {
+      margin-top: 10px;
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid #dbe9f7;
+    }
+
+    .practice-card-meta {
+      margin-top: 8px;
+      font-size: 0.8rem;
+      color: #6b7280;
     }
 
     .practice-results.success {
@@ -1427,39 +1547,84 @@ if (typeof require !== 'undefined') {
     }
 
     body.dark-mode .practice-section {
-      background: linear-gradient(135deg, #0d47a1, #0a3d91);
-      border-color: #42a5f5;
+      background: linear-gradient(140deg, #0b2d4d 0%, #0b2a44 100%);
+      border-color: #2f5f8a;
     }
 
     body.dark-mode .practice-title {
-      color: #64b5f6;
+      color: #bfe1ff;
+    }
+
+    body.dark-mode .practice-panel {
+      background: rgba(11, 25, 42, 0.86);
+      border-color: #2e4f72;
     }
 
     body.dark-mode .practice-subtitle {
-      color: #eaf4ff;
-      font-weight: 600;
-      background: rgba(7, 20, 45, 0.72);
-      border-left-color: #9dd4ff;
-      box-shadow: 0 0 0 1px rgba(157, 212, 255, 0.22);
+      color: #d6ebff;
+      background: rgba(19, 45, 74, 0.7);
+      border-left-color: #7dc3ff;
     }
 
-    body.dark-mode .practice-textarea {
-      background: #1e1e1e;
-      color: #e0e0e0;
-      border-color: #42a5f5;
+    body.dark-mode .practice-input,
+    body.dark-mode .practice-textarea,
+    body.dark-mode .practice-file {
+      background: #0c1726;
+      color: #e6f2ff;
+      border-color: #336792;
     }
 
-    body.dark-mode .practice-textarea:focus {
-      border-color: #64b5f6;
-      box-shadow: 0 0 8px rgba(100, 181, 246, 0.3);
+    body.dark-mode .practice-input:focus,
+    body.dark-mode .practice-textarea:focus,
+    body.dark-mode .practice-file:focus {
+      border-color: #66b3ff;
+      box-shadow: 0 0 0 3px rgba(102, 179, 255, 0.22);
     }
 
     body.dark-mode .practice-btn {
-      background: linear-gradient(135deg, #42a5f5, #2196f3);
+      background: linear-gradient(135deg, #2b7fcc, #266eb0);
     }
 
-    body.dark-mode .practice-btn:hover {
-      background: linear-gradient(135deg, #2196f3, #1976d2);
+    body.dark-mode .practice-btn.secondary {
+      background: linear-gradient(135deg, #0f766e, #0b5d57);
+    }
+
+    body.dark-mode .practice-image-preview {
+      background: #0f1f34;
+      border-color: #32638f;
+      color: #b7d9fa;
+    }
+
+    body.dark-mode .practice-cards-title {
+      color: #cde8ff;
+    }
+
+    body.dark-mode .practice-empty {
+      background: #11253c;
+      border-color: #32638f;
+      color: #b7d9fa;
+    }
+
+    body.dark-mode .practice-card {
+      background: #0f1f34;
+      border-color: #315a82;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.34);
+    }
+
+    body.dark-mode .practice-card-title {
+      color: #d8ebff;
+    }
+
+    body.dark-mode .practice-card-body {
+      color: #d3e8ff;
+    }
+
+    body.dark-mode .practice-card-image {
+      border-color: #315a82;
+    }
+
+    body.dark-mode .practice-card-meta {
+      color: #9ec3e6;
     }
 
     body.dark-mode .practice-results.success {
@@ -1476,6 +1641,12 @@ if (typeof require !== 'undefined') {
 
     body.dark-mode .practice-error-item {
       background: rgba(0, 0, 0, 0.3);
+    }
+
+    @media (max-width: 920px) {
+      .practice-layout {
+        grid-template-columns: 1fr;
+      }
     }
 
     .recommendations {
@@ -2473,10 +2644,27 @@ if (typeof require !== 'undefined') {
       <!-- PRÁCTICA DE ESCRITURA -->
       <div class="section practice-section">
         <h2 class="practice-title">✍️ Practica tu Escritura</h2>
-        <p class="practice-subtitle">Escribe una frase en inglés y verifica su gramática y ortografía:</p>
-        <textarea id="practiceInput" class="practice-textarea" placeholder="Escribe tu frase en inglés aquí..." maxlength="500"></textarea>
-        <button id="practiceBtn" class="practice-btn">🔍 Verificar Gramática</button>
-        <div id="practiceResults" class="practice-results"></div>
+        <div class="practice-layout">
+          <div class="practice-panel">
+            <p class="practice-subtitle">Redacta una descripción aplicando la gramática aprendida y guarda tus notas.</p>
+            <input id="practiceTitle" class="practice-input" type="text" maxlength="120" placeholder="Título de tu descripción" />
+            <textarea id="practiceInput" class="practice-textarea" placeholder="Escribe tu descripción en inglés aquí..." maxlength="1200"></textarea>
+            <div class="practice-btn-row">
+              <button id="practiceBtn" class="practice-btn">🔍 Verificar Gramática</button>
+              <button id="practiceSaveBtn" class="practice-btn secondary">💾 Guardar</button>
+            </div>
+            <div id="practiceResults" class="practice-results"></div>
+          </div>
+          <div class="practice-panel">
+            <p class="practice-subtitle">Imagen de apoyo (columna derecha)</p>
+            <input id="practiceImage" class="practice-file" type="file" accept="image/*" />
+            <div id="practiceImagePreview" class="practice-image-preview">Selecciona una imagen para previsualizarla</div>
+          </div>
+        </div>
+        <div class="practice-cards-wrap">
+          <h3 class="practice-cards-title">🗂️ Textos guardados</h3>
+          <div id="practiceCards" class="practice-cards"></div>
+        </div>
       </div>
 
       <!-- RECOMENDACIONES -->
@@ -3154,13 +3342,122 @@ if (typeof require !== 'undefined') {
     // Versión estable para HTML exportado
     // ============================================================
     window.initGrammarChecker = function() {
+      const PRACTICE_STORAGE_KEY = 'writingPracticeCards_v1_' + (document.body.dataset.recipientEmail || 'default') + '_' + (document.body.dataset.recipientName || 'reader');
       const practiceInput = document.getElementById('practiceInput');
+      const practiceTitle = document.getElementById('practiceTitle');
+      const practiceImage = document.getElementById('practiceImage');
+      const practiceImagePreview = document.getElementById('practiceImagePreview');
       const practiceBtn = document.getElementById('practiceBtn');
+      const practiceSaveBtn = document.getElementById('practiceSaveBtn');
       const practiceResults = document.getElementById('practiceResults');
+      const practiceCards = document.getElementById('practiceCards');
+      let selectedImageData = '';
 
-      if (!practiceBtn || !practiceInput || !practiceResults) {
+      if (!practiceBtn || !practiceInput || !practiceResults || !practiceCards) {
         console.warn('⚠️ Grammar checker: elementos no encontrados en el DOM');
         return;
+      }
+
+      function escapeHtml(value) {
+        return String(value || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/\"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function loadSavedCards() {
+        try {
+          const raw = localStorage.getItem(PRACTICE_STORAGE_KEY);
+          const parsed = raw ? JSON.parse(raw) : [];
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (error) {
+          console.warn('No se pudieron recuperar tarjetas de escritura:', error);
+          return [];
+        }
+      }
+
+      function saveCards(cards) {
+        localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(cards));
+      }
+
+      function renderCards(cards) {
+        if (!cards.length) {
+          practiceCards.innerHTML = '<div class="practice-empty">Aun no hay textos guardados. Escribe tu primera descripcion y pulsa Guardar.</div>';
+          return;
+        }
+
+        practiceCards.innerHTML = cards.slice().reverse().map((card) => {
+          const imageMarkup = card.imageData ? '<img class="practice-card-image" src="' + card.imageData + '" alt="Imagen de apoyo" />' : '';
+          const dateLabel = card.createdAt ? new Date(card.createdAt).toLocaleString('es-ES') : '';
+          return '<article class="practice-card">' +
+            '<h4 class="practice-card-title">' + escapeHtml(card.title || 'Sin titulo') + '</h4>' +
+            '<p class="practice-card-body">' + escapeHtml(card.body || '') + '</p>' +
+            imageMarkup +
+            '<div class="practice-card-meta">Guardado: ' + escapeHtml(dateLabel) + '</div>' +
+          '</article>';
+        }).join('');
+      }
+
+      function setPreview(dataUrl) {
+        if (!practiceImagePreview) return;
+        if (dataUrl) {
+          practiceImagePreview.innerHTML = '<img src="' + dataUrl + '" alt="Vista previa de imagen" />';
+          selectedImageData = dataUrl;
+        } else {
+          practiceImagePreview.textContent = 'Selecciona una imagen para previsualizarla';
+          selectedImageData = '';
+        }
+      }
+
+      if (practiceImage) {
+        practiceImage.addEventListener('change', function(event) {
+          const file = event.target.files && event.target.files[0];
+          if (!file) {
+            setPreview('');
+            return;
+          }
+          const reader = new FileReader();
+          reader.onload = function(loadEvent) {
+            setPreview(loadEvent.target && loadEvent.target.result ? String(loadEvent.target.result) : '');
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      renderCards(loadSavedCards());
+
+      if (practiceSaveBtn) {
+        practiceSaveBtn.addEventListener('click', function() {
+          const body = practiceInput.value.trim();
+          const title = practiceTitle && practiceTitle.value.trim() ? practiceTitle.value.trim() : 'Descripcion sin titulo';
+
+          if (!body) {
+            practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Escribe tu descripcion antes de guardar.</strong></div>';
+            practiceResults.classList.add('show');
+            return;
+          }
+
+          const cards = loadSavedCards();
+          cards.push({
+            title,
+            body,
+            imageData: selectedImageData || '',
+            createdAt: new Date().toISOString()
+          });
+
+          saveCards(cards);
+          renderCards(cards);
+
+          if (practiceTitle) practiceTitle.value = '';
+          practiceInput.value = '';
+          if (practiceImage) practiceImage.value = '';
+          setPreview('');
+
+          practiceResults.innerHTML = '<div class="practice-results success show">✅ Texto guardado correctamente. La tarjeta queda almacenada en este archivo.</div>';
+          practiceResults.classList.add('show');
+        });
       }
 
       practiceBtn.addEventListener('click', async function() {
