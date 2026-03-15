@@ -1,14 +1,29 @@
 {
   "metadata": {
     "level": "A1",
-    "total_words": 746,
+    "total_words": 763,
     "language": "English",
     "definitions": [
       "English",
       "Spanish"
     ],
     "description": "Enhanced A1 vocabulary list with essential words including modal verbs (can, will, should), greetings, time expressions, and frequency adverbs with specific contextual definitions.",
-    "changelog": "v1.1: Added 42 essential A1 words covering key nouns (family members, house items, food, transport, city), adjectives (happy, sad, hot, cold), and the verb 'hate'. Original set was heavily verb-biased (588 verbs vs 5 nouns and 22 adjectives). These additions provide balanced A1 coverage."
+    "changelog": "v1.4 (2026-03-13): Added here as an A1 adverb of place with corrected definition. Kept bookstore and out, and avoided duplicating mean. Updated total_words and POS breakdown consistency with dataset.",
+    "pos_breakdown": {
+      "Verb": 593,
+      "Interrogative": 3,
+      "Interjection": 6,
+      "Noun": 67,
+      "Adjective": 27,
+      "Number": 10,
+      "Expression": 1,
+      "Adverb": 14,
+      "Pronoun": 12,
+      "Article": 3,
+      "Demonstrative": 4,
+      "Preposition": 22,
+      "noun": 1
+    }
   },
   "vocabulary": [
     {
@@ -3507,29 +3522,29 @@
         }
       ]
     },
-      {
-        "word": "Phrasal Verb",
-        "pos": "Expression",
-        "level": "A1",
-        "origin": "Coined in English grammar studies, 20th century. Formed by combining a verb with a preposition or adverb.",
-        "meanings": [
-          {
-            "context": "grammar",
-            "definition_en": "A phrase made of a verb and one or more particles (prepositions/adverbs) that together have a specific meaning. Example: 'get up', 'look after', 'run into'.",
-            "definition_es": "Una frase formada por un verbo y una o más partículas (preposiciones/adverbios) que juntas tienen un significado específico. Ejemplo: 'get up', 'look after', 'run into'."
-          },
-          {
-            "context": "usage",
-            "definition_en": "Used widely in spoken and written English. Essential for understanding native speakers. Example: 'She looked after her brother.'",
-            "definition_es": "Usado ampliamente en inglés hablado y escrito. Esencial para entender hablantes nativos. Ejemplo: 'Ella cuidó de su hermano.'"
-          },
-          {
-            "context": "origin",
-            "definition_en": "The term 'phrasal verb' was popularized in grammar books in the 20th century to describe verb-particle combinations unique to English.",
-            "definition_es": "El término 'phrasal verb' se popularizó en libros de gramática en el siglo XX para describir combinaciones de verbo y partícula únicas del inglés."
-          }
-        ]
-      },
+    {
+      "word": "Phrasal Verb",
+      "pos": "Expression",
+      "level": "A1",
+      "origin": "Coined in English grammar studies, 20th century. Formed by combining a verb with a preposition or adverb.",
+      "meanings": [
+        {
+          "context": "grammar",
+          "definition_en": "A phrase made of a verb and one or more particles (prepositions/adverbs) that together have a specific meaning. Example: 'get up', 'look after', 'run into'.",
+          "definition_es": "Una frase formada por un verbo y una o más partículas (preposiciones/adverbios) que juntas tienen un significado específico. Ejemplo: 'get up', 'look after', 'run into'."
+        },
+        {
+          "context": "usage",
+          "definition_en": "Used widely in spoken and written English. Essential for understanding native speakers. Example: 'She looked after her brother.'",
+          "definition_es": "Usado ampliamente en inglés hablado y escrito. Esencial para entender hablantes nativos. Ejemplo: 'Ella cuidó de su hermano.'"
+        },
+        {
+          "context": "origin",
+          "definition_en": "The term 'phrasal verb' was popularized in grammar books in the 20th century to describe verb-particle combinations unique to English.",
+          "definition_es": "El término 'phrasal verb' se popularizó en libros de gramática en el siglo XX para describir combinaciones de verbo y partícula únicas del inglés."
+        }
+      ]
+    },
     {
       "word": "knew",
       "pos": "Verb",
@@ -5355,7 +5370,7 @@
       "origin": "Old English 'lætan' (to allow). Non-standard spelling; correct: 'letting'."
     },
     {
-      "word": "talked",
+      "word": "told",
       "pos": "Verb",
       "level": "A1",
       "meanings": [
@@ -5892,7 +5907,7 @@
       ]
     },
     {
-      "word": "studyed",
+      "word": "studied",
       "pos": "Verb",
       "level": "A1",
       "meanings": [
@@ -11417,8 +11432,7 @@
           "definition_es": "Alrededor de algo. Ejemplo: 'Caminan alrededor del parque.'"
         }
       ]
-    }
-    ,
+    },
     {
       "word": "Phrasal Verb",
       "pos": "noun",
@@ -11431,7 +11445,10 @@
         }
       ],
       "level": "A1",
-      "categories": ["grammar", "basic usage"],
+      "categories": [
+        "grammar",
+        "basic usage"
+      ],
       "frequency": 5,
       "examples": [
         "She woke up early. (wake up = to stop sleeping)",
@@ -11439,6 +11456,94 @@
       ],
       "usage_note": "Phrasal verbs are very common in everyday English and often have meanings that are not obvious from the individual words.",
       "common_error": "Do not translate phrasal verbs word-for-word; their meaning is often idiomatic."
+    },
+    {
+      "word": "bathroom",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "English 'bath' + 'room'",
+      "meanings": [
+        {
+          "context": "home",
+          "definition_en": "A room with a toilet and sink, and often a shower or bathtub. Example: 'The bathroom is next to the kitchen.'",
+          "definition_es": "Un cuarto con inodoro y lavamanos, y a veces ducha o ba?era. Ejemplo: 'El ba?o est? al lado de la cocina.'"
+        }
+      ]
+    },
+    {
+      "word": "breakfast",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "Middle English 'break' + 'fast'",
+      "meanings": [
+        {
+          "context": "food",
+          "definition_en": "The first meal of the day. Example: 'I usually have breakfast at 7 a.m.'",
+          "definition_es": "La primera comida del d?a. Ejemplo: 'Normalmente desayuno a las 7 a. m.'"
+        }
+      ]
+    },
+    {
+      "word": "thirsty",
+      "pos": "Adjective",
+      "level": "A1",
+      "origin": "Old English 'thyrst'",
+      "meanings": [
+        {
+          "context": "feelings",
+          "definition_en": "Needing or wanting to drink something. Example: 'I am thirsty. Can I have some water?'",
+          "definition_es": "Con necesidad o ganas de beber algo. Ejemplo: 'Tengo sed. ?Me das agua?'"
+        }
+      ]
+    },
+    {
+      "word": "bookstore",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "English 'book' + 'store'",
+      "meanings": [
+        {
+          "context": "shopping",
+          "definition_en": "A shop where people buy books. Example: 'I buy a new dictionary at the bookstore.'",
+          "definition_es": "Una tienda donde las personas compran libros. Ejemplo: 'Compro un diccionario nuevo en la librería.'"
+        }
+      ]
+    },
+    {
+      "word": "out",
+      "pos": "Adverb",
+      "level": "A1",
+      "origin": "Old English 'ūt'",
+      "meanings": [
+        {
+          "context": "movement",
+          "definition_en": "To or toward the outside. Example: 'Please go out of the room.'",
+          "definition_es": "Hacia afuera o al exterior. Ejemplo: 'Por favor sal del cuarto.'"
+        },
+        {
+          "context": "not_inside",
+          "definition_en": "Not inside a place. Example: 'My parents are out now.'",
+          "definition_es": "No estar dentro de un lugar. Ejemplo: 'Mis padres están fuera ahora.'"
+        }
+      ]
+    },
+    {
+      "word": "here",
+      "pos": "Adverb",
+      "level": "A1",
+      "origin": "Old English 'hēr'",
+      "meanings": [
+        {
+          "context": "place",
+          "definition_en": "In, at, or to this place. Example: 'Please sit here.'",
+          "definition_es": "Aquí o acá; en este lugar o hacia este lugar. Ejemplo: 'Por favor siéntate aquí.'"
+        },
+        {
+          "context": "situation",
+          "definition_en": "Used to refer to this moment, case, or situation. Example: 'Here, we need to be careful.'",
+          "definition_es": "Se usa para referirse a este momento, caso o situación. Ejemplo: 'Aquí debemos tener cuidado.'"
+        }
+      ]
     }
   ]
 }

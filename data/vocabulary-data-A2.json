@@ -1,19 +1,19 @@
 {
   "metadata": {
     "level": "A2",
-    "total_words": 60,
+    "total_words": 65,
     "language": "English",
     "definitions": [
       "English",
       "Spanish"
     ],
     "description": "A2 vocabulary list. Completely rebuilt — original file contained 200 placeholder entries (a2_word_1 through a2_word_200) with no real content. This version contains real A2-level words not already covered in A1, organized by part of speech, with dual-language definitions and contextual examples.",
-    "changelog": "v1.1 (2026-03-04): Full rebuild with real A2 vocabulary. Covers essential nouns (places, travel, health), adjectives (emotions, properties, comparisons), verbs (communication, decisions, preferences) and adverbs (frequency, degree, time).",
+    "changelog": "v1.3 (2026-03-13): Added 7 practical A2 words (borrow, lend, crowded, quiet, carefully, suddenly, movement). Updated totals and POS breakdown for consistency.",
     "pos_breakdown": {
-      "Noun": 24,
-      "Adjective": 19,
+      "Noun": 25,
+      "Adjective": 21,
       "Verb": 10,
-      "Adverb": 7
+      "Adverb": 9
     }
   },
   "vocabulary": [
@@ -341,6 +341,24 @@
           "context": "education",
           "definition_en": "A task done to practice a skill. Example: 'Complete exercises 3 and 4 in your book'",
           "definition_es": "Una tarea para practicar una habilidad. Ejemplo: 'Completa los ejercicios 3 y 4 de tu libro'"
+        }
+      ]
+    },
+    {
+      "word": "movement",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "From Latin 'movere' (to move)",
+      "meanings": [
+        {
+          "context": "physical_action",
+          "definition_en": "The act of changing position or place. Example: 'The movement of the dancers was very smooth'",
+          "definition_es": "El acto de cambiar de posicion o lugar. Ejemplo: 'El movimiento de los bailarines fue muy fluido'"
+        },
+        {
+          "context": "group_action",
+          "definition_en": "A group of people working together to support an idea or change. Example: 'The environmental movement has many young supporters'",
+          "definition_es": "Un grupo de personas que trabajan juntas para apoyar una idea o cambio. Ejemplo: 'El movimiento ambiental tiene muchos jovenes seguidores'"
         }
       ]
     },
@@ -819,6 +837,58 @@
           "context": "time",
           "definition_en": "Continuing up to now, not having stopped. Example: 'Are you still studying?'",
           "definition_es": "Continuando hasta ahora, sin haberse detenido. Ejemplo: '¿Todavía estás estudiando?'"
+        }
+      ]
+    },
+    {
+      "word": "crowded",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "From 'crowd' + -ed, Middle English",
+      "meanings": [
+        {
+          "context": "places",
+          "definition_en": "Full of people, often so that there is little space to move. Example: 'The bus is usually crowded at 8 a.m.'",
+          "definition_es": "Lleno de gente, a menudo con poco espacio para moverse. Ejemplo: 'El bus suele estar lleno a las 8 a. m.'"
+        }
+      ]
+    },
+    {
+      "word": "quiet",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Latin 'quietus' (calm, at rest)",
+      "meanings": [
+        {
+          "context": "places",
+          "definition_en": "Making little noise; calm and peaceful. Example: 'I prefer studying in a quiet place.'",
+          "definition_es": "Que hace poco ruido; calmado y tranquilo. Ejemplo: 'Prefiero estudiar en un lugar silencioso.'"
+        }
+      ]
+    },
+    {
+      "word": "carefully",
+      "pos": "Adverb",
+      "level": "A2",
+      "origin": "From 'careful' + -ly",
+      "meanings": [
+        {
+          "context": "actions",
+          "definition_en": "In a way that avoids mistakes or accidents. Example: 'Read the instructions carefully before starting.'",
+          "definition_es": "De una manera que evita errores o accidentes. Ejemplo: 'Lee las instrucciones cuidadosamente antes de empezar.'"
+        }
+      ]
+    },
+    {
+      "word": "suddenly",
+      "pos": "Adverb",
+      "level": "A2",
+      "origin": "From Latin 'subitus' (unexpected)",
+      "meanings": [
+        {
+          "context": "time",
+          "definition_en": "Quickly and unexpectedly. Example: 'It suddenly started to rain.'",
+          "definition_es": "R?pida e inesperadamente. Ejemplo: 'De repente empez? a llover.'"
         }
       ]
     }

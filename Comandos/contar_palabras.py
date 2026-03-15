@@ -1,23 +1,50 @@
 import json
 import os
 
-levels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'C3']
-base_path = '../data/'
-total = 0
+base_path = "../data"
+total_items = 0
+
+def count_items(data):
+    """
+    Cuenta elementos dentro del JSON de forma flexible
+    """
+    if isinstance(data, list):
+        return len(data)
+
+    if isinstance(data, dict):
+        count = 0
+        for key, value in data.items():
+            if isinstance(value, list):
+                count += len(value)
+        return count
+
+    return 0
+
+
 results = {}
 
-for level in levels:
-    filename = f'vocabulary-data-{level}.json'
-    path = os.path.join(base_path, filename)
-    try:
-        with open(path, encoding='utf-8') as f:
-            data = json.load(f)
-            count = len(data['vocabulary'])
-            results[level] = count
-            total += count
-    except Exception as e:
-        results[level] = f'Error: {e}'
+for file in os.listdir(base_path):
 
-for level in levels:
-    print(f'{level}: {results[level]}')
-print(f'Total palabras: {total}')
+    if file.endswith(".json"):
+
+        path = os.path.join(base_path, file)
+
+        try:
+            with open(path, encoding="utf-8") as f:
+                data = json.load(f)
+
+            count = count_items(data)
+
+            results[file] = count
+            total_items += count
+
+        except Exception as e:
+            results[file] = f"Error: {e}"
+
+
+print("\nRESUMEN DE CONTENIDO\n")
+
+for file, count in sorted(results.items()):
+    print(f"{file:35} -> {count}")
+
+print("\nTOTAL ELEMENTOS:", total_items)

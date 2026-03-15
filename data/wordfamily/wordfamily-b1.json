@@ -1,0 +1,7 @@
+[
+  {"root": "analysis", "noun": "analysis", "verb": "analyze", "adj": "analytical", "adv": "analytically"},
+  {"root": "appreciation", "noun": "appreciation", "verb": "appreciate", "adj": "appreciative", "adv": "appreciatively"},
+  {"root": "assumption", "noun": "assumption", "verb": "assume", "adj": "assumable", "adv": "null"},
+  {"root": "benefit", "noun": "benefit", "verb": "benefit", "adj": "beneficial", "adv": "beneficially"},
+  {"root": "challenge", "noun": "challenge", "verb": "challenge", "adj": "challenging", "adv": "null"}
+]

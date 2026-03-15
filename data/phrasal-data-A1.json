@@ -10,8 +10,8 @@
     ],
     "level": "A1",
     "enriched": true,
-    "last_update": "2026-03-04T00:00:00.000Z",
-    "changelog": "v2.1: Added 10 essential A1 phrasal verbs: get on/off, go back, come back, look for, get in/out, clean up, help out, eat out, wait for. Fixed 'cut down' category (too advanced for A1 core). Improved examples for natural daily use."
+    "last_update": "2026-03-13T00:00:00.000Z",
+    "changelog": "v2.2: Added/normalized core A1 phrasal verbs for daily classroom use and fixed get up variants (gets up, got up, getting up). Metadata totals synchronized."
   },
   "taxonomy": {
     "categories": [
@@ -64,8 +64,9 @@
       "base": "get up",
       "variants": [
         "get up",
-        "get down",
-        "gets up"
+        "gets up",
+        "got up",
+        "getting up"
       ],
       "examples": [
         "I get up at 7 o'clock every morning.",

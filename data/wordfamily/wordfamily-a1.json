@@ -1,0 +1,18 @@
+[
+  {"root": "create", "noun": "creation", "verb": "create", "adj": "creative", "adv": "creatively"},
+  {"root": "beauty", "noun": "beauty", "verb": "beautify", "adj": "beautiful", "adv": "beautifully"},
+  {"root": "care", "noun": "care", "verb": "care", "adj": "careful", "adv": "carefully"},
+  {"root": "decision", "noun": "decision", "verb": "decide", "adj": "decisive", "adv": "decisively"},
+  {"root": "difference", "noun": "difference", "verb": "differ", "adj": "different", "adv": "differently"},
+  {"root": "education", "noun": "education", "verb": "educate", "adj": "educational", "adv": "educationally"},
+  {"root": "happiness", "noun": "happiness", "verb": "null", "adj": "happy", "adv": "happily"},
+  {"root": "help", "noun": "help", "verb": "help", "adj": "helpful", "adv": "helpfully"},
+  {"root": "hope", "noun": "hope", "verb": "hope", "adj": "hopeful", "adv": "hopefully"},
+  {"root": "music", "noun": "music", "verb": "null", "adj": "musical", "adv": "musically"},
+  {"root": "nature", "noun": "nature", "verb": "null", "adj": "natural", "adv": "naturally"},
+  {"root": "peace", "noun": "peace", "verb": "null", "adj": "peaceful", "adv": "peacefully"},
+  {"root": "quick", "noun": "quickness", "verb": "quicken", "adj": "quick", "adv": "quickly"},
+  {"root": "quiet", "noun": "quiet", "verb": "quiet", "adj": "quiet", "adv": "quietly"},
+  {"root": "success", "noun": "success", "verb": "succeed", "adj": "successful", "adv": "successfully"},
+  {"root": "use", "noun": "use", "verb": "use", "adj": "useful", "adv": "usefully"}
+]

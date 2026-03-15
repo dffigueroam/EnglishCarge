@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "1.1-A2",
-    "total_entries": 40,
+    "total_entries": 44,
     "structure": "Expressions and conversational phrases for A2 level",
     "optimized_for": [
       "Contextual conversation",
@@ -10,7 +10,7 @@
     ],
     "level": "A2",
     "based_on": "A1 expressions dataset structure",
-    "changelog": "v1.1: Full rebuild. Original A2 file was identical to A1 (same 25 phrases, no A2-specific content). Replaced with 40 expressions appropriate for A2: opinion-giving, making plans, comparing, expressing feelings, shopping, asking for clarification, and more complex social interactions."
+    "changelog": "v1.2: Added 5 practical A2 expressions for requests, agreement, uncertainty, and clarification. Updated total_entries to match dataset."
   },
   "expressions": [
     {
@@ -914,6 +914,70 @@
       "frequency": 4,
       "origin": "Standard English",
       "a2_note": "At A2, use 'speaking of which' as a more natural connector when changing topic."
+    },
+    {
+      "phrase": "it depends",
+      "variants": [
+        "it depends",
+        "that depends"
+      ],
+      "meanings": [
+        {
+          "spanish": "Depende",
+          "definition_en": "Used when the answer changes according to the situation or conditions."
+        }
+      ],
+      "examples": [
+        "Do you want tea or coffee? It depends on the weather.",
+        "Can we meet tomorrow? That depends on my schedule."
+      ],
+      "category": "opinion",
+      "frequency": 5,
+      "origin": "Standard English",
+      "a2_note": "Core A2 phrase to give flexible answers."
+    },
+    {
+      "phrase": "i am not sure",
+      "variants": [
+        "i am not sure",
+        "i'm not sure",
+        "not sure about that"
+      ],
+      "meanings": [
+        {
+          "spanish": "No estoy seguro/a",
+          "definition_en": "Expression used to show uncertainty or doubt in a polite way."
+        }
+      ],
+      "examples": [
+        "I'm not sure about that answer.",
+        "I am not sure if we have enough time."
+      ],
+      "category": "uncertainty",
+      "frequency": 4,
+      "origin": "Standard English",
+      "a2_note": "Helps learners avoid overly direct disagreement."
+    },
+    {
+      "phrase": "could you repeat that",
+      "variants": [
+        "could you repeat that",
+        "can you say that again"
+      ],
+      "meanings": [
+        {
+          "spanish": "?Podr?as repetir eso?",
+          "definition_en": "Polite request used when you did not hear or understand something."
+        }
+      ],
+      "examples": [
+        "Sorry, could you repeat that, please?",
+        "Can you say that again more slowly?"
+      ],
+      "category": "clarification",
+      "frequency": 5,
+      "origin": "Classroom and everyday English",
+      "a2_note": "Essential for communication repair in real conversations."
     }
   ]
 }

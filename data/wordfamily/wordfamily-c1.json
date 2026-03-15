@@ -1,0 +1,7 @@
+[
+  {"root": "distinction", "noun": "distinction", "verb": "distinguish", "adj": "distinctive", "adv": "distinctively"},
+  {"root": "evaluation", "noun": "evaluation", "verb": "evaluate", "adj": "evaluative", "adv": "evaluatively"},
+  {"root": "explanation", "noun": "explanation", "verb": "explain", "adj": "explanatory", "adv": "null"},
+  {"root": "identification", "noun": "identification", "verb": "identify", "adj": "identifiable", "adv": "identifiably"},
+  {"root": "interpretation", "noun": "interpretation", "verb": "interpret", "adj": "interpretative", "adv": "interpretatively"}
+]

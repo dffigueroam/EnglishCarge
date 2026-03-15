@@ -3,15 +3,27 @@
     "version": "2.0-C1",
     "total_entries": 50,
     "structure": "Advanced idiomatic expressions and fixed phrases for C1 level",
-    "optimized_for": ["Academic writing", "Professional speech", "Critical discourse", "Formal argumentation"],
+    "optimized_for": [
+      "Academic writing",
+      "Professional speech",
+      "Critical discourse",
+      "Formal argumentation"
+    ],
     "level": "C1",
     "notes": "All expressions reflect authentic C1 communicative needs: complex discourse markers, hedging language, stance phrases, academic connectors, and sophisticated conversational idioms."
   },
   "taxonomy": {
     "categories": [
-      "discourse_markers", "hedging", "concession", "emphasis",
-      "stance", "academic_connectors", "argumentation", "idiomatic_formal",
-      "register_shifting", "evaluation"
+      "discourse_markers",
+      "hedging",
+      "concession",
+      "emphasis",
+      "stance",
+      "academic_connectors",
+      "argumentation",
+      "idiomatic_formal",
+      "register_shifting",
+      "evaluation"
     ],
     "register_levels": {
       "formal": "Academic papers, official reports, professional documents",
@@ -20,33 +32,40 @@
     }
   },
   "expressions": [
-          "id": "expr_000_scorch",
-          "phrase": "scorch",
-          "variants": ["scorch", "scorched", "scorching"],
-          "meanings": [
-            {
-              "spanish": "quemar superficialmente / abrasar",
-              "definition_en": "To burn the surface of something with heat, or to cause intense heat damage. Also used figuratively for harsh criticism or intense speed."
-            }
-          ],
-          "examples": [
-            "The sun can scorch the grass in summer.",
-            "He delivered a scorching critique of the policy.",
-            "The car scorched down the highway at incredible speed."
-          ],
-          "category": "idiomatic_formal",
-          "register": "neutral",
-          "frequency": 3,
-          "common_context": "Describing heat, speed, or harsh criticism",
-          "confusion_risk": "Not always literal; can refer to emotional or figurative intensity.",
-          "origin": "Middle English 'scorchen' (to burn superficially)",
-          "level": "B2"
-        },
-        // ...existing code...
+    {
+      "id": "expr_000_scorch",
+      "phrase": "scorch",
+      "variants": [
+        "scorch",
+        "scorched",
+        "scorching"
+      ],
+      "meanings": [
+        {
+          "spanish": "quemar superficialmente / abrasar",
+          "definition_en": "To burn the surface of something with heat, or to cause intense heat damage. Also used figuratively for harsh criticism or intense speed."
+        }
+      ],
+      "examples": [
+        "The sun can scorch the grass in summer.",
+        "He delivered a scorching critique of the policy.",
+        "The car scorched down the highway at incredible speed."
+      ],
+      "category": "idiomatic_formal",
+      "register": "neutral",
+      "frequency": 3,
+      "common_context": "Describing heat, speed, or harsh criticism",
+      "confusion_risk": "Not always literal; can refer to emotional or figurative intensity.",
+      "origin": "Middle English 'scorchen' (to burn superficially)",
+      "level": "B2"
+    },
     {
       "id": "expr_000_buzz",
       "phrase": "get a buzz off",
-      "variants": ["get a buzz off", "get a buzz from"],
+      "variants": [
+        "get a buzz off",
+        "get a buzz from"
+      ],
       "meanings": [
         {
           "spanish": "Sentir emoción o placer por algo (especialmente por una actividad, bebida, etc.)",
@@ -68,7 +87,10 @@
     {
       "id": "expr_001",
       "phrase": "by the same token",
-      "variants": ["by the same token", "by that same logic"],
+      "variants": [
+        "by the same token",
+        "by that same logic"
+      ],
       "meanings": [
         {
           "spanish": "Del mismo modo / Con la misma lógica",
@@ -89,7 +111,11 @@
     {
       "id": "expr_002",
       "phrase": "bear in mind",
-      "variants": ["bear in mind", "keep in mind", "bear this in mind"],
+      "variants": [
+        "bear in mind",
+        "keep in mind",
+        "bear this in mind"
+      ],
       "meanings": [
         {
           "spanish": "Tener en cuenta / Considerar",
@@ -110,7 +136,10 @@
     {
       "id": "expr_003",
       "phrase": "in light of",
-      "variants": ["in light of", "in the light of"],
+      "variants": [
+        "in light of",
+        "in the light of"
+      ],
       "meanings": [
         {
           "spanish": "A la luz de / Teniendo en cuenta",
@@ -131,7 +160,11 @@
     {
       "id": "expr_004",
       "phrase": "on the grounds that",
-      "variants": ["on the grounds that", "on what grounds", "on the basis that"],
+      "variants": [
+        "on the grounds that",
+        "on what grounds",
+        "on the basis that"
+      ],
       "meanings": [
         {
           "spanish": "Con el argumento de que / Bajo el fundamento de que",
@@ -152,7 +185,10 @@
     {
       "id": "expr_005",
       "phrase": "it goes without saying",
-      "variants": ["it goes without saying", "needless to say"],
+      "variants": [
+        "it goes without saying",
+        "needless to say"
+      ],
       "meanings": [
         {
           "spanish": "Huelga decir / Es obvio que",
@@ -173,7 +209,11 @@
     {
       "id": "expr_006",
       "phrase": "to a large extent",
-      "variants": ["to a large extent", "to a great extent", "to a considerable extent"],
+      "variants": [
+        "to a large extent",
+        "to a great extent",
+        "to a considerable extent"
+      ],
       "meanings": [
         {
           "spanish": "En gran medida",
@@ -194,7 +234,11 @@
     {
       "id": "expr_007",
       "phrase": "far from",
-      "variants": ["far from", "far from being", "far from clear"],
+      "variants": [
+        "far from",
+        "far from being",
+        "far from clear"
+      ],
       "meanings": [
         {
           "spanish": "Lejos de / Todo lo contrario",
@@ -215,7 +259,11 @@
     {
       "id": "expr_008",
       "phrase": "as it stands",
-      "variants": ["as it stands", "as things stand", "as the situation stands"],
+      "variants": [
+        "as it stands",
+        "as things stand",
+        "as the situation stands"
+      ],
       "meanings": [
         {
           "spanish": "Tal como están las cosas / En el estado actual",
@@ -236,7 +284,11 @@
     {
       "id": "expr_009",
       "phrase": "with the benefit of hindsight",
-      "variants": ["with the benefit of hindsight", "in hindsight", "with hindsight"],
+      "variants": [
+        "with the benefit of hindsight",
+        "in hindsight",
+        "with hindsight"
+      ],
       "meanings": [
         {
           "spanish": "A posteriori / Con la perspectiva del tiempo",
@@ -257,7 +309,11 @@
     {
       "id": "expr_010",
       "phrase": "under scrutiny",
-      "variants": ["under scrutiny", "come under scrutiny", "subject to scrutiny"],
+      "variants": [
+        "under scrutiny",
+        "come under scrutiny",
+        "subject to scrutiny"
+      ],
       "meanings": [
         {
           "spanish": "Bajo escrutinio / Sujeto a examen riguroso",
@@ -278,7 +334,10 @@
     {
       "id": "expr_011",
       "phrase": "take something with a grain of salt",
-      "variants": ["take it with a grain of salt", "take that with a pinch of salt"],
+      "variants": [
+        "take it with a grain of salt",
+        "take that with a pinch of salt"
+      ],
       "meanings": [
         {
           "spanish": "Tomar algo con escepticismo / No creer algo al pie de la letra",
@@ -299,7 +358,10 @@
     {
       "id": "expr_012",
       "phrase": "at face value",
-      "variants": ["at face value", "take at face value"],
+      "variants": [
+        "at face value",
+        "take at face value"
+      ],
       "meanings": [
         {
           "spanish": "Literalmente / Por su valor aparente",
@@ -320,7 +382,10 @@
     {
       "id": "expr_013",
       "phrase": "by all accounts",
-      "variants": ["by all accounts", "by most accounts"],
+      "variants": [
+        "by all accounts",
+        "by most accounts"
+      ],
       "meanings": [
         {
           "spanish": "Según todos los indicios / Al parecer",
@@ -341,7 +406,11 @@
     {
       "id": "expr_014",
       "phrase": "to no avail",
-      "variants": ["to no avail", "of no avail", "without avail"],
+      "variants": [
+        "to no avail",
+        "of no avail",
+        "without avail"
+      ],
       "meanings": [
         {
           "spanish": "En vano / Sin resultado",
@@ -362,7 +431,10 @@
     {
       "id": "expr_015",
       "phrase": "in the wake of",
-      "variants": ["in the wake of", "following in the wake of"],
+      "variants": [
+        "in the wake of",
+        "following in the wake of"
+      ],
       "meanings": [
         {
           "spanish": "A raíz de / Tras / En la estela de",
@@ -383,7 +455,11 @@
     {
       "id": "expr_016",
       "phrase": "it remains to be seen",
-      "variants": ["it remains to be seen", "it has yet to be seen", "time will tell"],
+      "variants": [
+        "it remains to be seen",
+        "it has yet to be seen",
+        "time will tell"
+      ],
       "meanings": [
         {
           "spanish": "Queda por verse / Está por verse",
@@ -404,7 +480,11 @@
     {
       "id": "expr_017",
       "phrase": "as a rule",
-      "variants": ["as a rule", "as a general rule", "as a rule of thumb"],
+      "variants": [
+        "as a rule",
+        "as a general rule",
+        "as a rule of thumb"
+      ],
       "meanings": [
         {
           "spanish": "Por regla general / Generalmente",
@@ -425,7 +505,11 @@
     {
       "id": "expr_018",
       "phrase": "out of proportion",
-      "variants": ["out of proportion", "disproportionate to", "blown out of proportion"],
+      "variants": [
+        "out of proportion",
+        "disproportionate to",
+        "blown out of proportion"
+      ],
       "meanings": [
         {
           "spanish": "Desproporcionado / Exagerado",
@@ -446,7 +530,11 @@
     {
       "id": "expr_019",
       "phrase": "to that end",
-      "variants": ["to that end", "to this end", "to these ends"],
+      "variants": [
+        "to that end",
+        "to this end",
+        "to these ends"
+      ],
       "meanings": [
         {
           "spanish": "Con ese fin / Para ese propósito",
@@ -467,7 +555,11 @@
     {
       "id": "expr_020",
       "phrase": "in stark contrast",
-      "variants": ["in stark contrast", "in sharp contrast", "in stark contrast to"],
+      "variants": [
+        "in stark contrast",
+        "in sharp contrast",
+        "in stark contrast to"
+      ],
       "meanings": [
         {
           "spanish": "En marcado contraste / En contraste total",
@@ -488,7 +580,11 @@
     {
       "id": "expr_021",
       "phrase": "serve as a case in point",
-      "variants": ["serve as a case in point", "as a case in point", "be a case in point"],
+      "variants": [
+        "serve as a case in point",
+        "as a case in point",
+        "be a case in point"
+      ],
       "meanings": [
         {
           "spanish": "Servir como ejemplo ilustrativo / Ser un ejemplo del caso",
@@ -509,7 +605,10 @@
     {
       "id": "expr_022",
       "phrase": "in the absence of",
-      "variants": ["in the absence of", "absent any"],
+      "variants": [
+        "in the absence of",
+        "absent any"
+      ],
       "meanings": [
         {
           "spanish": "A falta de / En ausencia de",
@@ -530,7 +629,10 @@
     {
       "id": "expr_023",
       "phrase": "lend credence to",
-      "variants": ["lend credence to", "give credence to"],
+      "variants": [
+        "lend credence to",
+        "give credence to"
+      ],
       "meanings": [
         {
           "spanish": "Dar credibilidad a / Avalar",
@@ -551,7 +653,10 @@
     {
       "id": "expr_024",
       "phrase": "at the expense of",
-      "variants": ["at the expense of", "to the detriment of"],
+      "variants": [
+        "at the expense of",
+        "to the detriment of"
+      ],
       "meanings": [
         {
           "spanish": "A expensas de / En detrimento de",
@@ -572,7 +677,11 @@
     {
       "id": "expr_025",
       "phrase": "by no means",
-      "variants": ["by no means", "by no means certain", "in no way"],
+      "variants": [
+        "by no means",
+        "by no means certain",
+        "in no way"
+      ],
       "meanings": [
         {
           "spanish": "De ninguna manera / En absoluto",
@@ -593,7 +702,11 @@
     {
       "id": "expr_026",
       "phrase": "strike a balance",
-      "variants": ["strike a balance", "achieve a balance", "find a balance"],
+      "variants": [
+        "strike a balance",
+        "achieve a balance",
+        "find a balance"
+      ],
       "meanings": [
         {
           "spanish": "Encontrar el equilibrio / Lograr un balance",
@@ -614,7 +727,11 @@
     {
       "id": "expr_027",
       "phrase": "above all",
-      "variants": ["above all", "above all else", "most importantly of all"],
+      "variants": [
+        "above all",
+        "above all else",
+        "most importantly of all"
+      ],
       "meanings": [
         {
           "spanish": "Sobre todo / Ante todo",
@@ -635,7 +752,11 @@
     {
       "id": "expr_028",
       "phrase": "in tandem with",
-      "variants": ["in tandem with", "alongside", "in conjunction with"],
+      "variants": [
+        "in tandem with",
+        "alongside",
+        "in conjunction with"
+      ],
       "meanings": [
         {
           "spanish": "En paralelo con / Conjuntamente con",
@@ -656,7 +777,10 @@
     {
       "id": "expr_029",
       "phrase": "fall prey to",
-      "variants": ["fall prey to", "fall victim to"],
+      "variants": [
+        "fall prey to",
+        "fall victim to"
+      ],
       "meanings": [
         {
           "spanish": "Ser víctima de / Caer en",
@@ -677,7 +801,11 @@
     {
       "id": "expr_030",
       "phrase": "hold true",
-      "variants": ["hold true", "remain true", "hold valid"],
+      "variants": [
+        "hold true",
+        "remain true",
+        "hold valid"
+      ],
       "meanings": [
         {
           "spanish": "Seguir siendo válido / Mantenerse cierto",
@@ -698,7 +826,11 @@
     {
       "id": "expr_031",
       "phrase": "shed light on",
-      "variants": ["shed light on", "cast light on", "throw light on"],
+      "variants": [
+        "shed light on",
+        "cast light on",
+        "throw light on"
+      ],
       "meanings": [
         {
           "spanish": "Arrojar luz sobre / Esclarecer",
@@ -719,7 +851,11 @@
     {
       "id": "expr_032",
       "phrase": "on the assumption that",
-      "variants": ["on the assumption that", "assuming that", "on the premise that"],
+      "variants": [
+        "on the assumption that",
+        "assuming that",
+        "on the premise that"
+      ],
       "meanings": [
         {
           "spanish": "Bajo el supuesto de que / Asumiendo que",
@@ -740,7 +876,11 @@
     {
       "id": "expr_033",
       "phrase": "more often than not",
-      "variants": ["more often than not", "in most cases", "as often as not"],
+      "variants": [
+        "more often than not",
+        "in most cases",
+        "as often as not"
+      ],
       "meanings": [
         {
           "spanish": "La mayoría de las veces / En la mayoría de los casos",
@@ -761,7 +901,10 @@
     {
       "id": "expr_034",
       "phrase": "against the backdrop of",
-      "variants": ["against the backdrop of", "set against the background of"],
+      "variants": [
+        "against the backdrop of",
+        "set against the background of"
+      ],
       "meanings": [
         {
           "spanish": "En el contexto de / Sobre el telón de fondo de",
@@ -782,7 +925,11 @@
     {
       "id": "expr_035",
       "phrase": "at stake",
-      "variants": ["at stake", "what is at stake", "with so much at stake"],
+      "variants": [
+        "at stake",
+        "what is at stake",
+        "with so much at stake"
+      ],
       "meanings": [
         {
           "spanish": "En juego / Lo que está en cuestión",
@@ -803,7 +950,11 @@
     {
       "id": "expr_036",
       "phrase": "call into question",
-      "variants": ["call into question", "bring into question", "raise questions about"],
+      "variants": [
+        "call into question",
+        "bring into question",
+        "raise questions about"
+      ],
       "meanings": [
         {
           "spanish": "Poner en duda / Cuestionar",
@@ -824,7 +975,11 @@
     {
       "id": "expr_037",
       "phrase": "without exception",
-      "variants": ["without exception", "with no exception", "across the board"],
+      "variants": [
+        "without exception",
+        "with no exception",
+        "across the board"
+      ],
       "meanings": [
         {
           "spanish": "Sin excepción / En todos los casos",
@@ -845,7 +1000,11 @@
     {
       "id": "expr_038",
       "phrase": "compound the problem",
-      "variants": ["compound the problem", "compound the issue", "compound the effect"],
+      "variants": [
+        "compound the problem",
+        "compound the issue",
+        "compound the effect"
+      ],
       "meanings": [
         {
           "spanish": "Agravar el problema / Complicar la situación",
@@ -866,7 +1025,11 @@
     {
       "id": "expr_039",
       "phrase": "draw a conclusion",
-      "variants": ["draw a conclusion", "reach a conclusion", "arrive at a conclusion"],
+      "variants": [
+        "draw a conclusion",
+        "reach a conclusion",
+        "arrive at a conclusion"
+      ],
       "meanings": [
         {
           "spanish": "Llegar a una conclusión / Extraer una conclusión",
@@ -887,7 +1050,10 @@
     {
       "id": "expr_040",
       "phrase": "take a toll on",
-      "variants": ["take a toll on", "take its toll on"],
+      "variants": [
+        "take a toll on",
+        "take its toll on"
+      ],
       "meanings": [
         {
           "spanish": "Hacer mella en / Cobrar un precio / Desgastar",
@@ -908,7 +1074,11 @@
     {
       "id": "expr_041",
       "phrase": "push the boundaries",
-      "variants": ["push the boundaries", "push boundaries", "push the envelope"],
+      "variants": [
+        "push the boundaries",
+        "push boundaries",
+        "push the envelope"
+      ],
       "meanings": [
         {
           "spanish": "Ampliar los límites / Llevar al límite / Innovar más allá de lo establecido",
@@ -929,7 +1099,11 @@
     {
       "id": "expr_042",
       "phrase": "come to fruition",
-      "variants": ["come to fruition", "bear fruit", "come to pass"],
+      "variants": [
+        "come to fruition",
+        "bear fruit",
+        "come to pass"
+      ],
       "meanings": [
         {
           "spanish": "Hacerse realidad / Dar fruto / Materializarse",
@@ -950,7 +1124,10 @@
     {
       "id": "expr_043",
       "phrase": "in no uncertain terms",
-      "variants": ["in no uncertain terms", "in unambiguous terms"],
+      "variants": [
+        "in no uncertain terms",
+        "in unambiguous terms"
+      ],
       "meanings": [
         {
           "spanish": "Sin rodeos / De manera inequívoca / Claramente",
@@ -971,7 +1148,11 @@
     {
       "id": "expr_044",
       "phrase": "bridge the gap",
-      "variants": ["bridge the gap", "close the gap", "narrow the gap"],
+      "variants": [
+        "bridge the gap",
+        "close the gap",
+        "narrow the gap"
+      ],
       "meanings": [
         {
           "spanish": "Cerrar la brecha / Salvar la distancia",
@@ -992,7 +1173,10 @@
     {
       "id": "expr_045",
       "phrase": "go hand in hand",
-      "variants": ["go hand in hand", "go hand in hand with"],
+      "variants": [
+        "go hand in hand",
+        "go hand in hand with"
+      ],
       "meanings": [
         {
           "spanish": "Ir de la mano / Estar estrechamente vinculado",
@@ -1013,7 +1197,10 @@
     {
       "id": "expr_046",
       "phrase": "under the guise of",
-      "variants": ["under the guise of", "under the pretence of"],
+      "variants": [
+        "under the guise of",
+        "under the pretence of"
+      ],
       "meanings": [
         {
           "spanish": "Con el pretexto de / Bajo el disfraz de",
@@ -1034,7 +1221,11 @@
     {
       "id": "expr_047",
       "phrase": "on closer examination",
-      "variants": ["on closer examination", "on closer inspection", "under closer scrutiny"],
+      "variants": [
+        "on closer examination",
+        "on closer inspection",
+        "under closer scrutiny"
+      ],
       "meanings": [
         {
           "spanish": "Al examinarlo más de cerca / Analizándolo más a fondo",
@@ -1055,7 +1246,10 @@
     {
       "id": "expr_048",
       "phrase": "make inroads into",
-      "variants": ["make inroads into", "make significant inroads into"],
+      "variants": [
+        "make inroads into",
+        "make significant inroads into"
+      ],
       "meanings": [
         {
           "spanish": "Hacer avances en / Adentrarse en / Penetrar en",
@@ -1076,7 +1270,11 @@
     {
       "id": "expr_049",
       "phrase": "at odds with",
-      "variants": ["at odds with", "in conflict with", "out of step with"],
+      "variants": [
+        "at odds with",
+        "in conflict with",
+        "out of step with"
+      ],
       "meanings": [
         {
           "spanish": "En contradicción con / En conflicto con",
@@ -1097,7 +1295,11 @@
     {
       "id": "expr_050",
       "phrase": "contingent on",
-      "variants": ["contingent on", "contingent upon", "dependent on whether"],
+      "variants": [
+        "contingent on",
+        "contingent upon",
+        "dependent on whether"
+      ],
       "meanings": [
         {
           "spanish": "Supeditado a / Condicionado a",

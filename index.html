@@ -245,7 +245,7 @@
           </div>
         </div>
         <textarea id="wf_example" placeholder="Ejemplo manual (se guarda en el contenido del item 9)" style="margin-bottom:8px;min-height:64px;"></textarea>
-        <button type="button" id="btnAddWF">Agregar</button>
+        <button type="button" id="btnAddWF" disabled="false">Agregar</button>
         <div id="wfList"></div>
       </div>
       <!-- 10. Resumen Automático -->
@@ -383,6 +383,21 @@
 <script>
 // ============ TODO EL CÓDIGO DENTRO DE DOMContentLoaded ============
 document.addEventListener('DOMContentLoaded', function() {
+    // Completa los campos vacíos de Word Family con "null"
+    function completeWordFamilySchemaWithNulls() {
+      if (wfNoun && !wfNoun.value.trim()) wfNoun.value = "null";
+      if (wfNounCtx && !wfNounCtx.value.trim()) wfNounCtx.value = "null";
+      if (wfNounMean && !wfNounMean.value.trim()) wfNounMean.value = "null";
+      if (wfVerb && !wfVerb.value.trim()) wfVerb.value = "null";
+      if (wfVerbCtx && !wfVerbCtx.value.trim()) wfVerbCtx.value = "null";
+      if (wfVerbMean && !wfVerbMean.value.trim()) wfVerbMean.value = "null";
+      if (wfAdj && !wfAdj.value.trim()) wfAdj.value = "null";
+      if (wfAdjCtx && !wfAdjCtx.value.trim()) wfAdjCtx.value = "null";
+      if (wfAdjMean && !wfAdjMean.value.trim()) wfAdjMean.value = "null";
+      if (wfAdv && !wfAdv.value.trim()) wfAdv.value = "null";
+      if (wfAdvCtx && !wfAdvCtx.value.trim()) wfAdvCtx.value = "null";
+      if (wfAdvMean && !wfAdvMean.value.trim()) wfAdvMean.value = "null";
+    }
   
   console.log('🔵 DOM cargado. Verificando exporter.js...');
   console.log('🔍 typeof window.exportContent:', typeof window.exportContent);
@@ -390,6 +405,16 @@ document.addEventListener('DOMContentLoaded', function() {
   // Variables globales (accesibles para exporter.js)
   window.phrases = [];
   window.vocabItems = [];
+
+  // Función utilitaria para normalizar valores o devolver "null" si vacío
+  function normalizeOrNull(val) {
+    if (typeof val === "string") {
+      const trimmed = val.trim();
+      return trimmed === "" ? "null" : trimmed;
+    }
+    if (val == null) return "null";
+    return val;
+  }
 
   function formatTemplateDate(date) {
     return new Intl.DateTimeFormat('es-ES', {
@@ -816,7 +841,8 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   }
 
-  // 9️⃣ Word Family: autocompletar desde verb-tenses.json
+
+  // 9️⃣ Word Family: autocompletar desde wordfamily-{level}.json
   const wfRoot = document.getElementById("wf_root");
   const wfNoun = document.getElementById("wf_noun");
   const wfNounCtx = document.getElementById("wf_noun_ctx");
@@ -830,44 +856,703 @@ document.addEventListener('DOMContentLoaded', function() {
   const wfAdv = document.getElementById("wf_adv");
   const wfAdvCtx = document.getElementById("wf_adv_ctx");
   const wfAdvMean = document.getElementById("wf_adv_mean");
+  const btnAddWF = document.getElementById("btnAddWF");
+  // Habilitar el botón 'Agregar' cuando hay datos en wfRoot
+  if (wfRoot && btnAddWF) {
+    wfRoot.addEventListener("input", function() {
+      btnAddWF.disabled = !this.value.trim();
+    });
+    btnAddWF.disabled = !wfRoot.value.trim();
+  }
   const wfExample = document.getElementById("wf_example");
   const wfStatus = document.getElementById("wfStatus");
 
-  function normalizeOrNull(value) {
-    return (value || "").trim() || "null";
+  let wordFamilyBase = [];
+
+  async function loadWordFamilyData(level) {
+    const file = `./data/wordfamily/wordfamily-${level.toLowerCase()}.json`;
+    try {
+      const response = await fetch(file);
+      if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+      wordFamilyBase = await response.json();
+      window.wordFamilyBase = wordFamilyBase;
+      if (wfStatus) {
+        wfStatus.textContent = `✔ Word family cargada para nivel ${level}`;
+        wfStatus.style.color = '#0b5fff';
+      }
+    } catch (error) {
+      wordFamilyBase = [];
+      window.wordFamilyBase = wordFamilyBase;
+      if (wfStatus) {
+        wfStatus.textContent = `✖ Error cargando wordfamily para nivel ${level}`;
+        wfStatus.style.color = '#b30000';
+      }
+    }
   }
 
-  function findVerbByAnyForm(word, level) {
-    if (!verbTenseBase || !Array.isArray(verbTenseBase.verbs)) return null;
-    const search = (word || '').toLowerCase().trim();
-    const selectedLevel = level || 'A1';
-
-    return verbTenseBase.verbs.find(entry => {
-      const present = (entry.present || '').toLowerCase();
-      const past = (entry.past || '').toLowerCase();
-      const participle = (entry.participle || '').toLowerCase();
-      const levelMatch = !Array.isArray(entry.levels) || entry.levels.includes(selectedLevel);
-      return levelMatch && (present === search || past === search || participle === search);
-    }) || null;
+  function findWordFamilyByRoot(root) {
+    if (!wordFamilyBase || !Array.isArray(wordFamilyBase)) return null;
+    const search = (root || '').toLowerCase().trim();
+    return wordFamilyBase.find(entry => (entry.root || '').toLowerCase() === search) || null;
   }
 
-  function completeWordFamilySchemaWithNulls() {
-    if (wfNoun) wfNoun.value = normalizeOrNull(wfNoun.value);
-    if (wfVerb) wfVerb.value = normalizeOrNull(wfVerb.value);
-    if (wfAdj) wfAdj.value = normalizeOrNull(wfAdj.value);
-    if (wfAdv) wfAdv.value = normalizeOrNull(wfAdv.value);
+  function applyWordFamilyEntry(entry) {
+    if (!entry) return;
+    if (wfRoot) wfRoot.value = entry.root || "";
+    if (wfNoun) wfNoun.value = entry.noun || "";
+    if (wfVerb) wfVerb.value = entry.verb || "";
+    if (wfAdj) wfAdj.value = entry.adj || "";
+    if (wfAdv) wfAdv.value = entry.adv || "";
+    // Traer contexto y significado de la data si existen
+    if (wfNounCtx) wfNounCtx.value = entry.nounCtx || "";
+    if (wfNounMean) wfNounMean.value = entry.nounMean || "";
+    if (wfVerbCtx) wfVerbCtx.value = entry.verbCtx || "";
+    if (wfVerbMean) wfVerbMean.value = entry.verbMean || "";
+    if (wfAdjCtx) wfAdjCtx.value = entry.adjCtx || "";
+    if (wfAdjMean) wfAdjMean.value = entry.adjMean || "";
+    if (wfAdvCtx) wfAdvCtx.value = entry.advCtx || "";
+    if (wfAdvMean) wfAdvMean.value = entry.advMean || "";
+  }
 
-    if (wfNounCtx) wfNounCtx.value = normalizeOrNull(wfNounCtx.value);
-    if (wfNounMean) wfNounMean.value = normalizeOrNull(wfNounMean.value);
-    if (wfVerbCtx) wfVerbCtx.value = normalizeOrNull(wfVerbCtx.value);
-    if (wfVerbMean) wfVerbMean.value = normalizeOrNull(wfVerbMean.value);
-    if (wfAdjCtx) wfAdjCtx.value = normalizeOrNull(wfAdjCtx.value);
-    if (wfAdjMean) wfAdjMean.value = normalizeOrNull(wfAdjMean.value);
-    if (wfAdvCtx) wfAdvCtx.value = normalizeOrNull(wfAdvCtx.value);
-    if (wfAdvMean) wfAdvMean.value = normalizeOrNull(wfAdvMean.value);
+  // Cargar datos al cambiar el nivel
+  if (levelSelect) {
+    levelSelect.addEventListener("change", function() {
+      loadWordFamilyData(this.value);
+    });
+    // Cargar al inicio
+    loadWordFamilyData(levelSelect.value);
+  }
+
+  // Autocompletar Word Family al cambiar raíz
+  if (wfRoot) {
+    wfRoot.addEventListener("change", function() {
+      if (this.value.trim()) {
+        const entry = findWordFamilyByRoot(this.value);
+        if (entry) {
+          applyWordFamilyEntry(entry);
+          if (wfStatus) {
+            wfStatus.textContent = `✔ Word family encontrada para raíz: ${entry.root}`;
+            wfStatus.style.color = '#0b5fff';
+          }
+        } else {
+          if (wfStatus) {
+            wfStatus.textContent = `✖ No se encontró word family para raíz: ${this.value}`;
+            wfStatus.style.color = '#b30000';
+          }
+        }
+      }
+    });
   }
 
   const wordFamilyPresets = {
+                act: {
+                  roots: ["act", "action", "activity", "active", "actively"],
+                  root: "act",
+                  noun: "action",
+                  nounCtx: "result",
+                  nounMean: "Acción",
+                  verb: "act",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Actuar",
+                  adj: "active",
+                  adjCtx: "quality",
+                  adjMean: "Que realiza acciones",
+                  adv: "actively",
+                  advCtx: "manner",
+                  advMean: "De forma activa"
+                },
+                believe: {
+                  roots: ["believe", "belief", "believable", "believably"],
+                  root: "believe",
+                  noun: "belief",
+                  nounCtx: "concept",
+                  nounMean: "Creencia",
+                  verb: "believe",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Creer",
+                  adj: "believable",
+                  adjCtx: "quality",
+                  adjMean: "Que se puede creer",
+                  adv: "believably",
+                  advCtx: "manner",
+                  advMean: "De manera creíble"
+                },
+                comfort: {
+                  roots: ["comfort", "comfortable", "comfortably", "comfort"],
+                  root: "comfort",
+                  noun: "comfort",
+                  nounCtx: "concept",
+                  nounMean: "Comodidad",
+                  verb: "comfort",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Consolar",
+                  adj: "comfortable",
+                  adjCtx: "quality",
+                  adjMean: "Que es cómodo",
+                  adv: "comfortably",
+                  advCtx: "manner",
+                  advMean: "De manera cómoda"
+                },
+                depend: {
+                  roots: ["depend", "dependence", "dependent"],
+                  root: "depend",
+                  noun: "dependence",
+                  nounCtx: "concept",
+                  nounMean: "Dependencia",
+                  verb: "depend",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Depender",
+                  adj: "dependent",
+                  adjCtx: "quality",
+                  adjMean: "Que depende",
+                  adv: "null",
+                  advCtx: "null",
+                  advMean: "null"
+                },
+                enjoy: {
+                  roots: ["enjoy", "enjoyment", "enjoyable", "enjoyably"],
+                  root: "enjoy",
+                  noun: "enjoyment",
+                  nounCtx: "concept",
+                  nounMean: "Disfrute",
+                  verb: "enjoy",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Disfrutar",
+                  adj: "enjoyable",
+                  adjCtx: "quality",
+                  adjMean: "Que se disfruta",
+                  adv: "enjoyably",
+                  advCtx: "manner",
+                  advMean: "De manera disfrutable"
+                },
+                excite: {
+                  roots: ["excite", "excitement", "exciting", "excited", "excitingly"],
+                  root: "excite",
+                  noun: "excitement",
+                  nounCtx: "concept",
+                  nounMean: "Emoción",
+                  verb: "excite",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Emocionar",
+                  adj: "exciting",
+                  adjCtx: "quality",
+                  adjMean: "Que emociona",
+                  adv: "excitingly",
+                  advCtx: "manner",
+                  advMean: "De manera emocionante"
+                },
+                finance: {
+                  roots: ["finance", "financial", "financially", "finance"],
+                  root: "finance",
+                  noun: "finance",
+                  nounCtx: "concept",
+                  nounMean: "Finanzas",
+                  verb: "finance",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Financiar",
+                  adj: "financial",
+                  adjCtx: "quality",
+                  adjMean: "Relacionado a finanzas",
+                  adv: "financially",
+                  advCtx: "manner",
+                  advMean: "De manera financiera"
+                },
+                identify: {
+                  roots: ["identify", "identity", "identifiable", "identifiably"],
+                  root: "identify",
+                  noun: "identity",
+                  nounCtx: "concept",
+                  nounMean: "Identidad",
+                  verb: "identify",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Identificar",
+                  adj: "identifiable",
+                  adjCtx: "quality",
+                  adjMean: "Que se puede identificar",
+                  adv: "identifiably",
+                  advCtx: "manner",
+                  advMean: "De manera identificable"
+                },
+                imagine: {
+                  roots: ["imagine", "imagination", "imaginative", "imaginatively"],
+                  root: "imagine",
+                  noun: "imagination",
+                  nounCtx: "concept",
+                  nounMean: "Imaginación",
+                  verb: "imagine",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Imaginar",
+                  adj: "imaginative",
+                  adjCtx: "quality",
+                  adjMean: "Que tiene imaginación",
+                  adv: "imaginatively",
+                  advCtx: "manner",
+                  advMean: "De manera imaginativa"
+                },
+                knowledge: {
+                  roots: ["knowledge", "know", "knowledgeable", "knowledgeably"],
+                  root: "knowledge",
+                  noun: "knowledge",
+                  nounCtx: "concept",
+                  nounMean: "Saber",
+                  verb: "know",
+                  verbCtx: "verbo_irregular",
+                  verbMean: "Saber",
+                  adj: "knowledgeable",
+                  adjCtx: "quality",
+                  adjMean: "Que sabe mucho",
+                  adv: "knowledgeably",
+                  advCtx: "manner",
+                  advMean: "De manera experta"
+                },
+                origin: {
+                  roots: ["origin", "originate", "original", "originally"],
+                  root: "origin",
+                  noun: "origin",
+                  nounCtx: "concept",
+                  nounMean: "Origen",
+                  verb: "originate",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Originar",
+                  adj: "original",
+                  adjCtx: "quality",
+                  adjMean: "Que es original",
+                  adv: "originally",
+                  advCtx: "manner",
+                  advMean: "De manera original"
+                },
+                perfect: {
+                  roots: ["perfect", "perfection", "perfectly", "perfect"],
+                  root: "perfect",
+                  noun: "perfection",
+                  nounCtx: "concept",
+                  nounMean: "Perfección",
+                  verb: "perfect",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Perfeccionar",
+                  adj: "perfect",
+                  adjCtx: "quality",
+                  adjMean: "Perfecto",
+                  adv: "perfectly",
+                  advCtx: "manner",
+                  advMean: "De manera perfecta"
+                },
+                produce: {
+                  roots: ["produce", "production", "productive", "productively"],
+                  root: "produce",
+                  noun: "production",
+                  nounCtx: "concept",
+                  nounMean: "Producción",
+                  verb: "produce",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Producir",
+                  adj: "productive",
+                  adjCtx: "quality",
+                  adjMean: "Que produce",
+                  adv: "productively",
+                  advCtx: "manner",
+                  advMean: "De manera productiva"
+                },
+                reason: {
+                  roots: ["reason", "reasonable", "reasonably", "reason"],
+                  root: "reason",
+                  noun: "reason",
+                  nounCtx: "concept",
+                  nounMean: "Razón",
+                  verb: "reason",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Razonar",
+                  adj: "reasonable",
+                  adjCtx: "quality",
+                  adjMean: "Que es razonable",
+                  adv: "reasonably",
+                  advCtx: "manner",
+                  advMean: "De manera razonable"
+                },
+                reliability: {
+                  roots: ["reliability", "rely", "reliable", "reliably"],
+                  root: "reliability",
+                  noun: "reliability",
+                  nounCtx: "concept",
+                  nounMean: "Fiabilidad",
+                  verb: "rely",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Confiar",
+                  adj: "reliable",
+                  adjCtx: "quality",
+                  adjMean: "Que es fiable",
+                  adv: "reliably",
+                  advCtx: "manner",
+                  advMean: "De manera fiable"
+                },
+                responsibility: {
+                  roots: ["responsibility", "responsible", "responsibly"],
+                  root: "responsibility",
+                  noun: "responsibility",
+                  nounCtx: "concept",
+                  nounMean: "Responsabilidad",
+                  verb: "be responsible",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Ser responsable",
+                  adj: "responsible",
+                  adjCtx: "quality",
+                  adjMean: "Que es responsable",
+                  adv: "responsibly",
+                  advCtx: "manner",
+                  advMean: "De manera responsable"
+                },
+                simple: {
+                  roots: ["simple", "simplicity", "simplify", "simply"],
+                  root: "simple",
+                  noun: "simplicity",
+                  nounCtx: "concept",
+                  nounMean: "Simplicidad",
+                  verb: "simplify",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Simplificar",
+                  adj: "simple",
+                  adjCtx: "quality",
+                  adjMean: "Simple",
+                  adv: "simply",
+                  advCtx: "manner",
+                  advMean: "De manera simple"
+                },
+                strength: {
+                  roots: ["strength", "strengthen", "strong", "strongly"],
+                  root: "strength",
+                  noun: "strength",
+                  nounCtx: "concept",
+                  nounMean: "Fuerza",
+                  verb: "strengthen",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Fortalecer",
+                  adj: "strong",
+                  adjCtx: "quality",
+                  adjMean: "Fuerte",
+                  adv: "strongly",
+                  advCtx: "manner",
+                  advMean: "De manera fuerte"
+                },
+                analysis: {
+                  roots: ["analysis", "analyze", "analytical", "analytically"],
+                  root: "analysis",
+                  noun: "analysis",
+                  nounCtx: "concept",
+                  nounMean: "Análisis",
+                  verb: "analyze",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Analizar",
+                  adj: "analytical",
+                  adjCtx: "quality",
+                  adjMean: "Que analiza",
+                  adv: "analytically",
+                  advCtx: "manner",
+                  advMean: "De manera analítica"
+                },
+                appreciation: {
+                  roots: ["appreciation", "appreciate", "appreciative", "appreciatively"],
+                  root: "appreciation",
+                  noun: "appreciation",
+                  nounCtx: "concept",
+                  nounMean: "Valoración",
+                  verb: "appreciate",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Valorar",
+                  adj: "appreciative",
+                  adjCtx: "quality",
+                  adjMean: "Que valora",
+                  adv: "appreciatively",
+                  advCtx: "manner",
+                  advMean: "De manera apreciativa"
+                },
+                assumption: {
+                  roots: ["assumption", "assume", "assumable"],
+                  root: "assumption",
+                  noun: "assumption",
+                  nounCtx: "concept",
+                  nounMean: "Suposición",
+                  verb: "assume",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Asumir",
+                  adj: "assumable",
+                  adjCtx: "quality",
+                  adjMean: "Que se puede asumir",
+                  adv: "null",
+                  advCtx: "null",
+                  advMean: "null"
+                },
+                benefit: {
+                  roots: ["benefit", "beneficial", "beneficially", "benefit"],
+                  root: "benefit",
+                  noun: "benefit",
+                  nounCtx: "concept",
+                  nounMean: "Beneficio",
+                  verb: "benefit",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Beneficiar",
+                  adj: "beneficial",
+                  adjCtx: "quality",
+                  adjMean: "Que es beneficioso",
+                  adv: "beneficially",
+                  advCtx: "manner",
+                  advMean: "De manera beneficiosa"
+                },
+                challenge: {
+                  roots: ["challenge", "challenging"],
+                  root: "challenge",
+                  noun: "challenge",
+                  nounCtx: "concept",
+                  nounMean: "Desafío",
+                  verb: "challenge",
+                  verbCtx: "verbo_regular",
+                  verbMean: "Desafiar",
+                  adj: "challenging",
+                  adjCtx: "quality",
+                  adjMean: "Que es desafiante",
+                  adv: "null",
+                  advCtx: "null",
+                  advMean: "null"
+                },
+            music: {
+              roots: ["music", "musical", "musically"],
+              root: "music",
+              noun: "music",
+              nounCtx: "concept",
+              nounMean: "Música",
+              verb: "null",
+              verbCtx: "null",
+              verbMean: "null",
+              adj: "musical",
+              adjCtx: "quality",
+              adjMean: "Relacionado a música",
+              adv: "musically",
+              advCtx: "manner",
+              advMean: "De manera musical"
+            },
+            nature: {
+              roots: ["nature", "natural", "naturally"],
+              root: "nature",
+              noun: "nature",
+              nounCtx: "concept",
+              nounMean: "Naturaleza",
+              verb: "null",
+              verbCtx: "null",
+              verbMean: "null",
+              adj: "natural",
+              adjCtx: "quality",
+              adjMean: "Relacionado a naturaleza",
+              adv: "naturally",
+              advCtx: "manner",
+              advMean: "De manera natural"
+            },
+            peace: {
+              roots: ["peace", "peaceful", "peacefully"],
+              root: "peace",
+              noun: "peace",
+              nounCtx: "concept",
+              nounMean: "Paz",
+              verb: "null",
+              verbCtx: "null",
+              verbMean: "null",
+              adj: "peaceful",
+              adjCtx: "quality",
+              adjMean: "Que tiene paz",
+              adv: "peacefully",
+              advCtx: "manner",
+              advMean: "De manera pacífica"
+            },
+            quick: {
+              roots: ["quick", "quickness", "quicken", "quickly"],
+              root: "quick",
+              noun: "quickness",
+              nounCtx: "concept",
+              nounMean: "Rapidez",
+              verb: "quicken",
+              verbCtx: "verbo_regular",
+              verbMean: "Acelerar",
+              adj: "quick",
+              adjCtx: "quality",
+              adjMean: "Rápido",
+              adv: "quickly",
+              advCtx: "manner",
+              advMean: "De manera rápida"
+            },
+            quiet: {
+              roots: ["quiet", "quietly", "quiet"],
+              root: "quiet",
+              noun: "quiet",
+              nounCtx: "concept",
+              nounMean: "Silencio",
+              verb: "quiet",
+              verbCtx: "verbo_regular",
+              verbMean: "Silenciar",
+              adj: "quiet",
+              adjCtx: "quality",
+              adjMean: "Silencioso",
+              adv: "quietly",
+              advCtx: "manner",
+              advMean: "De manera silenciosa"
+            },
+            success: {
+              roots: ["success", "succeed", "successful", "successfully"],
+              root: "success",
+              noun: "success",
+              nounCtx: "concept",
+              nounMean: "Éxito",
+              verb: "succeed",
+              verbCtx: "verbo_regular",
+              verbMean: "Tener éxito",
+              adj: "successful",
+              adjCtx: "quality",
+              adjMean: "Que tiene éxito",
+              adv: "successfully",
+              advCtx: "manner",
+              advMean: "De manera exitosa"
+            },
+            use: {
+              roots: ["use", "user", "useful", "usefully"],
+              root: "use",
+              noun: "use",
+              nounCtx: "concept",
+              nounMean: "Uso",
+              verb: "use",
+              verbCtx: "verbo_regular",
+              verbMean: "Usar",
+              adj: "useful",
+              adjCtx: "quality",
+              adjMean: "Que es útil",
+              adv: "usefully",
+              advCtx: "manner",
+              advMean: "De manera útil"
+            },
+        beauty: {
+          roots: ["beauty", "beautiful", "beautify", "beautifully"],
+          root: "beauty",
+          noun: "beauty",
+          nounCtx: "concept",
+          nounMean: "Belleza",
+          verb: "beautify",
+          verbCtx: "verbo_regular",
+          verbMean: "Embellecer",
+          adj: "beautiful",
+          adjCtx: "quality",
+          adjMean: "Que tiene belleza",
+          adv: "beautifully",
+          advCtx: "manner",
+          advMean: "De manera bella"
+        },
+        care: {
+          roots: ["care", "careful", "carefully", "care"],
+          root: "care",
+          noun: "care",
+          nounCtx: "concept",
+          nounMean: "Cuidado",
+          verb: "care",
+          verbCtx: "verbo_regular",
+          verbMean: "Cuidar",
+          adj: "careful",
+          adjCtx: "quality",
+          adjMean: "Que tiene cuidado",
+          adv: "carefully",
+          advCtx: "manner",
+          advMean: "De manera cuidadosa"
+        },
+        decision: {
+          roots: ["decision", "decide", "decisive", "decisively"],
+          root: "decision",
+          noun: "decision",
+          nounCtx: "result",
+          nounMean: "Decisión",
+          verb: "decide",
+          verbCtx: "verbo_regular",
+          verbMean: "Decidir",
+          adj: "decisive",
+          adjCtx: "quality",
+          adjMean: "Que toma decisiones",
+          adv: "decisively",
+          advCtx: "manner",
+          advMean: "De manera decisiva"
+        },
+        difference: {
+          roots: ["difference", "differ", "different", "differently"],
+          root: "difference",
+          noun: "difference",
+          nounCtx: "concept",
+          nounMean: "Diferencia",
+          verb: "differ",
+          verbCtx: "verbo_regular",
+          verbMean: "Diferenciar",
+          adj: "different",
+          adjCtx: "quality",
+          adjMean: "Que es diferente",
+          adv: "differently",
+          advCtx: "manner",
+          advMean: "De manera diferente"
+        },
+        education: {
+          roots: ["education", "educate", "educational", "educationally"],
+          root: "education",
+          noun: "education",
+          nounCtx: "concept",
+          nounMean: "Educación",
+          verb: "educate",
+          verbCtx: "verbo_regular",
+          verbMean: "Educar",
+          adj: "educational",
+          adjCtx: "quality",
+          adjMean: "Relacionado a educación",
+          adv: "educationally",
+          advCtx: "manner",
+          advMean: "De manera educativa"
+        },
+        happiness: {
+          roots: ["happiness", "happy", "happily"],
+          root: "happiness",
+          noun: "happiness",
+          nounCtx: "concept",
+          nounMean: "Felicidad",
+          verb: "null",
+          verbCtx: "null",
+          verbMean: "null",
+          adj: "happy",
+          adjCtx: "quality",
+          adjMean: "Que tiene felicidad",
+          adv: "happily",
+          advCtx: "manner",
+          advMean: "De manera feliz"
+        },
+        help: {
+          roots: ["help", "helper", "helpful", "helpfully"],
+          root: "help",
+          noun: "help",
+          nounCtx: "concept",
+          nounMean: "Ayuda",
+          verb: "help",
+          verbCtx: "verbo_regular",
+          verbMean: "Ayudar",
+          adj: "helpful",
+          adjCtx: "quality",
+          adjMean: "Que ayuda",
+          adv: "helpfully",
+          advCtx: "manner",
+          advMean: "De manera útil"
+        },
+        hope: {
+          roots: ["hope", "hopeful", "hopefully", "hope"],
+          root: "hope",
+          noun: "hope",
+          nounCtx: "concept",
+          nounMean: "Esperanza",
+          verb: "hope",
+          verbCtx: "verbo_regular",
+          verbMean: "Esperar",
+          adj: "hopeful",
+          adjCtx: "quality",
+          adjMean: "Que tiene esperanza",
+          adv: "hopefully",
+          advCtx: "manner",
+          advMean: "Con esperanza"
+        },
     create: {
       roots: ["create", "creation", "creative", "creatively"],
       root: "create",
@@ -978,18 +1663,7 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   // Event listeners para autocompletar - mejorado
-  if (wfRoot) {
-    wfRoot.addEventListener("change", function() {
-      if (this.value.trim()) {
-        autocompleteWordFamily(this.value);
-      }
-    });
-    wfRoot.addEventListener("blur", function() {
-      if (this.value.trim() && (!wfVerb || !wfVerb.value.trim())) {
-        autocompleteWordFamily(this.value);
-      }
-    });
-  }
+  // (Desactivado) Autocompletar antiguo. Ahora solo usa findWordFamilyByRoot y applyWordFamilyEntry.
 
   if (wfVerb) {
     wfVerb.addEventListener("change", function() {
@@ -1005,25 +1679,19 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   // Agregar Word Family en una sola línea y completar faltantes con "null"
-  const btnAddWF = document.getElementById("btnAddWF");
   if (btnAddWF) {
     btnAddWF.addEventListener("click", function() {
       const rootValue = normalizeOrNull(wfRoot ? wfRoot.value : "");
-
       completeWordFamilySchemaWithNulls();
-
       const nounValue = normalizeOrNull(wfNoun ? wfNoun.value : "");
       const nounCtxValue = normalizeOrNull(wfNounCtx ? wfNounCtx.value : "");
       const nounMeanValue = normalizeOrNull(wfNounMean ? wfNounMean.value : "");
-
       const verbValue = normalizeOrNull(wfVerb ? wfVerb.value : "");
       const verbCtxValue = normalizeOrNull(wfVerbCtx ? wfVerbCtx.value : "");
       const verbMeanValue = normalizeOrNull(wfVerbMean ? wfVerbMean.value : "");
-
       const adjValue = normalizeOrNull(wfAdj ? wfAdj.value : "");
       const adjCtxValue = normalizeOrNull(wfAdjCtx ? wfAdjCtx.value : "");
       const adjMeanValue = normalizeOrNull(wfAdjMean ? wfAdjMean.value : "");
-
       const advValue = normalizeOrNull(wfAdv ? wfAdv.value : "");
       const advCtxValue = normalizeOrNull(wfAdvCtx ? wfAdvCtx.value : "");
       const advMeanValue = normalizeOrNull(wfAdvMean ? wfAdvMean.value : "");
@@ -1051,26 +1719,20 @@ document.addEventListener('DOMContentLoaded', function() {
         if (word === "null" || root === "null") return word;
         const rootLower = root.toLowerCase();
         const wordLower = word.toLowerCase();
-        
-        // Buscar el root dentro de la palabra
         const idx = wordLower.indexOf(rootLower);
-        if (idx === -1) return word; // Si no encuentra, devuelve la palabra sin resaltar
-        
+        if (idx === -1) return word;
         const before = word.substring(0, idx);
         const highlighted = word.substring(idx, idx + root.length);
         const after = word.substring(idx + root.length);
-        
         return `${before}<mark style="background-color:#FFD700;color:#000;font-weight:bold;padding:1px 3px;border-radius:2px;">${highlighted}</mark>${after}`;
       };
 
       const div = document.createElement("div");
       div.className = "item wf-item";
-      
       const createColumnHTML = (label, color, word, ctx, mean, root) => {
         const highlighted = highlightRoot(word, root);
         const ctxDisplay = ctx !== "null" ? `<div class="wf-column-context">${ctx}</div>` : "";
         const meanDisplay = mean !== "null" ? `<div class="wf-column-meaning">${mean}</div>` : "";
-        
         return `
           <div class="wf-column" style="border-color: ${color};">
             <div class="wf-column-label" style="color:${color};">${label}</div>
