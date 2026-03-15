@@ -2135,9 +2135,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     if (sourceHtml && sourceHtml.trim()) {
       const temp = document.createElement("div");
-        div.innerHTML = `<button class=\"delete-btn\">×</button>` +
-          (sectionTitle ? `<div style='font-weight:700;color:#0b5fff;margin-bottom:6px;font-size:1.35em;text-transform:capitalize;'>${sectionTitle}</div>` : "") +
-      div.innerHTML = `<button class="delete-btn">×</button>${temp.innerHTML}`;
+        div.innerHTML = `<button class="delete-btn">×</button>` +
+          (sectionTitle ? `<div style='font-weight:700;color:#0b5fff;margin-bottom:6px;font-size:1.35em;text-transform:capitalize;'>${sectionTitle}</div>` : "") + temp.innerHTML;
     } else {
       div.innerHTML = `<button class="delete-btn">×</button>${sourceText}`;
     }
