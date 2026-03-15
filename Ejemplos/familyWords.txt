@@ -1,0 +1,328 @@
+Raíz / Concepto	Sustantivo	Verbo	Adjetivo	Adverbio
+Beauty (Belleza)	Beauty	To beautify	Beautiful	Beautifully
+Care (Cuidado)	Care	To care	Careful	Carefully
+Creation (Crear)	Creation	To create	Creative	Creatively
+Decision (Decidir)	Decision	To decide	Decisive	Decisively
+Difference (Diferencia)	Difference	To differ	Different	Differently
+Education (Educar)	Education	To educate	Educational	Educationally
+Happiness (Felicidad)	Happiness	---	Happy	Happily
+Help (Ayuda)	Help / Helper	To help	Helpful	Helpfully
+Hope (Esperanza)	Hope	To hope	Hopeful	Hopefully
+Music (Música)	Music	---	Musical	Musically
+Nature (Naturaleza)	Nature	---	Natural	Naturally
+Peace (Paz)	Peace	---	Peaceful	Peacefully
+Quick (Rapidez)	Quickness	To quicken	Quick	Quickly
+Quiet (Silencio)	Quiet	To quiet	Quiet	Quietly
+Success (Éxito)	Success	To succeed	Successful	Successfully
+Use (Uso)	Use / User	To use	Useful	Usefully
+Act (Actuar)	Action / Activity	To act	Active	Actively
+Believe (Creer)	Belief	To believe	Believable	Believably
+Comfort (Comodidad)	Comfort	To comfort	Comfortable	Comfortably
+Depend (Depender)	Dependence	To depend	Dependent	---
+Enjoy (Disfrutar)	Enjoyment	To enjoy	Enjoyable	Enjoyably
+Excite (Emocionar)	Excitement	To excite	Exciting / Excited	Excitingly
+Finance (Finanzas)	Finance	To finance	Financial	Financially
+Identify (Identificar)	Identity	To identify	Identifiable	Identifiably
+Imagine (Imaginar)	Imagination	To imagine	Imaginative	Imaginatively
+Knowledge (Saber)	Knowledge	To know	Knowledgeable	Knowledgeably
+Origin (Origen)	Origin	To originate	Original	Originally
+Perfect (Perfecto)	Perfection	To perfect	Perfect	Perfectly
+Produce (Producir)	Production	To produce	Productive	Productively
+Reason (Razón)	Reason	To reason	Reasonable	Reasonably
+Reliability (Fiable)	Reliability	To rely	Reliable	Reliably
+Responsibility (Responsabilidad)	Responsibility	To be responsible	Responsible	Responsibly
+Simple (Simple)	Simplicity	To simplify	Simple	Simply
+Strength (Fuerza)	Strength	To strengthen	Strong	Strongly
+Analysis (Analizar)	Analysis	To analyze	Analytical	Analytically
+Appreciation (Valorar)	Appreciation	To appreciate	Appreciative	Appreciatively
+Assumption (Asumir)	Assumption	To assume	Assumable	---
+Benefit (Beneficio)	Benefit	To benefit	Beneficial	Beneficially
+Challenge (Desafío)	Challenge	To challenge	Challenging	---
+Comparison (Comparar)	Comparison	To compare	Comparable	Comparably
+Definition (Definir)	Definition	To define	Definitive	Definitively
+Economy (Economía)	Economy	To economize	Economic	Economically
+Efficiency (Eficiencia)	Efficiency	---	Efficient	Efficiently
+Evidence (Evidencia)	Evidence	To evidence	Evident	Evidently
+Frequency (Frecuencia)	Frequency	To frequent	Frequent	Frequently
+Function (Función)	Function	To function	Functional	Functionally
+Investment (Inversión)	Investment	To invest	Invested	---
+Judgment (Juicio)	Judgment	To judge	Judgmental	Judgmentally
+Legal (Ley)	Legality	To legalize	Legal	Legally
+Logic (Lógica)	Logic	---	Logical	Logically
+Maintenance (Mantener)	Maintenance	To maintain	Maintainable	---
+Necessity (Necesidad)	Necessity	To necessitate	Necessary	Necessarily
+Opposition (Oponer)	Opposition	To oppose	Opposite	Oppositely
+Predict (Predecir)	Prediction	To predict	Predictable	Predictably
+Reaction (Reaccionar)	Reaction	To react	Reactive	Reactively
+Resolution (Resolver)	Resolution	To resolve	Resolute	Resolutely
+Stability (Estabilidad)	Stability	To stabilize	Stable	Stably
+Variation (Variar)	Variation	To vary	Variable	Variably
+Adapt (Adaptar)	Adaptation	To adapt	Adaptable	Adaptably
+Broad (Ancho/Amplio)	Breadth / Broadness	To broaden	Broad	Broadly
+Certain (Cierto)	Certainty	---	Certain	Certainly
+Clear (Claro)	Clarity	To clear	Clear	Clearly
+Deep (Profundo)	Depth	To deepen	Deep	Deeply
+Ease (Facilidad)	Ease	To ease	Easy	Easily
+Effect (Efecto)	Effect	To affect	Effective	Effectively
+Equal (Igual)	Equality	To equalize	Equal	Equally
+Flat (Plano)	Flatness	To flatten	Flat	Flatly
+General (General)	Generality	To generalize	General	Generally
+Growth (Crecer)	Growth	To grow	Growing	---
+High (Alto)	Height	To heighten	High	Highly
+Length (Largo)	Length	To lengthen	Long	---
+Loose (Suelto)	Looseness	To loosen	Loose	Loosely
+Modern (Moderno)	Modernity	To modernize	Modern	---
+Power (Poder)	Power	To empower	Powerful	Powerfully
+Pure (Puro)	Purity	To purify	Pure	Purely
+Real (Real)	Reality	To realize	Real	Really
+Short (Corto)	Shortness	To shorten	Short	Shortly
+Soft (Suave)	Softness	To soften	Soft	Softly
+Solid (Sólido)	Solidity	To solidify	Solid	Solidly
+Wide (Ancho)	Width	To widen	Wide	Widely
+Abundance (Abundar)	Abundance	To abound	Abundant	Abundantly
+Accurate (Preciso)	Accuracy	---	Accurate	Accurately
+Approve (Aprobar)	Approval	To approve	Approving	Approvingly
+Attend (Asistir)	Attendance	To attend	Attentive	Attentively
+Brave (Valiente)	Bravery	---	Brave	Bravely
+Brief (Breve)	Brevity	To brief	Brief	Briefly
+Collect (Coleccionar)	Collection	To collect	Collective	Collectively
+Compete (Competir)	Competition	To compete	Competitive	Competitively
+Confident (Seguro)	Confidence	To confide	Confident	Confidently
+Curious (Curioso)	Curiosity	---	Curious	Curiously
+Danger (Peligro)	Danger	To endanger	Dangerous	Dangerously
+Describe (Describir)	Description	To describe	Descriptive	Descriptively
+Direct (Directo)	Direction	To direct	Direct	Directly
+Distinguish (Distinguir)	Distinction	To distinguish	Distinctive	Distinctively
+Empty (Vacío)	Emptiness	To empty	Empty	---
+Energy (Energía)	Energy	To energize	Energetic	Energetically
+Fear (Miedo)	Fear	To fear	Fearful / Fearless	Fearfully
+Fame (Fama)	Fame	---	Famous	Famously
+Final (Final)	Finality	To finalize	Final	Finally
+Firm (Firme)	Firmness	---	Firm	Firmly
+Force (Fuerza)	Force	To force	Forceful	Forcefully
+Fortune (Suerte)	Fortune	---	Fortunate	Fortunately
+Acceptance (Aceptar)	Acceptance	To accept	Acceptable	Acceptably
+Achieve (Lograr)	Achievement	To achieve	Achievable	---
+Addition (Sumar)	Addition	To add	Additional	Additionally
+Attraction (Atraer)	Attraction	To attract	Attractive	Attractively
+Conclusion (Concluir)	Conclusion	To conclude	Conclusive	Conclusively
+Development (Desarrollo)	Development	To develop	Developmental	Developmentally
+Impression (Impresión)	Impression	To impress	Impressive	Impressively
+Information (Información)	Information	To inform	Informative	Informatively
+Protection (Proteger)	Protection	To protect	Protective	Protectively
+Response (Respuesta)	Response	To respond	Responsive	Responsively
+Amaze (Asombrar)	Amazement	To amaze	Amazing	Amazingly
+Appear (Aparecer)	Appearance	To appear	Apparent	Apparently
+Argue (Discutir)	Argument	To argue	Arguable	Arguably
+Care (Cuidar)	Care	To care	Careful	Carefully
+Connect (Conectar)	Connection	To connect	Connected	---
+Create (Crear)	Creation	To create	Creative	Creatively
+Critic (Criticar)	Criticism	To criticize	Critical	Critically
+Decide (Decidir)	Decision	To decide	Decisive	Decisively
+Differ (Diferir)	Difference	To differ	Different	Differently
+Direct (Dirigir)	Direction	To direct	Direct	Directly
+Employ (Emplear)	Employment	To employ	Employed	---
+Enjoy (Disfrutar)	Enjoyment	To enjoy	Enjoyable	Enjoyably
+Excite (Excitar)	Excitement	To excite	Exciting	Excitingly
+Expect (Esperar)	Expectation	To expect	Expected	Expectedly
+Fail (Fallar)	Failure	To fail	Failed	---
+Friend (Amigo)	Friendship	To befriend	Friendly	---
+Govern (Gobernar)	Government	To govern	Governmental	---
+Help (Ayudar)	Help	To help	Helpful	Helpfully
+Hope (Esperar/Fe)	Hope	To hope	Hopeful	Hopefully
+Imagine (Imaginar)	Imagination	To imagine	Imaginative	Imaginatively
+
+---
+otras
+---
+
+Raíz	Sustantivo real	Verbo real	Adjetivo real	Adverbio real
+Adapt	Adaptation	To adapt	Adaptive	Adaptively
+Admire	Admiration	To admire	Admirable	Admirably
+Advise	Advice	To advise	Advisable	Advisably
+Allow	Allowance	To allow	Allowable	Allowably
+Answer	Answer	To answer	Answerable	---
+Appear	Appearance	To appear	Apparent	Apparently
+Apply	Application	To apply	Applicable	Applicably
+Argue	Argument	To argue	Arguable	Arguably
+Arrange	Arrangement	To arrange	Arrangeable	---
+Arrive	Arrival	To arrive	---	---
+Ask	Question	To ask	---	---
+Assist	Assistance	To assist	Assistive	---
+Assume	Assumption	To assume	Assumable	---
+Attack	Attack	To attack	Attacking	---
+Attempt	Attempt	To attempt	---	---
+Avoid	Avoidance	To avoid	Avoidable	---
+Balance	Balance	To balance	Balanced	---
+Believe	Belief	To believe	Believable	Believably
+Belong	Belonging	To belong	---	---
+Borrow	Borrowing	To borrow	Borrowable	---
+Build	Building	To build	Buildable	---
+Calculate	Calculation	To calculate	Calculable	---
+Call	Call	To call	Callable	---
+Care	Care	To care	Careful	Carefully
+Carry	Carrying	To carry	---	---
+Change	Change	To change	Changeable	Changeably
+Choose	Choice	To choose	Choosy	---
+Clarify	Clarification	To clarify	Clear	Clearly
+Clean	Cleanliness	To clean	Clean	Cleanly
+Collect	Collection	To collect	Collective	Collectively
+Communicate	Communication	To communicate	Communicative	Communicatively
+Compare	Comparison	To compare	Comparable	Comparably
+Compete	Competition	To compete	Competitive	Competitively
+Complain	Complaint	To complain	---	---
+Complete	Completion	To complete	Complete	Completely
+Concentrate	Concentration	To concentrate	Concentrated	---
+Confirm	Confirmation	To confirm	Confirmed	---
+Connect	Connection	To connect	Connective	Connectively
+Consider	Consideration	To consider	Considerable	Considerably
+Construct	Construction	To construct	Constructive	Constructively
+Contain	Container	To contain	Containable	---
+Continue	Continuation	To continue	Continuous	Continuously
+Control	Control	To control	Controllable	---
+Convert	Conversion	To convert	Convertible	---
+Create	Creation	To create	Creative	Creatively
+Criticize	Criticism	To criticize	Critical	Critically
+Decide	Decision	To decide	Decisive	Decisively
+Declare	Declaration	To declare	Declarative	---
+Define	Definition	To define	Definitive	Definitively
+Deliver	Delivery	To deliver	Deliverable	---
+Demand	Demand	To demand	Demanding	---
+Depend	Dependence	To depend	Dependable	Dependably
+Describe	Description	To describe	Descriptive	Descriptively
+Design	Design	To design	Designed	---
+Destroy	Destruction	To destroy	Destructive	Destructively
+Develop	Development	To develop	Developmental	Developmentally
+Discover	Discovery	To discover	Discoverable	---
+Discuss	Discussion	To discuss	Discussable	---
+Distribute	Distribution	To distribute	Distributive	---
+Divide	Division	To divide	Divisible	---
+Educate	Education	To educate	Educational	Educationally
+Employ	Employment	To employ	Employable	---
+Encourage	Encouragement	To encourage	Encouraging	Encouragingly
+Enjoy	Enjoyment	To enjoy	Enjoyable	Enjoyably
+Enter	Entrance	To enter	---	---
+Establish	Establishment	To establish	Established	---
+Estimate	Estimation	To estimate	Estimable	---
+Evaluate	Evaluation	To evaluate	Evaluative	---
+Examine	Examination	To examine	---	---
+Exist	Existence	To exist	Existing	---
+Expand	Expansion	To expand	Expandable	---
+Expect	Expectation	To expect	Expected	Expectedly
+Explain	Explanation	To explain	Explainable	---
+Explore	Exploration	To explore	Exploratory	---
+Express	Expression	To express	Expressive	Expressively
+Fail	Failure	To fail	---	---
+Focus	Focus	To focus	Focused	---
+Follow	Following	To follow	---	---
+Force	Force	To force	Forceful	Forcefully
+Form	Form / Formation	To form	Formal	Formally
+Gain	Gain	To gain	---	---
+Generate	Generation	To generate	Generative	---
+Govern	Government	To govern	Governmental	---
+Grow	Growth	To grow	Growing	---
+Guide	Guidance	To guide	Guided	---
+Handle	Handle	To handle	---	---
+Help	Help	To help	Helpful	Helpfully
+Identify	Identification	To identify	Identifiable	Identifiably
+Imagine	Imagination	To imagine	Imaginative	Imaginatively
+Improve	Improvement	To improve	Improvable	---
+Include	Inclusion	To include	Inclusive	Inclusively
+Increase	Increase	To increase	Increasing	Increasingly
+Indicate	Indication	To indicate	Indicative	---
+Inform	Information	To inform	Informative	Informatively
+Inspire	Inspiration	To inspire	Inspiring	Inspiringly
+Install	Installation	To install	Installable	---
+Integrate	Integration	To integrate	Integrative	---
+Intend	Intention	To intend	Intentional	Intentionally
+Introduce	Introduction	To introduce	Introductory	---
+Invest	Investment	To invest	Investable	---
+Investigate	Investigation	To investigate	Investigative	---
+Invite	Invitation	To invite	Inviting	Invitingly
+Join	Joining	To join	Joinable	---
+Judge	Judgment	To judge	Judgmental	Judgmentally
+Keep	Keeping	To keep	---	---
+Learn	Learning	To learn	Learnable	---
+Limit	Limitation	To limit	Limited	---
+Listen	Listening	To listen	Listenable	---
+Locate	Location	To locate	---	---
+Maintain	Maintenance	To maintain	Maintainable	---
+Manage	Management	To manage	Manageable	Manageably
+Measure	Measurement	To measure	Measurable	Measurably
+Mention	Mention	To mention	Mentionable	---
+Move	Movement	To move	Movable	---
+Negotiate	Negotiation	To negotiate	Negotiable	Negotiably
+Notice	Notice	To notice	Noticeable	Noticeably
+Observe	Observation	To observe	Observable	---
+Obtain	Obtainment	To obtain	Obtainable	---
+Occur	Occurrence	To occur	---	---
+Offer	Offer	To offer	---	---
+Open	Opening	To open	Open / Openable	---
+Operate	Operation	To operate	Operational	Operationally
+Organize	Organization	To organize	Organized	---
+Participate	Participation	To participate	Participatory	---
+Perform	Performance	To perform	Performative	---
+Permit	Permission	To permit	Permissible	Permissibly
+Plan	Plan	To plan	Planned	---
+Predict	Prediction	To predict	Predictable	Predictably
+Prepare	Preparation	To prepare	Prepared	---
+Present	Presentation	To present	Presentable	Presentably
+Prevent	Prevention	To prevent	Preventable	Preventably
+Produce	Production	To produce	Productive	Productively
+Protect	Protection	To protect	Protective	Protectively
+Provide	Provision	To provide	---	---
+Publish	Publication	To publish	Published	---
+Recognize	Recognition	To recognize	Recognizable	Recognizably
+Record	Record	To record	Recordable	---
+Reduce	Reduction	To reduce	Reducible	---
+Reflect	Reflection	To reflect	Reflective	Reflectively
+Refuse	Refusal	To refuse	---	---
+Relate	Relation	To relate	Relatable	Relatably
+Remember	Memory	To remember	Memorable	Memorably
+Remove	Removal	To remove	Removable	---
+Repair	Repair	To repair	Repairable	---
+Repeat	Repetition	To repeat	Repeatable	---
+Replace	Replacement	To replace	Replaceable	Replaceably
+Report	Report	To report	Reportable	---
+Represent	Representation	To represent	Representative	---
+Research	Research	To research	Researchable	---
+Respond	Response	To respond	Responsive	Responsively
+Restore	Restoration	To restore	Restorable	---
+Review	Review	To review	Reviewable	---
+Revise	Revision	To revise	Revisable	---
+Select	Selection	To select	Selective	Selectively
+Separate	Separation	To separate	Separable	Separately
+Serve	Service	To serve	Serviceable	---
+Settle	Settlement	To settle	Settled	---
+Share	Sharing	To share	Shareable	---
+Solve	Solution	To solve	Solvable	---
+Sort	Sorting	To sort	Sortable	---
+Speak	Speech	To speak	Speakable	---
+Specify	Specification	To specify	Specific	Specifically
+Start	Start	To start	---	---
+Study	Study	To study	Studious	Studiously
+Succeed	Success	To succeed	Successful	Successfully
+Suggest	Suggestion	To suggest	Suggestive	Suggestively
+Support	Support	To support	Supportive	Supportively
+Suppose	Supposition	To suppose	Supposed	Supposedly
+Sustain	Sustainability	To sustain	Sustainable	Sustainably
+Teach	Teaching	To teach	Teachable	---
+Test	Test	To test	Testable	---
+Train	Training	To train	Trainable	---
+Transform	Transformation	To transform	Transformative	---
+Translate	Translation	To translate	Translatable	---
+Travel	Travel	To travel	---	---
+Treat	Treatment	To treat	Treatable	---
+Trust	Trust	To trust	Trustworthy	---
+Understand	Understanding	To understand	Understandable	Understandably
+Update	Update	To update	Updated	---
+Use	Use / Usage	To use	Usable	---
+Validate	Validation	To validate	Valid	Validly
+Verify	Verification	To verify	Verifiable	Verifiably
+Visit	Visit	To visit	Visitable	---
+Wait	Wait	To wait	---	---
+Walk	Walk	To walk	Walkable	---
+Watch	Watch	To watch	Watchful	Watchfully
+Win	Win / Winner	To win	Winning	---
+Work	Work	To work	Workable	---
+Write	Writing	To write	Writable	---
