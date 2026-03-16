@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo Activación y Desencriptado</title>
+  <script src="encripta.js"></script>
+</head>
+<body>
+<div id="activationOverlay" style="position:fixed;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);display:flex;align-items:center;justify-content:center;z-index:99999;">
+  <div class="activation-card" style="background:white;border-radius:16px;padding:40px;box-shadow:0 20px 60px rgba(0,0,0,0.3);max-width:450px;width:90%;text-align:center;">
+    <div class="activation-icon" style="font-size:3.5rem;margin-bottom:20px;">🔐</div>
+    <h2 style="color:#667eea;margin-bottom:10px;font-size:1.8rem;">Activar Contenido</h2>
+    <p style="color:#666;margin-bottom:25px;line-height:1.6;">Este contenido está protegido. Ingresa tu correo electrónico para activarlo.</p>
+    <div id="activationError" style="background:#fee;border:1px solid #fcc;color:#c33;padding:12px;border-radius:6px;margin-bottom:15px;font-size:0.95rem;display:none;"></div>
+    <input type="email" id="emailInput" placeholder="tu-correo@ejemplo.com" autocomplete="email" style="width:100%;padding:14px 18px;border:2px solid #e0e0e0;border-radius:8px;font-size:1rem;margin-bottom:20px;" />
+    <button id="activateBtn" style="width:100%;padding:14px;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);color:white;border:none;border-radius:8px;font-size:1.1rem;font-weight:600;cursor:pointer;">✓ Activar</button>
+    <div id="blockedMessage" style="background:#fff3cd;border:2px solid #ffc107;border-radius:12px;padding:25px;margin-top:20px;text-align:left;display:none;"></div>
+  </div>
+</div>
+<div id="mainContent" class="content-protected" style="display:none;"></div>
+<script>
+(function(){
+'use strict';
+const STORAGE_KEY = 'contentActivation_demo';
+const recipientEmail = 'demo@correo.com';
+const encryptedContent = window.encripta.encriptar('<h1>¡Contenido desbloqueado!</h1><p>Este es un ejemplo de desencriptado automático tras activación.</p>', recipientEmail);
+try{localStorage.removeItem(STORAGE_KEY);}catch(e){}
+function generateDeviceID(){
+const canvas=document.createElement('canvas');const ctx=canvas.getContext('2d');ctx.textBaseline='top';ctx.font='14px Arial';ctx.fillText('Device Fingerprint',2,2);const canvasData=canvas.toDataURL();const fingerprint={canvas:hashString(canvasData),screen:window.screen.width+'x'+window.screen.height+'x'+window.screen.colorDepth,timezone:Intl.DateTimeFormat().resolvedOptions().timeZone,cores:navigator.hardwareConcurrency||0,userAgent:hashString(navigator.userAgent)};return hashString(JSON.stringify(fingerprint));}
+function hashString(str){let hash=0;for(let i=0;i<str.length;i++){const char=str.charCodeAt(i);hash=((hash<<5)-hash)+char;hash=hash&hash;}return Math.abs(hash).toString(36);}
+function checkActivation(){try{const stored=localStorage.getItem(STORAGE_KEY);if(!stored)return null;const parsed=JSON.parse(stored);return parsed;}catch(e){return null;}}
+function saveActivation(email,deviceID){const data={email:email,deviceID:deviceID,activatedAt:new Date().toISOString(),activatedDate:new Date().toLocaleDateString('es-ES')};localStorage.setItem(STORAGE_KEY,JSON.stringify(data));}
+function handleActivation(){const emailInput=document.getElementById('emailInput');const activateBtn=document.getElementById('activateBtn');const errorDiv=document.getElementById('activationError');const overlay=document.getElementById('activationOverlay');const mainContent=document.getElementById('mainContent');activateBtn.addEventListener('click',function(){const inputEmail=emailInput.value.trim().toLowerCase();const expectedEmail=recipientEmail.toLowerCase();if(!inputEmail){errorDiv.textContent='[!] Ingresa tu correo electrónico';errorDiv.style.display='block';return;}if(inputEmail!==expectedEmail){errorDiv.textContent='[X] El correo ingresado no coincide con el destinatario';errorDiv.style.display='block';return;}const deviceID=generateDeviceID();saveActivation(inputEmail,deviceID);overlay.style.display='none';mainContent.classList.remove('content-protected');mainContent.style.display='block';mainContent.innerHTML=window.encripta.desencriptar(encryptedContent,recipientEmail);});emailInput.addEventListener('keypress',function(e){if(e.key==='Enter'){activateBtn.click();}});}document.addEventListener('DOMContentLoaded',function(){const activation=checkActivation();const currentDeviceID=generateDeviceID();const overlay=document.getElementById('activationOverlay');const mainContent=document.getElementById('mainContent');if(!activation){mainContent.classList.add('content-protected');mainContent.style.display='none';handleActivation();}else{if(activation.deviceID===currentDeviceID){overlay.style.display='none';mainContent.classList.remove('content-protected');mainContent.style.display='block';mainContent.innerHTML=window.encripta.desencriptar(encryptedContent,recipientEmail);}else{mainContent.classList.add('content-protected');mainContent.style.display='none';document.getElementById('blockedMessage').innerHTML='<h3>[BLOQUEADO] Contenido Bloqueado</h3><p><strong>Razon:</strong> Este contenido está vinculado a otro dispositivo</p><p>Solo puede usarse en ese equipo.</p>';document.getElementById('blockedMessage').style.display='block';}}});})();
+</script>
+</body>
+</html>

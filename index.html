@@ -4,16 +4,14 @@
 <meta charset="UTF-8">
 <title>ChargeLearn – NLP Completo</title>
 
-
+<!-- Encripta: funciones de encriptación simples -->
+<script src="encripta.js"></script>
 <link rel="stylesheet" href="styles.css?v=9">
 <link rel="stylesheet" href="item-title.css">
 
 <body class="academic">
 
-
 <!-- 1️⃣ Información General (ya existe como #metadata) -->
-
-<body>
 
   <div class="container" style="width:100%;max-width:1100px;margin:0 auto;">
     <div style="width:100%;min-width:0;">
@@ -21,6 +19,25 @@
       <div style="position: fixed; top: 12px; right: 20px; z-index: 1001;">
         <button id="darkModeToggle" style="padding: 8px 16px; border-radius: 6px; font-size: 0.9rem; cursor: pointer;">🌙 Dark Mode</button>
       </div>
+  <script>
+  // 🌙 Dark Mode Toggle
+  document.addEventListener('DOMContentLoaded', function() {
+    const darkModeToggle = document.getElementById('darkModeToggle');
+    if (darkModeToggle) {
+      const savedDarkMode = localStorage.getItem('darkMode') === 'true';
+      if (savedDarkMode) {
+        document.body.classList.add('dark-mode');
+        darkModeToggle.textContent = '☀️ Light Mode';
+      }
+      darkModeToggle.addEventListener('click', function() {
+        document.body.classList.toggle('dark-mode');
+        const isDarkMode = document.body.classList.contains('dark-mode');
+        localStorage.setItem('darkMode', isDarkMode ? 'true' : 'false');
+        darkModeToggle.textContent = isDarkMode ? '☀️ Light Mode' : '🌙 Dark Mode';
+      });
+    }
+  });
+  </script>
       <!-- Encabezado y guía de uso -->
       <div class="section" style="background:#fffbe7; border:1.5px solid #ffe08a; margin-bottom:28px;" id="headerSection">
         <h1 style="color:#0b5fff;font-size:1.35rem;margin:0 0 8px 0;">Plantilla para crear Contenido – English's Content</h1>
@@ -58,6 +75,7 @@
           </ol>
         </div>
       </div>
+      <!-- Botón para generar archivo encriptado -->
       <div class="section">
         <h2>1️⃣ Información General</h2>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end;">
@@ -91,7 +109,7 @@
           </div>
           <div>
             <label style="display:block;margin-bottom:4px;font-weight:500;">Fecha</label>
-            <input id="date" type="text" readonly style="margin-top:0;" />
+            <input id="date" type="text" style="margin-top:0;" />
           </div>
           <div style="display:flex;align-items:flex-end;">
             <button id="lockAuthor" style="margin-top:0;width:100%;">Bloquear autor</button>
@@ -381,230 +399,15 @@
 <script src="summary-generator.js"></script>
 <script src="exporter.js"></script>
 <script>
-// ============ TODO EL CÓDIGO DENTRO DE DOMContentLoaded ============
-document.addEventListener('DOMContentLoaded', function() {
-    // Completa los campos vacíos de Word Family con "null"
-    function completeWordFamilySchemaWithNulls() {
-      if (wfNoun && !wfNoun.value.trim()) wfNoun.value = "null";
-      if (wfNounCtx && !wfNounCtx.value.trim()) wfNounCtx.value = "null";
-      if (wfNounMean && !wfNounMean.value.trim()) wfNounMean.value = "null";
-      if (wfVerb && !wfVerb.value.trim()) wfVerb.value = "null";
-      if (wfVerbCtx && !wfVerbCtx.value.trim()) wfVerbCtx.value = "null";
-      if (wfVerbMean && !wfVerbMean.value.trim()) wfVerbMean.value = "null";
-      if (wfAdj && !wfAdj.value.trim()) wfAdj.value = "null";
-      if (wfAdjCtx && !wfAdjCtx.value.trim()) wfAdjCtx.value = "null";
-      if (wfAdjMean && !wfAdjMean.value.trim()) wfAdjMean.value = "null";
-      if (wfAdv && !wfAdv.value.trim()) wfAdv.value = "null";
-      if (wfAdvCtx && !wfAdvCtx.value.trim()) wfAdvCtx.value = "null";
-      if (wfAdvMean && !wfAdvMean.value.trim()) wfAdvMean.value = "null";
-    }
-  
-  console.log('🔵 DOM cargado. Verificando exporter.js...');
-  console.log('🔍 typeof window.exportContent:', typeof window.exportContent);
-  
-  // Variables globales (accesibles para exporter.js)
-  window.phrases = [];
-  window.vocabItems = [];
-
-  // Función utilitaria para normalizar valores o devolver "null" si vacío
-  function normalizeOrNull(val) {
-    if (typeof val === "string") {
-      const trimmed = val.trim();
-      return trimmed === "" ? "null" : trimmed;
-    }
-    if (val == null) return "null";
-    return val;
-  }
-
-  function formatTemplateDate(date) {
-    return new Intl.DateTimeFormat('es-ES', {
-      day: '2-digit',
-      month: 'short',
-      year: 'numeric',
-      hour: '2-digit',
-      minute: '2-digit',
-      hour12: false
-    })
-      .format(date)
-      .replace(',', '')
-      .replace(/\./g, '');
-  }
-
-  const dateInput = document.getElementById('date');
-  if (dateInput) {
-    dateInput.value = formatTemplateDate(new Date());
-  }
-  
-  // 🌙 Dark Mode Toggle
-  const darkModeToggle = document.getElementById('darkModeToggle');
-  const savedDarkMode = localStorage.getItem('darkMode') === 'true';
-  
-  if (savedDarkMode) {
-    document.body.classList.add('dark-mode');
-    darkModeToggle.textContent = '☀️ Light Mode';
-  }
-  
-  darkModeToggle.addEventListener('click', function() {
-    document.body.classList.toggle('dark-mode');
-    const isDarkMode = document.body.classList.contains('dark-mode');
-    localStorage.setItem('darkMode', isDarkMode ? 'true' : 'false');
-    darkModeToggle.textContent = isDarkMode ? '☀️ Light Mode' : '🌙 Dark Mode';
-  });
-  
-  // Cargar vocabulario, phrasal verbs, modales y tiempos verbales para el nivel seleccionado (por defecto A1)
-  const levelSelect = document.getElementById('level');
-  const initialLevel = levelSelect ? levelSelect.value : 'A1';
-  
-  // Esperar un momento para que las funciones estén disponibles
-  setTimeout(() => {
-    if (window.loadVocabularyData) {
-      window.loadVocabularyData(initialLevel);
-    }
-    if (window.loadPhrasalData) {
-      window.loadPhrasalData(initialLevel);
-    }
-    if (window.loadModalData) {
-      window.loadModalData();
-    }
-    if (window.loadVerbTenseData) {
-      window.loadVerbTenseData();
-    }
-  }, 100);
-  
-  // Listener para recargar vocabulario y phrasal verbs cuando cambia el nivel
-  if (levelSelect) {
-    levelSelect.addEventListener('change', function() {
-      const selectedLevel = this.value;
-      console.log(`Nivel cambiado a: ${selectedLevel}. Recargando datos...`);
-      
-      // Cargar datos del nuevo nivel
-      if (window.loadVocabularyData) {
-        window.loadVocabularyData(selectedLevel);
-      }
-      if (window.loadPhrasalData) {
-        window.loadPhrasalData(selectedLevel);
-      }
-      if (window.loadModalData) {
-        window.loadModalData();
-      }
-      if (window.loadVerbTenseData) {
-        window.loadVerbTenseData();
-      }
-      
-      // Limpiar campos del ítem 2 (Vocabulario)
-      const vWord = document.getElementById('v_word');
-      const vType = document.getElementById('v_type');
-      const vMeaning = document.getElementById('v_meaning');
-      const vOrigin = document.getElementById('v_origin');
-      const vExamples = document.getElementById('v_examples');
-      if (vWord) vWord.value = '';
-      if (vType) vType.value = vType.options[0].value;
-      if (vMeaning) vMeaning.value = '';
-      if (vOrigin) vOrigin.value = '';
-      if (vExamples) vExamples.value = '';
-      if (vWord) vWord.style.background = ''; // Reset background color
-      
-      // Limpiar campos del ítem 3 (Phrasal Verbs)
-      const pPhrase = document.getElementById('p_phrase');
-      const pExample = document.getElementById('p_example');
-      const pMeaning = document.getElementById('p_meaning');
-      const pContext = document.getElementById('p_context');
-      if (pPhrase) pPhrase.value = '';
-      if (pExample) pExample.value = '';
-      if (pMeaning) pMeaning.value = '';
-      if (pContext) pContext.value = '';
-      if (pPhrase) pPhrase.style.background = ''; // Reset background color
-
-      // Limpiar campos del ítem 6 (Verbos Modales)
-      const mModal = document.getElementById('m_modal');
-      const mExample = document.getElementById('m_example');
-      const mMeaning = document.getElementById('m_meaning');
-      const mContext = document.getElementById('m_context');
-      const modalStatus = document.getElementById('modalStatus');
-      if (mModal) mModal.value = '';
-      if (mExample) mExample.value = '';
-      if (mMeaning) mMeaning.value = '';
-      if (mContext) mContext.value = '';
-      if (mModal) mModal.style.background = '';
-      if (modalStatus) modalStatus.textContent = '';
-
-      // Limpiar campos del ítem 7 (Tiempos Verbales)
-      const tPresent = document.getElementById('t_present');
-      const tPast = document.getElementById('t_past');
-      const tParticiple = document.getElementById('t_participle');
-      const tenseStatus = document.getElementById('tenseStatus');
-      if (tPresent) tPresent.value = '';
-      if (tPast) tPast.value = '';
-      if (tParticiple) tParticiple.value = '';
-      if (tPresent) tPresent.style.borderColor = '';
-      if (tenseStatus) tenseStatus.textContent = '';
-
-      // Limpiar subtítulos de ítems 4, 5 y 8
-      const gTitle = document.getElementById('g_title');
-      const paragraphTitle = document.getElementById('paragraph_title');
-      const conversationTitle = document.getElementById('conversation_title');
-      const themeDescription = document.getElementById('themeDescription');
-      if (gTitle) gTitle.value = '';
-      if (paragraphTitle) paragraphTitle.value = '';
-      if (conversationTitle) conversationTitle.value = '';
-      if (themeDescription) themeDescription.value = '';
-
-      // Limpiar campos del ítem 9 (Word Family)
-      const wfRoot = document.getElementById('wf_root');
-      const wfStatus = document.getElementById('wfStatus');
-      const wfIds = [
-        'wf_noun', 'wf_noun_ctx', 'wf_noun_mean',
-        'wf_verb', 'wf_verb_ctx', 'wf_verb_mean',
-        'wf_adj', 'wf_adj_ctx', 'wf_adj_mean',
-        'wf_adv', 'wf_adv_ctx', 'wf_adv_mean',
-        'wf_example'
-      ];
-      if (wfRoot) wfRoot.value = '';
-      wfIds.forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) el.value = '';
-      });
-      if (wfStatus) wfStatus.textContent = '';
-    });
-  }
-  
-  // Ocultar/mostrar tokens según los checks de la barra de colores
-  document.querySelectorAll('#colorGuideBar input[type="checkbox"]').forEach(function(checkbox) {
-    checkbox.addEventListener('change', function() {
-      const type = this.getAttribute('data-type');
-      document.querySelectorAll('.token.' + type).forEach(function(el) {
-        if (checkbox.checked) {
-          el.classList.remove('hidden');
-        } else {
-          el.classList.add('hidden');
-        }
-      });
-    });
-  });
-
-  // 3️⃣ Phrasal Verbs: autocompletar desde phrasal-data-{level}.json
-  const pPhrase = document.getElementById("p_phrase");
-  const pExample = document.getElementById("p_example");
-  const pMeaning = document.getElementById("p_meaning");
-  const pContext = document.getElementById("p_context");
-  const phraseStatus = document.getElementById("phraseStatus");
-  
-  pPhrase.addEventListener("blur", function() {
-    const phrase = pPhrase.value.trim().toLowerCase();
-    if (!phrase) {
-      phraseStatus.textContent = "";
-      return;
-    }
-    
-    // Esperar a que phrasalBase esté cargado
-    if (!window.phrasalBase || !window.phrasalBase.phrasal_verbs) {
-      phraseStatus.textContent = "⏳ Cargando phrasal verbs... Intenta de nuevo en unos segundos.";
       phraseStatus.style.color = '#b30000';
-      return;
-    }
     
     // Buscar el phrasal verb
-    const entry = window.findPhrasalVerb(phrase);
+      const pMeaning = document.getElementById("p_meaning");
+      const pExample = document.getElementById("p_example");
+      const pContext = document.getElementById("p_context");
+      const pPhrase = document.getElementById("p_phrase");
+      const phrase = pPhrase.value.trim();
+      const entry = window.findPhrasalVerb(phrase);
     if (entry) {
       // Autocompletar campos
       pMeaning.value = entry.definition || "";
@@ -627,8 +430,7 @@ document.addEventListener('DOMContentLoaded', function() {
       phraseStatus.textContent = `✖ Phrasal verb no encontrado en el nivel actual`;
       phraseStatus.style.color = '#b30000';
       console.log(`✖ Phrasal verb no encontrado`);
-    }
-  });
+      }
   
   // Agregar phrasal verb con significado y contexto
   document.getElementById("btnAddPhrase").addEventListener("click", () => {
@@ -915,6 +717,7 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   // Cargar datos al cambiar el nivel
+    const levelSelect = document.getElementById("level");
   if (levelSelect) {
     levelSelect.addEventListener("change", function() {
       loadWordFamilyData(this.value);
@@ -2965,8 +2768,6 @@ document.addEventListener('DOMContentLoaded', function() {
       
       console.log(`✔ Todos los colores ${!allChecked ? 'activados' : 'desactivados'}`);
     }
-  });
-  
-});
+    });
 </script>
 </body>
