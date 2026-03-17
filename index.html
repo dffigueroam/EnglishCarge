@@ -19,25 +19,25 @@
       <div style="position: fixed; top: 12px; right: 20px; z-index: 1001;">
         <button id="darkModeToggle" style="padding: 8px 16px; border-radius: 6px; font-size: 0.9rem; cursor: pointer;">🌙 Dark Mode</button>
       </div>
-  <script>
-  // 🌙 Dark Mode Toggle
-  document.addEventListener('DOMContentLoaded', function() {
-    const darkModeToggle = document.getElementById('darkModeToggle');
-    if (darkModeToggle) {
-      const savedDarkMode = localStorage.getItem('darkMode') === 'true';
-      if (savedDarkMode) {
-        document.body.classList.add('dark-mode');
-        darkModeToggle.textContent = '☀️ Light Mode';
-      }
-      darkModeToggle.addEventListener('click', function() {
-        document.body.classList.toggle('dark-mode');
-        const isDarkMode = document.body.classList.contains('dark-mode');
-        localStorage.setItem('darkMode', isDarkMode ? 'true' : 'false');
-        darkModeToggle.textContent = isDarkMode ? '☀️ Light Mode' : '🌙 Dark Mode';
+      <script>
+      // 🌙 Dark Mode Toggle
+      document.addEventListener('DOMContentLoaded', function() {
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        if (darkModeToggle) {
+          const savedDarkMode = localStorage.getItem('darkMode') === 'true';
+          if (savedDarkMode) {
+            document.body.classList.add('dark-mode');
+            darkModeToggle.textContent = '☀️ Light Mode';
+          }
+          darkModeToggle.addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+            const isDarkMode = document.body.classList.contains('dark-mode');
+            localStorage.setItem('darkMode', isDarkMode ? 'true' : 'false');
+            darkModeToggle.textContent = isDarkMode ? '☀️ Light Mode' : '🌙 Dark Mode';
+          });
+        }
       });
-    }
-  });
-  </script>
+      </script>
       <!-- Encabezado y guía de uso -->
       <div class="section" style="background:#fffbe7; border:1.5px solid #ffe08a; margin-bottom:28px;" id="headerSection">
         <h1 style="color:#0b5fff;font-size:1.35rem;margin:0 0 8px 0;">Plantilla para crear Contenido – English's Content</h1>
@@ -50,7 +50,6 @@
           <button class="secondary">Solicitar almacenamiento persistente</button>
           <span class="mini">Destino: (sin carpeta)</span>
         </div>
-        <!-- Guía de colores y checks -->
         <div id="colorGuideBar" style="display:flex; flex-wrap:wrap;gap:18px;align-items:center;justify-content:flex-start;padding:10px 0 6px 0;margin:0 0 10px 0;overflow-x:auto;border-bottom:1.5px solid #e0e6f0;">
           <div class="legend-item"><label class="color-check interrogative"><input type="checkbox" checked data-type="interrogative"><span class="checkmark"></span></label>Interrogativo</div>
           <div class="legend-item"><label class="color-check modal"><input type="checkbox" checked data-type="modal"><span class="checkmark"></span></label>Modal</div>
@@ -2528,35 +2527,42 @@
 
   // Exportar usando el módulo exporter.js
   if (btnExportJSON) {
+    // Deshabilitar botón durante la exportación
+    const originalText = btnExportJSON.textContent;
+    const originalDisabled = btnExportJSON.disabled;
+    // Ajuste: Deshabilitar botón hasta que exporter.js esté listo
+    btnExportJSON.disabled = true;
+    function enableExportButtonIfReady() {
+      if (window.exportContent && typeof window.exportContent === 'function') {
+        btnExportJSON.disabled = false;
+      } else {
+        btnExportJSON.disabled = true;
+      }
+    }
+    // Esperar a que exporter.js cargue
+    document.addEventListener('DOMContentLoaded', function() {
+      setTimeout(enableExportButtonIfReady, 500);
+    });
+    // Re-verificar al cargar exporter.js
+    window.addEventListener('load', enableExportButtonIfReady);
     btnExportJSON.addEventListener("click", async function() {
       try {
-        console.log('🔍 Verificando window.exportContent:', typeof window.exportContent);
-        console.log('🔍 window.exportContent existe?', !!window.exportContent);
-        
         if (!window.exportContent || typeof window.exportContent !== 'function') {
           console.error('❌ window.exportContent NO es una función');
           alert('⚠️ Error: módulo de exportación no cargado. Recarga la página.');
+          btnExportJSON.disabled = true;
           return;
         }
-        
-        console.log('✅ window.exportContent es función, procediendo...');
-        
-        // Deshabilitar botón durante la exportación
-        const originalText = btnExportJSON.textContent;
-        const originalDisabled = btnExportJSON.disabled;
         btnExportJSON.disabled = true;
         btnExportJSON.textContent = '⏳ Generando...';
-        
         // Ejecutar la exportación
         const formatType = document.getElementById("exportFormat")?.value || "html";
         await window.exportContent({ formatType });
-        
         // Mostrar confirmación y restaurar el botón después de un tiempo
         setTimeout(() => {
           btnExportJSON.textContent = '✅ ¡Descargado!';
           btnExportJSON.style.backgroundColor = '#10b981';
           btnExportJSON.style.color = 'white';
-          
           setTimeout(() => {
             btnExportJSON.textContent = originalText;
             btnExportJSON.disabled = originalDisabled;
@@ -2569,9 +2575,7 @@
         btnExportJSON.textContent = '❌ Error';
         btnExportJSON.style.backgroundColor = '#ef4444';
         btnExportJSON.style.color = 'white';
-        
         alert('❌ Error durante la exportación: ' + (e?.message || 'desconocido'));
-        
         setTimeout(() => {
           btnExportJSON.textContent = 'Generar y Guardar';
           btnExportJSON.disabled = false;

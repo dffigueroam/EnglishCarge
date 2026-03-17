@@ -32,6 +32,17 @@ if (typeof require !== 'undefined') {
 }
 
 (function() {
+    // Importar función para extraer guía de colores y word family
+    let extractColorGuideAndWordFamily;
+    if (typeof require === 'function') {
+      try {
+        extractColorGuideAndWordFamily = require('./functions/extractColorGuideAndWordFamily.js');
+      } catch (error) {
+        console.warn('⚠️ extractColorGuideAndWordFamily.js no disponible en este entorno');
+      }
+    } else if (typeof window !== 'undefined' && window.extractColorGuideAndWordFamily) {
+      extractColorGuideAndWordFamily = window.extractColorGuideAndWordFamily;
+    }
   'use strict';
 
   console.log('🔵 exporter.js cargando...');
@@ -67,6 +78,18 @@ if (typeof require !== 'undefined') {
   // ============================================================
   // translateText: importado de api-translation.js
   // checkGrammarWithLanguageTool: importado de api-grammar.js
+
+  // Importar generateWordRibbon
+  let generateWordRibbon;
+  if (typeof require === 'function') {
+    try {
+      generateWordRibbon = require('./functions/generateWordRibbon.js');
+    } catch (error) {
+      console.warn('⚠️ generateWordRibbon.js no disponible en este entorno');
+    }
+  } else if (typeof window !== 'undefined' && window.generateWordRibbon) {
+    generateWordRibbon = window.generateWordRibbon;
+  }
 
   // ============================================================
   // 1. FUNCIÓN PRINCIPAL DE EXPORTACIÓN
@@ -116,6 +139,13 @@ if (typeof require !== 'undefined') {
   // 2. EXPORTAR COMO HTML INTERACTIVO
   // ============================================================
   async function exportAsHTML({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail }) {
+        // Extraer guía de colores y word family del index
+        let colorGuideHTML = '', wordFamilyHTML = '';
+        if (extractColorGuideAndWordFamily) {
+          const extracted = extractColorGuideAndWordFamily();
+          colorGuideHTML = extracted.colorGuideHTML;
+          wordFamilyHTML = extracted.wordFamilyHTML;
+        }
     console.log("========== INICIO EXPORTACIÓN ==========");
     
     const now = new Date();
@@ -138,7 +168,14 @@ if (typeof require !== 'undefined') {
     console.log("   summary_en:", content.summary_en ? `${content.summary_en.length} chars` : "(no existe)");
     console.log("   summary_en_interactive:", content.summary_en_interactive ? `${content.summary_en_interactive.length} chars` : "(no existe)");
 
-    // Generar HTML
+    // Generar cintilla de palabras, phrasal verbs y expresiones
+    let ribbonWords = [], ribbonPhrasal = [], ribbonExpressions = [];
+    if (generateWordRibbon) {
+      ribbonWords = await generateWordRibbon(level, 'vocabulary');
+      ribbonPhrasal = await generateWordRibbon(level, 'phrasal');
+      ribbonExpressions = await generateWordRibbon(level, 'expressions');
+    }
+
     try {
       console.log("🔧 Generando HTML interactivo...");
       const html = generateInteractiveHTML({
@@ -150,13 +187,18 @@ if (typeof require !== 'undefined') {
         content,
         recipientName,
         recipientEmail,
-        generatedAt: now.toISOString()
+        generatedAt: now.toISOString(),
+        ribbonWords,
+        ribbonPhrasal,
+        ribbonExpressions,
+        colorGuideHTML,
+        wordFamilyHTML
       });
-      
+
       // Verificar si WebCrypto está disponible
       const hasWebCrypto = window.crypto && window.crypto.subtle;
       let finalHtml;
-      
+
       if (hasWebCrypto) {
         finalHtml = await buildEncryptedExportShell(html, recipientEmail);
         console.log("✅ HTML generado. Longitud:", html.length);
@@ -167,9 +209,6 @@ if (typeof require !== 'undefined') {
         console.log("✅ HTML generado sin cifrar. Longitud:", html.length);
         alert("⚠️ IMPORTANTE: Para usar el cifrado, abre esta aplicación desde:\nhttp://localhost:8080/index.html\n\nEl archivo se generará sin cifrar.");
       }
-      
-      console.log("   Verificando si contiene 'summary-en-content':", html.includes('summary-en-content') ? "SÍ" : "NO");
-      console.log("   Verificando si contiene traducción inglesa:", html.includes(content.summary_en_interactive) ? "SÍ" : "NO");
 
       // Descargar
       downloadFile(finalHtml, fileName, "text/html");
@@ -639,7 +678,7 @@ if (typeof require !== 'undefined') {
   // ============================================================
   // 6. GENERAR HTML INTERACTIVO
   // ============================================================
-  function generateInteractiveHTML({ theme, description, author, level, deliveryNumber, content, recipientName, recipientEmail, generatedAt }) {
+  function generateInteractiveHTML({ theme, description, author, level, deliveryNumber, content, recipientName, recipientEmail, generatedAt, ribbonWords = [], ribbonPhrasal = [], ribbonExpressions = [], colorGuideHTML = '', wordFamilyHTML = '' }) {
     console.log('🔧 GENERANDO HTML INTERACTIVO');
     console.log('   summary_en_interactive recibido:', content.summary_en_interactive ? `${content.summary_en_interactive.length} chars` : '(no existe)');
     console.log('   summary_en recibido:', content.summary_en ? `${content.summary_en.length} chars` : '(no existe)');
@@ -659,6 +698,11 @@ if (typeof require !== 'undefined') {
     const safeDeliveryNumber = String(deliveryNumber || "").trim();
     
     // Crear índice de referencias
+    // Incluir datos en el HTML exportado
+    // Normalizar datos para la cintilla
+    const vocabData = JSON.stringify((content.vocabulary || []).map(item => ({ word: item.text || item.word || item }))); 
+    const phrasalData = JSON.stringify((content.phrasal_verbs || []).map(item => ({ base: item.text || item.base || item }))); 
+    const expressionData = JSON.stringify((content.expressions || []).map(item => ({ phrase: item.text || item.phrase || item }))); 
     const refIndex = createRefIndex(content);
     
     // Primero: Agregar sistema de pronunciación a los items
@@ -842,13 +886,19 @@ if (typeof require !== 'undefined') {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${escapeHtml(theme)} - English Content</title>
+  <script>
+    // Datos exportados para la cintilla
+    window.vocabularyBase = { vocabulary: ${vocabData} };
+    window.phrasalBase = { phrasal_verbs: ${phrasalData} };
+    window.expressionBase = { expressions: ${expressionData} };
+    console.log('DEBUG: Datos exportados', window.vocabularyBase, window.phrasalBase, window.expressionBase);
+  </script>
   <style>
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
     }
-
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
@@ -856,7 +906,6 @@ if (typeof require !== 'undefined') {
       line-height: 1.6;
       padding: 20px;
     }
-
     .container {
       max-width: 1300px;
       margin: 0 auto;
@@ -866,7 +915,6 @@ if (typeof require !== 'undefined') {
       overflow: hidden;
       position: relative;
     }
-
     .theme-description {
       background: #f0f4ff;
       border-left: 4px solid #0b5fff;
@@ -968,11 +1016,12 @@ if (typeof require !== 'undefined') {
       gap: 22px;
       white-space: nowrap;
       will-change: transform;
-      animation: tickerMove 2000s linear infinite;
+          animation: tickerMove 300s linear infinite;
       padding-left: 100%;
     }
 
     .ticker-word {
+      // ...existing code...
       font-size: 0.9rem;
       font-weight: 600;
       color: #0b5fff;
@@ -2476,7 +2525,7 @@ if (typeof require !== 'undefined') {
   <div class="container" id="mainContent">
     <!-- HEADER CON SVG DINÁMICO -->
     <div class="header">
-      ${generateDynamicSVG(theme, level)}
+      ${generateDynamicSVG(theme, level, content)}
       <div class="meta" style="margin-top: 15px;">
         <span>Tema: <strong>${escapeHtml(theme)}</strong></span> |
         ${author ? `<span>Autor: <strong>${escapeHtml(author)}</strong></span> |` : ''}
@@ -2486,6 +2535,21 @@ if (typeof require !== 'undefined') {
       </div>
     </div>
 
+    <!-- CINTILLA DE PALABRAS, PHRASAL Y EXPRESIONES -->
+    <div class="svg-strip">
+      <div class="ticker-container">
+        <div class="ticker-wrap">
+          <div class="ticker-track">
+            <!-- Ribbon Words -->
+            ${(ribbonWords && ribbonWords.length > 0) ? ribbonWords.map(word => `<span class="ticker-word">${escapeHtml(word)}</span><span class="ticker-sep">•</span>`).join('') : ''}
+            <!-- Ribbon Phrasal -->
+            ${(ribbonPhrasal && ribbonPhrasal.length > 0) ? ribbonPhrasal.map(phrasal => `<span class="ticker-word">${escapeHtml(phrasal)}</span><span class="ticker-sep">•</span>`).join('') : ''}
+            <!-- Ribbon Expressions -->
+            ${(ribbonExpressions && ribbonExpressions.length > 0) ? ribbonExpressions.map(expr => `<span class="ticker-word">${escapeHtml(expr)}</span><span class="ticker-sep">•</span>`).join('') : ''}
+          </div>
+        </div>
+      </div>
+    </div>
     <div class="content">
       <!-- COLOR GUIDE INTERACTIVO -->
       <div id="colorGuideBar" style="display:flex; flex-wrap:wrap; gap:18px; align-items:center; justify-content:flex-start; padding:10px 20px 6px 20px; margin:0 0 10px 0; overflow-x:auto; border-bottom:1.5px solid #e0e6f0;">
@@ -2679,7 +2743,7 @@ if (typeof require !== 'undefined') {
             <div id="practiceResults" class="practice-results"></div>
           </div>
           <div class="practice-panel">
-            <p class="practice-subtitle">Imagen de apoyo (columna derecha)</p>
+            <p class="practice-subtitle">Imagen para que la describas)</p>
             <input id="practiceImage" class="practice-file" type="file" accept="image/*" />
             <div id="practiceImagePreview" class="practice-image-preview">Selecciona una imagen para previsualizarla</div>
             <div class="practice-image-tips">
@@ -3473,14 +3537,23 @@ if (typeof require !== 'undefined') {
 
       function setPreview(dataUrl) {
         if (!practiceImagePreview) return;
-        if (dataUrl) {
-          practiceImagePreview.innerHTML = '<img src="' + dataUrl + '" alt="Vista previa de imagen" />';
-          selectedImageData = dataUrl;
-        } else {
-          practiceImagePreview.textContent = 'Selecciona una imagen para previsualizarla';
-          selectedImageData = '';
+        practiceImagePreview.innerHTML = '';
+        selectedImageData = dataUrl || '';
+        if (!dataUrl) {
           selectedImageSource = '';
+          const placeholder = document.createElement('span');
+          placeholder.className = 'placeholder';
+          placeholder.textContent = 'Selecciona una imagen para previsualizarla';
+          practiceImagePreview.appendChild(placeholder);
+          return;
         }
+        const img = document.createElement('img');
+        img.style.maxWidth = '100%';
+        img.style.maxHeight = '100%';
+        img.style.display = 'block';
+        img.alt = 'Vista previa de imagen';
+        img.src = dataUrl;
+        practiceImagePreview.appendChild(img);
       }
 
       if (practiceImage) {
@@ -3488,25 +3561,50 @@ if (typeof require !== 'undefined') {
           const file = event.target.files && event.target.files[0];
           if (!file) {
             setPreview('');
+            practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ No se seleccionó ningún archivo.</strong></div>';
+            practiceResults.classList.add('show');
+            console.debug('DEBUG: No file selected');
             return;
           }
 
           if (!/^image\//i.test(file.type || '')) {
+            setPreview('');
             practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ El archivo seleccionado no es una imagen válida.</strong></div>';
             practiceResults.classList.add('show');
-            setPreview('');
+            console.debug('DEBUG: Tipo de archivo inválido:', file.type);
             return;
           }
 
           const reader = new FileReader();
           reader.onload = async function(loadEvent) {
             const loadedData = loadEvent.target && loadEvent.target.result ? String(loadEvent.target.result) : '';
+            if (!loadedData) {
+              setPreview('');
+              practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ No se pudo cargar la imagen.</strong></div>';
+              practiceResults.classList.add('show');
+              console.debug('DEBUG: FileReader result vacío');
+              return;
+            }
             const normalizedData = loadedData ? await normalizeImageDataUrl(loadedData) : '';
+            if (!normalizedData) {
+              setPreview('');
+              practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ No se pudo normalizar la imagen.</strong></div>';
+              practiceResults.classList.add('show');
+              console.debug('DEBUG: Normalized image data vacío');
+              return;
+            }
             setPreview(normalizedData);
             selectedImageSource = file.name || 'Imagen subida por usuario';
 
             practiceResults.innerHTML = '<div class="practice-results success show">🖼️ Imagen optimizada para legibilidad y lista para usar en tu descripción.</div>';
             practiceResults.classList.add('show');
+            console.debug('DEBUG: Imagen cargada y visualizada correctamente');
+          };
+          reader.onerror = function(e) {
+            setPreview('');
+            practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Error al leer la imagen.</strong></div>';
+            practiceResults.classList.add('show');
+            console.debug('DEBUG: FileReader error', e);
           };
           reader.readAsDataURL(file);
         });
@@ -3803,11 +3901,48 @@ if (typeof require !== 'undefined') {
   // ============================================================
   // 9. GENERAR SVG DINÁMICO BASADO EN TEMA Y NIVEL
   // ============================================================
-  function getTickerWordsForLevel(level, theme) {
-    const fallbackWords = [
-      "learn", "speak", "listen", "read", "write", "practice",
-      "vocabulary", "grammar", "fluency", "conversation", "confidence"
-    ];
+  function getTickerWordsForLevel(level, theme, content) {
+    let fallbackWords = [];
+    try {
+      // Obtener el nivel desde el index
+      let levelKey = (document.getElementById("level")?.value || "A1").trim();
+      if (!levelKey) levelKey = "A1";
+      // Cargar datos según el nivel
+      const vocabKey = `vocabularyData_${levelKey}`;
+      const phrasalKey = `phrasalData_${levelKey}`;
+      const exprKey = `expressionData_${levelKey}`;
+      if (!window[vocabKey] && typeof fetch === 'function') {
+        fetch(`data/vocabulary-data-${levelKey}.json`)
+          .then(res => res.json())
+          .then(json => {
+            window[vocabKey] = (json.vocabulary || []).map(entry => entry.word).filter(Boolean);
+          });
+      }
+      if (!window[phrasalKey] && typeof fetch === 'function') {
+        fetch(`data/phrasal-data-${levelKey}.json`)
+          .then(res => res.json())
+          .then(json => {
+            window[phrasalKey] = (json.phrasal_verbs || []).map(entry => entry.base).filter(Boolean);
+          });
+      }
+      if (!window[exprKey] && typeof fetch === 'function') {
+        fetch(`data/vocabulario-expresiones-${levelKey}.json`)
+          .then(res => res.json())
+          .then(json => {
+            window[exprKey] = (json.expressions || []).map(entry => entry.phrase).filter(Boolean);
+          });
+      }
+      // Unir todos los datos cargados
+      const vocabWords = window[vocabKey] || [];
+      const phrasalWords = window[phrasalKey] || [];
+      const exprWords = window[exprKey] || [];
+      fallbackWords = [...vocabWords, ...phrasalWords, ...exprWords].slice(0, 40);
+    } catch (e) {
+      fallbackWords = [
+        "learn", "speak", "listen", "read", "write", "practice","level",
+        "vocabulary", "grammar", "fluency", "conversation", "confidence"
+      ];
+    }
 
     const vocabularyEntries = Array.isArray(window.vocabularyBase?.vocabulary)
       ? window.vocabularyBase.vocabulary
@@ -3837,18 +3972,12 @@ if (typeof require !== 'undefined') {
       return arr;
     };
 
-    const contextualWords = [
-      (theme || "english").toLowerCase(),
-      `level-${(level || "A1").toLowerCase()}`
-    ].filter(Boolean);
-
     const randomLevelWords = shuffle(uniqueLevelWords);
     const randomFallbackWords = shuffle(fallbackWords);
 
     const merged = [
       ...randomLevelWords,
-      ...randomFallbackWords,
-      ...contextualWords
+      ...randomFallbackWords
     ];
 
     return Array.from(new Set(merged));
