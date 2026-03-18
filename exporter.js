@@ -117,6 +117,16 @@ if (typeof require !== 'undefined') {
   // ============================================================
   async function exportAsHTML({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail }) {
     console.log("========== INICIO EXPORTACIÓN ==========");
+
+    // Inyectar script para limpiar cache/localStorage/sessionStorage al abrir el archivo exportado
+    const clearCacheScript = `<script>
+      try {
+        localStorage.clear();
+        sessionStorage.clear();
+        if ('caches' in window) { caches.keys().then(keys => keys.forEach(k => caches.delete(k))); }
+        console.log('[INFO] Cache, localStorage y sessionStorage limpiados al cargar.');
+      } catch (e) { console.warn('No se pudo limpiar cache:', e); }
+    </script>`;
     
     const now = new Date();
     const ddMmYyyy = `${String(now.getDate()).padStart(2, '0')}_${String(now.getMonth() + 1).padStart(2, '0')}_${now.getFullYear()}`;
@@ -143,7 +153,7 @@ if (typeof require !== 'undefined') {
     // Generar HTML
     try {
       console.log("🔧 Generando HTML interactivo...");
-      const html = generateInteractiveHTML({
+      let html = generateInteractiveHTML({
         theme,
         description,
         author,
@@ -154,7 +164,11 @@ if (typeof require !== 'undefined') {
         recipientEmail,
         generatedAt: now.toISOString()
       });
-      
+
+      // Inyectar el correo del destinatario como atributo y el script de limpieza de cache en <body> en un solo reemplazo
+      html = html.replace('<body>', `<body data-recipient-email="${recipientEmail}">`);
+      html = html.replace(/<body[^>]*>/, match => match + clearCacheScript + '<!-- cache clear injected -->');
+
       // Verificar si WebCrypto está disponible
       const hasWebCrypto = window.crypto && window.crypto.subtle;
       let finalHtml;
@@ -1974,10 +1988,7 @@ if (typeof require !== 'undefined') {
 
     .pronunciation-speed-control-inline {
       background: rgba(255, 255, 255, 0.95);
-      border: 1px solid #d7deeb;
-      border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-      padding: 8px 12px;
+      border: 1px solid #d
       min-width: 220px;
       display: flex;
       flex-direction: column;
@@ -2692,7 +2703,7 @@ if (typeof require !== 'undefined') {
             <div id="practiceResults" class="practice-results"></div>
           </div>
           <div class="practice-panel">
-            <p class="practice-subtitle">Imagen de apoyo (columna derecha)</p>
+            <p class="practice-subtitle">Seleccione la Imagen que quiera describir</p>
             <input id="simpleImageInput" class="practice-file" type="file" accept="image/*" onchange="cargarImagenSimple(event)" />
             <img id="simpleImagePreview" style="max-width:100%;margin-top:10px;border-radius:8px;display:none;" alt="Vista previa simple" />
             <div id="practiceImagePreview" class="practice-image-preview" style="cursor:pointer;">Selecciona o arrastra una imagen para previsualizarla</div>
@@ -2764,8 +2775,9 @@ if (typeof require !== 'undefined') {
 
       // Politica comercial activa: licencia permanente sin vencimiento por tiempo.
       const LICENSE_POLICY = 'no-expiration';
-      const STORAGE_KEY = 'contentActivation_' + btoa(document.body.dataset.recipientEmail || 'default');
-      const recipientEmail = document.body.dataset.recipientEmail || '';
+      // Obtener el correo del destinatario desde el atributo data-recipient-email en <body>
+      const recipientEmail = document.body.dataset.recipientEmail ? document.body.dataset.recipientEmail.trim().toLowerCase() : '';
+      const STORAGE_KEY = 'contentActivation_' + btoa(recipientEmail || 'default');
 
       // Generar Device ID único (fingerprint simplificado)
       function generateDeviceID() {
@@ -2992,11 +3004,124 @@ if (typeof require !== 'undefined') {
     }
 
     // ============================================================
-    // FUNCIONES INTERACTIVAS DE CARDS
+    // FUNCIONES INTERACTIVAS DE CARDS Y PRÁCTICA DE ESCRITURA
     // ============================================================
-    
-    // Variable para trackear la card actualmente activa
     let currentActiveCard = null;
+    let practiceCards = [];
+
+    // Guardar card de práctica
+    const practiceSaveBtn = document.getElementById('practiceSaveBtn');
+    if (practiceSaveBtn) {
+      practiceSaveBtn.addEventListener('click', function() {
+        const title = document.getElementById('practiceTitle')?.value.trim();
+        const desc = document.getElementById('practiceInput')?.value.trim();
+        const imgInput = document.getElementById('simpleImageInput');
+        const imgPreview = document.getElementById('simpleImagePreview');
+        let imgSrc = imgPreview && imgPreview.style.display !== 'none' ? imgPreview.src : null;
+        if (!title && !desc) {
+          alert('Por favor ingresa título o descripción para guardar.');
+          return;
+        }
+        // Crear card
+        const card = {
+          title,
+          desc,
+          imgSrc
+        };
+        practiceCards.push(card);
+        renderPracticeCards();
+        // Limpiar panel de imagen
+        if (imgPreview) {
+          imgPreview.src = '';
+          imgPreview.style.display = 'none';
+        }
+        if (imgInput) {
+          imgInput.value = '';
+        }
+        document.getElementById('practiceImagePreview').textContent = 'Selecciona o arrastra una imagen para previsualizarla';
+      });
+    }
+
+    function renderPracticeCards() {
+      const cardsContainer = document.getElementById('practiceCards');
+      if (!cardsContainer) return;
+      if (practiceCards.length === 0) {
+        cardsContainer.innerHTML = '<div class="practice-empty">No hay textos guardados.</div>';
+        return;
+      }
+      cardsContainer.innerHTML = practiceCards.map(function(card) {
+        return (
+          '<div class="practice-card">' +
+            (card.title ? '<div class="practice-card-title">' + escapeHtml(card.title) + '</div>' : '') +
+            (card.desc ? '<div class="practice-card-body">' + escapeHtml(card.desc) + '</div>' : '') +
+            (card.imgSrc ? '<img class="practice-card-image" src="' + card.imgSrc + '" alt="Imagen asociada" />' : '') +
+            '<div class="practice-card-meta">Guardado: ' + new Date().toLocaleString() + '</div>' +
+          '</div>'
+        );
+      }).join('');
+    }
+
+    // Mejorar validación gramatical: mostrar sugerencias reales
+    window.initGrammarChecker = function() {
+      const practiceInput = document.getElementById('practiceInput');
+      const practiceBtn = document.getElementById('practiceBtn');
+      const practiceResults = document.getElementById('practiceResults');
+      if (!practiceBtn || !practiceInput || !practiceResults) {
+        console.warn('⚠️ Grammar checker: elementos no encontrados en el DOM');
+        return;
+      }
+      practiceBtn.addEventListener('click', async function() {
+        const text = practiceInput.value.trim();
+        // Obtener el correo del usuario desde el campo de item 1
+        const userEmailInput = document.getElementById('recipientEmail');
+        const userEmail = userEmailInput ? userEmailInput.value.trim().toLowerCase() : '';
+        if (!text) {
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Por favor escribe una frase primero</strong></div>';
+          practiceResults.classList.add('show');
+          return;
+        }
+        if (!userEmail) {
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Debes ingresar el correo del destinatario en el item 1 para usar la revisión de escritura.</strong></div>';
+          practiceResults.classList.add('show');
+          return;
+        }
+        practiceBtn.disabled = true;
+        practiceBtn.textContent = '⏳ Validando...';
+        practiceResults.classList.remove('show');
+        try {
+          // Validación local rápida
+          const localErrors = performLocalGrammarCheck(text);
+          // Solicitar LanguageTool API usando el correo del usuario
+          const apiErrors = await checkGrammarWithLanguageTool(text, userEmail);
+          // Combinar y mostrar resultados
+          const allErrors = [...localErrors, ...apiErrors];
+          if (allErrors.length === 0) {
+            practiceResults.innerHTML = '<div class="practice-results success show">✅ <strong>¡Excelente!</strong> No se encontraron errores de gramática u ortografía.</div>';
+          } else {
+            let errorHTML = '<div class="practice-results error show"><strong>🔴 Se encontraron ' + allErrors.length + ' error(es):</strong><br>';
+            allErrors.forEach((err, idx) => {
+              errorHTML += '<div class="practice-error-item">';
+              errorHTML += '<div class="practice-error-text">' + (idx + 1) + '. ' + (err.message || err.rule) + '</div>';
+              if (err.suggestions && err.suggestions.length > 0) {
+                errorHTML += '<div class="practice-suggestion">💡 Sugerencias: ' + err.suggestions.join(', ') + '</div>';
+              }
+              errorHTML += '</div>';
+            });
+            errorHTML += '</div>';
+            practiceResults.innerHTML = errorHTML;
+          }
+          practiceResults.classList.add('show');
+        } catch (error) {
+          console.error('Error en validación:', error);
+          practiceResults.innerHTML = '<div class="practice-results error show">❌ Error al validar: ' + error.message + '</div>';
+          practiceResults.classList.add('show');
+        } finally {
+          practiceBtn.disabled = false;
+          practiceBtn.textContent = '🔍 Verificar Gramática';
+        }
+      });
+      console.log('✅ Grammar checker inicializado');
+    };
     
     // Activar card al hacer hover o touch (solo una activa a la vez)
     document.querySelectorAll('.item').forEach(item => {

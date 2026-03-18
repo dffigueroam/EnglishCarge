@@ -1,5 +1,0 @@
-// Este archivo se generará automáticamente al exportar contenido.
-// El hash debe calcularse sobre el HTML generado.
-// Ejemplo de función hash simple:
-// function hashString(str) { let hash = 0; for (let i = 0; i < str.length; i++) { hash = ((hash << 5) - hash) + str.charCodeAt(i); hash = hash & hash; } return Math.abs(hash).toString(36); }
-// El hash se debe guardar aquí con el mismo nombre que el archivo .html generado.

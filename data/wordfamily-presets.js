@@ -1,4 +1,4 @@
-const wordFamilyPresets = {
+window.wordFamilyPresets = {
                 act: {
                   roots: ["act", "action", "activity", "active", "actively"],
                   root: "act",
