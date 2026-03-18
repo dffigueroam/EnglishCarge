@@ -2693,8 +2693,9 @@ if (typeof require !== 'undefined') {
           </div>
           <div class="practice-panel">
             <p class="practice-subtitle">Imagen de apoyo (columna derecha)</p>
-            <input id="practiceImage" class="practice-file" type="file" accept="image/*" />
-            <div id="practiceImagePreview" class="practice-image-preview">Selecciona una imagen para previsualizarla</div>
+            <input id="simpleImageInput" class="practice-file" type="file" accept="image/*" onchange="cargarImagenSimple(event)" />
+            <img id="simpleImagePreview" style="max-width:100%;margin-top:10px;border-radius:8px;display:none;" alt="Vista previa simple" />
+            <div id="practiceImagePreview" class="practice-image-preview" style="cursor:pointer;">Selecciona o arrastra una imagen para previsualizarla</div>
             <div class="practice-image-tips">
               Recomendaciones: usa imagen nítida, con buena luz y texto grande. El sistema la ajusta automáticamente para mantenerla legible (encuadre completo, fondo neutro y mejora suave de contraste).
             </div>
@@ -2746,6 +2747,15 @@ if (typeof require !== 'undefined') {
   </div>
 
   <script>
+    // ================= CARGA SIMPLE DE IMAGEN (file:// compatible) =================
+    window.cargarImagenSimple = function(e) {
+      const archivo = e.target.files && e.target.files[0];
+      if (!archivo) return;
+      const url = URL.createObjectURL(archivo);
+      const preview = document.getElementById('simpleImagePreview');
+      preview.src = url;
+      preview.style.display = 'block';
+    };
     // ============================================================
     // SISTEMA DE PROTECCIÓN CON DEVICE ID
     // ============================================================
@@ -3069,6 +3079,8 @@ if (typeof require !== 'undefined') {
         button.innerHTML = '🌐 Ver en Inglés';
         button.title = 'Cambiar a inglés';
       }
+      // Asegurar declaración de variables de bucle
+      var i = 0;
     };
 
     // ============================================================
@@ -3393,6 +3405,24 @@ if (typeof require !== 'undefined') {
       let selectedImageData = '';
       let selectedImageSource = '';
 
+        // DEBUG: Estado 1 - click al seleccionar foto
+        practiceImage?.addEventListener('click', () => {
+          console.log('[DEBUG 18-03-2026] Estado 1: click al seleccionar foto');
+        });
+
+        // DEBUG: Estado 2 - cargue de la foto
+        practiceImage?.addEventListener('change', (e) => {
+          console.log('[DEBUG 18-03-2026] Estado 2: cargue de la foto');
+          // Estado 3 se activa cuando la imagen se visualiza
+          const file = e.target.files && e.target.files[0];
+          if (file) {
+            const reader = new FileReader();
+            reader.onload = function(evt) {
+              console.log('[DEBUG 18-03-2026] Estado 3: visualización de la foto');
+            };
+            reader.readAsDataURL(file);
+          }
+        });
       if (!practiceBtn || !practiceInput || !practiceResults || !practiceCards) {
         console.warn('⚠️ Grammar checker: elementos no encontrados en el DOM');
         return;
@@ -3444,11 +3474,11 @@ if (typeof require !== 'undefined') {
             ctx.fillStyle = '#ffffff';
             ctx.fillRect(0, 0, canvasWidth, canvasHeight);
 
-            const scale = Math.min(canvasWidth / img.width, canvasHeight / img.height);
-            const drawWidth = Math.max(1, Math.round(img.width * scale));
-            const drawHeight = Math.max(1, Math.round(img.height * scale));
-            const offsetX = Math.round((canvasWidth - drawWidth) / 2);
-            const offsetY = Math.round((canvasHeight - drawHeight) / 2);
+            let scale = Math.min(canvasWidth / img.width, canvasHeight / img.height);
+            let drawWidth = Math.max(1, Math.round(img.width * scale));
+            let drawHeight = Math.max(1, Math.round(img.height * scale));
+            let offsetX = Math.round((canvasWidth - drawWidth) / 2);
+            let offsetY = Math.round((canvasHeight - drawHeight) / 2);
 
             // Mejora suave para legibilidad sin alterar demasiado la foto.
             ctx.filter = 'contrast(1.06) saturate(1.03)';
@@ -3470,7 +3500,7 @@ if (typeof require !== 'undefined') {
           return;
         }
 
-        practiceCards.innerHTML = cards.slice().reverse().map((card) => {
+        practiceCards.innerHTML = cards.slice().reverse().map(function(card) {
           const imageMarkup = card.imageData ? '<img class="practice-card-image" src="' + card.imageData + '" alt="Imagen de apoyo" />' : '';
           const dateLabel = card.createdAt ? new Date(card.createdAt).toLocaleString('es-ES') : '';
           const sourceLabel = card.imageSource ? '<div class="practice-card-meta">Fuente foto: ' + escapeHtml(card.imageSource) + '</div>' : '';
@@ -3482,6 +3512,16 @@ if (typeof require !== 'undefined') {
             '<div class="practice-card-meta">Guardado: ' + escapeHtml(dateLabel) + '</div>' +
           '</article>';
         }).join('');
+      // ================= SECURE IMAGE UPLOAD RECOMMENDATIONS =====================
+      //
+      // 1. Always use <input type="file" accept="image/*"> for user uploads (already implemented).
+      // 2. Never upload images to a remote server unless strictly necessary; keep images local (as DataURL) for privacy.
+      // 3. Use FileReader and display previews in-memory, never expose file paths.
+      // 4. Normalize/resize images in-browser before saving or displaying (already implemented).
+      // 5. For extra privacy, do not store images in cloud/localStorage unless user consents.
+      // 6. If server upload is needed, use HTTPS and validate file type/size on server.
+      // 7. Always inform users how their images are used and stored.
+      // ===========================================================================
       }
 
       function setPreview(dataUrl) {
@@ -3496,32 +3536,56 @@ if (typeof require !== 'undefined') {
         }
       }
 
+      // Soporte input clásico y drag & drop
+      function handleImageFile(file) {
+        if (!file) {
+          setPreview('');
+          return;
+        }
+        if (!/^image\//i.test(file.type || '')) {
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ El archivo seleccionado no es una imagen válida.</strong></div>';
+          practiceResults.classList.add('show');
+          setPreview('');
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = async function(loadEvent) {
+          const loadedData = loadEvent.target && loadEvent.target.result ? String(loadEvent.target.result) : '';
+          const normalizedData = loadedData ? await normalizeImageDataUrl(loadedData) : '';
+          setPreview(normalizedData);
+          selectedImageSource = file.name || 'Imagen subida por usuario';
+          practiceResults.innerHTML = '<div class="practice-results success show">🖼️ Imagen optimizada para legibilidad y lista para usar en tu descripción.</div>';
+          practiceResults.classList.add('show');
+        };
+        reader.readAsDataURL(file);
+      }
+
       if (practiceImage) {
         practiceImage.addEventListener('change', function(event) {
           const file = event.target.files && event.target.files[0];
-          if (!file) {
-            setPreview('');
-            return;
-          }
+          handleImageFile(file);
+        });
+      }
 
-          if (!/^image\//i.test(file.type || '')) {
-            practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ El archivo seleccionado no es una imagen válida.</strong></div>';
-            practiceResults.classList.add('show');
-            setPreview('');
-            return;
-          }
-
-          const reader = new FileReader();
-          reader.onload = async function(loadEvent) {
-            const loadedData = loadEvent.target && loadEvent.target.result ? String(loadEvent.target.result) : '';
-            const normalizedData = loadedData ? await normalizeImageDataUrl(loadedData) : '';
-            setPreview(normalizedData);
-            selectedImageSource = file.name || 'Imagen subida por usuario';
-
-            practiceResults.innerHTML = '<div class="practice-results success show">🖼️ Imagen optimizada para legibilidad y lista para usar en tu descripción.</div>';
-            practiceResults.classList.add('show');
-          };
-          reader.readAsDataURL(file);
+      if (practiceImagePreview) {
+        // Drag & drop
+        practiceImagePreview.addEventListener('dragover', function(e) {
+          e.preventDefault();
+          practiceImagePreview.style.background = '#e3f2fd';
+        });
+        practiceImagePreview.addEventListener('dragleave', function(e) {
+          e.preventDefault();
+          practiceImagePreview.style.background = '';
+        });
+        practiceImagePreview.addEventListener('drop', function(e) {
+          e.preventDefault();
+          practiceImagePreview.style.background = '';
+          const file = e.dataTransfer.files && e.dataTransfer.files[0];
+          handleImageFile(file);
+        });
+        // Click en preview abre input file
+        practiceImagePreview.addEventListener('click', function() {
+          practiceImage && practiceImage.click();
         });
       }
 

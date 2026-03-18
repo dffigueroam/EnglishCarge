@@ -1,4 +1,118 @@
 ﻿/**
+/* --- INICIO BLOQUE ESTILOS WORD FAMILY 18-03-2026 --- */ // 18-03-2026
+const wordFamilyStyles = ` /* 18-03-2026 */
+/* :root variables */ /* 18-03-2026 */
+:root { /* 18-03-2026 */
+  --bg-body: #f4f7fc; /* 18-03-2026 */
+  --bg-section: #fff; /* 18-03-2026 */
+  --bg-preview: #f8fafd; /* 18-03-2026 */
+  --border-color: #dfe6f2; /* 18-03-2026 */
+  --text-primary: #000; /* 18-03-2026 */
+  --text-secondary: #555; /* 18-03-2026 */
+  --text-tertiary: #888; /* 18-03-2026 */
+} /* 18-03-2026 */
+body.dark-mode { /* 18-03-2026 */
+  --bg-body: #0e1116; /* 18-03-2026 */
+  --bg-section: #1e2228; /* 18-03-2026 */
+  --bg-preview: #16191e; /* 18-03-2026 */
+  --border-color: #30363d; /* 18-03-2026 */
+  --text-primary: #c9d1d9; /* 18-03-2026 */
+  --text-secondary: #8b949e; /* 18-03-2026 */
+  --text-tertiary: #6e7681; /* 18-03-2026 */
+} /* 18-03-2026 */
+.item { /* 18-03-2026 */
+  background: var(--bg-preview); /* 18-03-2026 */
+  padding: 6px 30px 6px 6px; /* 18-03-2026 */
+  margin-top: 6px; /* 18-03-2026 */
+  border-radius: 6px; /* 18-03-2026 */
+  border: 1px solid var(--border-color); /* 18-03-2026 */
+  color: var(--text-primary); /* 18-03-2026 */
+  position: relative; /* 18-03-2026 */
+} /* 18-03-2026 */
+.wf-item { /* 18-03-2026 */
+  display: grid; /* 18-03-2026 */
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr; /* 18-03-2026 */
+  gap: 12px; /* 18-03-2026 */
+  align-items: center; /* 18-03-2026 */
+  padding: 15px; /* 18-03-2026 */
+  background: var(--bg-preview); /* 18-03-2026 */
+  border-radius: 8px; /* 18-03-2026 */
+  overflow-wrap: anywhere; /* 18-03-2026 */
+} /* 18-03-2026 */
+.wf-root-section { /* 18-03-2026 */
+  display: flex; /* 18-03-2026 */
+  align-items: center; /* 18-03-2026 */
+  justify-content: space-between; /* 18-03-2026 */
+  min-height: 100%; /* 18-03-2026 */
+  padding: 15px; /* 18-03-2026 */
+  border-radius: 6px; /* 18-03-2026 */
+  gap: 12px; /* 18-03-2026 */
+} /* 18-03-2026 */
+.wf-root-value { /* 18-03-2026 */
+  font-size: 1.6em; /* 18-03-2026 */
+  font-weight: bold; /* 18-03-2026 */
+  color: var(--text-primary); /* 18-03-2026 */
+  text-align: center; /* 18-03-2026 */
+  word-break: break-word; /* 18-03-2026 */
+  line-height: 1.2; /* 18-03-2026 */
+} /* 18-03-2026 */
+.wf-arrow { /* 18-03-2026 */
+  font-size: 2.5em; /* 18-03-2026 */
+  color: #0b5fff; /* 18-03-2026 */
+  font-weight: bold; /* 18-03-2026 */
+  margin-right: auto; /* 18-03-2026 */
+} /* 18-03-2026 */
+.wf-column { /* 18-03-2026 */
+  border: 2px solid; /* 18-03-2026 */
+  padding: 10px; /* 18-03-2026 */
+  border-radius: 6px; /* 18-03-2026 */
+  background: var(--bg-section); /* 18-03-2026 */
+} /* 18-03-2026 */
+.wf-column-label { /* 18-03-2026 */
+  font-weight: 500; /* 18-03-2026 */
+  margin-bottom: 6px; /* 18-03-2026 */
+  font-size: 0.95em; /* 18-03-2026 */
+} /* 18-03-2026 */
+.wf-column-word { /* 18-03-2026 */
+  font-size: 1.4em; /* 18-03-2026 */
+  font-weight: 600; /* 18-03-2026 */
+  color: var(--text-primary); /* 18-03-2026 */
+} /* 18-03-2026 */
+.wf-column-context { /* 18-03-2026 */
+  font-size: 0.85em; /* 18-03-2026 */
+  color: var(--text-secondary); /* 18-03-2026 */
+  margin-top: 4px; /* 18-03-2026 */
+} /* 18-03-2026 */
+.wf-column-meaning { /* 18-03-2026 */
+  font-size: 0.85em; /* 18-03-2026 */
+  color: var(--text-secondary); /* 18-03-2026 */
+  margin-top: 4px; /* 18-03-2026 */
+  font-style: italic; /* 18-03-2026 */
+} /* 18-03-2026 */
+.wf-example { /* 18-03-2026 */
+  grid-column: 1 / -1; /* 18-03-2026 */
+  margin-top: 4px; /* 18-03-2026 */
+  padding: 10px 12px; /* 18-03-2026 */
+  border: 1px solid var(--border-color); /* 18-03-2026 */
+  border-radius: 6px; /* 18-03-2026 */
+  background: var(--bg-section); /* 18-03-2026 */
+  white-space: pre-wrap; /* 18-03-2026 */
+  word-break: break-word; /* 18-03-2026 */
+  overflow-wrap: anywhere; /* 18-03-2026 */
+} /* 18-03-2026 */
+.wf-example-label { /* 18-03-2026 */
+  font-weight: 600; /* 18-03-2026 */
+  color: #678dd3; /* 18-03-2026 */
+} /* 18-03-2026 */
+.wf-highlight { /* 18-03-2026 */
+  background-color: #FFD700; /* 18-03-2026 */
+  color: #000; /* 18-03-2026 */
+  font-weight: bold; /* 18-03-2026 */
+  padding: 1px 3px; /* 18-03-2026 */
+  border-radius: 2px; /* 18-03-2026 */
+} /* 18-03-2026 */
+`; /* 18-03-2026 */
+/* --- FIN BLOQUE ESTILOS WORD FAMILY 18-03-2026 --- */ // 18-03-2026
  * EXPORTER.JS
  * Módulo de exportación para ChargeLearn
  * Genera HTML interactivo con colores funcionales, JSON estructurado, y anti-copia
@@ -885,42 +999,24 @@ if (typeof require !== 'undefined') {
     const html = `<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${escapeHtml(theme)} - English Content</title>
-  <script>
-    // Datos exportados para la cintilla
-    window.vocabularyBase = { vocabulary: ${vocabData} };
-    window.phrasalBase = { phrasal_verbs: ${phrasalData} };
-    window.expressionBase = { expressions: ${expressionData} };
-    console.log('DEBUG: Datos exportados', window.vocabularyBase, window.phrasalBase, window.expressionBase);
-  </script>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
-      color: #333;
-      line-height: 1.6;
-      padding: 20px;
-    }
-    .container {
-      max-width: 1300px;
-      margin: 0 auto;
-      background: white;
-      border-radius: 12px;
-      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
-      overflow: hidden;
-      position: relative;
-    }
-    .theme-description {
-      background: #f0f4ff;
-      border-left: 4px solid #0b5fff;
-      padding: 15px 20px;
+  <meta charset="UTF-8"> <!-- 18-03-2026 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 18-03-2026 -->
+  <title>${escapeHtml(theme)} - English Content</title> <!-- 18-03-2026 -->
+  <script> // 18-03-2026
+    // Datos exportados para la cintilla // 18-03-2026
+    window.vocabularyBase = { vocabulary: ${vocabData} }; // 18-03-2026
+    window.phrasalBase = { phrasal_verbs: ${phrasalData} }; // 18-03-2026
+    window.expressionBase = { expressions: ${expressionData} }; // 18-03-2026
+    console.log('DEBUG: Datos exportados', window.vocabularyBase, window.phrasalBase, window.expressionBase); // 18-03-2026
+  </script> // 18-03-2026
+  <style> /* 18-03-2026 */
+    * { margin: 0; padding: 0; box-sizing: border-box; } /* 18-03-2026 */
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); color: #333; line-height: 1.6; padding: 20px; } /* 18-03-2026 */
+    .container { max-width: 1300px; margin: 0 auto; background: white; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); overflow: hidden; position: relative; } /* 18-03-2026 */
+    .theme-description { background: #f0f4ff; border-left: 4px solid #0b5fff; padding: 15px 20px; } /* 18-03-2026 */
+    /* --- INICIO BLOQUE ESTILOS WORD FAMILY 18-03-2026 --- */ /* 18-03-2026 */
+    ${wordFamilyStyles} /* 18-03-2026 */
+    /* --- FIN BLOQUE ESTILOS WORD FAMILY 18-03-2026 --- */ /* 18-03-2026 */
       margin: 15px 0;
       border-radius: 6px;
       font-size: 0.95rem;
