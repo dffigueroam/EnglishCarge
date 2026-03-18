@@ -1,0 +1,1077 @@
+{
+  "metadata": {
+    "version": "2.0-C2",
+    "total_entries": 50,
+    "structure": "Advanced idiomatic, rhetorical, and formal expressions for C2 level",
+    "optimized_for": ["Oratory", "Academic argumentation", "Critical essay writing", "Sophisticated discourse", "Rhetorical analysis"],
+    "level": "C2",
+    "last_updated": "2025",
+    "notes": "C2 expressions are distinguished from C1 by their rhetorical complexity, opacity to non-native speakers, register specificity, and the precision of their pragmatic function. Many are semi-fixed idioms that carry significant argumentative or critical force in specific intellectual contexts."
+  },
+  "taxonomy": {
+    "categories": [
+      "rhetorical_devices", "critical_discourse", "philosophical_framing",
+      "epistemic_hedging", "concession_refutation", "irony_understatement",
+      "formal_argumentation", "moral_philosophical", "analytical_precision",
+      "idiomatic_literary"
+    ],
+    "register_levels": {
+      "rhetorical": "Oratory, formal debate, persuasive essays",
+      "literary": "Essays, literary criticism, sophisticated narrative",
+      "formal": "Academic papers, policy documents, legal analysis",
+      "semi-formal": "Quality journalism, educated public discourse"
+    }
+  },
+  "expressions": [
+    {
+      "id": "expr_c2_001",
+      "phrase": "cut to the chase",
+      "variants": ["cut to the chase", "let's cut to the chase"],
+      "meanings": [
+        {
+          "spanish": "Ir al grano / Llegar al punto",
+          "definition_en": "To abandon preliminary or peripheral matters and address the essential point directly."
+        }
+      ],
+      "examples": [
+        "The report runs to four hundred pages, but let me cut to the chase: the fundamental problem is one of institutional capture.",
+        "Rather than working through the technical apparatus, let us cut to the chase and ask what the theory actually predicts."
+      ],
+      "category": "analytical_precision",
+      "register": "semi-formal",
+      "frequency": 4,
+      "pragmatic_function": "Signals impatience with evasion or circumlocution; pivots directly to the essential point",
+      "confusion_risk": "More abrupt and forceful than 'to summarize' or 'in short' — it implies that what has preceded was somehow unnecessary or evasive",
+      "origin": "Film industry — referring to the chase scene, which was the climax audiences wanted to reach quickly"
+    },
+    {
+      "id": "expr_c2_002",
+      "phrase": "on the face of it",
+      "variants": ["on the face of it", "on its face", "taken at face value"],
+      "meanings": [
+        {
+          "spanish": "A primera vista / Aparentemente",
+          "definition_en": "As things appear superficially, before deeper examination reveals additional complexity."
+        }
+      ],
+      "examples": [
+        "On the face of it, the two proposals appear indistinguishable; a closer reading reveals irreconcilable structural differences.",
+        "The argument is, on the face of it, reasonable — which makes its underlying assumptions all the more difficult to challenge."
+      ],
+      "category": "critical_discourse",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Signals that a superficial appearance is about to be contrasted with a deeper, more complex reality",
+      "confusion_risk": "Unlike 'apparently', 'on the face of it' almost always implies that appearances are misleading or incomplete — it sets up a contrast",
+      "origin": "From the legal concept of 'facial validity' — what a document appears to establish without deeper interpretation"
+    },
+    {
+      "id": "expr_c2_003",
+      "phrase": "not for nothing",
+      "variants": ["not for nothing", "it is not for nothing that"],
+      "meanings": [
+        {
+          "spanish": "No en vano / No es casualidad que",
+          "definition_en": "Used to assert that something is meaningful, justified, or not coincidental — that there is a good reason for it."
+        }
+      ],
+      "examples": [
+        "It is not for nothing that scholars have returned repeatedly to this period as the hinge moment in the country's democratic development.",
+        "Not for nothing did Gramsci develop his theory of hegemony in conditions of political imprisonment — context shapes theory."
+      ],
+      "category": "rhetorical_devices",
+      "register": "literary",
+      "frequency": 3,
+      "pragmatic_function": "Signals meaningful causation or non-coincidence; often inverts the expected sentence order for rhetorical emphasis",
+      "confusion_risk": "Not the same as 'not without reason' — 'not for nothing' carries stronger rhetorical force and a more emphatic insistence on meaning",
+      "origin": "Calque from German 'nicht umsonst' and Yiddish 'nit far gornisht' — entered intellectual English largely through translation"
+    },
+    {
+      "id": "expr_c2_004",
+      "phrase": "of a piece with",
+      "variants": ["of a piece with", "all of a piece"],
+      "meanings": [
+        {
+          "spanish": "Coherente con / Del mismo tipo que / Consistente con",
+          "definition_en": "Forming a consistent or unified whole with something else; entirely consistent in character or behaviour."
+        }
+      ],
+      "examples": [
+        "The decision to suppress the report is entirely of a piece with the administration's broader pattern of treating inconvenient evidence as a threat.",
+        "Her literary aesthetic and her political commitments are all of a piece — to separate them is to misread both."
+      ],
+      "category": "analytical_precision",
+      "register": "literary",
+      "frequency": 3,
+      "pragmatic_function": "Asserts coherent consistency — shows that something fits a larger pattern rather than being exceptional",
+      "confusion_risk": "Not simply 'similar to' — 'of a piece with' implies structural, ideological, or behavioural unity, not merely resemblance",
+      "origin": "From weaving or fabric — pieces cut from the same cloth are by definition uniform"
+    },
+    {
+      "id": "expr_c2_005",
+      "phrase": "that said",
+      "variants": ["that said", "having said that", "with that said"],
+      "meanings": [
+        {
+          "spanish": "Dicho esto / Sin embargo",
+          "definition_en": "A concessive pivot that acknowledges what has been stated before introducing a significant qualification or counterpoint."
+        }
+      ],
+      "examples": [
+        "The reform was necessary and long overdue. That said, its implementation exposed serious weaknesses in the consultative process.",
+        "The argument has genuine merit. That said, it rests on an empirical assumption that is far more contested than the author acknowledges."
+      ],
+      "category": "concession_refutation",
+      "register": "neutral",
+      "frequency": 5,
+      "pragmatic_function": "Pivots from agreement to qualified critique — essential for nuanced argumentation that neither dismisses nor fully endorses",
+      "confusion_risk": "More balanced than 'however' — 'that said' explicitly acknowledges the preceding point before the qualification, showing intellectual fairness",
+      "origin": "Fixed discourse marker in academic and journalistic English"
+    },
+    {
+      "id": "expr_c2_006",
+      "phrase": "none the wiser",
+      "variants": ["none the wiser", "no wiser", "no clearer"],
+      "meanings": [
+        {
+          "spanish": "Sin saber más que antes / Igual de ignorante",
+          "definition_en": "Having gained no additional understanding or information from an experience, explanation, or process."
+        }
+      ],
+      "examples": [
+        "After three days of hearings, the public was none the wiser about the actual decision-making process.",
+        "The official explanation left observers none the wiser — it addressed the optics without touching the substance."
+      ],
+      "category": "critical_discourse",
+      "register": "semi-formal",
+      "frequency": 3,
+      "pragmatic_function": "Critically signals that a process or explanation has failed to produce genuine understanding — implies deliberate opacity",
+      "confusion_risk": "Can also mean 'unaware and therefore unharmed' — context distinguishes the critical use from the neutral one",
+      "origin": "Old English comparative construction — 'none' used as an intensifier"
+    },
+    {
+      "id": "expr_c2_007",
+      "phrase": "the elephant in the room",
+      "variants": ["the elephant in the room", "the obvious fact that no one acknowledges"],
+      "meanings": [
+        {
+          "spanish": "El elefante en la habitación / El problema evidente que nadie menciona",
+          "definition_en": "An obvious problem or controversial issue that is present but deliberately avoided in conversation or analysis."
+        }
+      ],
+      "examples": [
+        "The elephant in the room throughout the summit was the question of who would bear the enforcement costs of any agreement.",
+        "Any analysis of the film's reception that ignores its political context is simply failing to address the elephant in the room."
+      ],
+      "category": "idiomatic_literary",
+      "register": "semi-formal",
+      "frequency": 4,
+      "pragmatic_function": "Names what has been conspicuously avoided — forces what was implicit or suppressed into explicit acknowledgement",
+      "confusion_risk": "Should refer to something genuinely avoided or suppressed — not merely something that has not been mentioned yet",
+      "origin": "19th-century English — the phrase appears in various forms suggesting something too obvious to ignore but impossible to discuss"
+    },
+    {
+      "id": "expr_c2_008",
+      "phrase": "throw into sharp relief",
+      "variants": ["throw into sharp relief", "bring into sharp relief", "cast into relief"],
+      "meanings": [
+        {
+          "spanish": "Poner de relieve / Hacer resaltar con nitidez",
+          "definition_en": "To make something stand out clearly or become strikingly visible, especially through contrast with something else."
+        }
+      ],
+      "examples": [
+        "The pandemic threw into sharp relief the structural vulnerabilities that had been masked by a decade of growth.",
+        "Placing these two texts side by side brings the ideological assumptions of each into much sharper relief."
+      ],
+      "category": "rhetorical_devices",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Signals that an event or comparison has made something previously obscure suddenly visible and undeniable",
+      "confusion_risk": "More specific than 'highlight' or 'reveal' — 'relief' implies a three-dimensional contrast that makes something stand out from its background",
+      "origin": "From sculpting — 'relief' refers to a figure that stands out from a flat surface"
+    },
+    {
+      "id": "expr_c2_009",
+      "phrase": "be that as it may",
+      "variants": ["be that as it may", "that as it may"],
+      "meanings": [
+        {
+          "spanish": "Sea como fuere / Aun así / Con todo",
+          "definition_en": "Even accepting or conceding the truth of what has just been stated, the following point still holds or changes the picture."
+        }
+      ],
+      "examples": [
+        "The historical context is important. Be that as it may, it cannot serve as justification for what occurred.",
+        "Several methodological objections have been raised. Be that as it may, the core finding remains robust."
+      ],
+      "category": "concession_refutation",
+      "register": "formal",
+      "frequency": 3,
+      "pragmatic_function": "A formal concessive pivot — fully grants the preceding point but asserts that it does not change the conclusion",
+      "confusion_risk": "More emphatic and formal than 'that said' or 'nevertheless' — it accepts the previous claim completely before overriding its relevance",
+      "origin": "Old English subjunctive construction — one of the most formal concessive formulas in English"
+    },
+    {
+      "id": "expr_c2_010",
+      "phrase": "in no small measure",
+      "variants": ["in no small measure", "in no small part", "not in small measure"],
+      "meanings": [
+        {
+          "spanish": "En gran medida / En no poca medida",
+          "definition_en": "To a significant or considerable degree — more than a little, and importantly so."
+        }
+      ],
+      "examples": [
+        "The success of the programme was due in no small measure to the trust that had been built over years of consistent engagement.",
+        "The public's disillusionment was attributable, in no small part, to the repeated failure to follow through on commitments."
+      ],
+      "category": "rhetorical_devices",
+      "register": "formal",
+      "frequency": 3,
+      "pragmatic_function": "Attributes significant causation or contribution while maintaining formal hedged tone — more nuanced than 'largely'",
+      "confusion_risk": "Double negative creates emphasis, not negation — 'in no small measure' means 'substantially', not 'a little'",
+      "origin": "Formal rhetorical English — litotes used to understate positive significance"
+    },
+    {
+      "id": "expr_c2_011",
+      "phrase": "the other side of the coin",
+      "variants": ["the other side of the coin", "the flip side", "the flip side of that coin"],
+      "meanings": [
+        {
+          "spanish": "La otra cara de la moneda / El reverso",
+          "definition_en": "The contrasting aspect or implication of a situation — the consequence or complication that balances the advantage just described."
+        }
+      ],
+      "examples": [
+        "Greater transparency improves accountability. The other side of the coin is that it may also inhibit the frank internal deliberation on which good decisions depend.",
+        "Decentralisation empowers local actors; the flip side is the risk of coordination failure and unequal capacity across regions."
+      ],
+      "category": "concession_refutation",
+      "register": "semi-formal",
+      "frequency": 4,
+      "pragmatic_function": "Introduces a genuine trade-off — used to show analytical balance rather than one-sided advocacy",
+      "confusion_risk": "More structurally precise than 'however' — it specifically signals that the two sides are inherently connected, like two faces of the same reality",
+      "origin": "From currency — a coin always has two sides, neither of which exists without the other"
+    },
+    {
+      "id": "expr_c2_012",
+      "phrase": "take stock of",
+      "variants": ["take stock of", "stop to take stock"],
+      "meanings": [
+        {
+          "spanish": "Hacer balance de / Evaluar la situación",
+          "definition_en": "To pause and carefully assess the current situation, especially in relation to what has been achieved and what remains undone."
+        }
+      ],
+      "examples": [
+        "After a decade of rapid expansion, the organisation needs to take stock of what has actually been achieved and at what cost.",
+        "A serious intellectual tradition must periodically take stock of its own assumptions and test them against accumulated evidence."
+      ],
+      "category": "analytical_precision",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Signals a deliberate moment of reflective assessment — used when calling for or describing evaluation after a period of activity",
+      "confusion_risk": "More formal and comprehensive than 'review' — taking stock implies a full inventory of where things stand, not just a check on one aspect",
+      "origin": "Commercial — counting one's inventory of goods in a shop or warehouse"
+    },
+    {
+      "id": "expr_c2_013",
+      "phrase": "a double-edged sword",
+      "variants": ["a double-edged sword", "cut both ways"],
+      "meanings": [
+        {
+          "spanish": "Un arma de doble filo",
+          "definition_en": "Something that has both beneficial and harmful consequences, such that the advantage and the disadvantage are structurally inseparable."
+        }
+      ],
+      "examples": [
+        "Algorithmic transparency is a double-edged sword: it enables accountability, but also reveals the system's vulnerabilities to those who would exploit them.",
+        "The policy's strength — its broad scope — is also its weakness. It cuts both ways."
+      ],
+      "category": "idiomatic_literary",
+      "register": "semi-formal",
+      "frequency": 4,
+      "pragmatic_function": "Identifies structural trade-offs where benefit and harm are not separable — stronger than 'has advantages and disadvantages'",
+      "confusion_risk": "At C2, the key is the inseparability of the two edges — not just that something has pros and cons, but that the same quality produces both",
+      "origin": "Military metaphor — a double-edged blade can wound both the opponent and the wielder"
+    },
+    {
+      "id": "expr_c2_014",
+      "phrase": "to all intents and purposes",
+      "variants": ["to all intents and purposes", "for all practical purposes"],
+      "meanings": [
+        {
+          "spanish": "A todos los efectos / En la práctica / Efectivamente",
+          "definition_en": "In all practical respects; as far as the actual effects or consequences are concerned."
+        }
+      ],
+      "examples": [
+        "The amendment was, to all intents and purposes, a veto dressed in procedural language.",
+        "For all practical purposes, the distinction between the two positions has ceased to exist."
+      ],
+      "category": "formal_argumentation",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Asserts practical equivalence — signals that formal or nominal distinctions are irrelevant to real-world effects",
+      "confusion_risk": "Often written incorrectly as 'for all intensive purposes' — a common eggcorn. The correct form is 'intents and purposes'",
+      "origin": "Legal English — from 16th-century statutes: 'to all intents, constructions, and purposes'"
+    },
+    {
+      "id": "expr_c2_015",
+      "phrase": "it stands to reason",
+      "variants": ["it stands to reason", "it follows logically", "it must therefore follow"],
+      "meanings": [
+        {
+          "spanish": "Se desprende lógicamente / Es lógico que",
+          "definition_en": "It is a logical or reasonable conclusion from available evidence or premises."
+        }
+      ],
+      "examples": [
+        "If institutional trust has been declining for thirty years, it stands to reason that the problem is structural rather than the product of individual failures.",
+        "Given the data, it stands to reason that any intervention targeting only downstream effects will produce at best temporary results."
+      ],
+      "category": "formal_argumentation",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Presents a deductive inference as self-evident — signals confidence in logical necessity",
+      "confusion_risk": "Not the same as 'it seems likely' — 'it stands to reason' asserts logical necessity, not mere probability",
+      "origin": "From the philosophical sense of 'stand' — to remain firm or hold up under examination"
+    },
+    {
+      "id": "expr_c2_016",
+      "phrase": "the crux of the matter",
+      "variants": ["the crux of the matter", "at the crux of", "get to the crux"],
+      "meanings": [
+        {
+          "spanish": "El meollo del asunto / El punto clave",
+          "definition_en": "The most essential, decisive, or difficult point of an argument, problem, or situation."
+        }
+      ],
+      "examples": [
+        "The crux of the matter is not the data itself but who controls the framework within which it is interpreted.",
+        "To get to the crux: the question is whether democratic legitimacy can survive the delegation of substantive decisions to unelected bodies."
+      ],
+      "category": "analytical_precision",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Isolates and names the single most important or contested point — signals that the speaker is cutting through complexity",
+      "confusion_risk": "More specific than 'the key issue' — the crux is the point on which everything else turns, the decisive test of the argument",
+      "origin": "Latin 'crux' — a cross; used metaphorically for a critical or perplexing difficulty"
+    },
+    {
+      "id": "expr_c2_017",
+      "phrase": "strain credulity",
+      "variants": ["strain credulity", "stretch credulity", "defy credulity"],
+      "meanings": [
+        {
+          "spanish": "Resultar increíble / Pedir demasiado a la credibilidad",
+          "definition_en": "To test the limits of what can reasonably be believed; to make a claim that is too implausible to accept."
+        }
+      ],
+      "examples": [
+        "The claim that no senior official was aware of what was happening strains credulity given the scale of the operation.",
+        "It defies credulity that a process of this complexity could have been implemented without political authorisation at the highest level."
+      ],
+      "category": "critical_discourse",
+      "register": "formal",
+      "frequency": 3,
+      "pragmatic_function": "Politely but firmly signals that a claim is implausible — more formal and precise than 'hard to believe'",
+      "confusion_risk": "Distinct from 'incredulous' (a person who cannot believe) — credulity is the capacity for belief; straining it means pushing it past its limit",
+      "origin": "From Latin 'credulus' — willing to believe, from 'credere' (to believe)"
+    },
+    {
+      "id": "expr_c2_018",
+      "phrase": "in the final reckoning",
+      "variants": ["in the final reckoning", "when all is finally reckoned", "in the last reckoning"],
+      "meanings": [
+        {
+          "spanish": "A la postre / En última instancia / Al final de cuentas",
+          "definition_en": "When all factors have been weighed and final judgement is made — implying a serious, consequential, and complete accounting."
+        }
+      ],
+      "examples": [
+        "In the final reckoning, what matters is not the sophistication of the policy design but whether it changed anything for those it claimed to serve.",
+        "The choices made now will, in the final reckoning, determine whether this generation is judged to have met its obligations."
+      ],
+      "category": "moral_philosophical",
+      "register": "rhetorical",
+      "frequency": 3,
+      "pragmatic_function": "Introduces a final, overriding moral or practical judgement — more solemn and weighted than 'in the end' or 'ultimately'",
+      "confusion_risk": "More serious than 'in the final analysis' — 'reckoning' implies accountability and moral weight, not just logical conclusion",
+      "origin": "Old English 'recenian' — to account; also from religious concept of the Final Reckoning (Day of Judgement)"
+    },
+    {
+      "id": "expr_c2_019",
+      "phrase": "on closer inspection",
+      "variants": ["on closer inspection", "under closer scrutiny", "when examined more carefully"],
+      "meanings": [
+        {
+          "spanish": "Al examinarlo más detenidamente / Analizándolo con mayor detalle",
+          "definition_en": "When something is examined more carefully than the initial impression allowed."
+        }
+      ],
+      "examples": [
+        "On closer inspection, the statistical significance dissolves — the result depends entirely on which outliers are excluded.",
+        "The consensus, on closer inspection, rests on a remarkably narrow base of empirical studies, most from a single research tradition."
+      ],
+      "category": "critical_discourse",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Signals that the initial impression is about to be contradicted or significantly qualified by more careful analysis",
+      "confusion_risk": "At C2, 'on closer inspection' is most effective when what is revealed is structurally significant, not merely a minor correction",
+      "origin": "Formal analytical English — 'inspection' from Latin 'inspicere' (to look into)"
+    },
+    {
+      "id": "expr_c2_020",
+      "phrase": "begs the question",
+      "variants": ["begs the question", "which begs the question"],
+      "meanings": [
+        {
+          "spanish": "Elude la pregunta clave / Presupone lo que hay que demostrar",
+          "definition_en": "In formal usage: to assume in one's argument the very conclusion one is trying to prove (a logical fallacy). In extended informal use: to raise an obvious question that demands an answer."
+        }
+      ],
+      "examples": [
+        "The argument begs the question by assuming that market outcomes are inherently efficient — the very premise under examination.",
+        "The proposal assumes continued economic growth, which begs the question of what happens when that growth does not materialise."
+      ],
+      "category": "formal_argumentation",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Identifies circular reasoning (technical) or flags an unavoidable logical consequence (extended use)",
+      "confusion_risk": "Critical C2 distinction: technically, 'begs the question' is a logical fallacy (petitio principii), not merely 'raises the question'. Using it correctly signals analytical rigour; misusing it reveals inexactness.",
+      "origin": "Translation of Latin 'petitio principii' — 'requesting (as a gift) what is at issue as the beginning'"
+    },
+    {
+      "id": "expr_c2_021",
+      "phrase": "take with a pinch of salt",
+      "variants": ["take with a pinch of salt", "take with a grain of salt"],
+      "meanings": [
+        {
+          "spanish": "Tomar con escepticismo / No tomarlo al pie de la letra",
+          "definition_en": "To receive information with appropriate scepticism, particularly when the source has an interest in the conclusion."
+        }
+      ],
+      "examples": [
+        "Industry-funded studies on the safety of industry products should always be taken with a substantial pinch of salt.",
+        "The government's growth forecasts — historically optimistic — are worth noting, but should be taken with a grain of salt."
+      ],
+      "category": "epistemic_hedging",
+      "register": "semi-formal",
+      "frequency": 4,
+      "pragmatic_function": "Introduces source-critical scepticism — signals that evidence exists but its reliability should not be assumed",
+      "confusion_risk": "At C2, the expression is most powerful when applied to structurally interested sources — it implies systematic, not personal, reasons for doubt",
+      "origin": "Latin 'cum grano salis' — attributed to Pliny the Elder, who described an antidote to poison taken 'with a grain of salt'"
+    },
+    {
+      "id": "expr_c2_022",
+      "phrase": "prima facie",
+      "variants": ["prima facie", "on a prima facie basis"],
+      "meanings": [
+        {
+          "spanish": "A primera vista / Prima facie / En principio",
+          "definition_en": "Based on first impression, or on initial evidence that is presumed to be correct until disproved."
+        }
+      ],
+      "examples": [
+        "There is prima facie evidence that the policy was applied discriminatorily, though a causal chain has yet to be demonstrated.",
+        "The argument has prima facie plausibility, but it relies on an assumption that is far more contested than it appears."
+      ],
+      "category": "formal_argumentation",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Establishes a presumption that holds unless specifically rebutted — implies evidence that justifies taking a claim seriously pending further examination",
+      "confusion_risk": "Not the same as 'on the face of it' — 'prima facie' carries legal precision and implies a standard of evidential sufficiency, not just superficial impression",
+      "origin": "Latin 'prima facie' — at first face or sight; foundational legal term"
+    },
+    {
+      "id": "expr_c2_023",
+      "phrase": "read too much into",
+      "variants": ["read too much into", "not too much should be read into"],
+      "meanings": [
+        {
+          "spanish": "Interpretar demasiado / Sacar conclusiones excesivas",
+          "definition_en": "To attribute excessive significance to something that may not warrant such interpretation."
+        }
+      ],
+      "examples": [
+        "It would be unwise to read too much into a single data point, however striking, in a dataset with known sampling limitations.",
+        "Not too much should be read into the preliminary vote — it reflects procedural positioning rather than substantive disagreement."
+      ],
+      "category": "epistemic_hedging",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Cautions against over-interpretation — signals methodological discipline or analytical restraint",
+      "confusion_risk": "Note the passive construction 'not too much should be read into X' — common in formal and academic writing to deflect criticism of over-claim",
+      "origin": "From the literary concept of 'reading' meaning into a text"
+    },
+    {
+      "id": "expr_c2_024",
+      "phrase": "speak to",
+      "variants": ["speak to", "speaks directly to"],
+      "meanings": [
+        {
+          "spanish": "Apunta a / Aborda / Conecta con",
+          "definition_en": "To be relevant to, address, or shed light on a question, problem, or concern."
+        }
+      ],
+      "examples": [
+        "This finding speaks directly to the longstanding debate about whether institutional trust is a precondition for or a product of effective governance.",
+        "The case study speaks to a broader theoretical question that the existing literature has so far failed to resolve."
+      ],
+      "category": "analytical_precision",
+      "register": "formal",
+      "frequency": 5,
+      "pragmatic_function": "Signals thematic or analytical relevance — connects a specific finding or example to a larger theoretical or practical question",
+      "confusion_risk": "A specifically academic usage — 'speak to' in this sense does not mean to talk about something but to be evidentially relevant to it",
+      "origin": "From the legal phrase 'to speak to a point' — to offer testimony that bears on an issue"
+    },
+    {
+      "id": "expr_c2_025",
+      "phrase": "nothing short of",
+      "variants": ["nothing short of", "nothing less than"],
+      "meanings": [
+        {
+          "spanish": "Nada menos que / Auténticamente / No es otra cosa que",
+          "definition_en": "Equivalent to, or of a nature that can only be described as — used for strong, emphatic characterisation."
+        }
+      ],
+      "examples": [
+        "What is being proposed is nothing short of a fundamental restructuring of the state's relationship to civil society.",
+        "The systematic destruction of evidence amounted to nothing less than an attempt to corrupt the historical record."
+      ],
+      "category": "rhetorical_devices",
+      "register": "rhetorical",
+      "frequency": 4,
+      "pragmatic_function": "Emphatic equivalence — asserts that the strongest or most dramatic description is the accurate one",
+      "confusion_risk": "Can be used positively ('nothing short of brilliant') or negatively ('nothing short of a disaster') — always emphasises that the speaker is not understating",
+      "origin": "Litotes in reverse — instead of understating, it insists on the full force of the strongest applicable description"
+    },
+    {
+      "id": "expr_c2_026",
+      "phrase": "at its most fundamental",
+      "variants": ["at its most fundamental", "at the most fundamental level", "fundamentally speaking"],
+      "meanings": [
+        {
+          "spanish": "En su nivel más fundamental / En esencia",
+          "definition_en": "When stripped of surface-level complexity and reduced to its deepest principle or underlying logic."
+        }
+      ],
+      "examples": [
+        "At its most fundamental, this is a dispute about sovereignty — about who has the authority to define the terms of democratic participation.",
+        "At the most fundamental level, the question is whether human rights are universal or culturally contingent."
+      ],
+      "category": "philosophical_framing",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Reframes a complex debate in terms of its most basic or irresolvable core principle — signals philosophical depth",
+      "confusion_risk": "More philosophically grounded than 'basically' or 'essentially' — used specifically when the fundamental point is a principle or axiom, not just a simplification",
+      "origin": "Formal analytical and philosophical English"
+    },
+    {
+      "id": "expr_c2_027",
+      "phrase": "cut across",
+      "variants": ["cut across", "cut across conventional boundaries"],
+      "meanings": [
+        {
+          "spanish": "Traspasar / Ir más allá de / Afectar transversalmente",
+          "definition_en": "To affect, challenge, or be relevant to multiple categories, disciplines, or groups simultaneously — often challenging expected divisions."
+        }
+      ],
+      "examples": [
+        "The ethical questions raised by genetic enhancement cut across the boundaries of biology, philosophy, law, and political economy.",
+        "Public disillusionment with democratic institutions cuts across traditional partisan lines in ways that neither left nor right has so far managed to address."
+      ],
+      "category": "analytical_precision",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Signals interdisciplinary or cross-cutting relevance — used to resist disciplinary or political containment of an issue",
+      "confusion_risk": "More specific than 'affect many areas' — 'cut across' implies that established boundaries or categories are challenged or made irrelevant",
+      "origin": "Spatial metaphor — to cut across a field is to go diagonally, crossing boundaries rather than following them"
+    },
+    {
+      "id": "expr_c2_028",
+      "phrase": "there is no escaping the fact that",
+      "variants": ["there is no escaping the fact that", "there is no getting around the fact that"],
+      "meanings": [
+        {
+          "spanish": "No hay forma de eludir el hecho de que / Es innegable que",
+          "definition_en": "Used to insist on an uncomfortable or inconvenient truth that cannot be avoided through reframing or qualification."
+        }
+      ],
+      "examples": [
+        "There is no escaping the fact that the policy was implemented with full knowledge of its likely distributional effects.",
+        "Whatever the mitigating context, there is no getting around the fact that the figures represent a sustained decline."
+      ],
+      "category": "rhetorical_devices",
+      "register": "semi-formal",
+      "frequency": 4,
+      "pragmatic_function": "Forces acknowledgement of an inconvenient truth — used rhetorically to close off evasion or qualification",
+      "confusion_risk": "More emphatic than 'it is true that' — 'no escaping' implies that attempts to avoid the fact have been made or are anticipated",
+      "origin": "Fixed rhetorical formula in analytical English prose"
+    },
+    {
+      "id": "expr_c2_029",
+      "phrase": "in the teeth of",
+      "variants": ["in the teeth of", "against the teeth of"],
+      "meanings": [
+        {
+          "spanish": "A pesar de / En medio de / Contra la resistencia de",
+          "definition_en": "Directly opposed to or in the face of strong resistance, adversity, or opposing force."
+        }
+      ],
+      "examples": [
+        "The legislation was passed in the teeth of fierce opposition from both industrial lobbies and several regional governments.",
+        "She maintained her position in the teeth of evidence that her colleagues found compelling but she considered methodologically flawed."
+      ],
+      "category": "rhetorical_devices",
+      "register": "literary",
+      "frequency": 3,
+      "pragmatic_function": "Conveys the force of resistance overcome or defied — more vivid and emphatic than 'despite' or 'in the face of'",
+      "confusion_risk": "More forceful than 'despite' — 'in the teeth of' implies active, aggressive opposition that has been directly confronted rather than simply existing",
+      "origin": "From the metaphor of facing a gale or storm — the teeth of a storm are its most powerful and biting elements"
+    },
+    {
+      "id": "expr_c2_030",
+      "phrase": "touch a raw nerve",
+      "variants": ["touch a raw nerve", "strike a raw nerve", "hit a raw nerve"],
+      "meanings": [
+        {
+          "spanish": "Tocar una fibra sensible / Herir en lo vivo",
+          "definition_en": "To provoke a strong emotional or defensive reaction by addressing something painful, sensitive, or unresolved."
+        }
+      ],
+      "examples": [
+        "The question about historical responsibility clearly touched a raw nerve, producing a defensive response that itself revealed the sensitivity of the issue.",
+        "Any discussion of institutional failure touches a raw nerve precisely because it implicates individuals who remain in positions of authority."
+      ],
+      "category": "idiomatic_literary",
+      "register": "semi-formal",
+      "frequency": 3,
+      "pragmatic_function": "Explains why a topic produces disproportionate reaction — implies that the defensive response itself reveals the importance of the issue",
+      "confusion_risk": "At C2, the real analytical value is in what the reaction reveals — the idiom is most powerful when used to interpret disproportionate defensiveness",
+      "origin": "Medical metaphor — an exposed or inflamed nerve is acutely sensitive to any contact"
+    },
+    {
+      "id": "expr_c2_031",
+      "phrase": "sail close to the wind",
+      "variants": ["sail close to the wind", "sailing dangerously close to the wind"],
+      "meanings": [
+        {
+          "spanish": "Ir al límite / Rozar los límites de lo permitido",
+          "definition_en": "To act in a way that is dangerously close to the limits of what is permissible, legal, or acceptable."
+        }
+      ],
+      "examples": [
+        "The organisation's financial practices sail close to the wind of what is permissible under the terms of its charitable status.",
+        "The rhetoric employed in the campaign was sailing dangerously close to the wind on the boundary between persuasion and incitement."
+      ],
+      "category": "idiomatic_literary",
+      "register": "semi-formal",
+      "frequency": 3,
+      "pragmatic_function": "Signals proximity to transgression without asserting it — more precise and less inflammatory than 'illegal' or 'unethical'",
+      "confusion_risk": "Implies approach to a limit, not crossing it — allows a critical observation while maintaining analytical precision about what has actually occurred",
+      "origin": "Nautical — sailing too close to the direction of the wind risks losing steerage and capsizing"
+    },
+    {
+      "id": "expr_c2_032",
+      "phrase": "the proof of the pudding",
+      "variants": ["the proof of the pudding", "the proof of the pudding is in the eating"],
+      "meanings": [
+        {
+          "spanish": "El resultado habla por sí solo / Al final hay que ver los resultados",
+          "definition_en": "The true worth or value of something can only be judged by putting it into practice and examining the outcome."
+        }
+      ],
+      "examples": [
+        "The policy design is coherent and the objectives are ambitious. But the proof of the pudding will be in the implementation.",
+        "Theoretical elegance is not enough — the proof of the pudding is whether the intervention produces measurable improvement."
+      ],
+      "category": "formal_argumentation",
+      "register": "semi-formal",
+      "frequency": 3,
+      "pragmatic_function": "Redirects from theoretical or prospective evaluation to empirical accountability — privileges outcomes over intentions",
+      "confusion_risk": "The full form is 'the proof of the pudding is in the eating' — 'proof' here means test or demonstration, not evidence",
+      "origin": "Medieval English — 'proof' in the sense of test or trial, not logical demonstration"
+    },
+    {
+      "id": "expr_c2_033",
+      "phrase": "hold water",
+      "variants": ["hold water", "not hold water", "fail to hold water"],
+      "meanings": [
+        {
+          "spanish": "Ser sólido / Aguantar el análisis / Ser coherente",
+          "definition_en": "To be logically sound, internally consistent, and able to withstand critical scrutiny."
+        }
+      ],
+      "examples": [
+        "The analogy, while rhetorically useful, does not hold water under examination — the two cases differ on precisely the points that matter.",
+        "This argument barely holds water on its own terms, let alone when applied to the empirical material."
+      ],
+      "category": "critical_discourse",
+      "register": "semi-formal",
+      "frequency": 4,
+      "pragmatic_function": "Assesses logical validity and coherence — 'holds water' is approval; 'does not hold water' is one of the most direct ways to dismiss an argument",
+      "confusion_risk": "The negative form ('does not hold water') is far more common in analytical discourse than the positive — it signals that the argument has been examined and found wanting",
+      "origin": "From a vessel that either retains or leaks its contents — a good argument contains its logic as a good vessel contains water"
+    },
+    {
+      "id": "expr_c2_034",
+      "phrase": "for good measure",
+      "variants": ["for good measure", "thrown in for good measure"],
+      "meanings": [
+        {
+          "spanish": "Como medida adicional / Para rematar / Por si acaso",
+          "definition_en": "As an extra addition, beyond what is strictly necessary, to ensure adequacy or completeness."
+        }
+      ],
+      "examples": [
+        "The report documented the primary failures and, for good measure, appended a catalogue of missed warning signs that had been available at every stage.",
+        "The prosecution established motive, means, and opportunity — and, for good measure, presented corroborating testimony from three independent witnesses."
+      ],
+      "category": "rhetorical_devices",
+      "register": "semi-formal",
+      "frequency": 3,
+      "pragmatic_function": "Introduces a supplementary point that further reinforces an already established argument — implies that the case is more than sufficient",
+      "confusion_risk": "Not used when the additional point is the main argument — 'for good measure' implies surplus, not necessity",
+      "origin": "From commerce — adding a little extra when measuring goods to ensure the customer is satisfied"
+    },
+    {
+      "id": "expr_c2_035",
+      "phrase": "cut from the same cloth",
+      "variants": ["cut from the same cloth", "of the same cloth"],
+      "meanings": [
+        {
+          "spanish": "De la misma calaña / Del mismo corte / De la misma naturaleza",
+          "definition_en": "Having the same fundamental character, values, or origins — sharing a common underlying nature."
+        }
+      ],
+      "examples": [
+        "The two movements appear to differ on tactics, but they are cut from the same cloth ideologically — both reject the liberal settlement of the post-war period.",
+        "The new leadership was cut from the same cloth as its predecessors: technocratic, insulated, and resistant to democratic oversight."
+      ],
+      "category": "idiomatic_literary",
+      "register": "semi-formal",
+      "frequency": 3,
+      "pragmatic_function": "Asserts fundamental similarity beneath surface differences — often used critically to suggest that supposed alternatives share the same problematic nature",
+      "confusion_risk": "More damning than 'similar to' — it implies shared essential character, often with a critical implication that apparent differences are superficial",
+      "origin": "From tailoring — garments made from the same bolt of cloth will be inherently uniform in texture and quality"
+    },
+    {
+      "id": "expr_c2_036",
+      "phrase": "lay bare",
+      "variants": ["lay bare", "lay something bare"],
+      "meanings": [
+        {
+          "spanish": "Poner al descubierto / Revelar sin tapujos",
+          "definition_en": "To expose completely and without concealment, especially something that has been hidden, suppressed, or obscured."
+        }
+      ],
+      "examples": [
+        "The inquiry laid bare not just the specific failures but the systemic conditions that made those failures not just possible but likely.",
+        "What the crisis laid bare was a fundamental mismatch between the formal structures of governance and the actual distribution of power."
+      ],
+      "category": "critical_discourse",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Signals complete, unsparing exposure — more forceful and conclusive than 'reveal' or 'show'",
+      "confusion_risk": "At C2, 'lay bare' is most powerful when what is exposed is structural or systemic — not just an individual failing but a fundamental condition",
+      "origin": "From stripping away covering — to lay bare a surface is to remove all concealment"
+    },
+    {
+      "id": "expr_c2_037",
+      "phrase": "without prejudice",
+      "variants": ["without prejudice", "without prejudice to"],
+      "meanings": [
+        {
+          "spanish": "Sin perjuicio de / Sin comprometerse / Sin que ello implique",
+          "definition_en": "Without adversely affecting a right or claim; in legal contexts, without affecting one's legal position. In general use: without implying commitment to a position."
+        }
+      ],
+      "examples": [
+        "The discussion, conducted without prejudice, was intended to explore options rather than commit either party to a course of action.",
+        "This analysis proceeds without prejudice to the question of liability — establishing sequence does not determine responsibility."
+      ],
+      "category": "formal_argumentation",
+      "register": "formal",
+      "frequency": 3,
+      "pragmatic_function": "Protects the speaker's position — asserts that what follows does not constitute a concession or commitment in a formal or legal sense",
+      "confusion_risk": "Technical legal meaning differs from general use — in law, 'without prejudice' communications cannot be used in court proceedings. In general academic use, it signals analytic suspension of judgement.",
+      "origin": "Legal English — from Latin 'praeiudicium' — a prior judgement"
+    },
+    {
+      "id": "expr_c2_038",
+      "phrase": "do justice to",
+      "variants": ["do justice to", "fail to do justice to"],
+      "meanings": [
+        {
+          "spanish": "Hacer justicia a / Tratar adecuadamente",
+          "definition_en": "To represent, engage with, or respond to something in a way that is fully adequate to its complexity or importance."
+        }
+      ],
+      "examples": [
+        "A short essay cannot do justice to the full complexity of the debate, but it can at least map its principal fault lines.",
+        "The film fails to do justice to the historical record — it simplifies in ways that distort rather than illuminate."
+      ],
+      "category": "epistemic_hedging",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Sets or assesses standards of analytical adequacy — 'fail to do justice to' is a significant critical charge",
+      "confusion_risk": "Not about fairness to a person — 'do justice to' assesses adequacy of representation or engagement with something complex",
+      "origin": "From the legal sense of justice as proper and proportionate treatment"
+    },
+    {
+      "id": "expr_c2_039",
+      "phrase": "push comes to shove",
+      "variants": ["when push comes to shove", "if push comes to shove"],
+      "meanings": [
+        {
+          "spanish": "A la hora de la verdad / Cuando llega el momento decisivo",
+          "definition_en": "When a situation reaches a critical or decisive point that demands action or a final choice."
+        }
+      ],
+      "examples": [
+        "When push comes to shove, institutions that claim to value independence consistently defer to the interests of their principal funders.",
+        "If push comes to shove, the question of whose interests the policy actually serves will become impossible to evade."
+      ],
+      "category": "formal_argumentation",
+      "register": "semi-formal",
+      "frequency": 4,
+      "pragmatic_function": "Isolates the decisive moment when stated commitments are tested against actual choices — powerful in political analysis",
+      "confusion_risk": "At C2, most effective when used to reveal that stated values and actual behaviour diverge under pressure",
+      "origin": "From physical confrontation — what begins as pushing escalates to shoving when the situation becomes serious"
+    },
+    {
+      "id": "expr_c2_040",
+      "phrase": "read between the lines",
+      "variants": ["read between the lines", "reading between the lines"],
+      "meanings": [
+        {
+          "spanish": "Leer entre líneas / Entender lo que no se dice",
+          "definition_en": "To perceive or deduce what is implied, concealed, or unstated in a communication, beyond what is explicitly said."
+        }
+      ],
+      "examples": [
+        "Reading between the lines of the official statement, it is apparent that the talks have broken down rather than merely been adjourned.",
+        "The communiqué is carefully worded, but reading between the lines reveals a significant narrowing of the initial ambitions."
+      ],
+      "category": "analytical_precision",
+      "register": "semi-formal",
+      "frequency": 4,
+      "pragmatic_function": "Signals interpretive depth — claims access to meaning that the text does not openly provide",
+      "confusion_risk": "At C2, most analytically powerful when what is read between the lines is demonstrated through textual evidence rather than mere assertion",
+      "origin": "From the practice of writing hidden messages in invisible ink between visible lines of text"
+    },
+    {
+      "id": "expr_c2_041",
+      "phrase": "give the lie to",
+      "variants": ["give the lie to", "gives the lie to"],
+      "meanings": [
+        {
+          "spanish": "Desmentir / Contradecir de forma contundente",
+          "definition_en": "To demonstrate convincingly that something is false or untrue — to contradict directly through evidence."
+        }
+      ],
+      "examples": [
+        "The leaked memoranda give the lie to the official account that senior management was unaware of the risks.",
+        "The data gives the lie to the narrative of universal recovery — regional disparities have in fact widened."
+      ],
+      "category": "critical_discourse",
+      "register": "formal",
+      "frequency": 3,
+      "pragmatic_function": "The strongest analytical refutation — 'gives the lie to' asserts not that something is questionable but that it is demonstrably false",
+      "confusion_risk": "Much stronger than 'contradicts' or 'challenges' — 'give the lie to' implies proof, not merely doubt. Use only when the evidence genuinely disproves the claim.",
+      "origin": "Old English 'lyge' — a lie; to give someone the lie is to accuse them directly of falsehood"
+    },
+    {
+      "id": "expr_c2_042",
+      "phrase": "a pyrrhic victory",
+      "variants": ["a pyrrhic victory", "pyrrhic"],
+      "meanings": [
+        {
+          "spanish": "Una victoria pírrica / Un triunfo que cuesta demasiado caro",
+          "definition_en": "A victory achieved at a cost so great that it is effectively equivalent to defeat — winning in a way that leaves one worse off."
+        }
+      ],
+      "examples": [
+        "Winning the legal battle was a pyrrhic victory — the reputational and financial costs of the litigation left the organisation permanently weakened.",
+        "Forcing through the reforms without a sustainable coalition was a pyrrhic success: the policy was implemented but the political conditions for its maintenance were destroyed."
+      ],
+      "category": "idiomatic_literary",
+      "register": "formal",
+      "frequency": 3,
+      "pragmatic_function": "Reframes a nominal success as a substantive defeat — one of the most analytically powerful rhetorical reversals",
+      "confusion_risk": "Not merely a costly victory — a pyrrhic victory specifically exhausts the means of achieving future victories, making the triumph self-defeating",
+      "origin": "From Pyrrhus of Epirus, who defeated Rome at Asculum (279 BC) but at such devastating cost that he reportedly said: 'One more such victory and I am lost.'"
+    },
+    {
+      "id": "expr_c2_043",
+      "phrase": "in the same breath",
+      "variants": ["in the same breath", "in the very same breath"],
+      "meanings": [
+        {
+          "spanish": "Al mismo tiempo / A continuación / Sin solución de continuidad",
+          "definition_en": "Simultaneously or immediately following — used to highlight an inconsistency or contradiction between two things said or done together."
+        }
+      ],
+      "examples": [
+        "The government cannot in the same breath claim to champion transparency and refuse to release the relevant documents.",
+        "To acknowledge the problem and in the same breath resist any structural change is not a serious policy position."
+      ],
+      "category": "critical_discourse",
+      "register": "semi-formal",
+      "frequency": 4,
+      "pragmatic_function": "Exposes logical contradiction or hypocrisy — most powerful when the two things cannot coherently coexist",
+      "confusion_risk": "At C2, 'in the same breath' is not merely temporal ('at the same time') but points to a specifically telling contradiction or inconsistency",
+      "origin": "From the physical limitation of uttering two things in a single breath — implies they are being joined without adequate reflection"
+    },
+    {
+      "id": "expr_c2_044",
+      "phrase": "the devil is in the detail",
+      "variants": ["the devil is in the detail", "the devil is in the details"],
+      "meanings": [
+        {
+          "spanish": "El diablo está en los detalles / Los detalles son los que complican las cosas",
+          "definition_en": "The complexity and difficulty of something lies not in its general principle but in its specific practical implementation."
+        }
+      ],
+      "examples": [
+        "The framework looks sensible at the level of principle. But the devil is in the detail — particularly around enforcement jurisdiction and liability.",
+        "Any agreement on this issue must acknowledge that the devil is in the details of implementation, not in the headline commitments."
+      ],
+      "category": "formal_argumentation",
+      "register": "semi-formal",
+      "frequency": 4,
+      "pragmatic_function": "Redirects attention from principle to implementation — signals that the easy part has been agreed and the hard part remains",
+      "confusion_risk": "Often misattributed to Mies van der Rohe or Flaubert — actual origin unclear. The opposite phrase 'God is in the details' also exists, meaning that careful attention to detail produces excellence.",
+      "origin": "Possibly derived from a German proverb; entered English intellectual discourse in the 20th century"
+    },
+    {
+      "id": "expr_c2_045",
+      "phrase": "above and beyond",
+      "variants": ["above and beyond", "over and above", "above and beyond what is required"],
+      "meanings": [
+        {
+          "spanish": "Por encima de lo requerido / Mucho más allá de",
+          "definition_en": "Significantly exceeding what is required, expected, or obligatory."
+        }
+      ],
+      "examples": [
+        "The organisation's response went above and beyond its formal obligations, suggesting a genuine commitment rather than a compliance exercise.",
+        "Over and above the technical requirements, the proposal demonstrates a grasp of the political constraints that comparable submissions have ignored."
+      ],
+      "category": "formal_argumentation",
+      "register": "formal",
+      "frequency": 4,
+      "pragmatic_function": "Marks surplus effort or quality — distinguishes genuine commitment from mere formal compliance",
+      "confusion_risk": "'Over and above' is slightly more formal and often used in written analysis; 'above and beyond' is more common in evaluative contexts",
+      "origin": "Military and legal English — distinguishing what exceeds the minimum standard of duty"
+    },
+    {
+      "id": "expr_c2_046",
+      "phrase": "paint a picture",
+      "variants": ["paint a picture", "paint a vivid picture of", "paint a troubling picture"],
+      "meanings": [
+        {
+          "spanish": "Ofrecer una imagen / Describir de manera vívida",
+          "definition_en": "To create a clear, vivid, and coherent image of a situation through the accumulation of evidence or description."
+        }
+      ],
+      "examples": [
+        "Taken together, the survey results, interview data, and administrative records paint a troubling picture of systematic under-reporting.",
+        "Rather than relying on a single indicator, the report paints a composite picture of institutional health that is more robust."
+      ],
+      "category": "rhetorical_devices",
+      "register": "semi-formal",
+      "frequency": 4,
+      "pragmatic_function": "Synthesises multiple strands of evidence into a unified interpretive image — signals holistic rather than selective interpretation",
+      "confusion_risk": "At C2, the adjective before 'picture' carries significant analytical weight — 'troubling', 'complex', 'contradictory' all direct interpretation before the content is specified",
+      "origin": "Visual arts metaphor applied to verbal representation"
+    },
+    {
+      "id": "expr_c2_047",
+      "phrase": "it would be remiss not to",
+      "variants": ["it would be remiss not to", "it would be remiss of me not to"],
+      "meanings": [
+        {
+          "spanish": "Sería una negligencia no / Habría que señalar",
+          "definition_en": "It would be a failure of duty or thoroughness not to acknowledge or address the following point."
+        }
+      ],
+      "examples": [
+        "It would be remiss not to acknowledge the significant contributions made by those whose work the present study builds upon.",
+        "It would be remiss of me not to flag the ethical implications of this approach, even though they fall outside the immediate scope of this paper."
+      ],
+      "category": "epistemic_hedging",
+      "register": "formal",
+      "frequency": 3,
+      "pragmatic_function": "Introduces a necessary qualification, acknowledgement, or caveat that intellectual honesty demands but that falls outside the main argument",
+      "confusion_risk": "More formal and morally weighted than 'I should mention' or 'it is worth noting' — implies a professional or ethical obligation",
+      "origin": "From 'remiss' — Old French 'remis', negligent in duty or obligation"
+    },
+    {
+      "id": "expr_c2_048",
+      "phrase": "beyond the pale",
+      "variants": ["beyond the pale", "outside the pale"],
+      "meanings": [
+        {
+          "spanish": "Fuera de todo límite aceptable / Inaceptable",
+          "definition_en": "Outside the boundaries of what is considered acceptable, civilised, or tolerable — in a category of transgression beyond normal criticism."
+        }
+      ],
+      "examples": [
+        "The tactic was, by any reasonable standard, beyond the pale — and its use permanently damaged the organisation's credibility.",
+        "Certain forms of rhetoric, once considered beyond the pale of mainstream discourse, have now been normalised."
+      ],
+      "category": "moral_philosophical",
+      "register": "semi-formal",
+      "frequency": 3,
+      "pragmatic_function": "Marks something as outside the bounds of acceptable discourse or conduct — a strong but common serious judgement",
+      "confusion_risk": "At C2, particularly notable in the observation that something previously 'beyond the pale' has been 'normalised' — a key analytical move in political discourse analysis",
+      "origin": "The Pale was the area around Dublin under English control in medieval Ireland — outside the Pale was considered uncivilised and ungovernable"
+    },
+    {
+      "id": "expr_c2_049",
+      "phrase": "at a remove",
+      "variants": ["at a remove", "at one remove", "at several removes"],
+      "meanings": [
+        {
+          "spanish": "A distancia / De forma indirecta / Mediado",
+          "definition_en": "At a degree of distance or separation from something — not direct but once or several times removed."
+        }
+      ],
+      "examples": [
+        "The report engages with the evidence at one remove — relying entirely on secondary sources without any direct fieldwork.",
+        "Citizens are, at several removes, the nominal beneficiaries of decisions made by bodies whose composition and deliberations are entirely opaque to them."
+      ],
+      "category": "analytical_precision",
+      "register": "literary",
+      "frequency": 3,
+      "pragmatic_function": "Describes mediated or indirect relationship — signals that the connection between two things is not immediate but passes through intervening layers",
+      "confusion_risk": "More precise than 'indirectly' — 'at one remove' implies exactly one degree of separation; 'at several removes' implies increasing distance",
+      "origin": "From 'remove' as a degree of separation — originally used in kinship ('a cousin once removed')"
+    },
+    {
+      "id": "expr_c2_050",
+      "phrase": "come full circle",
+      "variants": ["come full circle", "has come full circle", "bring something full circle"],
+      "meanings": [
+        {
+          "spanish": "Volver al punto de partida / Completar un ciclo",
+          "definition_en": "To return to the original position or situation after a long development or series of changes — often with the implication of irony or inevitability."
+        }
+      ],
+      "examples": [
+        "The debate about state intervention has come full circle: the arguments now being made for active industrial policy are structurally identical to those dismissed as discredited thirty years ago.",
+        "The institutional reforms have brought us full circle — we have arrived, after years of change, at something functionally indistinguishable from where we began."
+      ],
+      "category": "rhetorical_devices",
+      "register": "formal",
+      "frequency": 3,
+      "pragmatic_function": "Identifies historical or argumentative circularity — often used ironically to suggest that apparent progress has been illusory",
+      "confusion_risk": "At C2, the most analytically powerful use is when the return to the original point reveals something about the underlying problem that makes progress difficult or impossible",
+      "origin": "From circular geometry — a circle is complete only when it returns to its point of origin"
+    }
+  ]
+}

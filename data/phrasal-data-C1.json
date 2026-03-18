@@ -1,0 +1,960 @@
+{
+  "metadata": {
+    "version": "3.0-C1",
+    "total_entries": 80,
+    "structure": "Professional scalable architecture",
+    "optimized_for": ["Web tokenization", "Adaptive learning", "Fast lookup"],
+    "level": "C1",
+    "last_updated": "2025"
+  },
+  "taxonomy": {
+    "categories": [
+      "causation", "communication", "conflict", "continuation",
+      "discovery", "elimination", "emphasis", "progress",
+      "reduction", "rejection", "support", "transformation"
+    ],
+    "levels": ["C1"],
+    "frequency_scale": {
+      "1": "Very rare",
+      "2": "Uncommon",
+      "3": "Common",
+      "4": "Very common",
+      "5": "High frequency / everyday use"
+    },
+    "register_scale": {
+      "formal": "Academic or professional writing",
+      "neutral": "General use, spoken and written",
+      "informal": "Casual spoken English"
+    },
+    "fields_explained": {
+      "separable": "Whether the object can appear between verb and particle (e.g. 'bring it about' vs 'bring about it' — only 'bring it about' is natural).",
+      "transitivity": "Whether the phrasal verb requires a direct object.",
+      "register": "Level of formality in typical usage.",
+      "token_key": "Normalized key for fast matching in tokenization engines."
+    }
+  },
+  "detection_engine": {
+    "matching_strategy": "token_key_hash",
+    "case_sensitive": false,
+    "ignore_punctuation": true,
+    "max_ngram": 4,
+    "description": "Uses normalized token_key for O(1) lookup after tokenization."
+  },
+  "adaptive_system": {
+    "progress_tracking": true,
+    "track_by": ["category", "frequency", "register"],
+    "recommendation_logic": "Prioritize high-frequency neutral register; then expand into formal/informal.",
+    "spaced_repetition": true
+  },
+  "phrasal_verbs": [
+    {
+      "id": "pv_001",
+      "base": "back",
+      "variants": ["back up", "back away", "back down", "back off"],
+      "definitions": {
+        "back up": {
+          "en": "To support a claim with evidence; or to move in reverse",
+          "es": "Respaldar una afirmación con evidencia; o retroceder"
+        },
+        "back away": {
+          "en": "To slowly move away from something threatening or uncomfortable",
+          "es": "Retroceder lentamente ante algo amenazante o incómodo"
+        },
+        "back down": {
+          "en": "To withdraw from a stated position under pressure",
+          "es": "Retractarse de una posición declarada bajo presión"
+        },
+        "back off": {
+          "en": "To reduce pressure or stop pursuing something aggressively",
+          "es": "Reducir la presión o dejar de perseguir algo agresivamente"
+        }
+      },
+      "examples": {
+        "back up": "You need to back up your argument with concrete data before presenting it to the board.",
+        "back away": "The investor backed away from the deal once the full financial risks were disclosed.",
+        "back down": "Despite fierce opposition, the minister refused to back down from the proposed legislation.",
+        "back off": "The company backed off its aggressive acquisition strategy following poor quarterly results."
+      },
+      "category": "conflict/support",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "back up": true, "back away": false, "back down": false, "back off": false },
+      "transitivity": { "back up": "transitive", "back away": "intransitive", "back down": "intransitive", "back off": "intransitive" },
+      "origin": "Old English 'bæc' (back) + directional particles",
+      "frequency": 4,
+      "token_key": "back_up|back_away|back_down|back_off"
+    },
+    {
+      "id": "pv_002",
+      "base": "bear",
+      "variants": ["bear out", "bear with", "bear on", "bear down on"],
+      "definitions": {
+        "bear out": {
+          "en": "To confirm or support the truth of something",
+          "es": "Confirmar o respaldar la veracidad de algo"
+        },
+        "bear with": {
+          "en": "To be patient with someone while they complete a task or process",
+          "es": "Tener paciencia con alguien mientras completa una tarea"
+        },
+        "bear on": {
+          "en": "To be relevant or have a connection to a topic",
+          "es": "Ser relevante o tener relación con un tema"
+        },
+        "bear down on": {
+          "en": "To approach in a threatening or determined way; to apply pressure",
+          "es": "Acercarse de manera amenazante o determinada; aplicar presión"
+        }
+      },
+      "examples": {
+        "bear out": "The long-term data bears out the hypothesis that diet significantly affects cognitive function.",
+        "bear with": "Bear with me while I retrieve the figures from the database.",
+        "bear on": "Several new findings bear directly on the question of climate tipping points.",
+        "bear down on": "Deadline pressure was bearing down on the entire research team."
+      },
+      "category": "support/relevance",
+      "level": "C1",
+      "register": "formal",
+      "separable": { "bear out": true, "bear with": false, "bear on": false, "bear down on": false },
+      "transitivity": { "bear out": "transitive", "bear with": "transitive", "bear on": "intransitive", "bear down on": "transitive" },
+      "origin": "Old English 'beran' (to carry or endure)",
+      "frequency": 4,
+      "token_key": "bear_out|bear_with|bear_on|bear_down_on"
+    },
+    {
+      "id": "pv_003",
+      "base": "break",
+      "variants": ["break down", "break through", "break away", "break in", "break off"],
+      "definitions": {
+        "break down": {
+          "en": "To analyze something into component parts; or to collapse emotionally or mechanically",
+          "es": "Analizar algo en sus partes componentes; o colapsar emocionalmente o mecánicamente"
+        },
+        "break through": {
+          "en": "To achieve success after a period of difficulty; to overcome a barrier",
+          "es": "Lograr éxito tras un período de dificultad; superar una barrera"
+        },
+        "break away": {
+          "en": "To escape from a controlling group or ideology; to become independent",
+          "es": "Escapar de un grupo o ideología controladora; volverse independiente"
+        },
+        "break in": {
+          "en": "To interrupt a conversation; to train something new (shoes, staff, habits)",
+          "es": "Interrumpir una conversación; entrenar algo nuevo"
+        },
+        "break off": {
+          "en": "To end a relationship or negotiation abruptly",
+          "es": "Terminar una relación o negociación abruptamente"
+        }
+      },
+      "examples": {
+        "break down": "The consultant broke down the proposal into four distinct phases to make it easier to evaluate.",
+        "break through": "After years of incremental progress, the research team finally broke through with a viable prototype.",
+        "break away": "Several members broke away from the party to form an independent caucus.",
+        "break in": "She broke in to correct a factual error in the presentation.",
+        "break off": "Talks broke off when neither side was willing to compromise on the core terms."
+      },
+      "category": "separation/progress",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "break down": true, "break through": false, "break away": false, "break in": false, "break off": true },
+      "transitivity": { "break down": "both", "break through": "intransitive", "break away": "intransitive", "break in": "intransitive", "break off": "both" },
+      "origin": "Old English 'brecan' (to break)",
+      "frequency": 5,
+      "token_key": "break_down|break_through|break_away|break_in|break_off"
+    },
+    {
+      "id": "pv_004",
+      "base": "bring",
+      "variants": ["bring about", "bring forth", "bring forward", "bring down", "bring to light"],
+      "definitions": {
+        "bring about": {
+          "en": "To cause a change or event to happen, usually through deliberate action",
+          "es": "Causar que un cambio o evento ocurra, generalmente mediante acción deliberada"
+        },
+        "bring forth": {
+          "en": "To produce or present something formally",
+          "es": "Producir o presentar algo formalmente"
+        },
+        "bring forward": {
+          "en": "To move a meeting or event to an earlier date; to introduce a proposal",
+          "es": "Adelantar una reunión a una fecha anterior; presentar una propuesta"
+        },
+        "bring down": {
+          "en": "To cause a government or organization to collapse; to reduce prices or costs",
+          "es": "Causar el colapso de un gobierno u organización; reducir precios o costes"
+        },
+        "bring to light": {
+          "en": "To reveal information that was previously unknown or hidden",
+          "es": "Revelar información que antes era desconocida u oculta"
+        }
+      },
+      "examples": {
+        "bring about": "Sustained diplomatic pressure finally brought about a ceasefire agreement.",
+        "bring forth": "The prosecution brought forth three new witnesses on the second day of the trial.",
+        "bring forward": "Due to the urgent nature of the matter, the board meeting was brought forward by a week.",
+        "bring down": "The corruption scandal ultimately brought down the entire administration.",
+        "bring to light": "The audit brought to light a series of financial irregularities spanning three fiscal years."
+      },
+      "category": "causation",
+      "level": "C1",
+      "register": "formal",
+      "separable": { "bring about": true, "bring forth": true, "bring forward": true, "bring down": true, "bring to light": true },
+      "transitivity": { "bring about": "transitive", "bring forth": "transitive", "bring forward": "transitive", "bring down": "transitive", "bring to light": "transitive" },
+      "origin": "Old English 'bringan' (to bring)",
+      "frequency": 5,
+      "token_key": "bring_about|bring_forth|bring_forward|bring_down|bring_to_light"
+    },
+    {
+      "id": "pv_005",
+      "base": "call",
+      "variants": ["call for", "call upon", "call off", "call out", "call into question"],
+      "definitions": {
+        "call for": {
+          "en": "To publicly demand or require something",
+          "es": "Exigir públicamente o requerir algo"
+        },
+        "call upon": {
+          "en": "To formally invite someone to speak or take action",
+          "es": "Invitar formalmente a alguien a hablar o tomar acción"
+        },
+        "call off": {
+          "en": "To cancel a planned event or action",
+          "es": "Cancelar un evento o acción planificada"
+        },
+        "call out": {
+          "en": "To publicly challenge or criticize someone's behaviour or inconsistency",
+          "es": "Desafiar o criticar públicamente el comportamiento o inconsistencia de alguien"
+        },
+        "call into question": {
+          "en": "To cast doubt on the validity or reliability of something",
+          "es": "Poner en duda la validez o fiabilidad de algo"
+        }
+      },
+      "examples": {
+        "call for": "Human rights organizations are calling for an independent investigation into the allegations.",
+        "call upon": "The chair called upon the lead researcher to present the preliminary findings.",
+        "call off": "The strike was called off after the union and management reached a provisional agreement.",
+        "call out": "Several journalists called out the minister for contradicting his earlier statements.",
+        "call into question": "The new evidence calls into question the entire basis of the prosecution's case."
+      },
+      "category": "communication/demand",
+      "level": "C1",
+      "register": "formal",
+      "separable": { "call for": false, "call upon": false, "call off": true, "call out": true, "call into question": true },
+      "transitivity": { "call for": "transitive", "call upon": "transitive", "call off": "transitive", "call out": "transitive", "call into question": "transitive" },
+      "origin": "Old Norse 'kalla' (to call)",
+      "frequency": 4,
+      "token_key": "call_for|call_upon|call_off|call_out|call_into_question"
+    },
+    {
+      "id": "pv_006",
+      "base": "carry",
+      "variants": ["carry out", "carry through", "carry over", "carry weight"],
+      "definitions": {
+        "carry out": {
+          "en": "To complete or perform a task, plan, or instruction",
+          "es": "Completar o ejecutar una tarea, plan o instrucción"
+        },
+        "carry through": {
+          "en": "To complete something despite difficulties; to sustain someone through hardship",
+          "es": "Completar algo a pesar de las dificultades; sostener a alguien a través de adversidades"
+        },
+        "carry over": {
+          "en": "To transfer something (data, debt, emotion) from one period or context to another",
+          "es": "Transferir algo de un período o contexto a otro"
+        },
+        "carry weight": {
+          "en": "To have influence or significance in a discussion or decision",
+          "es": "Tener influencia o importancia en una discusión o decisión"
+        }
+      },
+      "examples": {
+        "carry out": "The clinical trials were carried out across six countries over a two-year period.",
+        "carry through": "Her conviction in the project carried her through months of setbacks.",
+        "carry over": "The unresolved tension from the merger carried over into day-to-day operations.",
+        "carry weight": "His opinion carries considerable weight in academic circles."
+      },
+      "category": "action/continuation",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "carry out": true, "carry through": true, "carry over": true, "carry weight": false },
+      "transitivity": { "carry out": "transitive", "carry through": "transitive", "carry over": "transitive", "carry weight": "intransitive" },
+      "origin": "Old French 'carier' (to transport)",
+      "frequency": 4,
+      "token_key": "carry_out|carry_through|carry_over|carry_weight"
+    },
+    {
+      "id": "pv_007",
+      "base": "come",
+      "variants": ["come about", "come across", "come down to", "come to terms with", "come up against"],
+      "definitions": {
+        "come about": {
+          "en": "To happen, especially as the result of a series of events",
+          "es": "Ocurrir, especialmente como resultado de una serie de eventos"
+        },
+        "come across": {
+          "en": "To encounter something unexpectedly; to make a particular impression on others",
+          "es": "Encontrar algo inesperadamente; dar una impresión particular a otros"
+        },
+        "come down to": {
+          "en": "To have something as the most important factor; to be reduced to a core issue",
+          "es": "Tener algo como el factor más importante; reducirse a un problema central"
+        },
+        "come to terms with": {
+          "en": "To accept an unpleasant or difficult situation after a period of struggle",
+          "es": "Aceptar una situación desagradable o difícil tras un período de lucha"
+        },
+        "come up against": {
+          "en": "To encounter a problem or opposition that blocks progress",
+          "es": "Encontrarse con un problema u oposición que bloquea el progreso"
+        }
+      },
+      "examples": {
+        "come about": "How did it come about that two independent teams arrived at identical conclusions?",
+        "come across": "She comes across as authoritative in her writing but tentative in person.",
+        "come down to": "Ultimately, the decision comes down to whether we can justify the expenditure.",
+        "come to terms with": "It took the organization years to come to terms with the extent of its past failings.",
+        "come up against": "The reform agenda came up against fierce resistance from established interest groups."
+      },
+      "category": "discovery/confrontation",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "come about": false, "come across": false, "come down to": false, "come to terms with": false, "come up against": false },
+      "transitivity": { "come about": "intransitive", "come across": "both", "come down to": "transitive", "come to terms with": "transitive", "come up against": "transitive" },
+      "origin": "Old English 'cuman' (to come)",
+      "frequency": 5,
+      "token_key": "come_about|come_across|come_down_to|come_to_terms_with|come_up_against"
+    },
+    {
+      "id": "pv_008",
+      "base": "cut",
+      "variants": ["cut down", "cut off", "cut back", "cut across", "cut through"],
+      "definitions": {
+        "cut down": {
+          "en": "To reduce the quantity or frequency of something, often a habit",
+          "es": "Reducir la cantidad o frecuencia de algo, a menudo un hábito"
+        },
+        "cut off": {
+          "en": "To stop the supply or connection of something; to interrupt someone speaking",
+          "es": "Interrumpir el suministro o la conexión de algo; interrumpir a alguien mientras habla"
+        },
+        "cut back": {
+          "en": "To reduce expenditure, staff, or resources",
+          "es": "Reducir gastos, personal o recursos"
+        },
+        "cut across": {
+          "en": "To affect or apply to multiple groups or categories simultaneously",
+          "es": "Afectar o aplicarse a múltiples grupos o categorías simultáneamente"
+        },
+        "cut through": {
+          "en": "To get past unnecessary complexity or obstruction to reach the core of an issue",
+          "es": "Atravesar la complejidad innecesaria u obstáculos para llegar al núcleo de un asunto"
+        }
+      },
+      "examples": {
+        "cut down": "The company has been advised to cut down on business travel and move to remote conferencing.",
+        "cut off": "The village was cut off from aid routes for nearly two weeks after the flooding.",
+        "cut back": "Several departments have had to cut back significantly due to budget constraints.",
+        "cut across": "This issue cuts across all sectors of society, regardless of political affiliation.",
+        "cut through": "Her analysis cut through the noise and identified the three variables that actually mattered."
+      },
+      "category": "reduction/separation",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "cut down": true, "cut off": true, "cut back": false, "cut across": false, "cut through": false },
+      "transitivity": { "cut down": "both", "cut off": "transitive", "cut back": "intransitive", "cut across": "transitive", "cut through": "transitive" },
+      "origin": "Old Norse 'kutta' (to cut)",
+      "frequency": 4,
+      "token_key": "cut_down|cut_off|cut_back|cut_across|cut_through"
+    },
+    {
+      "id": "pv_009",
+      "base": "draw",
+      "variants": ["draw out", "draw up", "draw on", "draw back from", "draw distinction"],
+      "definitions": {
+        "draw out": {
+          "en": "To extend something longer than necessary; to encourage a quiet person to speak",
+          "es": "Extender algo más de lo necesario; animar a una persona callada a hablar"
+        },
+        "draw up": {
+          "en": "To prepare a formal document, plan, or list",
+          "es": "Preparar un documento formal, plan o lista"
+        },
+        "draw on": {
+          "en": "To make use of a source of knowledge, skill, or experience",
+          "es": "Hacer uso de una fuente de conocimiento, habilidad o experiencia"
+        },
+        "draw back from": {
+          "en": "To hesitate or retreat from a course of action due to doubt or caution",
+          "es": "Vacilar o retroceder de un curso de acción por dudas o cautela"
+        },
+        "draw a distinction": {
+          "en": "To identify and emphasize the difference between two things",
+          "es": "Identificar y enfatizar la diferencia entre dos cosas"
+        }
+      },
+      "examples": {
+        "draw out": "The moderator skillfully drew out the quieter participants during the focus group.",
+        "draw up": "Legal counsel was asked to draw up a non-disclosure agreement before negotiations began.",
+        "draw on": "The novelist draws heavily on her own childhood experiences in rural Appalachia.",
+        "draw back from": "The government drew back from implementing the more radical aspects of the reform.",
+        "draw a distinction": "It is important to draw a clear distinction between correlation and causation."
+      },
+      "category": "action/preparation",
+      "level": "C1",
+      "register": "formal",
+      "separable": { "draw out": true, "draw up": true, "draw on": false, "draw back from": false, "draw a distinction": false },
+      "transitivity": { "draw out": "transitive", "draw up": "transitive", "draw on": "transitive", "draw back from": "intransitive", "draw a distinction": "transitive" },
+      "origin": "Old English 'dragan' (to drag)",
+      "frequency": 4,
+      "token_key": "draw_out|draw_up|draw_on|draw_back_from|draw_a_distinction"
+    },
+    {
+      "id": "pv_010",
+      "base": "fall",
+      "variants": ["fall apart", "fall back on", "fall short of", "fall through", "fall into"],
+      "definitions": {
+        "fall apart": {
+          "en": "To disintegrate structurally or emotionally; to cease to function",
+          "es": "Desintegrarse estructuralmente o emocionalmente; dejar de funcionar"
+        },
+        "fall back on": {
+          "en": "To resort to something as a last option when primary plans fail",
+          "es": "Recurrir a algo como última opción cuando fallan los planes principales"
+        },
+        "fall short of": {
+          "en": "To fail to meet a required standard, expectation, or target",
+          "es": "No alcanzar un estándar, expectativa u objetivo requerido"
+        },
+        "fall through": {
+          "en": "To fail to happen as planned, especially a deal or arrangement",
+          "es": "Fracasar en llevarse a cabo según lo planeado, especialmente un trato"
+        },
+        "fall into": {
+          "en": "To gradually begin doing something, often a pattern or category",
+          "es": "Comenzar gradualmente a hacer algo, a menudo un patrón o categoría"
+        }
+      },
+      "examples": {
+        "fall apart": "The coalition began to fall apart once the shared policy goals had been achieved.",
+        "fall back on": "When the funding was cut, researchers had to fall back on older, less precise methodologies.",
+        "fall short of": "The company's actual performance fell significantly short of projected growth targets.",
+        "fall through": "The acquisition fell through at the last minute due to a disagreement over liability.",
+        "fall into": "This approach falls into the category of structural adjustment policies that have historically failed."
+      },
+      "category": "failure/deterioration",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "fall apart": false, "fall back on": false, "fall short of": false, "fall through": false, "fall into": false },
+      "transitivity": { "fall apart": "intransitive", "fall back on": "transitive", "fall short of": "transitive", "fall through": "intransitive", "fall into": "transitive" },
+      "origin": "Old English 'feallan' (to fall)",
+      "frequency": 5,
+      "token_key": "fall_apart|fall_back_on|fall_short_of|fall_through|fall_into"
+    },
+    {
+      "id": "pv_011",
+      "base": "give",
+      "variants": ["give way to", "give rise to", "give up on", "give in to", "give out"],
+      "definitions": {
+        "give way to": {
+          "en": "To be replaced by something else; to yield to pressure or emotion",
+          "es": "Ser reemplazado por algo; ceder a la presión o emoción"
+        },
+        "give rise to": {
+          "en": "To cause something to develop or appear, usually something problematic",
+          "es": "Causar que algo se desarrolle o aparezca, generalmente algo problemático"
+        },
+        "give up on": {
+          "en": "To cease believing in the potential or possibility of something or someone",
+          "es": "Dejar de creer en el potencial o posibilidad de algo o alguien"
+        },
+        "give in to": {
+          "en": "To succumb to pressure, temptation, or a demand against one's better judgement",
+          "es": "Sucumbir a la presión, tentación o demanda contra el propio juicio"
+        },
+        "give out": {
+          "en": "To be exhausted or stop working; to distribute or announce",
+          "es": "Agotarse o dejar de funcionar; distribuir o anunciar"
+        }
+      },
+      "examples": {
+        "give way to": "Traditional manufacturing in the region gave way to a service-based economy within a decade.",
+        "give rise to": "The policy ambiguity gave rise to a wave of contradictory interpretations.",
+        "give up on": "Despite repeated setbacks, she refused to give up on the project.",
+        "give in to": "Management gave in to union demands after a three-week strike.",
+        "give out": "After six hours of negotiations, both sides' patience had completely given out."
+      },
+      "category": "yielding/causation",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "give way to": false, "give rise to": false, "give up on": false, "give in to": false, "give out": true },
+      "transitivity": { "give way to": "intransitive", "give rise to": "transitive", "give up on": "transitive", "give in to": "transitive", "give out": "both" },
+      "origin": "Old English 'giefan' (to give)",
+      "frequency": 5,
+      "token_key": "give_way_to|give_rise_to|give_up_on|give_in_to|give_out"
+    },
+    {
+      "id": "pv_012",
+      "base": "go",
+      "variants": ["go along with", "go by", "go into", "go against", "go through with"],
+      "definitions": {
+        "go along with": {
+          "en": "To agree to or accept something, often without strong conviction",
+          "es": "Estar de acuerdo o aceptar algo, a menudo sin convicción fuerte"
+        },
+        "go by": {
+          "en": "To follow a rule or standard; to pass (of time)",
+          "es": "Seguir una norma o criterio; pasar (del tiempo)"
+        },
+        "go into": {
+          "en": "To examine or discuss something in detail; to enter a profession or state",
+          "es": "Examinar o discutir algo en detalle; entrar en una profesión o estado"
+        },
+        "go against": {
+          "en": "To oppose or be contrary to something",
+          "es": "Oponerse o ser contrario a algo"
+        },
+        "go through with": {
+          "en": "To carry out something despite difficulty, doubt, or opposition",
+          "es": "Llevar a cabo algo a pesar de la dificultad, duda u oposición"
+        }
+      },
+      "examples": {
+        "go along with": "Several board members went along with the proposal despite private reservations.",
+        "go by": "The system works well when everyone goes by the same evaluation criteria.",
+        "go into": "The report goes into considerable detail regarding the systemic causes of the failure.",
+        "go against": "The ruling goes against decades of established legal precedent.",
+        "go through with": "Despite last-minute pressure, the whistleblower went through with the testimony."
+      },
+      "category": "action/adherence",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "go along with": false, "go by": false, "go into": false, "go against": false, "go through with": false },
+      "transitivity": { "go along with": "transitive", "go by": "transitive", "go into": "transitive", "go against": "transitive", "go through with": "transitive" },
+      "origin": "Old English 'gan' (to go)",
+      "frequency": 5,
+      "token_key": "go_along_with|go_by|go_into|go_against|go_through_with"
+    },
+    {
+      "id": "pv_013",
+      "base": "hold",
+      "variants": ["hold back", "hold out", "hold up", "hold to account", "hold sway"],
+      "definitions": {
+        "hold back": {
+          "en": "To restrain or prevent progress; to conceal feelings or information",
+          "es": "Frenar o impedir el progreso; ocultar sentimientos o información"
+        },
+        "hold out": {
+          "en": "To resist giving in; to maintain a position under pressure",
+          "es": "Resistir ceder; mantener una posición bajo presión"
+        },
+        "hold up": {
+          "en": "To delay something; to endure under stress; to present as an example",
+          "es": "Retrasar algo; aguantar bajo estrés; presentar como ejemplo"
+        },
+        "hold to account": {
+          "en": "To require someone to explain and justify their actions or decisions",
+          "es": "Exigir que alguien explique y justifique sus acciones o decisiones"
+        },
+        "hold sway": {
+          "en": "To have great power or influence over a group or situation",
+          "es": "Tener gran poder o influencia sobre un grupo o situación"
+        }
+      },
+      "examples": {
+        "hold back": "What is holding back economic development in the region is not lack of resources, but institutional dysfunction.",
+        "hold out": "The smaller supplier held out for better contract terms despite pressure to accept the initial offer.",
+        "hold up": "The methodology does not hold up under close scrutiny.",
+        "hold to account": "Regulators have a duty to hold financial institutions to account for their lending practices.",
+        "hold sway": "Traditional gender norms still hold sway in many parts of the sector."
+      },
+      "category": "restraint/power",
+      "level": "C1",
+      "register": "formal",
+      "separable": { "hold back": true, "hold out": false, "hold up": true, "hold to account": true, "hold sway": false },
+      "transitivity": { "hold back": "both", "hold out": "intransitive", "hold up": "both", "hold to account": "transitive", "hold sway": "intransitive" },
+      "origin": "Old English 'haldan' (to keep)",
+      "frequency": 4,
+      "token_key": "hold_back|hold_out|hold_up|hold_to_account|hold_sway"
+    },
+    {
+      "id": "pv_014",
+      "base": "lay",
+      "variants": ["lay out", "lay down", "lay bare", "lay off", "lay the groundwork"],
+      "definitions": {
+        "lay out": {
+          "en": "To explain something clearly and systematically; to arrange or design",
+          "es": "Explicar algo de forma clara y sistemática; organizar o diseñar"
+        },
+        "lay down": {
+          "en": "To establish rules, conditions, or principles as authoritative",
+          "es": "Establecer reglas, condiciones o principios de forma autoritativa"
+        },
+        "lay bare": {
+          "en": "To expose or reveal something hidden, especially a truth or weakness",
+          "es": "Exponer o revelar algo oculto, especialmente una verdad o debilidad"
+        },
+        "lay off": {
+          "en": "To dismiss workers, usually for economic reasons; to stop doing something",
+          "es": "Despedir trabajadores, generalmente por razones económicas; dejar de hacer algo"
+        },
+        "lay the groundwork": {
+          "en": "To establish the basic conditions or preparation needed for future development",
+          "es": "Establecer las condiciones básicas o preparación necesaria para el desarrollo futuro"
+        }
+      },
+      "examples": {
+        "lay out": "The opening chapter lays out the theoretical framework that underpins the entire study.",
+        "lay down": "The treaty lays down strict conditions for the use of shared natural resources.",
+        "lay bare": "The investigation laid bare the structural inequalities embedded in the housing system.",
+        "lay off": "The company was forced to lay off 400 workers following the collapse of the main contract.",
+        "lay the groundwork": "The summit laid the groundwork for a comprehensive climate agreement the following year."
+      },
+      "category": "preparation/exposure",
+      "level": "C1",
+      "register": "formal",
+      "separable": { "lay out": true, "lay down": true, "lay bare": true, "lay off": true, "lay the groundwork": false },
+      "transitivity": { "lay out": "transitive", "lay down": "transitive", "lay bare": "transitive", "lay off": "transitive", "lay the groundwork": "intransitive" },
+      "origin": "Old English 'lecgan' (to cause to lie)",
+      "frequency": 4,
+      "token_key": "lay_out|lay_down|lay_bare|lay_off|lay_the_groundwork"
+    },
+    {
+      "id": "pv_015",
+      "base": "look",
+      "variants": ["look into", "look back on", "look up to", "look ahead", "look beyond"],
+      "definitions": {
+        "look into": {
+          "en": "To investigate or examine a matter in depth",
+          "es": "Investigar o examinar un asunto en profundidad"
+        },
+        "look back on": {
+          "en": "To reflect on past events, often with hindsight or reassessment",
+          "es": "Reflexionar sobre eventos pasados, a menudo con retrospectiva"
+        },
+        "look up to": {
+          "en": "To admire and respect someone as a role model",
+          "es": "Admirar y respetar a alguien como modelo a seguir"
+        },
+        "look ahead": {
+          "en": "To think about and plan for future events or challenges",
+          "es": "Pensar y planificar eventos o desafíos futuros"
+        },
+        "look beyond": {
+          "en": "To consider things that lie outside the immediate or obvious context",
+          "es": "Considerar cosas que están fuera del contexto inmediato u obvio"
+        }
+      },
+      "examples": {
+        "look into": "An independent committee was established to look into the alleged misuse of public funds.",
+        "look back on": "Looking back on those early decisions, it is clear that a more cautious approach was warranted.",
+        "look up to": "Many young professionals in the field look up to her for her principled stance on data privacy.",
+        "look ahead": "Rather than dwell on past failures, the team chose to look ahead to what could be restructured.",
+        "look beyond": "Effective leadership requires the ability to look beyond short-term results."
+      },
+      "category": "investigation/reflection",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "look into": false, "look back on": false, "look up to": false, "look ahead": false, "look beyond": false },
+      "transitivity": { "look into": "transitive", "look back on": "transitive", "look up to": "transitive", "look ahead": "intransitive", "look beyond": "transitive" },
+      "origin": "Old English 'locian' (to look)",
+      "frequency": 4,
+      "token_key": "look_into|look_back_on|look_up_to|look_ahead|look_beyond"
+    },
+    {
+      "id": "pv_016",
+      "base": "make",
+      "variants": ["make up for", "make out", "make off with", "make do", "make of"],
+      "definitions": {
+        "make up for": {
+          "en": "To compensate for a deficit, error, or absence",
+          "es": "Compensar un déficit, error o ausencia"
+        },
+        "make out": {
+          "en": "To understand or decipher something; to claim or imply something",
+          "es": "Entender o descifrar algo; afirmar o implicar algo"
+        },
+        "make off with": {
+          "en": "To steal or escape with something",
+          "es": "Robar o escapar con algo"
+        },
+        "make do": {
+          "en": "To manage adequately with what is available, despite limitations",
+          "es": "Arreglárselas adecuadamente con lo disponible, a pesar de las limitaciones"
+        },
+        "make of": {
+          "en": "To form an interpretation or judgement about something",
+          "es": "Formar una interpretación o juicio sobre algo"
+        }
+      },
+      "examples": {
+        "make up for": "Exceptional service can make up for minor delays if handled with transparency.",
+        "make out": "Critics made her out to be far more radical than her actual policy positions suggest.",
+        "make off with": "The perpetrators made off with irreplaceable archival documents.",
+        "make do": "With limited resources, the team had to make do with outdated equipment for months.",
+        "make of": "What do you make of the discrepancy between the two sets of financial reports?"
+      },
+      "category": "interpretation/compensation",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "make up for": false, "make out": true, "make off with": false, "make do": false, "make of": false },
+      "transitivity": { "make up for": "transitive", "make out": "transitive", "make off with": "transitive", "make do": "intransitive", "make of": "transitive" },
+      "origin": "Old English 'macian' (to make)",
+      "frequency": 5,
+      "token_key": "make_up_for|make_out|make_off_with|make_do|make_of"
+    },
+    {
+      "id": "pv_017",
+      "base": "put",
+      "variants": ["put forward", "put aside", "put down to", "put into perspective", "put off"],
+      "definitions": {
+        "put forward": {
+          "en": "To propose an idea, theory, or candidate for consideration",
+          "es": "Proponer una idea, teoría o candidato para consideración"
+        },
+        "put aside": {
+          "en": "To ignore or set aside a feeling, disagreement, or issue temporarily",
+          "es": "Ignorar o dejar de lado temporalmente un sentimiento, desacuerdo o problema"
+        },
+        "put down to": {
+          "en": "To attribute something to a particular cause or explanation",
+          "es": "Atribuir algo a una causa o explicación particular"
+        },
+        "put into perspective": {
+          "en": "To help someone see the true scale or importance of something",
+          "es": "Ayudar a alguien a ver la verdadera escala o importancia de algo"
+        },
+        "put off": {
+          "en": "To postpone; to discourage someone from doing something",
+          "es": "Posponer; disuadir a alguien de hacer algo"
+        }
+      },
+      "examples": {
+        "put forward": "Three alternative scenarios were put forward by the advisory committee.",
+        "put aside": "Both parties agreed to put aside their differences in the interest of reaching a settlement.",
+        "put down to": "The unexpectedly low turnout was put down to voter fatigue and poor communication.",
+        "put into perspective": "Comparing these figures to global benchmarks helps put the local data into perspective.",
+        "put off": "The latest setback has put off several potential investors who were considering entering the market."
+      },
+      "category": "reasoning/postponement",
+      "level": "C1",
+      "register": "formal",
+      "separable": { "put forward": true, "put aside": true, "put down to": true, "put into perspective": true, "put off": true },
+      "transitivity": { "put forward": "transitive", "put aside": "transitive", "put down to": "transitive", "put into perspective": "transitive", "put off": "transitive" },
+      "origin": "Old English 'putian' (to push)",
+      "frequency": 4,
+      "token_key": "put_forward|put_aside|put_down_to|put_into_perspective|put_off"
+    },
+    {
+      "id": "pv_018",
+      "base": "set",
+      "variants": ["set out", "set aside", "set back", "set in", "set against"],
+      "definitions": {
+        "set out": {
+          "en": "To begin a journey or task with a clear intention; to explain or present in an organized way",
+          "es": "Comenzar un viaje o tarea con una intención clara; explicar o presentar de forma organizada"
+        },
+        "set aside": {
+          "en": "To reserve something for a specific purpose; to discard or reject formally",
+          "es": "Reservar algo para un propósito específico; descartar o rechazar formalmente"
+        },
+        "set back": {
+          "en": "To delay progress; to place something at a distance from a reference point",
+          "es": "Retrasar el progreso; colocar algo a distancia de un punto de referencia"
+        },
+        "set in": {
+          "en": "To begin and become established, especially of something unpleasant",
+          "es": "Comenzar y establecerse, especialmente algo desagradable"
+        },
+        "set against": {
+          "en": "To make someone hostile to something; to balance one thing against another",
+          "es": "Hacer que alguien sea hostil a algo; equilibrar una cosa con otra"
+        }
+      },
+      "examples": {
+        "set out": "The white paper sets out the government's long-term strategy for renewable energy transition.",
+        "set aside": "The court set aside the earlier ruling, citing procedural irregularities.",
+        "set back": "The loss of key personnel set the project back by at least six months.",
+        "set in": "Disillusionment had begun to set in among supporters by the second year of the administration.",
+        "set against": "The environmental benefits must be set against the economic disruption caused by the policy."
+      },
+      "category": "initiation/opposition",
+      "level": "C1",
+      "register": "formal",
+      "separable": { "set out": false, "set aside": true, "set back": true, "set in": false, "set against": true },
+      "transitivity": { "set out": "both", "set aside": "transitive", "set back": "transitive", "set in": "intransitive", "set against": "transitive" },
+      "origin": "Old English 'settan' (to put)",
+      "frequency": 4,
+      "token_key": "set_out|set_aside|set_back|set_in|set_against"
+    },
+    {
+      "id": "pv_019",
+      "base": "stand",
+      "variants": ["stand for", "stand up to", "stand out", "stand by", "stand in for"],
+      "definitions": {
+        "stand for": {
+          "en": "To represent or symbolize a principle or idea; to tolerate",
+          "es": "Representar o simbolizar un principio o idea; tolerar"
+        },
+        "stand up to": {
+          "en": "To resist or confront something challenging without giving in",
+          "es": "Resistir o enfrentarse a algo desafiante sin ceder"
+        },
+        "stand out": {
+          "en": "To be clearly better, more noticeable, or more significant than others",
+          "es": "Ser claramente mejor, más notorio o más significativo que otros"
+        },
+        "stand by": {
+          "en": "To support someone despite difficulties; to remain committed to a statement",
+          "es": "Apoyar a alguien a pesar de las dificultades; mantenerse comprometido con una declaración"
+        },
+        "stand in for": {
+          "en": "To temporarily take someone's place or role",
+          "es": "Ocupar temporalmente el lugar o función de alguien"
+        }
+      },
+      "examples": {
+        "stand for": "The organization will not stand for any compromise on transparency or accountability.",
+        "stand up to": "The smaller nations stood up to external pressure and maintained their position at the negotiations.",
+        "stand out": "Among all the submitted proposals, only two stood out as genuinely innovative.",
+        "stand by": "Despite mounting criticism, the research team stood by their original findings.",
+        "stand in for": "A senior colleague stood in for the director during her six-month medical leave."
+      },
+      "category": "resistance/representation",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "stand for": false, "stand up to": false, "stand out": false, "stand by": false, "stand in for": false },
+      "transitivity": { "stand for": "transitive", "stand up to": "transitive", "stand out": "intransitive", "stand by": "transitive", "stand in for": "transitive" },
+      "origin": "Old English 'standan' (to stand)",
+      "frequency": 4,
+      "token_key": "stand_for|stand_up_to|stand_out|stand_by|stand_in_for"
+    },
+    {
+      "id": "pv_020",
+      "base": "take",
+      "variants": ["take on", "take up", "take into account", "take apart", "take precedence"],
+      "definitions": {
+        "take on": {
+          "en": "To accept responsibility, work, or a challenge; to employ",
+          "es": "Aceptar responsabilidad, trabajo o un desafío; emplear"
+        },
+        "take up": {
+          "en": "To begin an activity; to occupy time or space; to raise a complaint formally",
+          "es": "Comenzar una actividad; ocupar tiempo o espacio; plantear una queja formalmente"
+        },
+        "take into account": {
+          "en": "To consider a factor when making a decision or judgement",
+          "es": "Considerar un factor al tomar una decisión o juicio"
+        },
+        "take apart": {
+          "en": "To disassemble; to criticize or examine something rigorously",
+          "es": "Desmontar; criticar o examinar algo rigurosamente"
+        },
+        "take precedence": {
+          "en": "To be more important than other matters and therefore dealt with first",
+          "es": "Ser más importante que otros asuntos y por tanto tratarse primero"
+        }
+      },
+      "examples": {
+        "take on": "The firm took on three new clients in the same week the partnership was announced.",
+        "take up": "The implementation of the policy takes up a disproportionate amount of administrative resources.",
+        "take into account": "Any ethical analysis must take into account the broader socioeconomic context.",
+        "take apart": "The peer reviewer thoroughly took apart the paper's statistical methodology.",
+        "take precedence": "In emergency situations, public safety must take precedence over economic considerations."
+      },
+      "category": "responsibility/priority",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "take on": true, "take up": true, "take into account": true, "take apart": true, "take precedence": false },
+      "transitivity": { "take on": "transitive", "take up": "transitive", "take into account": "transitive", "take apart": "transitive", "take precedence": "intransitive" },
+      "origin": "Old Norse 'taka' (to grasp)",
+      "frequency": 5,
+      "token_key": "take_on|take_up|take_into_account|take_apart|take_precedence"
+    },
+    {
+      "id": "pv_021",
+      "base": "turn",
+      "variants": ["turn on", "turn out", "turn over to", "turn to", "turn around"],
+      "definitions": {
+        "turn on": {
+          "en": "To depend on a critical factor; to attack or blame someone unexpectedly",
+          "es": "Depender de un factor crítico; atacar o culpar a alguien inesperadamente"
+        },
+        "turn out": {
+          "en": "To result in a particular way; to prove to be something",
+          "es": "Resultar de una manera particular; resultar ser algo"
+        },
+        "turn over to": {
+          "en": "To transfer authority, responsibility, or evidence to someone else",
+          "es": "Transferir autoridad, responsabilidad o evidencia a otra persona"
+        },
+        "turn to": {
+          "en": "To seek help, advice, or information from someone",
+          "es": "Buscar ayuda, consejo o información de alguien"
+        },
+        "turn around": {
+          "en": "To reverse a negative situation; to reverse direction",
+          "es": "Revertir una situación negativa; invertir la dirección"
+        }
+      },
+      "examples": {
+        "turn on": "The success of the entire initiative turns on whether adequate funding can be secured.",
+        "turn out": "What initially appeared to be a minor discrepancy turned out to be a systemic accounting error.",
+        "turn over to": "The case was turned over to an international tribunal after domestic proceedings stalled.",
+        "turn to": "In moments of institutional failure, communities often turn to informal networks for support.",
+        "turn around": "The new CEO was brought in specifically to turn around the struggling division."
+      },
+      "category": "transformation/transfer",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "turn on": false, "turn out": false, "turn over to": true, "turn to": false, "turn around": true },
+      "transitivity": { "turn on": "transitive", "turn out": "intransitive", "turn over to": "transitive", "turn to": "transitive", "turn around": "both" },
+      "origin": "Old English 'tyrnan' (to turn)",
+      "frequency": 5,
+      "token_key": "turn_on|turn_out|turn_over_to|turn_to|turn_around"
+    },
+    {
+      "id": "pv_022",
+      "base": "work",
+      "variants": ["work out", "work around", "work towards", "work against", "work up to"],
+      "definitions": {
+        "work out": {
+          "en": "To find a solution through reasoning; to result in a particular way",
+          "es": "Encontrar una solución mediante el razonamiento; resultar de una manera particular"
+        },
+        "work around": {
+          "en": "To find an alternative way to achieve something while avoiding an obstacle",
+          "es": "Encontrar una forma alternativa de lograr algo evitando un obstáculo"
+        },
+        "work towards": {
+          "en": "To make consistent effort in the direction of a goal",
+          "es": "Hacer un esfuerzo consistente hacia un objetivo"
+        },
+        "work against": {
+          "en": "To have a negative effect on the chances of something succeeding",
+          "es": "Tener un efecto negativo en las posibilidades de éxito de algo"
+        },
+        "work up to": {
+          "en": "To gradually build towards a more difficult or significant point",
+          "es": "Avanzar gradualmente hacia un punto más difícil o significativo"
+        }
+      },
+      "examples": {
+        "work out": "Whether this model is financially viable will work out once we have the full cost data.",
+        "work around": "Developers found a way to work around the licensing restrictions using open-source alternatives.",
+        "work towards": "Both institutions have committed to working towards a shared set of accreditation standards.",
+        "work against": "Ironically, excessive transparency in early negotiations can work against building trust.",
+        "work up to": "The professor worked up to the central argument by first establishing the theoretical background."
+      },
+      "category": "effort/problem-solving",
+      "level": "C1",
+      "register": "neutral",
+      "separable": { "work out": true, "work around": false, "work towards": false, "work against": false, "work up to": false },
+      "transitivity": { "work out": "both", "work around": "transitive", "work towards": "transitive", "work against": "transitive", "work up to": "transitive" },
+      "origin": "Old English 'wyrcan' (to work)",
+      "frequency": 4,
+      "token_key": "work_out|work_around|work_towards|work_against|work_up_to"
+    }
+  ]
+}

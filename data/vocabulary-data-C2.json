@@ -1,0 +1,1406 @@
+{
+  "metadata": {
+    "version": "2.0-C2",
+    "total_words": 60,
+    "language": "English",
+    "definitions": ["English", "Spanish"],
+    "level": "C2",
+    "description": "Curated C2 vocabulary with authentic contextual examples, essential collocations, usage notes, and common error analysis. Prioritises words with high analytical utility in academic, literary, and critical discourse over rare or archaic showpieces.",
+    "last_updated": "2025",
+    "selection_criteria": "Words selected for real utility in sophisticated written and oral discourse — not rarity for its own sake. Frequency ratings reflect usage in quality journals, broadsheet commentary, and academic monographs."
+  },
+  "taxonomy": {
+    "pos_labels": {
+      "noun": "noun", "verb": "verb", "adjective": "adjective",
+      "adverb": "adverb", "phrase": "fixed phrase"
+    },
+    "frequency_scale": {
+      "2": "Uncommon — specialist or literary contexts",
+      "3": "Common in formal/academic writing",
+      "4": "Very common across C2 registers",
+      "5": "Core C2 vocabulary — high exposure"
+    }
+  },
+  "vocabulary": [
+    {
+      "id": "v_c2_001",
+      "word": "sanguine",
+      "pos": "adjective",
+      "origin": "Latin 'sanguineus' — blood-red; from medieval humoral theory in which a blood-dominant temperament produced cheerfulness",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Optimistic, especially about a difficult or uncertain situation, in a way that others may consider unjustified",
+          "definition_es": "Optimista, especialmente sobre una situación difícil o incierta, de una manera que otros pueden considerar injustificada"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["evaluation", "psychology"],
+      "collocations": ["sanguine about", "unduly sanguine", "remain sanguine", "rather too sanguine", "sanguine view"],
+      "examples": [
+        "The board was rather too sanguine about the risks of rapid expansion, having failed to stress-test its projections against adverse scenarios.",
+        "It would be difficult to remain sanguine about the prospects for reform when the same institutional barriers have defeated every previous attempt."
+      ],
+      "usage_note": "Usually used with a slightly critical edge — to describe someone as sanguine is often to suggest their optimism is insufficiently grounded. 'Unduly sanguine' is a very common collocation in risk analysis and political commentary.",
+      "common_error": "Not a synonym for 'optimistic' without qualification — sanguine typically implies that the optimism may be misplaced or premature."
+    },
+    {
+      "id": "v_c2_002",
+      "word": "obsequious",
+      "pos": "adjective",
+      "origin": "Latin 'obsequiosus' — compliant, from 'obsequi' (to comply with)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Excessively eager to serve, please, or flatter in a way that is servile and lacking in self-respect or critical independence",
+          "definition_es": "Excesivamente ansioso por servir, complacer o adular de una manera servil, carente de autorespeto o independencia crítica"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["character", "social criticism"],
+      "collocations": ["obsequious tone", "obsequious deference", "obsequiously flatter", "obsequious behaviour"],
+      "examples": [
+        "The committee's obsequious deference to the minister's preferred conclusions undermined any credibility its report might otherwise have had.",
+        "An obsequious press corps that asks only approved questions is not journalism — it is public relations at the state's expense."
+      ],
+      "usage_note": "Always pejorative — distinguishes from appropriate deference or respect. Used in critiques of institutional culture, journalism, and professional conduct.",
+      "common_error": "Do not use for simple politeness or appropriate respect — obsequiousness implies servility that compromises integrity."
+    },
+    {
+      "id": "v_c2_003",
+      "word": "tendentious",
+      "pos": "adjective",
+      "origin": "Medieval Latin 'tendentiosus' — from 'tendere' (to tend toward)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Promoting a particular cause or point of view in a way that is partisan and not properly balanced or objective",
+          "definition_es": "Que promueve una causa o punto de vista particular de manera parcial y sin el equilibrio u objetividad adecuados"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["critical analysis", "academic"],
+      "collocations": ["tendentious reading", "tendentious account", "tendentious use of evidence", "frankly tendentious"],
+      "examples": [
+        "The report, while claiming objectivity, offers a frankly tendentious reading of the evidence that selectively emphasises findings consistent with its predetermined conclusions.",
+        "The problem with tendentious historiography is not that it has a perspective, but that it refuses to acknowledge that it does."
+      ],
+      "usage_note": "More specifically partisan than 'biased' — tendentious implies a motivated, purposeful direction towards a predetermined conclusion. Common in literary and historical criticism.",
+      "common_error": "Not identical to 'biased' — biased suggests distortion from prejudice; tendentious implies purposeful promotion of a particular agenda."
+    },
+    {
+      "id": "v_c2_004",
+      "word": "equivocate",
+      "pos": "verb",
+      "origin": "Medieval Latin 'aequivocare' — to call by the same name, from 'aequivocus' (of equal voice)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To use deliberately ambiguous or vague language in order to avoid committing to a clear position or to mislead without explicitly lying",
+          "definition_es": "Usar lenguaje deliberadamente ambiguo o vago para evitar comprometerse con una posición clara o para engañar sin mentir explícitamente"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["communication", "critical analysis"],
+      "collocations": ["equivocate on", "equivocate about", "refuse to equivocate", "equivocate when pressed", "stop equivocating"],
+      "examples": [
+        "When pressed on the specific timeline, the minister equivocated, citing operational sensitivities that observers found implausible.",
+        "The strength of the position was that it refused to equivocate on the core principle, even when doing so would have been politically convenient."
+      ],
+      "usage_note": "More specific than 'be vague' or 'hedge' — equivocating involves using language that technically could mean multiple things in order to maintain deniability. Has strong negative connotations.",
+      "common_error": "Do not confuse 'equivocate' with 'equivocal' (the adjective) — one can describe equivocal evidence while noting that the speaker equivocated in presenting it."
+    },
+    {
+      "id": "v_c2_005",
+      "word": "specious",
+      "pos": "adjective",
+      "origin": "Latin 'speciosus' — good-looking, plausible, from 'species' (appearance)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Superficially plausible or reasonable, but actually wrong or misleading when examined carefully",
+          "definition_es": "Superficialmente plausible o razonable, pero en realidad incorrecto o engañoso cuando se examina con cuidado"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["critical analysis", "argumentation"],
+      "collocations": ["specious argument", "specious reasoning", "specious distinction", "specious appeal", "this is specious"],
+      "examples": [
+        "The defence rested on a specious distinction between 'advice' and 'instruction' that the court was unlikely to accept.",
+        "The argument's apparent coherence is specious — it depends on an analogy that breaks down at precisely the points that matter most."
+      ],
+      "usage_note": "The key element is the combination of apparent plausibility and actual wrongness — something specious is not obviously false, which makes it more dangerous than an obvious error.",
+      "common_error": "Not simply 'wrong' or 'false' — specious means deceptively plausible. An argument can be specious without anyone intending to deceive."
+    },
+    {
+      "id": "v_c2_006",
+      "word": "attenuate",
+      "pos": "verb",
+      "origin": "Latin 'attenuare' — to make thin, from 'tenuis' (thin)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To reduce the force, strength, or effect of something; to weaken",
+          "definition_es": "Reducir la fuerza, la intensidad o el efecto de algo; debilitar"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["academic", "scientific"],
+      "collocations": ["attenuate the effect", "significantly attenuated", "attenuate risk", "attenuated signal", "attenuated response"],
+      "examples": [
+        "Institutional checks do not eliminate the risk of executive overreach, but they attenuate it by requiring broader consensus for decisive action.",
+        "The findings from the controlled trial are considerably attenuated when applied to the real-world population, which differs in several key respects."
+      ],
+      "usage_note": "More technical and precise than 'reduce' or 'weaken' — implies a systematic or measurable decrease in intensity. Common in scientific, policy, and analytical contexts.",
+      "common_error": "Not the same as 'eliminate' — to attenuate is to reduce intensity, not to remove entirely."
+    },
+    {
+      "id": "v_c2_007",
+      "word": "inimical",
+      "pos": "adjective",
+      "origin": "Latin 'inimicalis' — hostile, from 'inimicus' (enemy)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Tending to obstruct or harm; directly opposed to and actively incompatible with something",
+          "definition_es": "Que tiende a obstaculizar o dañar; directamente opuesto e incompatible con algo"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["formal", "analytical"],
+      "collocations": ["inimical to", "fundamentally inimical", "inimical to democracy", "inimical to progress", "inimical interests"],
+      "examples": [
+        "Concentrated media ownership is structurally inimical to the diversity of perspectives that a functioning democracy requires.",
+        "The two institutional cultures proved so fundamentally inimical that the merger created more dysfunction than it resolved."
+      ],
+      "usage_note": "Always followed by 'to'. Stronger than 'harmful' or 'incompatible' — inimical implies active opposition, as between enemies, not merely contradiction.",
+      "common_error": "Do not use to describe simple incompatibility — inimical implies that the two things are opposed in a way that makes their coexistence destructive."
+    },
+    {
+      "id": "v_c2_008",
+      "word": "reify",
+      "pos": "verb",
+      "origin": "Latin 'res' (thing) + '-ify' — to make into a thing; coined in philosophical discourse",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "To treat an abstraction as if it were a concrete, tangible object — to make something abstract seem fixed, natural, and independent of its social or historical construction",
+          "definition_es": "Tratar una abstracción como si fuera un objeto concreto y tangible — hacer que algo abstracto parezca fijo, natural e independiente de su construcción social o histórica"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["academic", "philosophy", "critical theory"],
+      "collocations": ["reify concepts", "reify distinctions", "reify categories", "the danger of reifying", "avoid reifying"],
+      "examples": [
+        "The danger of reifying 'the economy' as an independent actor is that it obscures the political choices through which economic outcomes are actually produced.",
+        "Categories such as 'race' and 'gender' are social constructs; reifying them as biological facts has historically served to naturalise inequality."
+      ],
+      "usage_note": "Foundational term in critical theory, Marxist analysis, and constructivist social science. To 'reify' something is to treat a social or intellectual construction as a natural fact.",
+      "common_error": "Not simply 'to represent' or 'to identify' — reification specifically involves treating the constructed as if it were natural and inevitable."
+    },
+    {
+      "id": "v_c2_009",
+      "word": "invidious",
+      "pos": "adjective",
+      "origin": "Latin 'invidiosus' — likely to cause envy or ill-will, from 'invidia' (envy)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Tending to cause resentment or offence, especially through unfair comparison or discrimination; or placing someone in an unfair or difficult position",
+          "definition_es": "Que tiende a causar resentimiento u ofensa, especialmente mediante una comparación o discriminación injusta; o que coloca a alguien en una posición injusta o difícil"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["formal", "evaluation"],
+      "collocations": ["invidious comparison", "invidious position", "invidious distinction", "put in an invidious position"],
+      "examples": [
+        "Making invidious comparisons between different categories of victims serves no purpose except to undermine collective understanding of the harm.",
+        "The committee was placed in the invidious position of having to publicly rank priorities that were ethically equivalent."
+      ],
+      "usage_note": "Two distinct uses: 'invidious comparison' (unfair or offensive ranking) and 'invidious position' (an unfair situation one is placed in). Both are common in formal analytical writing.",
+      "common_error": "Not simply 'unfair' or 'difficult' — invidious implies that the unfairness produces resentment or offence, or that a position is both unfair and impossible to escape."
+    },
+    {
+      "id": "v_c2_010",
+      "word": "anodyne",
+      "pos": "adjective/noun",
+      "origin": "Greek 'anodynos' — free from pain, from 'an-' (without) + 'odyne' (pain)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Not likely to cause controversy or offence; blandly inoffensive to the point of being meaningless or unhelpfully vague",
+          "definition_es": "Que no es probable que cause controversia u ofensa; blandamente inofensivo hasta el punto de carecer de significado o ser vagamente inútil"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["critical analysis", "communication"],
+      "collocations": ["anodyne language", "anodyne statement", "anodyne response", "deliberately anodyne", "characteristically anodyne"],
+      "examples": [
+        "The communiqué issued after the summit was so anodyne as to be analytically worthless — it recorded no substantive agreement on any contested point.",
+        "The spokesperson's characteristically anodyne response neither confirmed nor denied the allegations, maintaining perfect institutional ambiguity."
+      ],
+      "usage_note": "In critical discourse, anodyne is almost always pejorative — to describe something as anodyne is to say it has been deliberately emptied of meaning to avoid controversy.",
+      "common_error": "Not simply 'mild' or 'polite' — anodyne specifically implies the calculated removal of anything that might generate friction, criticism, or accountability."
+    },
+    {
+      "id": "v_c2_011",
+      "word": "inexorable",
+      "pos": "adjective",
+      "origin": "Latin 'inexorabilis' — that cannot be moved by entreaty, from 'in-' + 'exorare' (to persuade by prayer)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Impossible to stop, alter, or deflect; continuing with unstoppable force regardless of opposition or appeal",
+          "definition_es": "Imposible de detener, alterar o desviar; que continúa con fuerza imparable independientemente de la oposición o apelación"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["formal", "literary"],
+      "collocations": ["inexorable logic", "inexorable decline", "inexorable pressure", "the inexorable march of", "an inexorable force"],
+      "examples": [
+        "The inexorable logic of competitive markets, left unregulated, tends toward monopoly — a dynamic recognised since the 19th century.",
+        "Confronted with the inexorable pressure of demographic change, the institution had two choices: adapt or become irrelevant."
+      ],
+      "usage_note": "Carries a sense of inevitability that is both structural and impersonal — the 'inexorable logic' of something implies it cannot be resisted without changing the underlying conditions.",
+      "common_error": "Not simply 'unstoppable' in a physical sense — inexorable implies logical or structural inevitability, not merely overwhelming force."
+    },
+    {
+      "id": "v_c2_012",
+      "word": "intractable",
+      "pos": "adjective",
+      "origin": "Latin 'intractabilis' — not easily handled, from 'in-' + 'tractare' (to manage)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Extremely difficult or impossible to deal with, manage, or resolve — particularly of problems that resist all available solutions",
+          "definition_es": "Extremadamente difícil o imposible de tratar, gestionar o resolver, especialmente de problemas que resisten todas las soluciones disponibles"
+        }
+      ],
+      "level": "C2",
+      "frequency": 4,
+      "categories": ["analytical", "academic"],
+      "collocations": ["intractable problem", "intractable conflict", "intractable dispute", "stubbornly intractable", "prove intractable"],
+      "examples": [
+        "The conflict has proved intractable precisely because both parties have maximalist objectives that cannot simultaneously be satisfied.",
+        "What appears to be a technical problem often proves intractable because it is actually a political problem in disguise."
+      ],
+      "usage_note": "One of the most useful C2 adjectives for policy and political analysis — 'intractable' implies that the difficulty is structural rather than a matter of insufficient effort or skill.",
+      "common_error": "Not simply 'difficult' — intractable implies that conventional approaches have been tried and failed, and that the problem may have no clean solution."
+    },
+    {
+      "id": "v_c2_013",
+      "word": "dissimulate",
+      "pos": "verb",
+      "origin": "Latin 'dissimulare' — to disguise, from 'dis-' + 'simulare' (to pretend)",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "To conceal or disguise one's true feelings, intentions, or nature through performance or deliberate non-disclosure",
+          "definition_es": "Ocultar o disimular los verdaderos sentimientos, intenciones o naturaleza mediante la actuación o la no divulgación deliberada"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["literary", "formal"],
+      "collocations": ["dissimulate effectively", "unable to dissimulate", "skilled at dissimulating", "dissimulate feelings"],
+      "examples": [
+        "The negotiator was skilled at dissimulating, maintaining an expression of calm confidence even as the terms moved against his client.",
+        "Unlike explicit deception, the capacity to dissimulate — to conceal without actively lying — is rarely treated as a moral failing."
+      ],
+      "usage_note": "Related to but distinct from 'dissemble' — both involve concealment, but 'dissimulate' more specifically involves masking feelings or states through performance. Primarily literary.",
+      "common_error": "Do not confuse with 'dissemble' (to conceal behind a false appearance) or 'simulate' (to imitate or create a false impression of something) — these are distinct."
+    },
+    {
+      "id": "v_c2_014",
+      "word": "vitiate",
+      "pos": "verb",
+      "origin": "Latin 'vitiare' — to make faulty, from 'vitium' (fault, defect)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To impair or undermine the quality, validity, or effectiveness of something, often fundamentally",
+          "definition_es": "Deteriorar o socavar la calidad, validez o eficacia de algo, a menudo de manera fundamental"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["formal", "legal"],
+      "collocations": ["vitiate the argument", "vitiate the process", "vitiate consent", "vitiating factor", "substantially vitiated"],
+      "examples": [
+        "The procedural irregularities, while numerous, do not in themselves vitiate the contract — unless it can be shown they affected the substance of consent.",
+        "Any analysis that excludes the structural economic factors substantially vitiates the argument, reducing it to a description of symptoms."
+      ],
+      "usage_note": "More precise and formal than 'undermine' or 'invalidate' — vitiating something impairs it at its foundations. Common in legal and formal analytical contexts.",
+      "common_error": "Not just 'make worse' — to vitiate is to introduce a defect that compromises fundamental validity, not merely to reduce quality."
+    },
+    {
+      "id": "v_c2_015",
+      "word": "pellucid",
+      "pos": "adjective",
+      "origin": "Latin 'pellucidus' — allowing light to pass through, from 'per-' + 'lucere' (to shine)",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Translucently clear — said of writing or reasoning that is strikingly clear and free from obscurity",
+          "definition_es": "Transparentemente claro — dicho de una escritura o razonamiento que es sorprendentemente claro y sin oscuridad"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["literary", "evaluation"],
+      "collocations": ["pellucid prose", "pellucid clarity", "pellucid reasoning", "pellucid account"],
+      "examples": [
+        "The author's prose is pellucid — even the most technically demanding passages maintain a clarity that does not sacrifice precision.",
+        "What distinguishes the best legal writing is not elegance but pellucid reasoning that eliminates every possible ambiguity."
+      ],
+      "usage_note": "A high-register compliment for clarity in writing or thought. More evocative than 'clear' — pellucid implies a quality of transparent light, suggesting that nothing obstructs the reader's view of the meaning.",
+      "common_error": "Do not confuse with 'perspicuous' (which also means clear and well-expressed) — pellucid is slightly more literary and sensory in its connotations."
+    },
+    {
+      "id": "v_c2_016",
+      "word": "tendentiously",
+      "pos": "adverb",
+      "origin": "From 'tendentious' — see entry",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "In a way that promotes a particular cause or point of view in a biased and selective manner",
+          "definition_es": "De manera que promueve una causa o punto de vista particular de forma sesgada y selectiva"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["critical analysis"],
+      "collocations": ["tendentiously read", "tendentiously deployed", "tendentiously framed", "tendentiously edited"],
+      "examples": [
+        "The statistics have been tendentiously presented — the same data, assembled differently, tells a very different story.",
+        "Evidence selectively and tendentiously deployed in support of a predetermined conclusion is not analysis; it is advocacy dressed as scholarship."
+      ],
+      "usage_note": "Most effective when modifying verbs of presentation or interpretation — 'tendentiously framed', 'tendentiously deployed'. Signals that the speaker has identified the bias driving the selection.",
+      "common_error": "Use the adjective 'tendentious' for nouns ('tendentious account') and the adverb 'tendentiously' for verbs ('tendentiously deployed') — they are not interchangeable."
+    },
+    {
+      "id": "v_c2_017",
+      "word": "meretricious",
+      "pos": "adjective",
+      "origin": "Latin 'meretricius' — of or belonging to a prostitute, from 'meretrix' (one who earns)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Apparently attractive or plausible but in fact showy, shallow, or falsely appealing — designed to impress rather than to be genuinely valuable",
+          "definition_es": "Aparentemente atractivo o plausible pero en realidad llamativo, superficial o falsamente atractivo — diseñado para impresionar más que para ser genuinamente valioso"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["literary", "critical analysis"],
+      "collocations": ["meretricious appeal", "meretricious gloss", "meretricious rhetoric", "meretricious charm"],
+      "examples": [
+        "The argument has a meretricious appeal — it sounds sophisticated and counterintuitive, but its empirical foundations are remarkably thin.",
+        "The book's commercial success owes more to its meretricious gloss than to any original contribution to the field."
+      ],
+      "usage_note": "A precise and strong critical word — implies that the attractive surface is a calculated distraction from underlying emptiness or falsehood. More specific and damning than 'superficial'.",
+      "common_error": "The pejorative sense is now dominant in modern usage — the original meaning (relating to sex work) is rarely intended in contemporary critical writing."
+    },
+    {
+      "id": "v_c2_018",
+      "word": "vacuous",
+      "pos": "adjective",
+      "origin": "Latin 'vacuus' — empty, void",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Having no intelligence, substance, or meaningful content; intellectually empty",
+          "definition_es": "Sin inteligencia, sustancia ni contenido significativo; vacío intelectualmente"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["critical analysis", "evaluation"],
+      "collocations": ["vacuous platitudes", "vacuous statement", "vacuous rhetoric", "intellectually vacuous", "utterly vacuous"],
+      "examples": [
+        "The press conference produced nothing but vacuous platitudes — the kind of language designed to create the impression of communication while conveying none.",
+        "Commitments that are not backed by enforcement mechanisms are not merely aspirational — they are vacuous."
+      ],
+      "usage_note": "More dismissive than 'empty' or 'meaningless' — vacuous implies that the appearance of substance is itself the deception. Very useful in political and media criticism.",
+      "common_error": "Not simply 'stupid' or 'trivial' — vacuous specifically refers to an absence of intellectual content beneath a surface that pretends to contain meaning."
+    },
+    {
+      "id": "v_c2_019",
+      "word": "ineluctable",
+      "pos": "adjective",
+      "origin": "Latin 'ineluctabilis' — that cannot be escaped by struggling, from 'in-' + 'eluctari' (to struggle out of)",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Unable to be resisted or avoided; inevitable in a way that is both logical and existential",
+          "definition_es": "Imposible de resistir o evitar; inevitable de una manera que es tanto lógica como existencial"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["literary", "philosophical"],
+      "collocations": ["ineluctable logic", "ineluctable conclusion", "ineluctable decline", "the ineluctable reality"],
+      "examples": [
+        "The ineluctable logic of the situation was that either the reform would proceed or the institution would cease to be relevant.",
+        "Joyce's famous phrase 'the ineluctable modality of the visible' condenses an entire phenomenological problem into five words."
+      ],
+      "usage_note": "More literary and philosophically weighted than 'inevitable' — ineluctable implies that struggle against the outcome is not merely unsuccessful but conceptually misguided. Most at home in literary criticism and philosophical prose.",
+      "common_error": "Do not use as a simple synonym for 'inevitable' in analytical writing — its register is too literary for most policy or social science contexts."
+    },
+    {
+      "id": "v_c2_020",
+      "word": "circumlocution",
+      "pos": "noun",
+      "origin": "Latin 'circumlocutio' — speaking around, from 'circum-' + 'loqui' (to speak)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The use of many words where fewer would do; deliberately indirect or evasive language that obscures rather than communicates",
+          "definition_es": "El uso de muchas palabras donde bastarían menos; lenguaje deliberadamente indirecto o evasivo que oscurece en lugar de comunicar"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["communication", "critical analysis"],
+      "collocations": ["resort to circumlocution", "circumlocution and evasion", "diplomatic circumlocution", "avoid circumlocution"],
+      "examples": [
+        "The response was a masterpiece of circumlocution — seven paragraphs that managed to say nothing that had not been known before the question was asked.",
+        "Diplomatic circumlocution has its uses in maintaining relationships, but it is wholly inappropriate when the public requires clear information."
+      ],
+      "usage_note": "Implies deliberate evasion, not mere verbosity — circumlocution is the strategic use of indirectness to avoid commitment or accountability.",
+      "common_error": "Not simply 'using too many words' (that is prolixity) — circumlocution involves strategic indirectness to avoid saying something directly."
+    },
+    {
+      "id": "v_c2_021",
+      "word": "propitious",
+      "pos": "adjective",
+      "origin": "Latin 'propitius' — well-disposed, favorable",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Presenting or indicating favourable conditions or circumstances; auspicious",
+          "definition_es": "Que presenta o indica condiciones o circunstancias favorables; auspicioso"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["formal", "evaluation"],
+      "collocations": ["propitious conditions", "propitious moment", "hardly propitious", "a propitious environment", "not a propitious time"],
+      "examples": [
+        "The current geopolitical climate is hardly propitious for the kind of multilateral cooperation the treaty demands.",
+        "The combination of political will and fiscal space created a propitious moment for reform that may not recur."
+      ],
+      "usage_note": "Often used in the negative — 'hardly propitious' or 'not a propitious moment' — to signal that the conditions are unfavourable. More formal and literary than 'favourable'.",
+      "common_error": "Not the same as 'auspicious' in all contexts — propitious refers to the objective conditions being favourable; auspicious often suggests a positive omen or beginning."
+    },
+    {
+      "id": "v_c2_022",
+      "word": "excoriate",
+      "pos": "verb",
+      "origin": "Latin 'excoriare' — to strip the skin from, from 'ex-' + 'corium' (skin, hide)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To criticise someone or something very harshly and publicly, in a way that strips away all defence or pretension",
+          "definition_es": "Criticar a alguien o algo de manera muy dura y pública, de una manera que despoja toda defensa o pretensión"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["critical analysis", "formal"],
+      "collocations": ["excoriated for", "publicly excoriated", "excoriated by critics", "excoriate the government"],
+      "examples": [
+        "The inspector's report excoriated the management for a culture of wilful blindness that had allowed the failures to persist unaddressed.",
+        "Few political figures have been as publicly and consistently excoriated as those who reversed their stated positions under pressure."
+      ],
+      "usage_note": "Stronger than 'criticise harshly' — excoriate implies a publicly devastating critique that removes any credible defence. Used in journalism and literary criticism.",
+      "common_error": "Not simply harsh criticism — excoriate implies thoroughness and public exposure. It leaves the subject with no defensible position."
+    },
+    {
+      "id": "v_c2_023",
+      "word": "quixotic",
+      "pos": "adjective",
+      "origin": "From Don Quixote, the idealistic knight in Cervantes's novel, who attacked windmills believing them to be giants",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Exceedingly idealistic; pursuing noble but impractical goals in ways that ignore realistic constraints",
+          "definition_es": "Extremadamente idealista; persiguiendo objetivos nobles pero poco prácticos de maneras que ignoran las limitaciones reales"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["literary", "evaluation"],
+      "collocations": ["quixotic quest", "quixotic ambition", "quixotic venture", "rather quixotic", "quixotic idealism"],
+      "examples": [
+        "The campaign has a quixotic quality — admirable in its conviction, but unlikely to succeed against the structural forces it refuses to acknowledge.",
+        "What seemed a quixotic ambition in the 1970s — achieving net-zero emissions — has become, at least rhetorically, mainstream policy."
+      ],
+      "usage_note": "Can be used with sympathetic admiration or gently patronising dismissal, depending on context. Not purely pejorative — quixotic idealism is sometimes vindicated.",
+      "common_error": "Not synonymous with 'impractical' — quixotic implies nobility of purpose and grandiosity of vision, not mere poor planning."
+    },
+    {
+      "id": "v_c2_024",
+      "word": "ruminate",
+      "pos": "verb",
+      "origin": "Latin 'ruminari' — to chew the cud, from 'rumen' (the first stomach of a ruminant)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To think deeply and at length about something, often turning it over repeatedly in the mind",
+          "definition_es": "Pensar profunda y detenidamente sobre algo, a menudo dándole vueltas repetidamente en la mente"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["intellectual", "psychology"],
+      "collocations": ["ruminate on", "ruminate about", "ruminate over", "quietly ruminating", "ruminate at length"],
+      "examples": [
+        "The philosopher ruminated on the problem of free will for decades without arriving at a position he found fully satisfactory.",
+        "Rather than acting on the first available option, the analysis benefits from a period of rumination in which alternatives are genuinely tested."
+      ],
+      "usage_note": "Can be positive (deep, productive reflection) or negative (obsessive, repetitive dwelling — the psychological sense). Context and collocations distinguish these uses.",
+      "common_error": "In psychology, 'rumination' has a specific negative meaning (unhelpful, repetitive dwelling on negative thoughts) — context must signal whether the literary or psychological sense is intended."
+    },
+    {
+      "id": "v_c2_025",
+      "word": "polemical",
+      "pos": "adjective",
+      "origin": "Greek 'polemikos' — of or relating to war, from 'polemos' (war)",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "Written or expressed in a strongly argumentative, controversial, or combative manner, often in support of a particular position against its opponents",
+          "definition_es": "Escrito o expresado de manera fuertemente argumentativa, controvertida o combativa, a menudo en apoyo de una posición particular contra sus oponentes"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["academic", "rhetoric"],
+      "collocations": ["polemical tract", "polemical in tone", "deliberately polemical", "polemical purpose", "polemical writing"],
+      "examples": [
+        "The book is avowedly polemical — it makes no pretence of balance and should be read as a challenge to the prevailing consensus, not as a survey of it.",
+        "The most effective polemical writing is that which acknowledges counter-arguments before dismantling them — it gains authority through apparent fairness."
+      ],
+      "usage_note": "Not simply 'controversial' or 'critical' — polemical implies a combative, argumentative intent directed against a specific opposing position. Can be used approvingly when the cause is legitimate.",
+      "common_error": "Not always negative — a polemic can be intellectually serious and valuable. The term describes intent and method, not necessarily quality."
+    },
+    {
+      "id": "v_c2_026",
+      "word": "nascent",
+      "pos": "adjective",
+      "origin": "Latin 'nascens' — being born, from 'nasci' (to be born)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Just coming into existence or beginning to develop; in the earliest stages of formation",
+          "definition_es": "Que acaba de comenzar a existir o a desarrollarse; en las primeras etapas de formación"
+        }
+      ],
+      "level": "C2",
+      "frequency": 4,
+      "categories": ["analytical", "formal"],
+      "collocations": ["nascent democracy", "nascent movement", "nascent field", "a nascent form of", "still nascent"],
+      "examples": [
+        "The nascent democracy was confronted almost immediately with an economic crisis that tested institutions not yet strong enough to withstand it.",
+        "The field is still nascent — many of its foundational questions remain genuinely open, which makes it both intellectually exciting and methodologically hazardous."
+      ],
+      "usage_note": "More specific and evocative than 'emerging' or 'developing' — nascent implies birth-stage fragility and potential. Useful when you want to convey that something is not merely new but not yet established.",
+      "common_error": "Not the same as 'emerging' — emerging implies growth; nascent implies that the growth has only just begun and the form is not yet consolidated."
+    },
+    {
+      "id": "v_c2_027",
+      "word": "fractious",
+      "pos": "adjective",
+      "origin": "From 'fraction' — in the sense of a breaking, from Latin 'fractio'",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Easily irritated, difficult to control, or liable to cause internal conflict — said of groups, coalitions, or negotiations",
+          "definition_es": "Fácilmente irritable, difícil de controlar, o propenso a causar conflictos internos — dicho de grupos, coaliciones o negociaciones"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["political analysis", "formal"],
+      "collocations": ["fractious coalition", "fractious debate", "fractious relationship", "increasingly fractious", "fractious party"],
+      "examples": [
+        "The increasingly fractious coalition began to collapse under the weight of competing demands that no government programme could simultaneously satisfy.",
+        "Managing a fractious committee of strong-willed specialists requires diplomatic skills that technical expertise alone cannot supply."
+      ],
+      "usage_note": "Particularly useful in political and organisational analysis — implies that conflict is internal and structural rather than the product of external opposition.",
+      "common_error": "Not simply 'difficult' or 'argumentative' — fractious specifically suggests internal division that threatens the cohesion of the group or process."
+    },
+    {
+      "id": "v_c2_028",
+      "word": "sophistry",
+      "pos": "noun",
+      "origin": "Greek 'sophistria' — skill of the sophist; 'sophistes' — expert, wise man; later came to mean one who uses clever but fallacious reasoning",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The use of clever but deliberately misleading reasoning — plausible-sounding arguments that are in fact logically flawed or intentionally deceptive",
+          "definition_es": "El uso de razonamiento inteligente pero deliberadamente engañoso — argumentos que suenan plausibles pero que en realidad son lógicamente defectuosos o intencionalmente engañosos"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["argumentation", "critical analysis"],
+      "collocations": ["sophistry and evasion", "mere sophistry", "intellectual sophistry", "resort to sophistry", "this is sophistry"],
+      "examples": [
+        "The distinction the defence attempts to draw is sophistry — it exists solely to obscure rather than to illuminate.",
+        "Calling this argument 'nuanced' is being too generous — it is sophistry dressed up in the language of complexity."
+      ],
+      "usage_note": "A serious charge — to accuse someone of sophistry is to say their argument is not merely wrong but deliberately crafted to deceive.",
+      "common_error": "Not simply 'bad argument' — sophistry implies the argument is both clever and dishonest. Clumsy or naive errors are not sophistry."
+    },
+    {
+      "id": "v_c2_029",
+      "word": "liminal",
+      "pos": "adjective",
+      "origin": "Latin 'limen' — threshold",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Relating to a transitional or threshold state between two conditions, phases, or identities — occupying a position that is neither one thing nor yet the other",
+          "definition_es": "Relativo a un estado transitorio o umbral entre dos condiciones, fases o identidades — que ocupa una posición que no es ni una cosa ni la otra todavía"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["literary", "academic", "anthropology"],
+      "collocations": ["liminal space", "liminal state", "liminal phase", "liminal identity", "occupy a liminal position"],
+      "examples": [
+        "The novel's protagonist inhabits a liminal space between two cultures, fully belonging to neither — which is precisely what makes her an ideal observer of both.",
+        "The period following the collapse of the old regime but before the consolidation of a new order is a classically liminal phase, characterised by uncertainty and possibility in equal measure."
+      ],
+      "usage_note": "Originally from anthropology (van Gennep's rites of passage) but now widely used in literary criticism, cultural studies, and social analysis. Describes in-between states that are neither the origin nor the destination.",
+      "common_error": "Overused in some academic disciplines to the point of becoming vague — at C2, use only when the threshold character of a state is substantively significant."
+    },
+    {
+      "id": "v_c2_030",
+      "word": "vicarious",
+      "pos": "adjective",
+      "origin": "Latin 'vicarius' — substituting for another, from 'vicis' (change, alternation)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Experienced, performed, or suffered by one person as a substitute for or through the experiences of another",
+          "definition_es": "Experimentado, realizado o sufrido por una persona como sustituto de o a través de las experiencias de otra"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["psychology", "formal"],
+      "collocations": ["vicarious experience", "vicarious liability", "vicarious pleasure", "vicarious trauma", "vicarious learning"],
+      "examples": [
+        "The audience's vicarious identification with the protagonist's moral deterioration is what makes the work so ethically uncomfortable.",
+        "Vicarious trauma — the psychological harm sustained by those who work closely with survivors of violence — is now recognised as an occupational hazard."
+      ],
+      "usage_note": "Two distinct domains: legal ('vicarious liability' — an employer's responsibility for an employee's actions) and psychological/literary ('vicarious experience', 'vicarious trauma'). The register differs accordingly.",
+      "common_error": "Not simply 'secondhand' in a casual sense — vicarious implies a substitutive experience in which the distinction between self and other is systematically blurred."
+    },
+    {
+      "id": "v_c2_031",
+      "word": "putative",
+      "pos": "adjective",
+      "origin": "Latin 'putativus' — supposed, from 'putare' (to think, reckon)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Commonly regarded or reputed to be something, without this being confirmed or established",
+          "definition_es": "Generalmente considerado o reputado como algo, sin que esto esté confirmado o establecido"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["formal", "academic"],
+      "collocations": ["putative author", "putative leader", "putative benefits", "putative cause", "the putative reason"],
+      "examples": [
+        "The putative benefits of the policy have not materialised at the scale its proponents promised.",
+        "Several putative causes have been identified, but the data do not permit a definitive causal attribution."
+      ],
+      "usage_note": "More precise than 'supposed' or 'alleged' — putative implies that something is accepted or assumed by common reputation, not that it is definitively proven or that it is being disputed.",
+      "common_error": "Not the same as 'alleged' — alleged implies specific, active contestation; putative implies general assumption without formal confirmation."
+    },
+    {
+      "id": "v_c2_032",
+      "word": "conflate",
+      "pos": "verb",
+      "origin": "Latin 'conflare' — to blow together, from 'con-' + 'flare' (to blow)",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "To mistakenly treat two distinct things as if they were the same, or to merge them without acknowledging the important differences between them",
+          "definition_es": "Tratar erróneamente dos cosas distintas como si fueran lo mismo, o fusionarlas sin reconocer las diferencias importantes entre ellas"
+        }
+      ],
+      "level": "C2",
+      "frequency": 4,
+      "categories": ["academic", "critical analysis"],
+      "collocations": ["conflate with", "conflate two issues", "do not conflate", "erroneously conflated", "conflate cause and effect"],
+      "examples": [
+        "The analysis conflates correlation with causation in a way that produces conclusions the data cannot support.",
+        "It is a persistent error to conflate the legal concept of consent with the ethical one — they share a name but operate under very different conditions."
+      ],
+      "usage_note": "Identifying conflation is one of the most powerful moves in academic criticism — it shows that an argument depends on treating distinct things as identical.",
+      "common_error": "Not simply 'combine' or 'confuse' — conflate specifically means treating distinct concepts or categories as if they were identical, which corrupts the analysis."
+    },
+    {
+      "id": "v_c2_033",
+      "word": "approbation",
+      "pos": "noun",
+      "origin": "Latin 'approbatio' — approval, from 'approbare' (to approve)",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Formal or official approval and praise — the expression of sanction and positive judgement",
+          "definition_es": "Aprobación y elogio formal u oficial — la expresión de sanción y juicio positivo"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["literary", "formal"],
+      "collocations": ["win approbation", "seek approbation", "approbation of", "general approbation", "withhold approbation"],
+      "examples": [
+        "The proposal was met with general approbation, though several members noted reservations about the implementation timeline.",
+        "An institution that shapes its outputs primarily to secure the approbation of its funders has fundamentally compromised its independence."
+      ],
+      "usage_note": "More formal and weighty than 'approval' — approbation implies official or authoritative positive judgement, and is often used when describing approval that carries institutional weight.",
+      "common_error": "Do not confuse with 'opprobrium' (strong public condemnation and disgrace) — these are near-antonyms despite superficial similarity."
+    },
+    {
+      "id": "v_c2_034",
+      "word": "opprobrium",
+      "pos": "noun",
+      "origin": "Latin 'opprobrium' — reproach, infamy, from 'ob-' + 'probrum' (shameful act)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Harsh public criticism or censure; the state of disgrace resulting from being strongly condemned by public opinion",
+          "definition_es": "Dura crítica o censura pública; el estado de desgracia resultante de ser fuertemente condenado por la opinión pública"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["formal", "political analysis"],
+      "collocations": ["attract opprobrium", "heap opprobrium on", "face opprobrium", "international opprobrium", "public opprobrium"],
+      "examples": [
+        "The decision attracted widespread opprobrium from a public that felt its concerns had been systematically ignored.",
+        "International opprobrium alone is rarely sufficient to modify the behaviour of states that do not depend on the goodwill of their critics."
+      ],
+      "usage_note": "Stronger and more specifically public than 'criticism' or 'condemnation' — opprobrium implies that the judgement has become attached to the person or institution as a form of lasting disgrace.",
+      "common_error": "Not interchangeable with 'criticism' — opprobrium implies public dishonour and the lasting damage to reputation that follows. Note the contrast with 'approbation'."
+    },
+    {
+      "id": "v_c2_035",
+      "word": "teleological",
+      "pos": "adjective",
+      "origin": "Greek 'telos' — end, purpose + 'logos' — study",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "Relating to or involving the explanation of events or structures in terms of their purpose or final goal rather than their causes",
+          "definition_es": "Relativo a o que involucra la explicación de eventos o estructuras en términos de su propósito o meta final en lugar de sus causas"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["philosophy", "academic"],
+      "collocations": ["teleological argument", "teleological fallacy", "teleological reading", "teleological framework", "avoid teleological thinking"],
+      "examples": [
+        "The teleological reading of history — which sees current institutions as the inevitable product of rational progress — obscures the contingency of the choices that actually shaped them.",
+        "The teleological argument for the existence of a designer found in the complexity of biological systems was challenged, but not definitively refuted, by Darwin's account of natural selection."
+      ],
+      "usage_note": "At C2, 'teleological thinking' in history or social analysis is often identified as a methodological error — it reads earlier events as necessarily leading to a predetermined end.",
+      "common_error": "Not the same as 'goal-oriented' in a simple management sense — teleological specifically refers to explanatory frameworks in which purpose or final cause determines analysis."
+    },
+    {
+      "id": "v_c2_036",
+      "word": "lacuna",
+      "pos": "noun",
+      "origin": "Latin 'lacuna' — pit, pool, gap, from 'lacus' (lake)",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "A gap, missing section, or absence — particularly in a text, body of knowledge, or legal framework",
+          "definition_es": "Una laguna, sección faltante o ausencia, especialmente en un texto, cuerpo de conocimiento o marco legal"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["academic", "formal"],
+      "collocations": ["significant lacuna", "a lacuna in the literature", "legal lacuna", "fill a lacuna", "identify a lacuna"],
+      "examples": [
+        "The most significant lacuna in the existing research is the absence of longitudinal data tracking outcomes beyond five years.",
+        "The regulatory framework contains a legal lacuna that was identified immediately after enactment but has never been addressed."
+      ],
+      "usage_note": "Preferred over 'gap' in formal academic writing — 'lacuna' implies a meaningful absence rather than merely a missing section. Plural: lacunae (formal) or lacunas.",
+      "common_error": "Do not overuse — 'lacuna' is most appropriate when the gap is in a text, body of knowledge, or formal framework. For general absences, 'gap' remains preferable."
+    },
+    {
+      "id": "v_c2_037",
+      "word": "epistemic",
+      "pos": "adjective",
+      "origin": "Greek 'episteme' — knowledge, from 'epistasthai' (to know)",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "Relating to knowledge or the study of knowledge — to its nature, limits, and conditions of validity",
+          "definition_es": "Relativo al conocimiento o al estudio del conocimiento — a su naturaleza, límites y condiciones de validez"
+        }
+      ],
+      "level": "C2",
+      "frequency": 4,
+      "categories": ["philosophy", "academic"],
+      "collocations": ["epistemic humility", "epistemic uncertainty", "epistemic access", "epistemic authority", "epistemic injustice"],
+      "examples": [
+        "Epistemic humility — the acknowledgement that one may be wrong — is not a weakness but a precondition for reliable knowledge.",
+        "The concept of epistemic injustice, developed by Miranda Fricker, identifies the harm done when someone is wrongfully discredited as a knower."
+      ],
+      "usage_note": "'Epistemic humility' and 'epistemic injustice' are now high-frequency terms in academic and policy discourse. 'Epistemic' distinguishes claims about what we can know from claims about what actually is.",
+      "common_error": "Do not use 'epistemic' as a synonym for 'intellectual' — it has a precise philosophical meaning relating to the conditions and limits of knowledge."
+    },
+    {
+      "id": "v_c2_038",
+      "word": "hegemony",
+      "pos": "noun",
+      "origin": "Greek 'hegemonia' — leadership, from 'hegemon' (leader)",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "Leadership or dominance, especially by one country or social group over others; in Gramscian theory, the cultural and ideological domination through which a ruling class maintains consent",
+          "definition_es": "Liderazgo o dominación, especialmente de un país o grupo social sobre otros; en la teoría gramsciana, la dominación cultural e ideológica a través de la cual una clase dominante mantiene el consentimiento"
+        }
+      ],
+      "level": "C2",
+      "frequency": 4,
+      "categories": ["political theory", "academic"],
+      "collocations": ["cultural hegemony", "global hegemony", "challenge hegemony", "hegemonic order", "hegemonic discourse"],
+      "examples": [
+        "Gramsci's theory of hegemony explains how dominant groups maintain power not through coercion alone but by shaping what counts as common sense.",
+        "The post-war hegemony of the United States was based not merely on military and economic power but on the ability to define the terms of international order."
+      ],
+      "usage_note": "Two uses: the political science sense (simple dominance) and the Gramscian sense (ideological dominance through consent). At C2, it is worth signalling which is intended.",
+      "common_error": "In everyday academic writing, 'hegemony' is sometimes used loosely to mean 'dominance' — the full Gramscian sense (achieved through consent and the naturalisation of power) should not be assumed."
+    },
+    {
+      "id": "v_c2_039",
+      "word": "ontological",
+      "pos": "adjective",
+      "origin": "Greek 'ontos' — being + 'logos' — study",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "Relating to ontology — the branch of philosophy concerned with the nature of being, existence, or reality",
+          "definition_es": "Relativo a la ontología — la rama de la filosofía que se ocupa de la naturaleza del ser, la existencia o la realidad"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["philosophy", "academic"],
+      "collocations": ["ontological status", "ontological commitment", "ontological question", "ontological security", "ontological claim"],
+      "examples": [
+        "The debate is not merely empirical — it has an ontological dimension, concerning what kind of thing 'the economy' is and how it should be represented.",
+        "The concept of 'ontological security' — a stable sense of the continuity and coherence of one's identity — has been extended from individual psychology to collective and state-level analysis."
+      ],
+      "usage_note": "The paired distinction between 'ontological' (what exists) and 'epistemological' (how we know) is foundational in social science methodology and philosophy of knowledge.",
+      "common_error": "Do not use 'ontological' loosely to mean 'fundamental' or 'deep' — it has a precise philosophical meaning relating to the nature of existence itself."
+    },
+    {
+      "id": "v_c2_040",
+      "word": "sui generis",
+      "pos": "phrase",
+      "origin": "Latin 'sui generis' — of its own kind",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Unique; in a class of its own; not comparable to any other thing and therefore not adequately captured by existing categories",
+          "definition_es": "Único; en una categoría propia; no comparable con ninguna otra cosa y por lo tanto no capturado adecuadamente por las categorías existentes"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["formal", "academic", "legal"],
+      "collocations": ["a sui generis case", "sui generis institution", "truly sui generis", "remains sui generis"],
+      "examples": [
+        "The European Union is a sui generis political entity — neither a federal state nor a conventional international organisation, and not adequately described as either.",
+        "Each genocide is historically sui generis; treating them as interchangeable examples flattens crucial distinctions of context, mechanism, and scale."
+      ],
+      "usage_note": "Used to resist inappropriate categorisation — to call something 'sui generis' is to insist that it must be understood on its own terms rather than by analogy.",
+      "common_error": "Do not use simply to mean 'unusual' or 'distinctive' — sui generis makes a stronger claim: that no existing category adequately captures the thing."
+    },
+    {
+      "id": "v_c2_041",
+      "word": "denouement",
+      "pos": "noun",
+      "origin": "French 'dénouement' — an untying, from 'dénouer' (to untie)",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "The final resolution of a plot, argument, or complex situation — the point at which all threads are concluded and the outcome made clear",
+          "definition_es": "La resolución final de una trama, argumento o situación compleja — el punto en que todos los hilos se concluyen y el resultado queda claro"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["literary", "analytical"],
+      "collocations": ["a satisfying denouement", "the denouement of the crisis", "await the denouement", "long-anticipated denouement"],
+      "examples": [
+        "After years of procedural delay, the denouement of the case was surprisingly swift — a single day of testimony that overturned the existing conviction.",
+        "The denouement of the political crisis came not with a dramatic confrontation but with a quietly leaked resignation letter."
+      ],
+      "usage_note": "Originally and strictly literary, but productively extended to political events, negotiations, and complex cases. The word carries a sense of narrative inevitability — the denouement is where everything that was latent becomes manifest.",
+      "common_error": "Not the same as 'climax' — the denouement follows the climax and involves resolution and unwinding, not peak tension."
+    },
+    {
+      "id": "v_c2_042",
+      "word": "palimpsest",
+      "pos": "noun",
+      "origin": "Greek 'palimpsestos' — scraped clean again, from 'palin' (again) + 'psestos' (scraped)",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "A manuscript on which writing has been effaced and written over, so traces of the original remain; extended to any layered text, landscape, or culture where earlier forms persist beneath newer ones",
+          "definition_es": "Un manuscrito en el que la escritura ha sido borrada y escrita encima, quedando rastros del original; extendido a cualquier texto, paisaje o cultura estratificada donde las formas anteriores persisten bajo las más recientes"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["literary", "cultural analysis"],
+      "collocations": ["cultural palimpsest", "historical palimpsest", "read as a palimpsest", "urban palimpsest"],
+      "examples": [
+        "The city can be read as a palimpsest — each era of construction leaves traces that subsequent development partially covers but never entirely erases.",
+        "The text functions as a palimpsest of colonial and post-colonial discourses, in which the earlier layer is never fully suppressed."
+      ],
+      "usage_note": "A metaphor with genuine analytical power in literary criticism, urban studies, and cultural history — it describes layered sedimentation of meaning that requires archaeological reading.",
+      "common_error": "Do not use merely to mean 'something with layers' — palimpsest specifically implies that earlier forms persist as traces beneath newer surfaces, and that this layering is analytically significant."
+    },
+    {
+      "id": "v_c2_043",
+      "word": "heterodox",
+      "pos": "adjective",
+      "origin": "Greek 'heterodoxos' — of different opinion, from 'heteros' (other) + 'doxa' (opinion)",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "Contrary to or departing from established beliefs, doctrines, or conventional academic frameworks",
+          "definition_es": "Contrario o que se aparta de las creencias, doctrinas o marcos académicos convencionales establecidos"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["academic", "intellectual history"],
+      "collocations": ["heterodox economics", "heterodox view", "intellectually heterodox", "heterodox approach", "heterodox thinker"],
+      "examples": [
+        "The heterodox economists who challenged the neoliberal consensus were largely marginalised before 2008 and partially rehabilitated after it.",
+        "A heterodox position is not, by definition, correct — but its exclusion from mainstream debate is often more a function of institutional gatekeeping than of intellectual merit."
+      ],
+      "usage_note": "The opposed term is 'orthodox' — heterodox implies a minority position challenging established consensus. In academic discourse, it carries no inherent value judgement.",
+      "common_error": "Not the same as 'incorrect' or 'controversial' — heterodox simply means departing from the prevailing consensus, which may or may not be justified."
+    },
+    {
+      "id": "v_c2_044",
+      "word": "promulgate",
+      "pos": "verb",
+      "origin": "Latin 'promulgare' — to publish, make known publicly",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To make a law, decree, or official ruling publicly known and put into effect; to spread or promote a belief or principle widely",
+          "definition_es": "Hacer públicamente conocida una ley, decreto o resolución oficial y ponerla en vigor; difundir o promover ampliamente una creencia o principio"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["legal", "formal"],
+      "collocations": ["promulgate a law", "promulgate a doctrine", "formally promulgated", "promulgate regulations", "once promulgated"],
+      "examples": [
+        "The regulation was formally promulgated last year but has not yet been implemented in the majority of member states.",
+        "The doctrine promulgated by the court in that landmark ruling has shaped constitutional interpretation for four decades."
+      ],
+      "usage_note": "More formal than 'publish' or 'announce' — promulgate specifically implies making something official and authoritative, particularly in legal or doctrinal contexts.",
+      "common_error": "Not simply 'to spread' or 'to publicise' in a general sense — promulgate implies official sanction and formal dissemination."
+    },
+    {
+      "id": "v_c2_045",
+      "word": "counterfactual",
+      "pos": "adjective/noun",
+      "origin": "Latin 'contra' (against) + 'factum' (deed, fact) — against the fact",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "Relating to or expressing a scenario that did not actually occur — asking what would have happened if things had been different",
+          "definition_es": "Relativo a o que expresa un escenario que en realidad no ocurrió — preguntando qué habría pasado si las cosas hubieran sido diferentes"
+        }
+      ],
+      "level": "C2",
+      "frequency": 4,
+      "categories": ["academic", "analytical"],
+      "collocations": ["counterfactual reasoning", "counterfactual analysis", "counterfactual scenario", "construct a counterfactual", "what is the counterfactual"],
+      "examples": [
+        "The counterfactual question — what would have happened without the intervention — is essential but rarely answered satisfactorily.",
+        "Counterfactual reasoning has its limits: the further we depart from known conditions, the more speculative the analysis becomes."
+      ],
+      "usage_note": "Increasingly common in policy evaluation and historical analysis. 'What is the counterfactual?' is a standard methodological challenge — what would the baseline outcome have been without the intervention?",
+      "common_error": "Not simply 'hypothetical' — counterfactual specifically refers to a scenario that contradicts what actually occurred, used as a baseline for assessing causal impact."
+    },
+    {
+      "id": "v_c2_046",
+      "word": "interlocutor",
+      "pos": "noun",
+      "origin": "Latin 'interlocutor' — one who speaks between, from 'inter-' + 'loqui' (to speak)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A person who takes part in a dialogue or conversation; in diplomacy, a party with whom negotiations are conducted",
+          "definition_es": "Una persona que participa en un diálogo o conversación; en diplomacia, una parte con quien se realizan negociaciones"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["formal", "diplomatic"],
+      "collocations": ["principal interlocutor", "diplomatic interlocutor", "serve as interlocutor", "interlocutor in the negotiations"],
+      "examples": [
+        "Washington's principal interlocutor in the negotiations was not the foreign minister but a figure with no formal title and considerable informal influence.",
+        "The philosopher's method of 'aporia' — creating genuine puzzlement in his interlocutors — is more a pedagogical technique than an admission of ignorance."
+      ],
+      "usage_note": "Useful for distinguishing between the speaker and whoever they are speaking to or with. In Socratic dialogue, it specifically refers to the person whose views are being tested.",
+      "common_error": "Not simply 'person spoken to' — interlocutor implies active participation in a dialogue, not passive reception of a message."
+    },
+    {
+      "id": "v_c2_047",
+      "word": "adjudicate",
+      "pos": "verb",
+      "origin": "Latin 'adjudicare' — to award by judgement, from 'ad-' + 'judicare' (to judge)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To make a formal judicial or authoritative decision about a dispute or issue; to act as a judge",
+          "definition_es": "Tomar una decisión judicial o autorizada formal sobre una disputa o asunto; actuar como juez"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["legal", "formal"],
+      "collocations": ["adjudicate on", "adjudicate between", "adjudicate a dispute", "independent body to adjudicate", "adjudicate claims"],
+      "examples": [
+        "No single institution is currently empowered to adjudicate on disputes arising from conflicting jurisdiction between the two regulatory frameworks.",
+        "The question of who should adjudicate between competing constitutional interpretations is itself a constitutional question."
+      ],
+      "usage_note": "More formal and authoritative than 'judge' or 'decide' — adjudicate implies a formal process and a binding outcome. Common in legal, regulatory, and academic competition contexts.",
+      "common_error": "Not simply 'to decide' — adjudication implies formal procedure, authority, and a consequential ruling."
+    },
+    {
+      "id": "v_c2_048",
+      "word": "inure",
+      "pos": "verb",
+      "origin": "From 'in use' — habituated through repeated use; Old English 'in ure' (in practice)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To accustom someone to something unpleasant through prolonged exposure, so that they become hardened or less sensitive to it",
+          "definition_es": "Acostumbrar a alguien a algo desagradable mediante una exposición prolongada, de modo que se endurezca o sea menos sensible a ello"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["formal", "psychology"],
+      "collocations": ["inured to", "become inured to", "gradually inured", "inured to suffering", "inured to shock"],
+      "examples": [
+        "A press that is inured to scandal has ceased to perform its function — not because it lacks information, but because it has lost the capacity for outrage.",
+        "Prolonged exposure to images of violence inures observers to its reality, reducing it to spectacle."
+      ],
+      "usage_note": "Always followed by 'to'. Implies a loss of sensitivity that should concern us — to be inured is to have had a natural reaction trained out of one.",
+      "common_error": "Do not confuse with 'ensure' or 'insure' — 'inure' has a completely different meaning relating to habituation and desensitisation."
+    },
+    {
+      "id": "v_c2_049",
+      "word": "syncretic",
+      "pos": "adjective",
+      "origin": "Greek 'synkretismos' — a union of warring Cretan factions (later generalised)",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "Combining different, often contradictory beliefs, philosophies, or practices — especially in religion, culture, or intellectual traditions",
+          "definition_es": "Que combina diferentes creencias, filosofías o prácticas, a menudo contradictorias, especialmente en religión, cultura o tradiciones intelectuales"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["academic", "cultural studies"],
+      "collocations": ["syncretic religion", "syncretic tradition", "syncretic approach", "syncretic culture"],
+      "examples": [
+        "Caribbean religions such as Candomblé are syncretic — combining West African spiritual traditions with Catholic iconography in ways that are not merely additive but transformative.",
+        "The movement drew on a syncretic blend of libertarian and socialist ideas that made it resistant to straightforward ideological classification."
+      ],
+      "usage_note": "Not merely 'mixed' — syncretic implies the productive combination of elements from genuinely different, sometimes opposed traditions in a way that creates something new.",
+      "common_error": "Do not use as a synonym for 'eclectic' — eclectic implies selective borrowing; syncretic implies the fusion of potentially contradictory sources into a coherent new form."
+    },
+    {
+      "id": "v_c2_050",
+      "word": "recrudescence",
+      "pos": "noun",
+      "origin": "Latin 'recrudescere' — to become raw again, from 're-' + 'crudus' (raw, bleeding)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The return or revival of something harmful — particularly a disease, conflict, or undesirable phenomenon — after a period of abatement",
+          "definition_es": "El regreso o resurgimiento de algo perjudicial, especialmente una enfermedad, conflicto o fenómeno indeseable, después de un período de atenuación"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["formal", "literary"],
+      "collocations": ["recrudescence of nationalism", "recrudescence of violence", "fear a recrudescence", "a dangerous recrudescence"],
+      "examples": [
+        "The period of apparent stability proved temporary — a recrudescence of ethnic violence followed within three years.",
+        "The recrudescence of authoritarian rhetoric in democratic contexts suggests that the underlying conditions for its earlier success have not been addressed."
+      ],
+      "usage_note": "More emphatic and specific than 'return' or 'revival' — recrudescence implies something that appeared to have healed or subsided returning in a form that reopens old wounds.",
+      "common_error": "Not simply 'recurrence' or 'revival' — recrudescence implies that the phenomenon was suppressed or dormant and has re-emerged in its original harmful form."
+    },
+    {
+      "id": "v_c2_051",
+      "word": "perspicuous",
+      "pos": "adjective",
+      "origin": "Latin 'perspicuus' — transparent, clearly visible, from 'perspicere' (to see through)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Clearly expressed and immediately understandable — said of writing or speech that communicates with transparent clarity",
+          "definition_es": "Claramente expresado e inmediatamente comprensible — dicho de escritura o discurso que comunica con transparente claridad"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["formal", "literary"],
+      "collocations": ["perspicuous explanation", "perspicuous account", "perspicuous reasoning", "render perspicuous"],
+      "examples": [
+        "The best philosophical writing is perspicuous rather than merely dense — it achieves clarity through precision, not through simplification.",
+        "Rendering the technical material perspicuous for a non-specialist audience without sacrificing accuracy is one of the central challenges of science communication."
+      ],
+      "usage_note": "Related to but distinct from 'pellucid' (which emphasises transparent clarity) and 'perspicacious' (which describes a keen observer) — a common confusion. Perspicuous describes what is said; perspicacious describes who perceives.",
+      "common_error": "Do not confuse with 'perspicacious' — perspicacious means insightful and perceptive (a quality of the observer); perspicuous means clearly expressed (a quality of the expression)."
+    },
+    {
+      "id": "v_c2_052",
+      "word": "mendacious",
+      "pos": "adjective",
+      "origin": "Latin 'mendacium' — a lie, from 'mendax' (lying)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Not telling the truth; lying — in a systematic or habitual way",
+          "definition_es": "Que no dice la verdad; mentiroso de manera sistemática o habitual"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["formal", "critical analysis"],
+      "collocations": ["mendacious account", "mendacious claim", "demonstrably mendacious", "consistently mendacious", "mendacious in its framing"],
+      "examples": [
+        "The inquiry found the official account to be not merely inaccurate but demonstrably mendacious — errors had been introduced deliberately.",
+        "The advertising campaign was mendacious in its framing, if not in its individual factual claims."
+      ],
+      "usage_note": "Stronger and more formal than 'dishonest' or 'untruthful' — mendacious implies habitual or systematic untruth. A serious charge that should be substantiated.",
+      "common_error": "Not the same as 'mistaken' or 'inaccurate' — mendacious implies intentional untruth. Use only when deception, not error, is established or alleged."
+    },
+    {
+      "id": "v_c2_053",
+      "word": "sublimate",
+      "pos": "verb",
+      "origin": "Latin 'sublimare' — to lift high, from 'sublimis' (elevated)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To redirect an unacceptable impulse or desire into a socially acceptable, especially creative, activity; to transform something base into something refined",
+          "definition_es": "Redirigir un impulso o deseo inaceptable hacia una actividad socialmente aceptable, especialmente creativa; transformar algo básico en algo refinado"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["psychology", "literary"],
+      "collocations": ["sublimate aggression", "sublimate into", "sublimated desire", "sublimate grief", "sublimate through art"],
+      "examples": [
+        "Freud argued that the energy of repressed sexual and aggressive drives is sublimated into cultural production — that civilisation is built from what individuals cannot directly express.",
+        "The political frustrations of the period were sublimated into an extraordinary outpouring of experimental art."
+      ],
+      "usage_note": "Originally a chemistry term (solid turning directly to gas) then a Freudian psychological one. The psychological/literary sense is now dominant in academic discourse.",
+      "common_error": "Do not confuse with 'suppress' — to suppress is to hold something down; to sublimate is to transform it into a different and more acceptable form."
+    },
+    {
+      "id": "v_c2_054",
+      "word": "solipsistic",
+      "pos": "adjective",
+      "origin": "Latin 'solus' (alone) + 'ipse' (self) — the view that only oneself exists",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "Characterised by extreme self-absorption or the view that only one's own experience or perspective is valid or real",
+          "definition_es": "Caracterizado por una absorción extrema en uno mismo o la opinión de que solo la propia experiencia o perspectiva es válida o real"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["philosophy", "critical analysis"],
+      "collocations": ["solipsistic perspective", "solipsistic account", "solipsistic institution", "dangerously solipsistic"],
+      "examples": [
+        "The analysis is fatally solipsistic — it assumes without argument that the methodology appropriate to one cultural context can be applied universally.",
+        "A political culture that is incapable of recognising perspectives other than its own is not merely insular; it is solipsistic in a way that makes genuine democratic dialogue impossible."
+      ],
+      "usage_note": "In academic discourse, 'solipsistic' is usually applied to methodological or institutional failure — the inability to acknowledge that other legitimate perspectives exist.",
+      "common_error": "The philosophical sense (only one's own mind exists) is technically precise; the extended sense (extreme self-absorption without genuine engagement with others) is the common analytical use."
+    },
+    {
+      "id": "v_c2_055",
+      "word": "atavistic",
+      "pos": "adjective",
+      "origin": "Latin 'atavus' — great-great-great-grandfather, remote ancestor",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Relating to the re-emergence of primitive, ancestral, or otherwise obsolete traits, behaviours, or instincts in a more developed context",
+          "definition_es": "Relativo a la reaparición de rasgos, comportamientos o instintos primitivos, ancestrales u obsoletos en un contexto más desarrollado"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["literary", "political analysis"],
+      "collocations": ["atavistic impulse", "atavistic fear", "atavistic nationalism", "atavistic violence", "an atavistic response"],
+      "examples": [
+        "The resurgence of ethnic nationalism in states with long liberal democratic traditions suggests that its roots are more atavistic than the standard account of rational political behaviour can accommodate.",
+        "The violence erupted not from ideological conviction but from something more atavistic — a territorial instinct that rational institutions had suppressed but not dissolved."
+      ],
+      "usage_note": "Most powerful when used to suggest that something thought to be overcome or evolved past has re-emerged — implies a regression to an earlier, less developed state.",
+      "common_error": "Not simply 'primitive' or 'old-fashioned' — atavistic implies a re-emergence from deep ancestry after apparent evolutionary or historical progress."
+    },
+    {
+      "id": "v_c2_056",
+      "word": "sedulous",
+      "pos": "adjective",
+      "origin": "Latin 'sedulus' — careful, assiduous, from 'sedu-' (without guile) + '-lo-' (diligent)",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Showing great care, perseverance, and thoroughness in one's work or effort",
+          "definition_es": "Que muestra gran cuidado, perseverancia y minuciosidad en su trabajo o esfuerzo"
+        }
+      ],
+      "level": "C2",
+      "frequency": 2,
+      "categories": ["literary", "evaluation"],
+      "collocations": ["sedulous attention", "sedulous research", "sedulous avoidance", "sedulous care"],
+      "examples": [
+        "The biographer brought sedulous attention to archival sources that previous scholars had overlooked or dismissed.",
+        "The organisation's sedulous avoidance of any public position on contested matters has been both its greatest strength and its most significant limitation."
+      ],
+      "usage_note": "A formal compliment for sustained, careful effort. Robert Louis Stevenson famously described his own method as 'playing the sedulous ape' to admired writers — diligently imitating their style.",
+      "common_error": "Rarer than 'diligent' or 'meticulous' — use sedulous when you want to convey both persistence and care over an extended period, particularly in research or intellectual work."
+    },
+    {
+      "id": "v_c2_057",
+      "word": "apocryphal",
+      "pos": "adjective",
+      "origin": "Greek 'apokryphos' — hidden, secret, from 'apo-' + 'kryptein' (to hide)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Of uncertain or doubtful authenticity; widely repeated but unlikely to be true or historically accurate",
+          "definition_es": "De autenticidad incierta o dudosa; ampliamente repetido pero con poca probabilidad de ser verdadero o históricamente preciso"
+        }
+      ],
+      "level": "C2",
+      "frequency": 3,
+      "categories": ["academic", "general"],
+      "collocations": ["almost certainly apocryphal", "possibly apocryphal", "an apocryphal story", "the account is apocryphal"],
+      "examples": [
+        "The anecdote is almost certainly apocryphal, but it has been repeated so often that it has acquired a mythological function independent of its factual basis.",
+        "Whether or not the exchange is apocryphal matters less than what its widespread circulation reveals about contemporary attitudes towards the institution."
+      ],
+      "usage_note": "Often used with 'almost certainly' or 'probably' — at C2, writers often deploy apocryphal stories for analytical purposes while flagging their uncertainty. The key insight is that an apocryphal story can still reveal cultural truths.",
+      "common_error": "Not simply 'false' — apocryphal means of uncertain authenticity; it is possible that an apocryphal account is actually true. What makes it apocryphal is the lack of reliable provenance."
+    },
+    {
+      "id": "v_c2_058",
+      "word": "dissent",
+      "pos": "noun/verb",
+      "origin": "Latin 'dissentire' — to disagree, from 'dis-' + 'sentire' (to feel, to think)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The expression of opposition to official policy, established consensus, or majority opinion; or to hold and express such diverging views",
+          "definition_es": "La expresión de oposición a la política oficial, el consenso establecido o la opinión mayoritaria; o mantener y expresar dichas opiniones divergentes"
+        }
+      ],
+      "level": "C2",
+      "frequency": 4,
+      "categories": ["political analysis", "academic"],
+      "collocations": ["suppress dissent", "legitimate dissent", "internal dissent", "dissent from", "voice dissent", "dissenting opinion"],
+      "examples": [
+        "An institution that systematically suppresses internal dissent does not eliminate error — it eliminates the mechanism by which errors are identified and corrected.",
+        "The judge's dissenting opinion, though not binding, proved more influential in subsequent case law than the majority ruling."
+      ],
+      "usage_note": "In legal contexts, a 'dissenting opinion' or 'dissent' is a formal disagreement from the minority on a court. In political and institutional analysis, 'dissent' is often presented as a necessary mechanism for correction.",
+      "common_error": "Not simply 'disagreement' in a casual sense — dissent implies a principled, formal, or public expression of opposition to an established position."
+    },
+    {
+      "id": "v_c2_059",
+      "word": "salient",
+      "pos": "adjective",
+      "origin": "Latin 'salire' — to leap; 'salient' originally meant 'leaping forth'",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Most noticeable, prominent, or important — standing out from everything else as especially relevant or significant",
+          "definition_es": "Lo más notable, prominente o importante — que se destaca de todo lo demás como especialmente relevante o significativo"
+        }
+      ],
+      "level": "C2",
+      "frequency": 4,
+      "categories": ["analytical", "academic"],
+      "collocations": ["salient feature", "salient point", "particularly salient", "the most salient", "salient characteristic"],
+      "examples": [
+        "The most salient feature of the data is not the aggregate trend but the widening variance between the best and worst performers.",
+        "The politically salient question — which benefits will be cut and for whom — has been carefully avoided throughout the consultation."
+      ],
+      "usage_note": "More precise than 'important' or 'notable' — salient specifically implies standing out from a context in a way that demands attention. Very common in academic and analytical prose.",
+      "common_error": "Do not use as a general synonym for 'important' — salient specifically means standing out as especially relevant or prominent against a background."
+    },
+    {
+      "id": "v_c2_060",
+      "word": "nexus",
+      "pos": "noun",
+      "origin": "Latin 'nexus' — a tying together, from 'nectere' (to bind)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A central or focal point of connection; a complex system of interconnections; or the link between two things",
+          "definition_es": "Un punto central o focal de conexión; un sistema complejo de interconexiones; o el vínculo entre dos cosas"
+        }
+      ],
+      "level": "C2",
+      "frequency": 4,
+      "categories": ["analytical", "academic"],
+      "collocations": ["a nexus of", "the nexus between", "at the nexus of", "power nexus", "crime-corruption nexus"],
+      "examples": [
+        "The city has become a nexus of financial flows whose scale is far greater than anything its physical economy could generate.",
+        "The nexus between organised crime and political institutions is the most intractable obstacle to genuine anti-corruption reform."
+      ],
+      "usage_note": "More analytically precise than 'connection' or 'centre' — nexus implies a structural point where multiple forces converge in a way that is analytically significant.",
+      "common_error": "Not simply a synonym for 'connection' or 'link' — nexus implies a complex web of connections centred on a focal point, not a single bilateral link."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+[
+  {"root": "conclusion", "noun": "conclusion", "verb": "conclude", "adj": "conclusive", "adv": "conclusively"},
+  {"root": "contribution", "noun": "contribution", "verb": "contribute", "adj": "contributive", "adv": "contributively"},
+  {"root": "creation", "noun": "creation", "verb": "create", "adj": "creative", "adv": "creatively"},
+  {"root": "decision", "noun": "decision", "verb": "decide", "adj": "decisive", "adv": "decisively"},
+  {"root": "description", "noun": "description", "verb": "describe", "adj": "descriptive", "adv": "descriptively"}
+]

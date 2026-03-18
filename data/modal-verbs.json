@@ -1,0 +1,149 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "total_entries": 10,
+    "description": "Base de verbos modales para autocompletado del item 6"
+  },
+  "modal_verbs": [
+    {
+      "base": "can",
+      "variants": ["can"],
+      "definition": "Expresa habilidad o posibilidad en el presente.",
+      "examples": [
+        "I can swim very well.",
+        "Can you help me with this exercise?"
+      ],
+      "category": {
+        "primary": "ability",
+        "secondary": ["possibility", "request"]
+      },
+      "levels": ["A1", "A2", "B1", "B2", "C1", "C2", "C3"]
+    },
+    {
+      "base": "could",
+      "variants": ["could"],
+      "definition": "Pasado de can; también expresa posibilidad o petición formal.",
+      "examples": [
+        "When I was a child, I could run fast.",
+        "Could you open the window, please?"
+      ],
+      "category": {
+        "primary": "ability_past",
+        "secondary": ["polite_request", "possibility"]
+      },
+      "levels": ["A2", "B1", "B2", "C1", "C2", "C3"]
+    },
+    {
+      "base": "may",
+      "variants": ["may"],
+      "definition": "Expresa permiso formal o posibilidad.",
+      "examples": [
+        "May I come in?",
+        "It may rain later."
+      ],
+      "category": {
+        "primary": "permission",
+        "secondary": ["possibility"]
+      },
+      "levels": ["A2", "B1", "B2", "C1", "C2", "C3"]
+    },
+    {
+      "base": "might",
+      "variants": ["might"],
+      "definition": "Expresa una posibilidad baja o incierta.",
+      "examples": [
+        "She might be at home.",
+        "We might go out tonight."
+      ],
+      "category": {
+        "primary": "possibility",
+        "secondary": ["uncertainty"]
+      },
+      "levels": ["B1", "B2", "C1", "C2", "C3"]
+    },
+    {
+      "base": "must",
+      "variants": ["must"],
+      "definition": "Expresa obligación fuerte o deducción lógica.",
+      "examples": [
+        "You must wear a seat belt.",
+        "He must be tired after the trip."
+      ],
+      "category": {
+        "primary": "obligation",
+        "secondary": ["deduction"]
+      },
+      "levels": ["A1", "A2", "B1", "B2", "C1", "C2", "C3"]
+    },
+    {
+      "base": "shall",
+      "variants": ["shall"],
+      "definition": "Se usa para sugerencias o propuestas, especialmente en estilo formal.",
+      "examples": [
+        "Shall we start the class?",
+        "Shall I carry your bag?"
+      ],
+      "category": {
+        "primary": "suggestion",
+        "secondary": ["offer", "formal_future"]
+      },
+      "levels": ["B1", "B2", "C1", "C2", "C3"]
+    },
+    {
+      "base": "should",
+      "variants": ["should"],
+      "definition": "Expresa consejo, recomendación o expectativa.",
+      "examples": [
+        "You should drink more water.",
+        "The bus should arrive soon."
+      ],
+      "category": {
+        "primary": "advice",
+        "secondary": ["expectation"]
+      },
+      "levels": ["A2", "B1", "B2", "C1", "C2", "C3"]
+    },
+    {
+      "base": "will",
+      "variants": ["will"],
+      "definition": "Forma principal para hablar del futuro y decisiones espontáneas.",
+      "examples": [
+        "I will call you tomorrow.",
+        "I will help you with your homework."
+      ],
+      "category": {
+        "primary": "future",
+        "secondary": ["promise", "decision"]
+      },
+      "levels": ["A1", "A2", "B1", "B2", "C1", "C2", "C3"]
+    },
+    {
+      "base": "would",
+      "variants": ["would"],
+      "definition": "Se usa para condicionales, hábitos en el pasado y cortesía.",
+      "examples": [
+        "I would travel more if I had time.",
+        "Would you like some coffee?"
+      ],
+      "category": {
+        "primary": "conditional",
+        "secondary": ["polite_offer", "past_habit"]
+      },
+      "levels": ["B1", "B2", "C1", "C2", "C3"]
+    },
+    {
+      "base": "ought to",
+      "variants": ["ought", "ought to"],
+      "definition": "Expresa recomendación o deber moral, similar a should.",
+      "examples": [
+        "You ought to apologize.",
+        "We ought to leave early."
+      ],
+      "category": {
+        "primary": "advice",
+        "secondary": ["moral_duty"]
+      },
+      "levels": ["B1", "B2", "C1", "C2", "C3"]
+    }
+  ]
+}

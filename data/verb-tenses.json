@@ -1,0 +1,1142 @@
+{
+  "metadata": {
+    "version": "2.0-Expanded-Official",
+    "description": "Verbos regulares e irregulares para autocompletar item 7 por nivel",
+    "total_entries": 80
+  },
+  "verbs": [
+    {
+      "present": "be",
+      "past": "was/were",
+      "participle": "been",
+      "type": "irregular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "have",
+      "past": "had",
+      "participle": "had",
+      "type": "irregular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "do",
+      "past": "did",
+      "participle": "done",
+      "type": "irregular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "go",
+      "past": "went",
+      "participle": "gone",
+      "type": "irregular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "get",
+      "past": "got",
+      "participle": "gotten",
+      "type": "irregular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "make",
+      "past": "made",
+      "participle": "made",
+      "type": "irregular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "see",
+      "past": "saw",
+      "participle": "seen",
+      "type": "irregular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "come",
+      "past": "came",
+      "participle": "come",
+      "type": "irregular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "take",
+      "past": "took",
+      "participle": "taken",
+      "type": "irregular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "give",
+      "past": "gave",
+      "participle": "given",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "eat",
+      "past": "ate",
+      "participle": "eaten",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "drink",
+      "past": "drank",
+      "participle": "drunk",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "speak",
+      "past": "spoke",
+      "participle": "spoken",
+      "type": "irregular",
+      "levels": [
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "write",
+      "past": "wrote",
+      "participle": "written",
+      "type": "irregular",
+      "levels": [
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "read",
+      "past": "read",
+      "participle": "read",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "run",
+      "past": "ran",
+      "participle": "run",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "buy",
+      "past": "bought",
+      "participle": "bought",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "teach",
+      "past": "taught",
+      "participle": "taught",
+      "type": "irregular",
+      "levels": [
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "think",
+      "past": "thought",
+      "participle": "thought",
+      "type": "irregular",
+      "levels": [
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "know",
+      "past": "knew",
+      "participle": "known",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "work",
+      "past": "worked",
+      "participle": "worked",
+      "type": "regular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "play",
+      "past": "played",
+      "participle": "played",
+      "type": "regular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "clean",
+      "past": "cleaned",
+      "participle": "cleaned",
+      "type": "regular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "visit",
+      "past": "visited",
+      "participle": "visited",
+      "type": "regular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "open",
+      "past": "opened",
+      "participle": "opened",
+      "type": "regular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "close",
+      "past": "closed",
+      "participle": "closed",
+      "type": "regular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "study",
+      "past": "studied",
+      "participle": "studied",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "travel",
+      "past": "traveled",
+      "participle": "traveled",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "answer",
+      "past": "answered",
+      "participle": "answered",
+      "type": "regular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "need",
+      "past": "needed",
+      "participle": "needed",
+      "type": "regular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "bring",
+      "past": "brought",
+      "participle": "brought",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "begin",
+      "past": "began",
+      "participle": "begun",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "break",
+      "past": "broke",
+      "participle": "broken",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "choose",
+      "past": "chose",
+      "participle": "chosen",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "drive",
+      "past": "drove",
+      "participle": "driven",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "feel",
+      "past": "felt",
+      "participle": "felt",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "find",
+      "past": "found",
+      "participle": "found",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "forget",
+      "past": "forgot",
+      "participle": "forgotten",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "grow",
+      "past": "grew",
+      "participle": "grown",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "hear",
+      "past": "heard",
+      "participle": "heard",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "keep",
+      "past": "kept",
+      "participle": "kept",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "leave",
+      "past": "left",
+      "participle": "left",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "lose",
+      "past": "lost",
+      "participle": "lost",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "meet",
+      "past": "met",
+      "participle": "met",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "pay",
+      "past": "paid",
+      "participle": "paid",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "put",
+      "past": "put",
+      "participle": "put",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "say",
+      "past": "said",
+      "participle": "said",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "sell",
+      "past": "sold",
+      "participle": "sold",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "send",
+      "past": "sent",
+      "participle": "sent",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "sit",
+      "past": "sat",
+      "participle": "sat",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "sleep",
+      "past": "slept",
+      "participle": "slept",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "stand",
+      "past": "stood",
+      "participle": "stood",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "tell",
+      "past": "told",
+      "participle": "told",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "win",
+      "past": "won",
+      "participle": "won",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "understand",
+      "past": "understood",
+      "participle": "understood",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "ask",
+      "past": "asked",
+      "participle": "asked",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "call",
+      "past": "called",
+      "participle": "called",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "change",
+      "past": "changed",
+      "participle": "changed",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "check",
+      "past": "checked",
+      "participle": "checked",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "cook",
+      "past": "cooked",
+      "participle": "cooked",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "dance",
+      "past": "danced",
+      "participle": "danced",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "decide",
+      "past": "decided",
+      "participle": "decided",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "explain",
+      "past": "explained",
+      "participle": "explained",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "finish",
+      "past": "finished",
+      "participle": "finished",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "help",
+      "past": "helped",
+      "participle": "helped",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "invite",
+      "past": "invited",
+      "participle": "invited",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "jump",
+      "past": "jumped",
+      "participle": "jumped",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "listen",
+      "past": "listened",
+      "participle": "listened",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "love",
+      "past": "loved",
+      "participle": "loved",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "move",
+      "past": "moved",
+      "participle": "moved",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "paint",
+      "past": "painted",
+      "participle": "painted",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "plan",
+      "past": "planned",
+      "participle": "planned",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "remember",
+      "past": "remembered",
+      "participle": "remembered",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "start",
+      "past": "started",
+      "participle": "started",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "talk",
+      "past": "talked",
+      "participle": "talked",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "try",
+      "past": "tried",
+      "participle": "tried",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "use",
+      "past": "used",
+      "participle": "used",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "wait",
+      "past": "waited",
+      "participle": "waited",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "walk",
+      "past": "walked",
+      "participle": "walked",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "watch",
+      "past": "watched",
+      "participle": "watched",
+      "type": "regular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    }
+  ]
+}

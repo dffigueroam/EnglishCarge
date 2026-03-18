@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Reporte de Visita – Centro de Monitoreo</title>
+<style>
+  :root{
+    --p:#0b5fff; --g:#0a7; --r:#d33; --y:#e68a00; --t:#2c3e50; --bg:#f7f9fc; --b:#e5ebf5;
+    --ink:#111; --muted:#667; --line:#e8edf6; --chip:#eef4ff; --chip-b:#d3e0ff;
+  }
+  html,body{margin:0;padding:0}
+  body{font-family:Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+  h1{color:var(--p);font-size:1.35rem;margin:18px 18px 8px}
+  .hint{color:#555;margin:0 18px 14px;font-size:.95rem}
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 18px 12px}
+  .pill{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--chip);color:#174ea6;border:1px solid var(--chip-b);font-size:.85rem}
+  .badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#edf7ee;color:#0a7;border:1px solid #cdebd4;font-weight:700}
+  button{
+    border:0;border-radius:8px;padding:10px 14px;background:#1a73e8;color:#fff;font-weight:700;cursor:pointer;
+    transition:filter .15s ease, transform .02s ease
+  }
+  button:hover{filter:brightness(1.05)}
+  button:active{transform:translateY(1px)}
+  button.secondary{background:#e0e3eb;color:#111}
+  button.warn{background:var(--y)}
+  button.success{background:var(--g)}
+  button.danger{background:var(--r)}
+  form{margin:0 18px 18px}
+  .section{background:#fff;border:1px solid var(--b);border-radius:10px;padding:14px;margin:10px 0;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .section h2{margin:0 0 10px;color:var(--t);font-size:1.05rem}
+  label{display:block;font-weight:600;margin:8px 0 4px}
+  input[type="text"],input[type="number"],input[type="datetime-local"],textarea,select{
+    width:100%;padding:9px;border:1px solid #cdd6ea;border-radius:8px;background:#fbfdff;box-sizing:border-box;outline:none;
+    transition:border-color .15s ease, box-shadow .15s ease
+  }
+  input:focus,textarea:focus,select:focus{border-color:#86b7fe;box-shadow:0 0 0 3px rgba(13,110,253,.15)}
+  textarea{min-height:78px}
+  .row2{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .file-list{font-size:.9rem;color:#333;margin-top:6px}
+  .mini{font-size:.85rem;color:#666}
+  .table{width:100%;border-collapse:collapse;margin-top:8px;border:1px solid var(--line)}
+  .table th,.table td{border-bottom:1px solid var(--line);padding:8px}
+  .table th{background:#f5f7fc;text-align:left}
+  .table tbody tr:nth-child(odd){background:#fafcff}
+  .right{text-align:right}
+  .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  .status{margin:12px 18px;white-space:pre-wrap}
+  .ok{color:var(--g);font-weight:700}
+  .err{color:var(--r);font-weight:700}
+  .flex{display:flex;gap:8px;align-items:center}
+  @media (max-width:980px){.row2,.row3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<h1>Reporte de Visita – Centro de Monitoreo</h1>
+<div class="hint">
+  1) Pulsa <b>Elegir carpeta base</b> → 2) Diligencia el formulario → 3) <b>Generar y Guardar</b>.<br/>
+  Se creará <code>{idCuenta}_{YYYYMMDD_HHMMSS}</code> con <b>XML, JSON y fotos</b>.
+</div>
+
+<div class="toolbar">
+  <button id="btnPickDir" class="warn">Elegir carpeta base</button>
+  <button id="btnPersist" class="secondary">Solicitar almacenamiento persistente</button>
+  <span id="dirStatus" class="pill">Destino: (sin carpeta)</span>
+</div>
+
+<form id="formRV" novalidate>
+
+  <!-- 1 -->
+  <section class="section">
+    <h2>1. Enviar la ubicación en tiempo actual, previo al inicio de actividades.</h2>
+    <div class="row3">
+      <div>
+        <label>Latitud *</label>
+        <input type="number" step="any" id="latitud" required placeholder="3.54021" />
+      </div>
+      <div>
+        <label>Longitud *</label>
+        <input type="number" step="any" id="longitud" required placeholder="-76.48938" />
+      </div>
+      <div>
+        <label>Timestamp (fecha y hora) *</label>
+        <input type="datetime-local" id="tsUbicacion" required />
+      </div>
+    </div>
+    <div class="mini">Rangos válidos: lat ∈ [-90, 90], lon ∈ [-180, 180].</div>
+  </section>
+
+  <!-- 2 -->
+  <section class="section">
+    <h2>2. Danos tu ID de Técnico y nombre completo.</h2>
+    <div class="row2">
+      <div>
+        <label>ID de Técnico *</label>
+        <input type="text" id="idTecnico" required />
+      </div>
+      <div>
+        <label>Nombre completo *</label>
+        <input type="text" id="nomTecnico" required />
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="section">
+    <h2>3. Infórmanos sobre el numero de orden de Trabajo.</h2>
+    <div class="row2">
+      <div>
+        <label>Número de Orden de Trabajo (OT) *</label>
+        <input type="text" id="numOT" required />
+      </div>
+      <div>
+        <label>Motivo Revisión *</label>
+        <input type="text" id="motivoRevision" required placeholder="Ej.: Lectura inconsistente, sellos deteriorados, etc." />
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="section">
+    <h2>4. Sincroniza el AVM con la fecha y hora de tu móvil enviarnos el id del AVM y pantallazo.</h2>
+    <div class="row2">
+      <div>
+        <label>ID del AVM *</label>
+        <input type="text" id="idAVM" required />
+      </div>
+      <div class="flex" style="margin-top:28px">
+        <input type="checkbox" id="avmSync" />
+        <label for="avmSync" style="margin:0;font-weight:500">Sincronizado con móvil</label>
+      </div>
+    </div>
+    <div class="row2">
+      <div>
+        <label>Pantallazo AVM (imagen)</label>
+        <input type="file" id="avmShot" accept="image/*" />
+        <div id="avmShotList" class="file-list">—</div>
+      </div>
+      <div>
+        <label>Timestamp del pantallazo</label>
+        <input type="datetime-local" id="avmTs" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="section">
+    <h2>5. Escríbenos el idCuenta y el numero de equipo de medida a intervenir.</h2>
+    <div class="row2">
+      <div>
+        <label>idCuenta *</label>
+        <input type="text" id="idCuenta" required />
+      </div>
+      <div>
+        <label>Número de equipo de medida *</label>
+        <input type="text" id="numEquipo" required />
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="section">
+    <h2>6. Envíanos Registro fotográfico claro del estado inicial del medidor.</h2>
+    <div class="row2">
+      <div>
+        <label>Fotos estado inicial (múltiples)</label>
+        <input type="file" id="fotosInicial" accept="image/*" multiple />
+        <div id="fotosInicialList" class="file-list">—</div>
+      </div>
+      <div>
+        <label>Lectura inicial (kWh)</label>
+        <input type="number" step="any" id="lecInicial" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section class="section">
+    <h2>7. Realizar pruebas de metrológicas al medidor, enviar evidencias con foto.</h2>
+
+    <div class="flex">
+      <input type="checkbox" id="pmRealizadas" />
+      <label for="pmRealizadas" style="margin:0;font-weight:500">Pruebas realizadas</label>
+    </div>
+
+    <div class="row2">
+      <div>
+        <label>Error en alta (%)</label>
+        <input type="number" step="any" id="errAlta" />
+      </div>
+      <div>
+        <label>Error en baja (%)</label>
+        <input type="number" step="any" id="errBaja" />
+      </div>
+    </div>
+
+    <!-- Resumen tabulado con un solo botón: Insertar registro -->
+    <div class="section" style="margin-top:12px;">
+      <h3 style="margin:0 0 8px">Resumen tabulado</h3>
+
+      <div class="mini" style="margin:6px 0 10px;">
+        Orden de columnas (separadas por <b>|</b>, TAB o 2+ espacios):<br>
+        <code>WorkOrderNumber | Marca | Modelo | Serie | ClaseExactitud | ToleranciaBase(%) | Constante_kW | Exactitud - Resultado | Exactitud - MaxErrorAbs(%) | Registro - Resultado | Registro - MaxErrorAbs(%) | Decision | CausasProbables | Recomendacion</code>
+      </div>
+
+      <label>Línea (pegar aquí con CTRL+V):</label>
+      <textarea id="pmLine"
+        placeholder="WorkOrderNumber | Marca | Modelo | Serie | ClaseExactitud | ToleranciaBase(%) | Constante_kW | Exactitud - Resultado | Exactitud - MaxErrorAbs(%) | Registro - Resultado | Registro - MaxErrorAbs(%) | Decision | CausasProbables | Recomendacion"
+        spellcheck="false"></textarea>
+
+      <div class="btns" style="margin-top:8px">
+        <button type="button" class="secondary" id="btnPmInsert">Insertar registro</button>
+      </div>
+
+      <div class="mini" style="margin-top:6px">
+        Acepta: <b>|</b> (pipe) con o sin espacios, TAB o 2+ espacios entre columnas.
+      </div>
+    </div>
+
+    <!-- Inputs individuales (se rellenan al insertar) -->
+    <div class="row3" style="margin-top:12px">
+      <div>
+        <label>WorkOrderNumber</label>
+        <input type="text" id="pm_work_order_number" />
+      </div>
+      <div>
+        <label>Marca</label>
+        <input type="text" id="pm_marca" />
+      </div>
+      <div>
+        <label>Modelo</label>
+        <input type="text" id="pm_modelo" />
+      </div>
+    </div>
+
+    <div class="row3">
+      <div>
+        <label>Serie</label>
+        <input type="text" id="pm_serie" />
+      </div>
+      <div>
+        <label>ClaseExactitud</label>
+        <input type="text" id="pm_clase_exactitud" />
+      </div>
+      <div>
+        <label>ToleranciaBase(%)</label>
+        <input type="number" step="any" id="pm_tolerancia_base_pct" />
+      </div>
+    </div>
+
+    <div class="row3">
+      <div>
+        <label>Constante_kW</label>
+        <input type="text" id="pm_constante_kw" />
+      </div>
+      <div>
+        <label>Exactitud - Resultado</label>
+        <input type="text" id="pm_exactitud_resultado" />
+      </div>
+      <div>
+        <label>Exactitud - MaxErrorAbs(%)</label>
+        <input type="number" step="any" id="pm_exactitud_max_error_abs_pct" />
+      </div>
+    </div>
+
+    <div class="row3">
+      <div>
+        <label>Registro - Resultado</label>
+        <input type="text" id="pm_registro_resultado" />
+      </div>
+      <div>
+        <label>Registro - MaxErrorAbs(%)</label>
+        <input type="number" step="any" id="pm_registro_max_error_abs_pct" />
+      </div>
+      <div>
+        <label>Decision</label>
+        <input type="text" id="pm_decision" placeholder="conforme / no conforme / ..." />
+      </div>
+    </div>
+
+    <div class="row2">
+      <div>
+        <label>CausasProbables</label>
+        <input type="text" id="pm_causas_probables" />
+      </div>
+      <div>
+        <label>Recomendacion</label>
+        <input type="text" id="pm_recomendacion" />
+      </div>
+    </div>
+
+    <!-- Evidencias del ítem 7 -->
+    <div class="row2" style="margin-top:8px">
+      <div>
+        <label>Evidencias (fotos múltiples)</label>
+        <input type="file" id="pmFotos" accept="image/*" multiple />
+        <div id="pmFotosList" class="file-list">—</div>
+      </div>
+      <div class="mini" style="align-self:end">Adjunta al menos una foto o consigna error en alta/baja si marcaste “Pruebas realizadas”.</div>
+    </div>
+  </section>
+
+  <!-- 8 -->
+  <section class="section">
+    <h2>8. Validación y soporte de la acometida, garantizando ausencia de intervención.</h2>
+    <div class="flex">
+      <input type="checkbox" id="sinInterv" />
+      <label for="sinInterv" style="margin:0;font-weight:500">Sin intervención</label>
+    </div>
+    <label>Observaciones</label>
+    <textarea id="obsAcometida" placeholder="Sellos, bornes, aislamiento, etc."></textarea>
+    <label>Fotos acometida (múltiples)</label>
+    <input type="file" id="acoFotos" accept="image/*" multiple />
+    <div id="acoFotosList" class="file-list">—</div>
+  </section>
+
+  <!-- 9 -->
+  <section class="section">
+    <h2>9. Actividades realizadas y su posible cobro al cliente, mismos digitados en la terminal del Sistema Comercial.</h2>
+
+    <!-- Etapa -->
+    <div class="row2">
+      <div>
+        <label>Etapa</label>
+        <select id="actEtapa">
+          <option value="">—</option>
+          <option>Inicio</option>
+          <option>Pruebas</option>
+          <option>Ejecucion</option>
+          <option>Normalizacion</option>
+          <option>Ajustes</option>
+          <option>Complementos</option>
+          <option>Registros</option>
+          <option>Admin</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="mini" id="actCounter" style="margin:10px 0 6px;">
+      Actividades: <span class="badge" id="actCountBadge">0</span>
+    </div>
+
+    <table class="table" id="tblActiv">
+      <thead>
+        <tr>
+          <th>Descripción *</th>
+          <th style="width:180px">Se cobra al cliente (Check=sí/no)</th>
+          <th style="width:110px">Acción</th>
+        </tr>
+      </thead>
+      <tbody id="activBody"></tbody>
+    </table>
+
+    <div class="btns">
+      <button type="button" class="secondary" id="btnAddAct">+ Agregar actividad</button>
+      <button type="button" class="secondary" id="btnDelLastAct">− Eliminar última actividad</button>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section class="section">
+    <h2>10. Registro fotográfico del estado final del medidor y sellos posteriores a la actividad.</h2>
+
+    <div class="row2">
+      <div>
+        <label>Fotos estado final (múltiples)</label>
+        <input type="file" id="fotosFinal" accept="image/*" multiple />
+        <div id="fotosFinalList" class="file-list">—</div>
+        <div class="mini" style="margin-top:6px">Descripciones (una por línea, en el mismo orden que las fotos):</div>
+        <textarea id="desc_fotos_fin" placeholder="Vista final con sellos&#10;Detalle bornes"></textarea>
+      </div>
+      <div>
+        <label>Lectura final (unidades)</label>
+        <select id="lecFinU">
+          <option value="kWh" selected>kWh</option>
+          <option value="kVarh">kVarh</option>
+        </select>
+        <label style="margin-top:10px">Lectura final (valor)</label>
+        <input type="number" step="any" id="lecFinV" />
+      </div>
+    </div>
+
+    <h3 style="margin-top:12px">Sellos</h3>
+    <table class="table" id="tblSellos">
+      <thead>
+        <tr>
+          <th>Tipo</th>
+          <th>Código</th>
+          <th>Ubicación</th>
+          <th style="width:110px">Acción</th>
+        </tr>
+      </thead>
+      <tbody id="sellosBody"></tbody>
+    </table>
+    <div class="btns">
+      <button type="button" class="secondary" id="btnAddSello">+ Agregar sello</button>
+    </div>
+  </section>
+
+  <!-- 11 -->
+  <section class="section">
+    <h2>11. Si amerita, pruebas de comunicación y descarga de datos (gestión con CGM).</h2>
+    <div class="row2">
+      <div class="flex">
+        <input type="checkbox" id="comCGM" />
+        <label for="comCGM" style="margin:0;font-weight:500">Gestión con CGM</label>
+      </div>
+      <div>
+        <label>Comunicación</label>
+        <select id="comEstado">
+          <option value="">—</option>
+          <option value="ok">ok</option>
+          <option value="falla">falla</option>
+        </select>
+      </div>
+    </div>
+    <label>Observación</label>
+    <textarea id="comObs" placeholder="Comentarios de la prueba de comunicación / descarga"></textarea>
+    <!-- Sin fotos ni adjuntos en este ítem -->
+  </section>
+
+  <div class="btns">
+    <button type="button" id="btnPreviewJSON" class="secondary">Previsualizar JSON</button>
+    <button type="button" id="btnPreviewXML" class="secondary">Previsualizar XML</button>
+    <button type="button" id="btnGuardar" class="success">Generar y Guardar (XML + JSON)</button>
+  </div>
+</form>
+
+<div id="status" class="status"></div>
+
+<script>
+/* ================= Helpers ================= */
+const $  = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+
+function setStatus(msg, ok=null){
+  const el = $('#status');
+  if(ok===true) el.innerHTML = '<span class="ok">✔ ' + msg + '</span>';
+  else if(ok===false) el.innerHTML = '<span class="err">✖ ' + msg + '</span>';
+  else el.textContent = msg;
+}
+
+// Convierte datetime-local a ISO con zona
+function isoWithTZFromLocalInput(inputEl){
+  if(!inputEl.value) return null;
+  const d = new Date(inputEl.value);
+  const pad = n=> String(n).padStart(2,'0');
+  const off = -d.getTimezoneOffset();
+  const sign = off>=0? '+':'-';
+  const hh = pad(Math.floor(Math.abs(off)/60));
+  const mm = pad(Math.abs(off)%60);
+  return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+'T'
+       + pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())
+       + sign + hh + ':' + mm;
+}
+function yyyymmdd_hhmmss(dt=new Date()){
+  const p=n=>String(n).padStart(2,'0');
+  return dt.getFullYear()+p(dt.getMonth()+1)+p(dt.getDate())+'_'
+      + p(dt.getHours())+p(dt.getMinutes())+p(dt.getSeconds());
+}
+function sanitizeName(s=''){
+  return s.normalize('NFKD')
+          .replace(/[^\w\-]+/g,'_')
+          .replace(/_+/g,'_')
+          .replace(/^_+|_+$/g,'')
+          .substring(0,100);
+}
+function xmlEscape(s = '') {
+  return String(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+/* ============== Validación ============== */
+function validateForm(){
+  const errs = [];
+  const lat = Number($('#latitud').value);
+  const lon = Number($('#longitud').value);
+  if (!Number.isFinite(lat) || lat<-90 || lat>90) errs.push('Latitud inválida (−90 a 90).');
+  if (!Number.isFinite(lon) || lon<-180 || lon>180) errs.push('Longitud inválida (−180 a 180).');
+  if (!$('#tsUbicacion').value) errs.push('Timestamp de ubicación es obligatorio.');
+
+  if (!$('#idTecnico').value.trim()) errs.push('ID de Técnico es obligatorio.');
+  if (!$('#nomTecnico').value.trim()) errs.push('Nombre completo del Técnico es obligatorio.');
+  if (!$('#numOT').value.trim()) errs.push('Número de Orden de Trabajo es obligatorio.');
+  if (!$('#motivoRevision').value.trim()) errs.push('Motivo Revisión es obligatorio.');
+  if (!$('#idAVM').value.trim()) errs.push('ID del AVM es obligatorio.');
+  if (!$('#idCuenta').value.trim()) errs.push('idCuenta es obligatorio.');
+  if (!$('#numEquipo').value.trim()) errs.push('Número de equipo de medida es obligatorio.');
+
+  // Ítem 7: si realizó pruebas → consignar error alta/baja o adjuntar foto
+  if ($('#pmRealizadas').checked){
+    const anyErr = $('#errAlta').value || $('#errBaja').value;
+    const anyFoto = ($('#pmFotos').files||[]).length>0;
+    if (!anyErr && !anyFoto) errs.push('Pruebas metrológicas: consigna error en alta/baja o adjunta evidencias con foto.');
+  }
+
+  // Ítem 9: al menos UNA actividad
+  const actRows = $$('#activBody tr');
+  if (actRows.length < 1) errs.push('Debes registrar al menos una actividad (ítem 9).');
+  actRows.forEach((tr,i)=>{
+    const desc= tr.querySelector('.act-desc').value.trim();
+    if(!desc) errs.push(`Actividad #${i+1}: la descripción es obligatoria.`);
+  });
+
+  return errs;
+}
+
+/* ============== Dinámicos: actividades / sellos ============== */
+function updateActCount(){
+  const n = $$('#activBody tr').length;
+  $('#actCountBadge').textContent = n;
+}
+function canDeleteActivity(){
+  return $$('#activBody tr').length > 1; // mínimo 1 siempre
+}
+function addActividadRow(init={descripcion:'', seCobra:false}){
+  const tr = document.createElement('tr');
+  tr.innerHTML = `
+    <td><input type="text" class="act-desc" value="${init.descripcion||''}" required/></td>
+    <td style="text-align:center">
+      <input type="checkbox" class="act-cobra" ${init.seCobra?'checked':''}/>
+    </td>
+    <td>
+      <button type="button" class="secondary btn-del">Quitar</button>
+    </td>
+  `;
+  tr.querySelector('.btn-del').onclick = ()=>{
+    if (!canDeleteActivity()){
+      setStatus('Debe existir al menos una actividad. No es posible eliminarla.', false);
+      return;
+    }
+    if (!confirm('¿Eliminar esta actividad?')) return;
+    tr.remove();
+    updateActCount();
+  };
+  $('#activBody').appendChild(tr);
+  updateActCount();
+}
+function delLastActividadRow(){
+  const rows = $$('#activBody tr');
+  if (!rows.length){
+    setStatus('No hay actividades para eliminar.', false);
+    return;
+  }
+  if (rows.length === 1){
+    setStatus('Debe existir al menos una actividad. No es posible eliminarla.', false);
+    return;
+  }
+  if (!confirm('¿Eliminar la última actividad?')) return;
+  rows[rows.length-1].remove();
+  updateActCount();
+}
+function addSelloRow(init={tipo:'plástico', codigo:'', ubicacion:''}){
+  const tr = document.createElement('tr');
+  tr.innerHTML = `
+    <td><input type="text" class="s-tipo" value="${init.tipo||''}"/></td>
+    <td><input type="text" class="s-codigo" value="${init.codigo||''}"/></td>
+    <td><input type="text" class="s-ubic" value="${init.ubicacion||''}"/></td>
+    <td><button type="button" class="secondary btn-del">Quitar</button></td>
+  `;
+  tr.querySelector('.btn-del').onclick = ()=> tr.remove();
+  $('#sellosBody').appendChild(tr);
+}
+$('#btnAddAct').onclick = ()=> addActividadRow();
+$('#btnDelLastAct').onclick = ()=> delLastActividadRow();
+$('#btnAddSello').onclick = ()=> addSelloRow();
+
+/* ============== Listado de archivos ============== */
+function listFiles(inputEl, listEl){
+  const files = Array.from(inputEl.files||[]);
+  listEl.textContent = files.length? files.map(f=>`${f.name} (${Math.round(f.size/1024)} KB)`).join(' | ') : '—';
+}
+$('#avmShot').addEventListener('change', ()=> listFiles($('#avmShot'), $('#avmShotList')));
+$('#fotosInicial').addEventListener('change', ()=> listFiles($('#fotosInicial'), $('#fotosInicialList')));
+$('#pmFotos').addEventListener('change', ()=> listFiles($('#pmFotos'), $('#pmFotosList')));
+$('#acoFotos').addEventListener('change', ()=> listFiles($('#acoFotos'), $('#acoFotosList')));
+$('#fotosFinal').addEventListener('change', ()=> listFiles($('#fotosFinal'), $('#fotosFinalList')));
+
+/* ============== Base64 helpers ============== */
+function fileToBase64(file){
+  return new Promise((res,rej)=>{
+    const r = new FileReader();
+    r.onload = ()=> {
+      const dataUrl = r.result; // data:<mime>;base64,XXXX
+      const [prefix, b64] = String(dataUrl).split(',');
+      const mime = prefix.substring(5, prefix.indexOf(';'));
+      res({ name:file.name, mime, base64:b64, size:file.size });
+    };
+    r.onerror = e=> rej(e);
+    r.readAsDataURL(file);
+  });
+}
+async function filesToBase64Array(inputEl){
+  const files = Array.from(inputEl.files||[]);
+  const arr = await Promise.all(files.map(fileToBase64));
+  return { arr, files };
+}
+function annotateWithDescriptions(arr, textareaEl){
+  const lines = (textareaEl?.value || '').split('\n').map(s=>s.trim());
+  return arr.map((o,i)=> ({ ...o, descripcion: lines[i] || o.name }));
+}
+
+/* ============== Ítem 7: Insertar registro (| / TAB / 2+ espacios) ============== */
+const PM_INPUT_IDS = [
+  'pm_work_order_number', 'pm_marca', 'pm_modelo', 'pm_serie', 'pm_clase_exactitud',
+  'pm_tolerancia_base_pct', 'pm_constante_kw',
+  'pm_exactitud_resultado', 'pm_exactitud_max_error_abs_pct',
+  'pm_registro_resultado', 'pm_registro_max_error_abs_pct',
+  'pm_decision', 'pm_causas_probables', 'pm_recomendacion'
+];
+function pm_getValuesArrayFromInputs(){
+  return PM_INPUT_IDS.map(id => (document.getElementById(id)?.value ?? '').toString().trim());
+}
+function pm_setInputsFromArray(arr){
+  for (let i = 0; i < PM_INPUT_IDS.length; i++){
+    const el = document.getElementById(PM_INPUT_IDS[i]);
+    if (el) el.value = (arr[i] ?? '');
+  }
+}
+// Acepta | (con o sin espacios), TAB o 2+ espacios
+function pm_parseLineFlexible(line){
+  let raw = (line || '').trim().replace(/\s*\|\s*/g, '|'); // normaliza pipes con espacios
+  if (!raw) return Array(PM_INPUT_IDS.length).fill('');
+  let parts;
+  if (raw.includes('|'))      parts = raw.split('|');
+  else if (raw.includes('\t')) parts = raw.split('\t');
+  else                         parts = raw.split(/\s{2,}/);
+
+  if (parts.length < PM_INPUT_IDS.length) {
+    parts = parts.concat(Array(PM_INPUT_IDS.length - parts.length).fill(''));
+  } else if (parts.length > PM_INPUT_IDS.length) {
+    parts = parts.slice(0, PM_INPUT_IDS.length);
+  }
+  return parts.map(s => s.trim());
+}
+document.getElementById('btnPmInsert')?.addEventListener('click', () => {
+  const area = document.getElementById('pmLine');
+  const arr = pm_parseLineFlexible(area.value);
+  if (arr.length !== PM_INPUT_IDS.length) {
+    setStatus(`Ítem 7: la línea no tiene 14 columnas (${arr.length}/14). Verifica separadores.`, false);
+    return;
+  }
+  pm_setInputsFromArray(arr);
+  setStatus('Ítem 7: registro insertado correctamente.', true);
+});
+function pm_collectTableJSON(){
+  const v = pm_getValuesArrayFromInputs();
+  return {
+    work_order_number: v[0] || null,
+    marca: v[1] || null,
+    modelo: v[2] || null,
+    serie: v[3] || null,
+    clase_exactitud: v[4] || null,
+    tolerancia_base_pct: v[5] || null,
+    constante_kw: v[6] || null,
+    exactitud_resultado: v[7] || null,
+    exactitud_max_error_abs_pct: v[8] || null,
+    registro_resultado: v[9] || null,
+    registro_max_error_abs_pct: v[10] || null,
+    decision: v[11] || null,
+    causas_probables: v[12] || null,
+    recomendacion: v[13] || null
+  };
+}
+function pm_tableToXML(obj){
+  if (!obj) return '';
+  return `
+    <tabla>
+      <WorkOrderNumber>${xmlEscape(obj.work_order_number || '')}</WorkOrderNumber>
+      <Marca>${xmlEscape(obj.marca || '')}</Marca>
+      <Modelo>${xmlEscape(obj.modelo || '')}</Modelo>
+      <Serie>${xmlEscape(obj.serie || '')}</Serie>
+      <ClaseExactitud>${xmlEscape(obj.clase_exactitud || '')}</ClaseExactitud>
+      <ToleranciaBasePct>${xmlEscape(obj.tolerancia_base_pct || '')}</ToleranciaBasePct>
+      <Constante_kW>${xmlEscape(obj.constante_kw || '')}</Constante_kW>
+      <Exactitud_Resultado>${xmlEscape(obj.exactitud_resultado || '')}</Exactitud_Resultado>
+      <Exactitud_MaxErrorAbsPct>${xmlEscape(obj.exactitud_max_error_abs_pct || '')}</Exactitud_MaxErrorAbsPct>
+      <Registro_Resultado>${xmlEscape(obj.registro_resultado || '')}</Registro_Resultado>
+      <Registro_MaxErrorAbsPct>${xmlEscape(obj.registro_max_error_abs_pct || '')}</Registro_MaxErrorAbsPct>
+      <Decision>${xmlEscape(obj.decision || '')}</Decision>
+      <CausasProbables>${xmlEscape(obj.causas_probables || '')}</CausasProbables>
+      <Recomendacion>${xmlEscape(obj.recomendacion || '')}</Recomendacion>
+    </tabla>
+  `.trim();
+}
+
+/* ============== JSON & XML ============== */
+function buildJSON(packs){
+  const acts = $$('#activBody tr').map(tr=>({
+    descripcion: tr.querySelector('.act-desc').value.trim(),
+    se_cobra: tr.querySelector('.act-cobra').checked
+  }));
+  const sellos = $$('#sellosBody tr').map(tr=>({
+    tipo: tr.querySelector('.s-tipo').value.trim(),
+    codigo: tr.querySelector('.s-codigo').value.trim(),
+    ubicacion: tr.querySelector('.s-ubic').value.trim()
+  }));
+  const fotosFinConDesc = annotateWithDescriptions(packs.fotosFinal.arr, $('#desc_fotos_fin'));
+
+  return {
+    reporte_visita: {
+      version: "1.0",
+      encabezado: {
+        fecha_envio: new Date().toISOString(),
+        zona_horaria: (()=>{
+          const m = new Date().getTimezoneOffset();
+          const sign = m<=0? '+':'-';
+          const hh = String(Math.floor(Math.abs(m)/60)).padStart(2,'0');
+          const mm = String(Math.abs(m)%60).padStart(2,'0');
+          return `${sign}${hh}:${mm}`;
+        })()
+      },
+      ubicacion_actual: {
+        latitud: Number($('#latitud').value),
+        longitud: Number($('#longitud').value),
+        timestamp: isoWithTZFromLocalInput($('#tsUbicacion'))
+      },
+      tecnico: { id_tecnico: $('#idTecnico').value.trim(), nombre_completo: $('#nomTecnico').value.trim() },
+      orden_trabajo: { 
+        numero_ot: $('#numOT').value.trim(), 
+        motivo_revision: $('#motivoRevision').value.trim()
+      },
+      avm: {
+        id_avm: $('#idAVM').value.trim(),
+        sincronizado_con_movil: $('#avmSync').checked,
+        evidencia: packs.avmShot.arr[0] ? {
+          tipo: "pantallazo",
+          mime: packs.avmShot.arr[0].mime,
+          nombre: packs.avmShot.arr[0].name,
+          base64: packs.avmShot.arr[0].base64,
+          timestamp: $('#avmTs').value ? isoWithTZFromLocalInput($('#avmTs')) : null
+        } : null
+      },
+      activo_medida: { id_cuenta: $('#idCuenta').value.trim(), numero_equipo: $('#numEquipo').value.trim() },
+      estado_inicial_medidor: {
+        fotos: packs.fotosInicial.arr,
+        lectura_inicial_unidades: "kWh",
+        lectura_inicial_valor: $('#lecInicial').value ? Number($('#lecInicial').value) : null
+      },
+      pruebas_metrologicas: {
+        realizadas: $('#pmRealizadas').checked,
+        evidencias: packs.pmFotos.arr,
+        resultados: {
+          error_alta: $('#errAlta').value || null,
+          error_baja: $('#errBaja').value || null
+        },
+        tabla: pm_collectTableJSON()
+      },
+      acometida: {
+        sin_intervencion: $('#sinInterv').checked,
+        observaciones: $('#obsAcometida').value.trim(),
+        fotos: packs.acoFotos.arr
+      },
+      actividades_y_cobro: {
+        etapa: $('#actEtapa').value || null,
+        actividades: acts
+      },
+      estado_final_medidor: {
+        fotos: fotosFinConDesc,
+        sellos: sellos,
+        lectura_final_unidades: $('#lecFinU').value,
+        lectura_final_valor: $('#lecFinV').value ? Number($('#lecFinV').value) : null
+      },
+      comunicacion_y_descarga: {
+        gestion_con_cgm: $('#comCGM').checked,
+        comunicacion: $('#comEstado').value || null,
+        observacion: $('#comObs').value.trim() || null
+      }
+    }
+  };
+}
+
+function buildXML(json){
+  const rv = json.reporte_visita;
+
+  const fotosXML = (arr=[]) => arr.map(f=>`
+      <foto>
+        ${f.descripcion?`<descripcion>${xmlEscape(f.descripcion)}</descripcion>`:''}
+        <nombre>${xmlEscape(f.name||'')}</nombre>
+        <mime>${xmlEscape(f.mime||'')}</mime>
+        <base64>${f.base64||''}</base64>
+      </foto>`).join('');
+
+  const actsXML = (rv.actividades_y_cobro.actividades||[]).map(a=>`
+        <actividad>
+          <descripcion>${xmlEscape(a.descripcion||'')}</descripcion>
+          <se_cobra>${a.se_cobra}</se_cobra>
+        </actividad>`).join('');
+
+  const sellosXML = (rv.estado_final_medidor.sellos||[]).map(s=>`
+        <sello>
+          <tipo>${xmlEscape(s.tipo||'')}</tipo>
+          <codigo>${xmlEscape(s.codigo||'')}</codigo>
+          <ubicacion>${xmlEscape(s.ubicacion||'')}</ubicacion>
+        </sello>`).join('');
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<reporte_visita version="1.0">
+  <encabezado>
+    <fecha_envio>${xmlEscape(rv.encabezado.fecha_envio||'')}</fecha_envio>
+    <zona_horaria>${xmlEscape(rv.encabezado.zona_horaria||'')}</zona_horaria>
+  </encabezado>
+
+  <ubicacion_actual>
+    <latitud>${rv.ubicacion_actual.latitud}</latitud>
+    <longitud>${rv.ubicacion_actual.longitud}</longitud>
+    <timestamp>${xmlEscape(rv.ubicacion_actual.timestamp||'')}</timestamp>
+  </ubicacion_actual>
+
+  <tecnico>
+    <id_tecnico>${xmlEscape(rv.tecnico.id_tecnico)}</id_tecnico>
+    <nombre_completo>${xmlEscape(rv.tecnico.nombre_completo)}</nombre_completo>
+  </tecnico>
+
+  <orden_trabajo>
+    <numero_ot>${xmlEscape(rv.orden_trabajo.numero_ot)}</numero_ot>
+    <motivo_revision>${xmlEscape(rv.orden_trabajo.motivo_revision||'')}</motivo_revision>
+  </orden_trabajo>
+
+  <avm>
+    <id_avm>${xmlEscape(rv.avm.id_avm)}</id_avm>
+    <sincronizado_con_movil>${rv.avm.sincronizado_con_movil}</sincronizado_con_movil>
+    ${rv.avm.evidencia ? `
+    <evidencia>
+      <tipo>${xmlEscape(rv.avm.evidencia.tipo||'')}</tipo>
+      <mime>${xmlEscape(rv.avm.evidencia.mime||'')}</mime>
+      <nombre>${xmlEscape(rv.avm.evidencia.nombre||'')}</nombre>
+      <base64>${rv.avm.evidencia.base64||''}</base64>
+      <timestamp>${xmlEscape(rv.avm.evidencia.timestamp||'')}</timestamp>
+    </evidencia>` : ''}
+  </avm>
+
+  <activo_medida>
+    <id_cuenta>${xmlEscape(rv.activo_medida.id_cuenta)}</id_cuenta>
+    <numero_equipo>${xmlEscape(rv.activo_medida.numero_equipo)}</numero_equipo>
+  </activo_medida>
+
+  <estado_inicial_medidor>
+    <fotos>${fotosXML(rv.estado_inicial_medidor.fotos)}</fotos>
+    <lectura_inicial_unidades>${xmlEscape(rv.estado_inicial_medidor.lectura_inicial_unidades||'kWh')}</lectura_inicial_unidades>
+    <lectura_inicial_valor>${rv.estado_inicial_medidor.lectura_inicial_valor??''}</lectura_inicial_valor>
+  </estado_inicial_medidor>
+
+  <pruebas_metrologicas>
+    <realizadas>${rv.pruebas_metrologicas.realizadas}</realizadas>
+    <evidencias>${fotosXML(rv.pruebas_metrologicas.evidencias)}</evidencias>
+    <resultados>
+      <error_alta>${xmlEscape(rv.pruebas_metrologicas.resultados.error_alta||'')}</error_alta>
+      <error_baja>${xmlEscape(rv.pruebas_metrologicas.resultados.error_baja||'')}</error_baja>
+    </resultados>
+    ${pm_tableToXML(rv.pruebas_metrologicas.tabla)}
+  </pruebas_metrologicas>
+
+  <acometida>
+    <sin_intervencion>${rv.acometida.sin_intervencion}</sin_intervencion>
+    <observaciones>${xmlEscape(rv.acometida.observaciones||'')}</observaciones>
+    <fotos>${fotosXML(rv.acometida.fotos)}</fotos>
+  </acometida>
+
+  <actividades_y_cobro>
+    ${rv.actividades_y_cobro.etapa ? `<etapa>${xmlEscape(rv.actividades_y_cobro.etapa)}</etapa>` : ''}
+    <actividades>
+${actsXML}
+    </actividades>
+  </actividades_y_cobro>
+
+  <estado_final_medidor>
+    <fotos>${fotosXML(rv.estado_final_medidor.fotos)}</fotos>
+    <sellos>
+${sellosXML}
+    </sellos>
+    <lectura_final_unidades>${xmlEscape(rv.estado_final_medidor.lectura_final_unidades||'kWh')}</lectura_final_unidades>
+    <lectura_final_valor>${rv.estado_final_medidor.lectura_final_valor??''}</lectura_final_valor>
+  </estado_final_medidor>
+
+  <comunicacion_y_descarga>
+    <gestion_con_cgm>${rv.comunicacion_y_descarga.gestion_con_cgm}</gestion_con_cgm>
+    <comunicacion>${xmlEscape(rv.comunicacion_y_descarga.comunicacion||'')}</comunicacion>
+    <observacion>${xmlEscape(rv.comunicacion_y_descarga.observacion||'')}</observacion>
+  </comunicacion_y_descarga>
+</reporte_visita>`;
+}
+
+/* ============== File System Access API ============== */
+const DB_NAME='rv-fs-db', STORE='handles', KEY='baseDir';
+function idbOpen(){
+  return new Promise((res,rej)=>{
+    const r = indexedDB.open(DB_NAME,1);
+    r.onupgradeneeded = e => e.target.result.createObjectStore(STORE);
+    r.onsuccess = e => res(e.target.result);
+    r.onerror = e => rej(e.target.error);
+  });
+}
+async function idbSet(key,value){
+  const db=await idbOpen();
+  return new Promise((res,rej)=>{
+    const tx=db.transaction(STORE,'readwrite');
+    tx.objectStore(STORE).put(value,key);
+    tx.oncomplete=()=>res();
+    tx.onerror=e=>rej(e.target.error);
+  });
+}
+async function idbGet(key){
+  const db=await idbOpen();
+  return new Promise((res,rej)=>{
+    const tx=db.transaction(STORE,'readonly');
+    const req=tx.objectStore(STORE).get(key);
+    req.onsuccess=()=>res(req.result||null);
+    req.onerror=e=>rej(e.target.error);
+  });
+}
+async function verifyPermission(handle, mode='readwrite'){
+  if (await handle.queryPermission({mode})==='granted') return true;
+  if (await handle.requestPermission({mode})==='granted') return true;
+  return false;
+}
+async function pickBaseDir(){
+  if(!window.showDirectoryPicker) throw new Error('Navegador incompatible con File System Access API.');
+  const handle=await window.showDirectoryPicker({id:'rv-base',mode:'readwrite'});
+  if(!await verifyPermission(handle,'readwrite')) throw new Error('Permiso denegado a la carpeta.');
+  await idbSet(KEY,handle);
+  $('#dirStatus').textContent='Destino: ' + handle.name;
+  return handle;
+}
+async function getBaseDir(){
+  const h=await idbGet(KEY);
+  if(h && await verifyPermission(h,'readwrite')){
+    $('#dirStatus').textContent='Destino: ' + h.name;
+    return h;
+  }
+  return null;
+}
+async function saveFile(dirHandle, name, contents, type='text/plain'){
+  const fh=await dirHandle.getFileHandle(name,{create:true});
+  const w=await fh.createWritable();
+  await w.write(new Blob([contents],{type}));
+  await w.close();
+}
+async function saveOriginals(dirHandle, subfolder, fileList){
+  if(!fileList || !fileList.length) return;
+  const sub=await dirHandle.getDirectoryHandle(subfolder,{create:true});
+  for(const f of fileList){
+    const fh=await sub.getFileHandle(f.name,{create:true});
+    const w=await fh.createWritable();
+    await w.write(f);
+    await w.close();
+  }
+}
+
+/* ============== Inicialización y eventos ============== */
+$('#btnPersist').onclick = async ()=>{
+  if(navigator.storage?.persist){
+    const ok = await navigator.storage.persist();
+    setStatus(ok ? 'Almacenamiento persistente concedido.' : 'El navegador no concedió almacenamiento persistente.', ok);
+  }else{
+    setStatus('Este navegador no soporta StorageManager.persist().', false);
+  }
+};
+$('#btnPickDir').onclick = async ()=>{
+  try{ await pickBaseDir(); setStatus('Carpeta base establecida correctamente.', true); }
+  catch(e){ setStatus('No se pudo establecer la carpeta: ' + e.message, false); }
+};
+
+// filas iniciales y recuperación carpeta
+(function init(){
+  addActividadRow(); // contador ≥1
+  addSelloRow({tipo:'plástico', codigo:'', ubicacion:'tapa bornes'});
+  getBaseDir().then(h=>{ if(!h) setStatus('Selecciona la carpeta base antes de guardar.'); });
+})();
+
+/* ============== Previsualizaciones ============== */
+async function collectPacks(){
+  return {
+    avmShot:     await filesToBase64Array($('#avmShot')),
+    fotosInicial:await filesToBase64Array($('#fotosInicial')),
+    pmFotos:     await filesToBase64Array($('#pmFotos')),
+    acoFotos:    await filesToBase64Array($('#acoFotos')),
+    fotosFinal:  await filesToBase64Array($('#fotosFinal'))
+  };
+}
+$('#btnPreviewJSON').onclick = async ()=>{
+  const packs = await collectPacks();
+  const json = buildJSON(packs);
+  setStatus(JSON.stringify(json, null, 2));
+};
+$('#btnPreviewXML').onclick = async ()=>{
+  const packs = await collectPacks();
+  const json = buildJSON(packs);
+  const xml = buildXML(json);
+  setStatus(xml);
+};
+
+/* ============== Guardado principal ============== */
+$('#btnGuardar').onclick = async ()=>{
+  try{
+    const errs = validateForm();
+    if(errs.length){ setStatus('Corrige lo siguiente:\n- ' + errs.join('\n- '), false); return; }
+    let base = await getBaseDir();
+    if(!base) base = await pickBaseDir();
+
+    const packs = await collectPacks();
+    const json = buildJSON(packs);
+    const xml  = buildXML(json);
+
+    const idCuenta = sanitizeName($('#idCuenta').value.trim() || 'SIN_CUENTA');
+    const folderName = `${idCuenta}_${yyyymmdd_hhmmss(new Date())}`;
+    const repDir = await base.getDirectoryHandle(folderName, {create:true});
+
+    await saveFile(repDir, 'reporte_visita.json', JSON.stringify(json, null, 2), 'application/json');
+    await saveFile(repDir, 'reporte_visita.xml', xml, 'text/xml');
+
+    await saveOriginals(repDir, 'fotos', [
+      ...packs.avmShot.files,
+      ...packs.fotosInicial.files,
+      ...packs.pmFotos.files,
+      ...packs.acoFotos.files,
+      ...packs.fotosFinal.files
+    ]);
+
+    setStatus(`Guardado correcto en carpeta: ${repDir.name} (XML + JSON + fotos)`, true);
+  }catch(e){
+    console.error(e);
+    setStatus('Error al guardar: ' + (e.message||e), false);
+  }
+};
+</script>
+
+<!-- ======================= AYUDA / USO / RECOMENDACIONES ======================= -->
+<section class="section" id="ayuda">
+  <h2>Guía de uso y recomendaciones</h2>
+
+  <details open>
+    <summary><b>¿Para qué sirve este formulario?</b></summary>
+    <p>
+      Esta herramienta permite al Centro de Monitoreo registrar, validar y guardar la evidencia de una visita técnica,
+      siguiendo los 11 numerales exigidos. Genera automáticamente <b>XML</b> y <b>JSON</b> y, además, guarda las fotos originales
+      en una carpeta local, organizada por <b>idCuenta + fecha y hora</b>.
+    </p>
+  </details>
+
+  <details>
+    <summary><b>Requisitos y compatibilidad</b></summary>
+    <ul>
+      <li><b>Navegador:</b> Chrome, Edge, Brave u Opera (escritorio). <i>Firefox/Safari no son compatibles con la API de archivos.</i></li>
+      <li><b>Carpeta base:</b> elige una sola vez con el botón <i>“Elegir carpeta base”</i>.</li>
+      <li><b>Permisos:</b> pulsa <i>“Solicitar almacenamiento persistente”</i> para que el navegador no “olvide” la carpeta con el tiempo.</li>
+      <li><b>Sin internet:</b> funciona 100% local. Los datos no salen del equipo.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary><b>Pasos de uso (operador)</b></summary>
+    <ol>
+      <li>Abre el archivo <code>reporte_visita.html</code> en Chrome/Edge/Brave/Opera.</li>
+      <li>Pulsa <b>“Elegir carpeta base”</b> (p. ej. <code>C:\ReportesVisita\</code>).</li>
+      <li>Diligencia los campos de cada numeral (1 a 11). <b>Motivo Revisión</b> es obligatorio.</li>
+      <li>En el ítem 9, define la <b>Etapa</b>, agrega actividades (mínimo 1) y marca si <b>se cobra</b>.</li>
+      <li>Carga fotos (estado inicial, pruebas si aplica, acometida, estado final). Se convierten a <b>Base64</b> y también se guardan originales.</li>
+      <li>Pulsa <b>“Generar y Guardar (XML + JSON)”</b>.</li>
+      <li>Se crea una carpeta <code>{idCuenta}_{YYYYMMDD_HHMMSS}</code> con:
+        <ul>
+          <li><code>reporte_visita.json</code> y <code>reporte_visita.xml</code></li>
+          <li>Subcarpeta <code>/fotos</code> con las imágenes originales</li>
+        </ul>
+      </li>
+      <li>Usa <b>“Previsualizar JSON/XML”</b> si deseas revisar antes de guardar.</li>
+    </ol>
+  </details>
+
+  <details>
+    <summary><b>Validaciones y reglas clave</b></summary>
+    <ul>
+      <li><b>Ubicación (lat/lon):</b> lat ∈ [-90,90], lon ∈ [-180,180]. Timestamp requerido.</li>
+      <li><b>Técnico:</b> ID y Nombre completos requeridos.</li>
+      <li><b>OT:</b> número requerido; <b>Motivo Revisión</b> requerido.</li>
+      <li><b>AVM:</b> ID requerido. Si marcas <i>Pruebas realizadas</i>, consigna error en alta/baja o adjunta foto.</li>
+      <li><b>Activo:</b> idCuenta y número de equipo requeridos.</li>
+      <li><b>Ítem 9 (actividades):</b> debe haber <b>al menos una</b>. Cada actividad requiere <b>Descripción</b>.</li>
+      <li><b>Ítem 10:</b> puedes ingresar <b>descripciones por foto</b> (una por línea, en el orden de carga).</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary><b>Buenas prácticas para las evidencias</b></summary>
+    <ul>
+      <li>Usa fotos <b>claras, nítidas y bien iluminadas</b> (evita contraluces y reflejos).</li>
+      <li>Incluye: <b>frontal del medidor</b>, <b>placa de datos</b>, <b>bornes/sellos</b>, y evidencia de <b>estado final</b>.</li>
+      <li>Si el archivo pesa mucho, el JSON/XML también crecerá (por el Base64). Conserva los <b>originales</b> en <code>/fotos</code>.</li>
+      <li>Mantén una estructura de carpetas en una ubicación con <b>backup</b> (OneDrive/SharePoint sincronizado recomendado).</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary><b>Privacidad y seguridad</b></summary>
+    <ul>
+      <li>La información y fotos permanecen <b>localmente</b> en el PC; no se transmite por internet.</li>
+      <li>Restringe el acceso a la carpeta base a personal autorizado.</li>
+      <li>Respeta la política de retención: conserva solo el tiempo requerido.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary><b>Solución de problemas</b></summary>
+    <ul>
+      <li><b>No puedo guardar en la carpeta:</b> vuelve a pulsar <i>“Elegir carpeta base”</i> y acepta permisos.</li>
+      <li><b>El navegador dice que la función no existe:</b> usa Chrome/Edge/Brave/Opera (no Firefox/Safari).</li>
+      <li><b>El archivo se ve “sin estilos”:</b> guarda como <code>.html</code>, ábrelo en Chrome/Edge; si lo abriste como <code>file://</code> y falla, sirve localmente:
+        <pre style="background:#0e1116;color:#dfe6f7;padding:8px;border-radius:8px;overflow:auto">python -m http.server 8080
+# abre http://localhost:8080/reporte_visita.html</pre>
+      </li>
+      <li><b>Fotos muy pesadas:</b> reduce resolución (1080p es suficiente) o comprímelas antes de cargar.</li>
+      <li><b>El contador de actividades marca 0:</b> agrega al menos una (el sistema no permite guardar con 0).</li>
+    </ul>
+  </details>
+
+  <div class="mini" style="margin-top:10px;color:#444">
+    <b>Última nota:</b> Si necesitas que “Etapa” sea obligatorio, avísame y lo activo. También puedo agregar un validador XSD/JSON Schema.
+  </div>
+</section>
+<!-- =================== FIN AYUDA / USO / RECOMENDACIONES =================== -->
+
+</body>
+</html>

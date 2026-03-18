@@ -1,0 +1,213 @@
+🎯 OBJETIVO GENERAL
+
+Desarrollar una plantilla interactiva para crear contenido de estudio de inglés, con:
+
+Tokenización inteligente
+
+Clasificación gramatical
+
+Visualización por colores
+
+Exportación del contenido en json estructurada
+
+Arquitectura estable y extensible
+
+se quiere pintar (tokenizar) las palabras 
+de acuerdo al uso en la horacion o texto
+
+la funcion o componente tokenizar debe funcionar en todo el doc
+
+las palabras del vocabulario que tienen traduccion se deben ver al pasar
+el mouse por encima de la palabra asi este otra parte del doc
+
+al exportar o crear el contenido json este debe conservar las propiedades 
+de la tokenizacion y ocultar por solicitud del usuario en un menu de seleccion
+
+
+
+🧱 REQUERIMIENTOS FUNCIONALES
+
+Debe tener las diferentes secciones 
+1️⃣ Información General
+
+Campo Autor
+
+Campo Nivel (A1–C1)
+
+Fecha creacion automática
+
+Autor bloqueado después de guardar
+
+Asociar paleta original al documento
+
+
+
+2️⃣ Vocabulario
+
+Debe permitir:
+
+Palabras Tipo gramatical:
+
+Sustantivo
+Verbo
+Adjetivo
+Adverbio
+Pronombre
+Preposición
+Complemento
+contexto (uno u dos)
+su Significado, muy concreto para ese contexto
+Origen de la palabra
+ejemplos practivos
+
+Comportamiento:
+
+Color automático según tipo palabra (tokenizado)
+Tooltip al pasar el mouse
+Subrayado si aparece en textos para ser enlazada desde cualquier parte del doc
+Click abre panel lateral
+
+3️⃣ Phrasal Verbs / Combinaciones
+
+Frase compuesta
+Variantes correctas
+Ejemplos
+Contexto de uso y sinficado practico para retener la idea
+Tokenización
+
+4️⃣ Gramática (Frase Completa)
+
+Frase
+Explicación estructural
+Identificación de:
+    Sujeto
+    Verbo
+    Objeto
+    Complementos
+Contexto de uso
+Tokenización
+
+5️⃣ Párrafo Interactivo
+
+Texto libre
+Tokenización funcional
+Tooltip mostrando significado español
+Click → panel lateral
+
+6️⃣ Verbos Modales
+Modal
+Contexto
+Ejemplo
+Relación con frases del documento
+
+7️⃣ Tiempos Verbales
+
+Presente
+Pasado
+Participio
+Contexto de uso
+Asociación con frases reales
+
+8️⃣ Conversación (Película / Canción)
+
+Texto largo
+Tokenización
+Subrayado si existe en vocabulario
+Campo de explicación en español (no tokenizable)
+
+9️⃣ Variaciones de Palabra (Word Family)
+
+Para una raíz:
+
+Versión sustantivo
+Versión verbo
+Versión adjetivo
+Versión adverbio
+Explicación morfológica
+Conexión con tokenización
+
+🔟 Exportación
+
+Debe permitir:
+
+Seleccionar carpeta destino
+
+Elegir:
+
+JSON
+
+XML
+
+Previsualizar antes de guardar
+
+Crear carpeta con:
+
+Autor
+
+Fecha
+
+Guardar estructura completa del documento para que lo ven otros usuario
+
+
+🎨 SISTEMA VISUAL
+
+Paletas internas predefinidas
+
+Usuario selecciona paleta visual
+
+Paleta original se guarda en metadata
+
+Cambio visual no altera estructura
+
+Tooltip en hover mostrando propiedad gramatical
+
+🔗 COMPORTAMIENTO INTELIGENTE
+
+Si palabra existe en vocabulario → se subraya automáticamente
+
+Si se hace click → panel lateral muestra:
+
+Tipo
+
+Significado
+
+Contexto
+
+Familia léxica (si existe)
+
+Tokenización no debe romperse al agregar nuevas secciones
+
+No depender de variables globales implícitas
+
+🧠 ARQUITECTURA
+
+Debe ser:
+
+Extensible
+
+Modular
+
+No romper tokenización original
+
+No mezclar eventos inline con addEventListener inconsistentes
+
+Script al final del documento
+
+IDs únicos
+
+CREACION DE ARCHIVOS JSON
+
+La idea es comercializar el contenido por lo que se cree
+sugiero crear un archivo json con todo el contenido, y estilos tokenizados
+para  luego verlo en un visor ajustado a la estrucutura que luego diseñaremos
+ 
+al genrarse el archivo este debe generar un HASH unico que sirve 
+de contraseña pero que tambien indique el nivel de ingles del contenido
+
+es posible crear varios subniveles hasta 100 me parece
+que interesante y posible para que cada nivel del 1 al 100 
+vaya paso a paso
+
+volviendo al hash se debe crear y adjuntar en un archivo al crear el json
+sin decifrar pero dentro del json debe encriptar para poder 
+aprobar la contraseña sin posibilidad de deteccion por los usuarios

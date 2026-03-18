@@ -1,0 +1,964 @@
+{
+  "metadata": {
+    "version": "1.1-B1",
+    "total_entries": 42,
+    "structure": "Expressions and conversational phrases for B1 level",
+    "optimized_for": [
+      "Contextual conversation",
+      "Spoken fluency",
+      "Situational dialogue"
+    ],
+    "level": "B1",
+    "based_on": "A2 expressions dataset structure",
+    "changelog": "v1.1: Full rebuild. Original B1 file was identical to A1/A2 (same 25 phrases, no B1-specific content). Replaced with 42 expressions appropriate for B1: discussing opinions and contrast, hypothetical situations, hedging, giving reasons, expressing cause and effect, agreeing and disagreeing diplomatically, managing complex conversations."
+  },
+  "expressions": [
+    {
+      "phrase": "as far as I'm concerned",
+      "variants": [
+        "as far as I'm concerned",
+        "from my point of view",
+        "the way I see it"
+      ],
+      "meanings": [
+        {
+          "spanish": "En lo que a mí respecta / Desde mi punto de vista",
+          "definition_en": "Expression used to introduce a personal opinion, often implying others may disagree."
+        }
+      ],
+      "examples": [
+        "As far as I'm concerned, the project was a success.",
+        "The way I see it, we need a completely different approach."
+      ],
+      "category": "opinion",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Key B1 discourse marker for asserting opinions while acknowledging subjectivity."
+    },
+    {
+      "phrase": "on the whole",
+      "variants": [
+        "on the whole",
+        "all in all",
+        "by and large"
+      ],
+      "meanings": [
+        {
+          "spanish": "En general / En conjunto",
+          "definition_en": "Expression meaning 'generally speaking' or when considering everything together."
+        }
+      ],
+      "examples": [
+        "On the whole, the course was very useful.",
+        "All in all, it was a great experience."
+      ],
+      "category": "summary",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "Used to summarize or give a balanced overall view — common in B1 writing and speaking."
+    },
+    {
+      "phrase": "even though",
+      "variants": [
+        "even though",
+        "although",
+        "in spite of the fact that"
+      ],
+      "meanings": [
+        {
+          "spanish": "Aunque / A pesar de que",
+          "definition_en": "Conjunction introducing a contrast or unexpected result despite a condition."
+        }
+      ],
+      "examples": [
+        "Even though she was tired, she kept working.",
+        "Although it was raining, we went for a walk."
+      ],
+      "category": "contrast",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Essential B1 connector. 'Even though' + clause; contrast with 'despite' + noun/gerund."
+    },
+    {
+      "phrase": "as a result",
+      "variants": [
+        "as a result",
+        "as a consequence",
+        "therefore"
+      ],
+      "meanings": [
+        {
+          "spanish": "Como resultado / Por lo tanto",
+          "definition_en": "Expression connecting a cause to its effect or outcome."
+        }
+      ],
+      "examples": [
+        "She studied hard; as a result, she passed the exam.",
+        "There was heavy rain and, as a consequence, the event was cancelled."
+      ],
+      "category": "cause_effect",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Core B1 connector for cause and effect in writing and formal speaking."
+    },
+    {
+      "phrase": "in addition to this",
+      "variants": [
+        "in addition to this",
+        "furthermore",
+        "what's more",
+        "on top of that"
+      ],
+      "meanings": [
+        {
+          "spanish": "Además de esto / Es más",
+          "definition_en": "Expression used to add another point to an argument or description."
+        }
+      ],
+      "examples": [
+        "The hotel was beautiful. In addition, the staff was incredibly helpful.",
+        "Furthermore, the data shows a significant improvement."
+      ],
+      "category": "addition",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Important B1 discourse marker for adding information, especially in writing."
+    },
+    {
+      "phrase": "on the other hand",
+      "variants": [
+        "on the other hand",
+        "then again",
+        "having said that"
+      ],
+      "meanings": [
+        {
+          "spanish": "Por otro lado / Sin embargo",
+          "definition_en": "Expression introducing a contrasting or balancing point."
+        }
+      ],
+      "examples": [
+        "The job pays well. On the other hand, the hours are very long.",
+        "Having said that, there are still some concerns."
+      ],
+      "category": "contrast",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Critical B1 expression for balanced arguments. Use between two contrasting ideas."
+    },
+    {
+      "phrase": "it seems to me that",
+      "variants": [
+        "it seems to me that",
+        "I get the impression that",
+        "it looks as though"
+      ],
+      "meanings": [
+        {
+          "spanish": "Me parece que / Tengo la impresión de que",
+          "definition_en": "Expression used to give a personal interpretation of a situation, with some uncertainty."
+        }
+      ],
+      "examples": [
+        "It seems to me that no one really understands the problem.",
+        "I get the impression that she's not happy with the decision."
+      ],
+      "category": "opinion",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "Useful B1 hedging expression — softer than stating something as a fact."
+    },
+    {
+      "phrase": "as long as",
+      "variants": [
+        "as long as",
+        "provided that",
+        "on the condition that"
+      ],
+      "meanings": [
+        {
+          "spanish": "Siempre y cuando / Con la condición de que",
+          "definition_en": "Expression stating a condition that must be met for something to happen."
+        }
+      ],
+      "examples": [
+        "You can borrow my car as long as you fill up the tank.",
+        "I'll help you, provided that you tell me the truth."
+      ],
+      "category": "condition",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Key B1 conditional structure. Follow with a present simple clause."
+    },
+    {
+      "phrase": "I'd rather",
+      "variants": [
+        "I'd rather",
+        "I would prefer to",
+        "I'd sooner"
+      ],
+      "meanings": [
+        {
+          "spanish": "Preferiría / Me gustaría más",
+          "definition_en": "Expression showing a preference for one thing over another."
+        }
+      ],
+      "examples": [
+        "I'd rather stay home tonight, if that's okay.",
+        "I would prefer to discuss this in person."
+      ],
+      "category": "preference",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "B1 preference structure. 'I'd rather' + base verb; 'I'd rather' + clause."
+    },
+    {
+      "phrase": "it's worth",
+      "variants": [
+        "it's worth",
+        "it's worthwhile",
+        "it pays to"
+      ],
+      "meanings": [
+        {
+          "spanish": "Vale la pena",
+          "definition_en": "Expression saying something is valuable enough to justify the effort."
+        }
+      ],
+      "examples": [
+        "It's worth reading the contract carefully before signing.",
+        "It's worthwhile learning a second language."
+      ],
+      "category": "recommendation",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "Common B1 recommendation structure. Follow with a gerund or noun."
+    },
+    {
+      "phrase": "I was wondering if",
+      "variants": [
+        "I was wondering if",
+        "I wanted to ask if",
+        "I was hoping you could"
+      ],
+      "meanings": [
+        {
+          "spanish": "Me preguntaba si / Quería saber si",
+          "definition_en": "Polite, indirect way to make a request or ask a question."
+        }
+      ],
+      "examples": [
+        "I was wondering if you could help me with this report.",
+        "I was hoping you could attend the meeting tomorrow."
+      ],
+      "category": "request",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Essential B1 polite request form. More tentative and formal than direct questions."
+    },
+    {
+      "phrase": "there's no point in",
+      "variants": [
+        "there's no point in",
+        "it's pointless to",
+        "there's no use in"
+      ],
+      "meanings": [
+        {
+          "spanish": "No tiene sentido / No sirve de nada",
+          "definition_en": "Expression saying an action is useless or will not produce a result."
+        }
+      ],
+      "examples": [
+        "There's no point in worrying about things you can't control.",
+        "It's pointless to argue when nobody will change their mind."
+      ],
+      "category": "opinion",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "B1 critical thinking expression. Follow 'there's no point in' with a gerund."
+    },
+    {
+      "phrase": "tend to",
+      "variants": [
+        "tend to",
+        "have a tendency to",
+        "be inclined to"
+      ],
+      "meanings": [
+        {
+          "spanish": "Tender a / Tener tendencia a",
+          "definition_en": "Expression describing a habit or general pattern of behaviour."
+        }
+      ],
+      "examples": [
+        "I tend to forget names when I'm nervous.",
+        "She tends to work better under pressure."
+      ],
+      "category": "habits",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Important B1 structure for describing general tendencies. Softer than 'always'."
+    },
+    {
+      "phrase": "due to",
+      "variants": [
+        "due to",
+        "owing to",
+        "because of"
+      ],
+      "meanings": [
+        {
+          "spanish": "Debido a / A causa de",
+          "definition_en": "Preposition introducing a reason or cause."
+        }
+      ],
+      "examples": [
+        "The match was cancelled due to bad weather.",
+        "Owing to budget cuts, the project was delayed."
+      ],
+      "category": "cause_effect",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "B1 formal cause connector. 'Due to' / 'owing to' + noun or gerund."
+    },
+    {
+      "phrase": "I suppose",
+      "variants": [
+        "I suppose",
+        "I guess",
+        "I imagine"
+      ],
+      "meanings": [
+        {
+          "spanish": "Supongo / Me imagino",
+          "definition_en": "Expression showing you think something is probably true, but with some doubt."
+        }
+      ],
+      "examples": [
+        "I suppose we could try a different approach.",
+        "I guess that's one way to look at it."
+      ],
+      "category": "uncertainty",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "High-frequency B1 hedging expression. Shows thinking out loud or mild agreement."
+    },
+    {
+      "phrase": "to be honest",
+      "variants": [
+        "to be honest",
+        "frankly speaking",
+        "to tell the truth"
+      ],
+      "meanings": [
+        {
+          "spanish": "Para ser honesto / Francamente",
+          "definition_en": "Expression used before giving a candid opinion, sometimes one that may be uncomfortable."
+        }
+      ],
+      "examples": [
+        "To be honest, I didn't enjoy the movie that much.",
+        "Frankly speaking, I think we made a mistake."
+      ],
+      "category": "opinion",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Common B1 discourse marker for introducing sincere or slightly bold opinions."
+    },
+    {
+      "phrase": "I'd say",
+      "variants": [
+        "I'd say",
+        "I would say",
+        "I reckon"
+      ],
+      "meanings": [
+        {
+          "spanish": "Yo diría / Me parece",
+          "definition_en": "Expression introducing an estimate or personal judgement with moderate confidence."
+        }
+      ],
+      "examples": [
+        "I'd say there were about 200 people at the event.",
+        "I'd say the situation is more serious than people think."
+      ],
+      "category": "opinion",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Natural B1 spoken expression for estimates and judgements. Common in informal discussion."
+    },
+    {
+      "phrase": "in my experience",
+      "variants": [
+        "in my experience",
+        "from what I've seen",
+        "based on my experience"
+      ],
+      "meanings": [
+        {
+          "spanish": "En mi experiencia / Por lo que he visto",
+          "definition_en": "Expression grounding an opinion in personal knowledge or lived observations."
+        }
+      ],
+      "examples": [
+        "In my experience, it's better to address problems early.",
+        "From what I've seen, first impressions really do matter."
+      ],
+      "category": "opinion",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "B1 expression for supporting opinions with personal evidence."
+    },
+    {
+      "phrase": "what I mean is",
+      "variants": [
+        "what I mean is",
+        "what I'm trying to say is",
+        "in other words"
+      ],
+      "meanings": [
+        {
+          "spanish": "Lo que quiero decir es / En otras palabras",
+          "definition_en": "Expression used to clarify or rephrase something you said."
+        }
+      ],
+      "examples": [
+        "I'm not saying it's wrong — what I mean is, we should double-check.",
+        "In other words, you want more time?"
+      ],
+      "category": "clarification",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Essential B1 repair strategy for explaining yourself more clearly."
+    },
+    {
+      "phrase": "that's a good point",
+      "variants": [
+        "that's a good point",
+        "you make a fair point",
+        "I take your point"
+      ],
+      "meanings": [
+        {
+          "spanish": "Ese es un buen punto / Tienes razón en eso",
+          "definition_en": "Expression acknowledging that someone has said something valid or persuasive."
+        }
+      ],
+      "examples": [
+        "That's a good point — I hadn't considered that angle.",
+        "You make a fair point, but I still think we need more data."
+      ],
+      "category": "discussion",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Important B1 discussion phrase for showing active listening and conceding points."
+    },
+    {
+      "phrase": "I'm not sure I agree",
+      "variants": [
+        "I'm not sure I agree",
+        "I'm not entirely convinced",
+        "I have my doubts about that"
+      ],
+      "meanings": [
+        {
+          "spanish": "No estoy seguro de estar de acuerdo / No estoy del todo convencido",
+          "definition_en": "Diplomatic expression used to disagree without being confrontational."
+        }
+      ],
+      "examples": [
+        "I'm not sure I agree — there are other factors to consider.",
+        "I'm not entirely convinced that's the best solution."
+      ],
+      "category": "disagreement",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Critical B1 expression for polite disagreement. Softer than 'I disagree'."
+    },
+    {
+      "phrase": "I see what you mean",
+      "variants": [
+        "I see what you mean",
+        "I understand your point",
+        "I can see where you're coming from"
+      ],
+      "meanings": [
+        {
+          "spanish": "Entiendo lo que quieres decir / Veo tu punto",
+          "definition_en": "Expression showing you understand someone's argument, even if you don't fully agree."
+        }
+      ],
+      "examples": [
+        "I see what you mean, but I think the risk is too high.",
+        "I can see where you're coming from, though I'd do it differently."
+      ],
+      "category": "discussion",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "B1 active listening phrase — acknowledges someone's view before offering your own."
+    },
+    {
+      "phrase": "it depends on",
+      "variants": [
+        "it depends on",
+        "that depends on",
+        "it varies depending on"
+      ],
+      "meanings": [
+        {
+          "spanish": "Depende de / Varía según",
+          "definition_en": "Expression indicating that the answer or outcome is determined by specific conditions."
+        }
+      ],
+      "examples": [
+        "It depends on what you're looking for in a job.",
+        "It varies depending on the time of year."
+      ],
+      "category": "uncertainty",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "High-frequency B1 expression. Always follow with the specific condition."
+    },
+    {
+      "phrase": "if I were you",
+      "variants": [
+        "if I were you",
+        "if I was in your position",
+        "were I in your shoes"
+      ],
+      "meanings": [
+        {
+          "spanish": "Si yo fuera tú / En tu lugar",
+          "definition_en": "Expression used to give advice by imagining yourself in someone else's situation."
+        }
+      ],
+      "examples": [
+        "If I were you, I'd apply for the job immediately.",
+        "If I was in your position, I'd ask for more time."
+      ],
+      "category": "advice",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Key B1 conditional structure for giving advice. Uses second conditional (if + were/was, would)."
+    },
+    {
+      "phrase": "the thing is",
+      "variants": [
+        "the thing is",
+        "the problem is",
+        "the issue is"
+      ],
+      "meanings": [
+        {
+          "spanish": "El asunto es / Lo que pasa es",
+          "definition_en": "Expression used to introduce the most important or difficult aspect of a situation."
+        }
+      ],
+      "examples": [
+        "The thing is, we don't have enough time to change everything.",
+        "The problem is, nobody told me about the meeting."
+      ],
+      "category": "explanation",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "Very natural B1 spoken phrase to explain a complication or key point."
+    },
+    {
+      "phrase": "come to think of it",
+      "variants": [
+        "come to think of it",
+        "now that I think about it",
+        "actually"
+      ],
+      "meanings": [
+        {
+          "spanish": "Ahora que lo pienso / Pensándolo bien",
+          "definition_en": "Expression used when you suddenly remember or realize something."
+        }
+      ],
+      "examples": [
+        "Come to think of it, she mentioned that last week.",
+        "Now that I think about it, that doesn't make sense."
+      ],
+      "category": "realization",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "Natural B1 spoken phrase for introducing a new thought or realization mid-conversation."
+    },
+    {
+      "phrase": "in the long run",
+      "variants": [
+        "in the long run",
+        "in the end",
+        "over time"
+      ],
+      "meanings": [
+        {
+          "spanish": "A largo plazo / A la larga",
+          "definition_en": "Expression referring to what happens eventually, after a long period of time."
+        }
+      ],
+      "examples": [
+        "It costs more now, but in the long run it's cheaper.",
+        "In the end, hard work always pays off."
+      ],
+      "category": "time",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "Useful B1 expression for discussing long-term consequences or outcomes."
+    },
+    {
+      "phrase": "more often than not",
+      "variants": [
+        "more often than not",
+        "in most cases",
+        "generally speaking"
+      ],
+      "meanings": [
+        {
+          "spanish": "La mayoría de las veces / En la mayoría de los casos",
+          "definition_en": "Expression meaning something is true or happens most of the time."
+        }
+      ],
+      "examples": [
+        "More often than not, the simplest solution is the best one.",
+        "Generally speaking, people prefer familiar environments."
+      ],
+      "category": "generalization",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "B1 expression for making generalizations without stating absolutes."
+    },
+    {
+      "phrase": "make sure",
+      "variants": [
+        "make sure",
+        "ensure that",
+        "be sure to"
+      ],
+      "meanings": [
+        {
+          "spanish": "Asegúrate de / Cerciórate de",
+          "definition_en": "Expression used to tell someone to be certain that something is done correctly."
+        }
+      ],
+      "examples": [
+        "Make sure you save your work before closing the document.",
+        "Be sure to confirm your reservation 24 hours in advance."
+      ],
+      "category": "instruction",
+      "frequency": 5,
+      "origin": "Standard English",
+      "b1_note": "High-frequency B1 instruction phrase. 'Make sure' + that clause or + verb."
+    },
+    {
+      "phrase": "as a matter of fact",
+      "variants": [
+        "as a matter of fact",
+        "in fact",
+        "actually"
+      ],
+      "meanings": [
+        {
+          "spanish": "De hecho / En realidad",
+          "definition_en": "Expression used to introduce a surprising, corrective, or emphatic piece of information."
+        }
+      ],
+      "examples": [
+        "I've been to Colombia three times — as a matter of fact, I lived there for a year.",
+        "In fact, the results were much better than expected."
+      ],
+      "category": "emphasis",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "B1 emphasis marker. Often used to correct a wrong assumption or add stronger evidence."
+    },
+    {
+      "phrase": "it's about time",
+      "variants": [
+        "it's about time",
+        "it's high time",
+        "not a moment too soon"
+      ],
+      "meanings": [
+        {
+          "spanish": "Ya era hora / Ya es momento de",
+          "definition_en": "Expression showing impatience or strong feeling that something should happen now or should have happened sooner."
+        }
+      ],
+      "examples": [
+        "It's about time they fixed that road — it's been broken for two years.",
+        "It's high time we had a serious conversation about this."
+      ],
+      "category": "emphasis",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "Natural B1 expression for expressing frustration about something long overdue."
+    },
+    {
+      "phrase": "under the circumstances",
+      "variants": [
+        "under the circumstances",
+        "given the situation",
+        "considering everything"
+      ],
+      "meanings": [
+        {
+          "spanish": "Dadas las circunstancias / Teniendo en cuenta la situación",
+          "definition_en": "Expression used to acknowledge the specific context that makes something understandable or acceptable."
+        }
+      ],
+      "examples": [
+        "Under the circumstances, I think she made the right decision.",
+        "Given the situation, we'll have to postpone the event."
+      ],
+      "category": "context",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "B1 expression for contextualizing decisions or judgements. Common in formal discussion."
+    },
+    {
+      "phrase": "broadly speaking",
+      "variants": [
+        "broadly speaking",
+        "generally speaking",
+        "roughly speaking"
+      ],
+      "meanings": [
+        {
+          "spanish": "En términos generales / Hablando en términos amplios",
+          "definition_en": "Expression indicating you are making a general statement that may have exceptions."
+        }
+      ],
+      "examples": [
+        "Broadly speaking, the economy has improved over the last decade.",
+        "Generally speaking, people respond better to positive feedback."
+      ],
+      "category": "generalization",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "B1 hedging expression to introduce generalizations in academic or formal discussion."
+    },
+    {
+      "phrase": "can't help but",
+      "variants": [
+        "can't help but",
+        "can't help feeling",
+        "can't stop thinking about"
+      ],
+      "meanings": [
+        {
+          "spanish": "No puedo evitar / No puedo dejar de",
+          "definition_en": "Expression describing a feeling or action that you are unable to stop or control."
+        }
+      ],
+      "examples": [
+        "I can't help but feel that something is wrong.",
+        "She can't help smiling when she hears that song."
+      ],
+      "category": "emotion",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "B1 expression for uncontrollable reactions. 'Can't help but' + base verb or 'can't help' + gerund."
+    },
+    {
+      "phrase": "I'm in two minds about",
+      "variants": [
+        "I'm in two minds about",
+        "I'm torn between",
+        "I'm undecided about"
+      ],
+      "meanings": [
+        {
+          "spanish": "Estoy indeciso sobre / No sé qué pensar de",
+          "definition_en": "Expression showing that you have two conflicting opinions or feelings about something."
+        }
+      ],
+      "examples": [
+        "I'm in two minds about accepting the job offer.",
+        "I'm torn between staying and leaving."
+      ],
+      "category": "uncertainty",
+      "frequency": 3,
+      "origin": "Standard English",
+      "b1_note": "Strong B1 expression for expressing genuine conflict between two options or views."
+    },
+    {
+      "phrase": "now that you mention it",
+      "variants": [
+        "now that you mention it",
+        "that reminds me",
+        "speaking of which"
+      ],
+      "meanings": [
+        {
+          "spanish": "Ahora que lo mencionas / Eso me recuerda",
+          "definition_en": "Expression used when someone's comment triggers a related thought or memory."
+        }
+      ],
+      "examples": [
+        "Now that you mention it, I did notice something strange.",
+        "That reminds me — I need to call her back."
+      ],
+      "category": "conversation",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "Natural B1 conversational connector for linking topics or recalling information."
+    },
+    {
+      "phrase": "that said",
+      "variants": [
+        "that said",
+        "having said that",
+        "even so"
+      ],
+      "meanings": [
+        {
+          "spanish": "Dicho esto / Aun así",
+          "definition_en": "Expression used to introduce a contrasting point after what has just been said."
+        }
+      ],
+      "examples": [
+        "The course was difficult. That said, I learned a great deal.",
+        "Having said that, there are still some things we need to improve."
+      ],
+      "category": "contrast",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "Sophisticated B1 connector that acknowledges a point before adding contrast or nuance."
+    },
+    {
+      "phrase": "whether or not",
+      "variants": [
+        "whether or not",
+        "regardless of whether",
+        "no matter whether"
+      ],
+      "meanings": [
+        {
+          "spanish": "Ya sea que o no / Independientemente de si",
+          "definition_en": "Expression indicating something is true or will happen in either case or scenario."
+        }
+      ],
+      "examples": [
+        "Whether or not you agree, the decision has been made.",
+        "Regardless of whether it rains, the event will continue."
+      ],
+      "category": "condition",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "B1 conditional connector for expressing inevitability despite circumstances."
+    },
+    {
+      "phrase": "with that in mind",
+      "variants": [
+        "with that in mind",
+        "bearing that in mind",
+        "keeping that in mind"
+      ],
+      "meanings": [
+        {
+          "spanish": "Teniendo eso en mente / Con eso en consideración",
+          "definition_en": "Expression used to introduce a conclusion or action that follows from what was just discussed."
+        }
+      ],
+      "examples": [
+        "The budget is limited. With that in mind, let's focus on the most important tasks.",
+        "Bearing that in mind, I'll revise my approach."
+      ],
+      "category": "conclusion",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "B1 discourse marker connecting reasoning to action or conclusion."
+    },
+    {
+      "phrase": "there's no denying that",
+      "variants": [
+        "there's no denying that",
+        "it's undeniable that",
+        "you can't argue with the fact that"
+      ],
+      "meanings": [
+        {
+          "spanish": "No se puede negar que / Es innegable que",
+          "definition_en": "Expression acknowledging something as undeniably true, often before adding a 'but'."
+        }
+      ],
+      "examples": [
+        "There's no denying that the situation has improved significantly.",
+        "It's undeniable that technology has changed the way we work."
+      ],
+      "category": "emphasis",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "B1 concession expression. Often followed by 'but' to introduce a contrasting point."
+    },
+    {
+      "phrase": "at this rate",
+      "variants": [
+        "at this rate",
+        "the way things are going",
+        "if this continues"
+      ],
+      "meanings": [
+        {
+          "spanish": "A este paso / Si las cosas siguen así",
+          "definition_en": "Expression predicting a future outcome based on the current pace or trend."
+        }
+      ],
+      "examples": [
+        "At this rate, we won't finish before the deadline.",
+        "The way things are going, we might have to cancel the trip."
+      ],
+      "category": "prediction",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "Natural B1 expression for projecting outcomes based on current observable trends."
+    },
+    {
+      "phrase": "you'd be surprised",
+      "variants": [
+        "you'd be surprised",
+        "it may surprise you",
+        "believe it or not"
+      ],
+      "meanings": [
+        {
+          "spanish": "Te sorprendería / Puede que te sorprenda",
+          "definition_en": "Expression used before revealing something unexpected or counterintuitive."
+        }
+      ],
+      "examples": [
+        "You'd be surprised how quickly you can learn a language with daily practice.",
+        "Believe it or not, she finished the marathon in under four hours."
+      ],
+      "category": "emphasis",
+      "frequency": 4,
+      "origin": "Standard English",
+      "b1_note": "Engaging B1 expression to introduce surprising or counterintuitive information."
+    },
+    {
+      "phrase": "for what it's worth",
+      "variants": [
+        "for what it's worth",
+        "for what it's worth",
+        "fwiw"
+      ],
+      "meanings": [
+        {
+          "spanish": "Por lo que vale / Si sirve de algo",
+          "definition_en": "Expression used before sharing an opinion or information that may or may not be helpful."
+        }
+      ],
+      "examples": [
+        "For what it's worth, I think you made the right decision.",
+        "For what it's worth, the report looked very professional to me."
+      ],
+      "category": "opinion",
+      "frequency": 3,
+      "origin": "Standard English",
+      "b1_note": "Modest B1 hedging phrase — shares a view without overstating its importance."
+    }
+  ]
+}

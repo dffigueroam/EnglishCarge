@@ -1,0 +1,7 @@
+Opción 1: En una nueva ventana de VS Code (Recomendado)
+
+Presiona Ctrl+Shift+N (o ve a File → New Window)
+Se abrirá una nueva ventana de VS Code
+En esa ventana, presiona Ctrl+K Ctrl+O (o File → Open Folder)
+Navega y selecciona la carpeta de tu otro proyecto
+Ahora tienes dos ventanas: una con EnglishCarge y otra con el nuevo proyecto

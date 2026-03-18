@@ -1,0 +1,670 @@
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+/* styles.css - Estilos para ChargeLearn */
+
+:root {
+  /* Colores de tokens (se mantienen iguales en ambos modos) */
+  --color-quantifier: #a8ca2d;
+  --color-demonstrative: #86d693;
+  --color-noun: #2E86DE;
+  --color-verb: #e03e2c;
+  --color-adjective: #a35768;
+  --color-adverb: #16A085;
+  --color-pronoun: #F39C12;
+  --color-preposition: #6fa8dc;
+  --color-unknown: #81bfc4;
+  --color-article-bg: #d1d4d6;
+  --color-article-text: #34597e;
+  --color-verb-structure: #b07fc4;
+  --color-verb-structure-text: #f0e9e4;
+  --color-phrasal: #39FF14;
+  --color-modal: #b34e0b;
+  --color-interrogative: #FF00AA;
+  --color-number: #e7f157;
+  --color-interjection: #FF6B6B;
+  --color-conjunction: #d946ef;
+  
+  /* Variables de tema - Light mode por defecto */
+  --bg-body: #f4f7fc;
+  --bg-section: #fff;
+  --bg-preview: #f8fafd;
+  --border-color: #dfe6f2;
+  --text-primary: #000;
+  --text-secondary: #555;
+  --text-tertiary: #888;
+  --input-bg: #fff;
+  --input-border: #ccd4ea;
+  --button-bg: #1a73e8;
+  --button-text: #fff;
+  --link-color: #1a73e8;
+  --shadow-color: rgba(0,0,0,.22);
+}
+
+body.dark-mode {
+  --bg-body: #0e1116;
+  --bg-section: #1e2228;
+  --bg-preview: #16191e;
+  --border-color: #30363d;
+  --text-primary: #c9d1d9;
+  --text-secondary: #8b949e;
+  --text-tertiary: #6e7681;
+  --input-bg: #0d1117;
+  --input-border: #30363d;
+  --button-bg: #238636;
+  --button-text: #fff;
+  --link-color: #79c0ff;
+  --shadow-color: rgba(0,0,0,.5);
+}
+.color-check {
+  display: inline-block;
+  width: auto;
+  height: auto;
+  position: relative;
+  vertical-align: middle;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+/* Colores de fondo para el checkmark */
+.color-check.noun .checkmark { border-color: var(--color-noun); }
+.color-check.verb .checkmark { border-color: var(--color-verb); }
+.color-check.adjective .checkmark { border-color: var(--color-adjective); }
+.color-check.adverb .checkmark { border-color: var(--color-adverb); }
+.color-check.pronoun .checkmark { border-color: var(--color-pronoun); }
+.color-check.preposition .checkmark { border-color: var(--color-preposition); }
+.color-check.phrasal .checkmark { border-color: var(--color-phrasal); }
+.color-check.modal .checkmark { border-color: var(--color-modal); }
+.color-check.interrogative .checkmark { border-color: var(--color-interrogative); }
+.color-check.quantifier .checkmark { border-color: var(--color-quantifier); }
+.color-check.demonstrative .checkmark { border-color: var(--color-demonstrative); }
+.color-check.article .checkmark { border-color: var(--color-article-bg); }
+.color-check.interjection .checkmark { border-color: var(--color-interjection); }
+.color-check.conjunction .checkmark { border-color: var(--color-conjunction); }
+.legend-item .color-check .checkmark,
+#colorGuideBar .color-check .checkmark {
+  border-color: #000 !important;
+  left: 6px;
+}
+.color-check input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  position: absolute;
+  left: 0;
+  top: 0;
+  cursor: pointer;
+  z-index: 2;
+  accent-color: transparent;
+  opacity: 1;
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: none;
+}
+.color-check .checkmark {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 6px;
+  height: 10px;
+  border-style: solid;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  z-index: 3;
+  pointer-events: none;
+}
+.color-check input[type="checkbox"]:checked + .checkmark {
+  display: block;
+}
+
+ .academic .quantifier {
+  background: var(--color-quantifier);
+  color: #332c0e;
+}
+
+.academic .demonstrative {
+  background: var(--color-demonstrative);
+  color: #fff;
+}
+
+.academic .interrogative {
+  background: var(--color-interrogative);
+  color: #fff;
+}
+
+body {
+  margin: 0;
+  font-family: Segoe UI, Arial;
+  background: var(--bg-body);
+  color: var(--text-primary);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.section {
+  background: var(--bg-section);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+  color: var(--text-primary);
+}
+
+h2 {
+  color: var(--link-color);
+}
+
+input, textarea, select {
+  width: 100%;
+  margin-top: 6px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid var(--input-border);
+  box-sizing: border-box;
+  font-size: 1rem;
+  background: var(--input-bg);
+  color: var(--text-primary);
+}
+
+textarea {
+  min-height: 70px;
+  height: auto;
+}
+
+/* Campo de palabra en vocabulario con tamaño mayor */
+#v_word {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+/* Campo de phrasal verb con tamaño mayor */
+#p_phrase {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+/* Campo de modal verb con tamaño mayor */
+#m_modal {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: var(--button-bg);
+  color: var(--button-text);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button:disabled:hover {
+  opacity: 0.5;
+}
+
+.preview {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px dashed var(--input-border);
+  border-radius: 6px;
+  min-height: 40px;
+  background: var(--bg-preview);
+  color: var(--text-primary);
+}
+
+.token {
+  display: inline-block;
+  margin: 1px 2px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+  color: #000;
+  background: var(--color-noun);
+  opacity: 0.8;
+}
+
+.token.hidden {
+  background: transparent !important;
+  color: var(--text-primary) !important;
+  opacity: 1 !important;
+}
+
+.item {
+  background: var(--bg-preview);
+  padding: 6px 30px 6px 6px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  position: relative;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 2px 6px;
+  line-height: 1;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+.delete-btn:hover {
+  opacity: 1;
+  color: #d32f2f;
+}
+
+.academic .noun { background: var(--color-noun); }
+.academic .verb { background: var(--color-verb); }
+.academic .adjective { background: var(--color-adjective); }
+.academic .adverb { background: var(--color-adverb); }
+.academic .pronoun { background: var(--color-pronoun); }
+.academic .preposition { background: var(--color-preposition); }
+.academic .unknown { background: var(--color-unknown); }
+.academic .interjection { background: var(--color-interjection); color: #fff; }
+.academic .conjunction { background: var(--color-conjunction); color: #fff; }
+
+.academic .article {
+  background: var(--color-article-bg);
+  color: var(--color-article-text);
+}
+
+.academic .verb-structure {
+  background: var(--color-verb-structure);
+  color: var(--color-verb-structure-text);
+}
+
+.academic .phrasal {
+  background: var(--color-phrasal) !important;
+  border: 2px dashed #222 !important;
+  color: #000 !important;
+}
+
+.academic .modal {
+  background: var(--color-modal);
+}
+
+#preview {
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px dashed #aaa;
+  width: 60%;
+  min-height: 80px;
+}
+
+#legend {
+  position: fixed;
+  right: 20px;
+  top: 40px;
+  width: 270px;
+  background: var(--bg-section);
+  padding: 18px 16px 16px 16px;
+  border-radius: 12px;
+  border: 2.5px solid var(--link-color);
+  box-shadow: 0 6px 24px var(--shadow-color);
+  color: var(--text-primary);
+  z-index: 1002;
+  font-size: 1rem;
+}
+
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  margin-bottom: 10px;
+  background: transparent;
+  border-radius: 4px;
+  padding: 2px 2px 2px 0;
+  color: #111;
+  font-weight: 500;
+  box-shadow: none;
+  letter-spacing: 0.01em;
+  text-shadow: none;
+}
+
+#colorGuideBar .legend-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: row;
+  gap: 6px;
+  margin-bottom: 0;
+  padding: 0;
+  white-space: nowrap;
+  font-size: 0.95rem;
+  color: #333;
+  text-align: left;
+}
+
+  .legend-item input[type="checkbox"] {
+    margin-left: 0;
+    margin-right: 7px;
+    width: 16px;
+    height: 16px;
+    accent-color: transparent;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    outline: none;
+    display: inline-block;
+    vertical-align: middle;
+    position: relative;
+  }
+  .legend-item input[type="checkbox"]:checked::after {
+    content: none;
+    display: none;
+  }
+
+.color-box {
+  width: 18px;
+  height: 18px;
+  border-radius: 3px;
+  margin-right: 8px;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1.5px #23272f;
+}
+
+/* Dark Mode Adjustments */
+body.dark-mode #headerSection {
+  background: #1a3a52 !important;
+  border-color: #2d5a7b !important;
+  color: #c9d1d9;
+}
+
+body.dark-mode .legend-item {
+  color: white;
+}
+
+body.dark-mode #colorGuideBar .legend-item {
+  color: white;
+}
+
+/* Estilos consistentes para todos los inputs del item 2 en modo oscuro */
+body.dark-mode #v_word,
+body.dark-mode #v_type,
+body.dark-mode #v_meaning,
+body.dark-mode #v_origin,
+body.dark-mode #v_examples {
+  background: var(--input-bg) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--input-border) !important;
+}
+
+/* Estilos consistentes para todos los inputs del item 3 en modo oscuro */
+body.dark-mode #p_phrase,
+body.dark-mode #p_example,
+body.dark-mode #p_meaning,
+body.dark-mode #p_context {
+  background: var(--input-bg) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--input-border) !important;
+}
+
+/* Estilos consistentes para todos los inputs del item 6 en modo oscuro */
+body.dark-mode #m_modal,
+body.dark-mode #m_example,
+body.dark-mode #m_meaning,
+body.dark-mode #m_context {
+  background: var(--input-bg) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--input-border) !important;
+}
+
+/* Estilos consistentes para todos los inputs del item 7 en modo oscuro */
+body.dark-mode #t_present,
+body.dark-mode #t_past,
+body.dark-mode #t_participle {
+  background: var(--input-bg) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--input-border) !important;
+}
+
+/* Guía y recomendaciones en modo oscuro */
+body.dark-mode #guideSection {
+  background: #11161d !important;
+  border-color: #2c3440 !important;
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode #guideSection h2,
+body.dark-mode #guideSection .mini,
+body.dark-mode #guideSection summary,
+body.dark-mode #guideSection li,
+body.dark-mode #guideSection p,
+body.dark-mode #guideSection b,
+body.dark-mode #guideSection i {
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode #guideSection code {
+  background: #0d1117;
+  color: #c9d1d9;
+  padding: 1px 4px;
+  border-radius: 4px;
+}
+/* Estilos para Word Family (Item 9) con soporte para dark mode */
+.wf-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  gap: 12px;
+  align-items: center;
+  padding: 15px;
+  background: var(--bg-preview);
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.wf-root-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100%;
+  padding: 15px;
+  border-radius: 6px;
+  gap: 12px;
+}
+
+.wf-root-value {
+  font-size: 1.6em;
+  font-weight: bold;
+  color: var(--text-primary);
+  text-align: center;
+  word-break: break-word;
+  line-height: 1.2;
+}
+
+.wf-arrow {
+  font-size: 2.5em;
+  color: #0b5fff;
+  font-weight: bold;
+  margin-right: auto;
+}
+
+.wf-column {
+  border: 2px solid;
+  padding: 10px;
+  border-radius: 6px;
+  background: var(--bg-section);
+}
+
+.wf-column-label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  font-size: 0.95em;
+}
+
+.wf-column-word {
+  font-size: 1.4em;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.wf-column-context {
+  font-size: 0.85em;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.wf-column-meaning {
+  font-size: 0.85em;
+  color: var(--text-secondary);
+  margin-top: 4px;
+  font-style: italic;
+}
+
+.wf-example {
+  grid-column: 1 / -1;
+  margin-top: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background: var(--bg-section);
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.wf-example-label {
+  font-weight: 600;
+  color: #678dd3;
+}/*#0b5fff*/
+
+.wf-highlight {
+  background-color: #FFD700;
+  color: #000;
+  font-weight: bold;
+  padding: 1px 3px;
+  border-radius: 2px;
+}
+
+/* Modal de Borradores */
+#draftModal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+}
+
+#draftModal.active {
+  display: flex;
+}
+
+.draft-modal-content {
+  background: var(--bg-section);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+.draft-modal-content h3 {
+  margin: 0 0 16px 0;
+  color: var(--text-primary);
+  font-size: 1.25rem;
+}
+
+.draft-item {
+  background: var(--bg-preview);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.draft-item:hover {
+  background: var(--bg-section);
+  border-color: var(--link-color);
+}
+
+.draft-item-info {
+  flex-grow: 1;
+}
+
+.draft-item-title {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.draft-item-meta {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.draft-item-buttons {
+  display: flex;
+  gap: 6px;
+  margin-left: 12px;
+}
+
+.draft-item-buttons button {
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  margin-top: 0;
+}
+
+.draft-modal-close {
+  text-align: right;
+  margin-top: 16px;
+}
+
+.draft-modal-close button {
+  margin-top: 0;
+}
+
+.draft-empty {
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 24px;
+  font-style: italic;
+}
+
+body.dark-mode .draft-modal-content {
+  background: var(--bg-section);
+  border-color: var(--border-color);
+}

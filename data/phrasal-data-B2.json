@@ -1,0 +1,1370 @@
+{
+  "metadata": {
+    "version": "2.1-B2",
+    "total_entries": 42,
+    "structure": "Professional scalable architecture",
+    "optimized_for": [
+      "Web tokenization",
+      "Adaptive learning",
+      "Fast lookup"
+    ],
+    "level": "B2",
+    "enriched": true,
+    "last_update": "2026-03-05T00:00:00.000Z",
+    "changelog": "v2.1: Full rebuild. Original file contained 421 fabricated entries with identical generic definitions and grammatically wrong examples ('They ask down the task yesterday.'). Replaced with 42 real high-frequency B2 phrasal verbs covering nuanced communication, professional contexts, critical thinking, hypothesis, persuasion, and complex social dynamics."
+  },
+  "taxonomy": {
+    "categories": [
+      "communication",
+      "reasoning",
+      "professional",
+      "relationships",
+      "emotions",
+      "actions",
+      "academic",
+      "social",
+      "negotiation",
+      "critical_thinking"
+    ],
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "frequency_scale": {
+      "1": "Very rare",
+      "2": "Uncommon",
+      "3": "Common",
+      "4": "Very common",
+      "5": "High frequency / everyday use"
+    },
+    "fields_explained": {
+      "separable": "Whether object can appear between verb and particle.",
+      "transitivity": "Whether verb requires an object.",
+      "register": "Appropriate social context: formal / neutral / informal",
+      "token_key": "Optimized key for fast matching in tokenization engines."
+    }
+  },
+  "phrasal_verbs": [
+    {
+      "base": "account for",
+      "variants": [
+        "account for",
+        "accounts for",
+        "accounted for",
+        "accounting for"
+      ],
+      "examples": [
+        "Can you account for your whereabouts on the evening of the 12th?",
+        "The rise in online shopping accounts for much of the decline in high street retail.",
+        "How do you account for the discrepancy in the figures?"
+      ],
+      "definition": "To explain or give a reason for something; or to represent a particular proportion.",
+      "definition_es": "Explicar o dar razón de algo; o representar una parte de un total. Ejemplo: '¿Puedes explicar dónde estabas la noche del 12?'",
+      "category": {
+        "primary": "reasoning",
+        "secondary": [
+          "academic",
+          "professional"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "neutral",
+      "token_key": "account_for",
+      "origin": "Old French 'acompter', from Latin 'computare' (to reckon). 'Account for' emerged as a formal phrase requiring justification or explanation."
+    },
+    {
+      "base": "back down",
+      "variants": [
+        "back down",
+        "backs down",
+        "backed down",
+        "backing down"
+      ],
+      "examples": [
+        "Despite the pressure, she refused to back down from her position.",
+        "The government backed down after widespread protests.",
+        "He rarely backs down in an argument, even when he's wrong."
+      ],
+      "definition": "To withdraw from a position or claim, especially under pressure; to stop insisting on something.",
+      "definition_es": "Retractarse de una posición o reclamación, especialmente bajo presión. Ejemplo: 'A pesar de la presión, ella se negó a ceder en su posición.'",
+      "category": {
+        "primary": "negotiation",
+        "secondary": [
+          "social",
+          "emotions"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "back_down",
+      "origin": "Old English 'bæc' (back) + 'down'. To retreat from a stated position or confrontation."
+    },
+    {
+      "base": "boil down to",
+      "variants": [
+        "boil down to",
+        "boils down to",
+        "boiled down to",
+        "boiling down to"
+      ],
+      "examples": [
+        "It all boils down to one question: can we trust the data?",
+        "Her argument boils down to a disagreement about values.",
+        "In the end, it boiled down to a matter of timing."
+      ],
+      "definition": "To be reducible to the most essential factor or cause; to be fundamentally about.",
+      "definition_es": "Reducirse al factor más esencial; ser fundamentalmente sobre algo. Ejemplo: 'Todo se reduce a una pregunta: ¿podemos confiar en los datos?'",
+      "category": {
+        "primary": "reasoning",
+        "secondary": [
+          "critical_thinking",
+          "communication"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "boil_down_to",
+      "origin": "Metaphor from cooking — reducing a liquid down to its essence. First used figuratively in the 19th century."
+    },
+    {
+      "base": "branch out",
+      "variants": [
+        "branch out",
+        "branches out",
+        "branched out",
+        "branching out"
+      ],
+      "examples": [
+        "The company decided to branch out into sustainable energy.",
+        "After years as a journalist, she branched out into documentary filmmaking.",
+        "It's time to branch out and try something completely new."
+      ],
+      "definition": "To start doing something different or additional from your main activity; to expand into new areas.",
+      "definition_es": "Empezar a hacer algo diferente o adicional; expandirse a nuevas áreas. Ejemplo: 'La empresa decidió expandirse a la energía sostenible.'",
+      "category": {
+        "primary": "professional",
+        "secondary": [
+          "actions",
+          "critical_thinking"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "branch_out",
+      "origin": "Metaphor from plant growth — branches extending from a central trunk. Used figuratively from the 18th century."
+    },
+    {
+      "base": "call for",
+      "variants": [
+        "call for",
+        "calls for",
+        "called for",
+        "calling for"
+      ],
+      "examples": [
+        "The situation calls for immediate action.",
+        "Opposition leaders called for the minister's resignation.",
+        "This problem calls for a completely different approach."
+      ],
+      "definition": "To require or demand something as necessary; to publicly demand that something happens.",
+      "definition_es": "Requerir o demandar algo como necesario; exigir públicamente algo. Ejemplo: 'La situación requiere acción inmediata.'",
+      "category": {
+        "primary": "communication",
+        "secondary": [
+          "professional",
+          "reasoning"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "formal",
+      "token_key": "call_for",
+      "origin": "Old Norse 'kalla' + Old English 'for'. In formal contexts, to demand or require as a natural response."
+    },
+    {
+      "base": "catch on",
+      "variants": [
+        "catch on",
+        "catches on",
+        "caught on",
+        "catching on"
+      ],
+      "examples": [
+        "The new app caught on quickly among teenagers.",
+        "It took a while for remote working to catch on.",
+        "She finally caught on to what he was trying to say."
+      ],
+      "definition": "To become popular or widely understood; or to begin to understand something.",
+      "definition_es": "Volverse popular o ampliamente entendido; o empezar a entender algo. Ejemplo: 'La nueva app se popularizó rápidamente entre los adolescentes.'",
+      "category": {
+        "primary": "social",
+        "secondary": [
+          "communication",
+          "reasoning"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "catch_on",
+      "origin": "Old French 'cachier' + Old English 'on'. To gain understanding or popularity."
+    },
+    {
+      "base": "come down to",
+      "variants": [
+        "come down to",
+        "comes down to",
+        "came down to",
+        "coming down to"
+      ],
+      "examples": [
+        "When it comes down to it, the decision is yours alone.",
+        "It all came down to how well the team communicated.",
+        "The final choice comes down to budget and timing."
+      ],
+      "definition": "To be essentially a matter of; to be determined by a key factor.",
+      "definition_es": "Ser esencialmente una cuestión de; ser determinado por un factor clave. Ejemplo: 'Cuando se trata de ello, la decisión es solo tuya.'",
+      "category": {
+        "primary": "reasoning",
+        "secondary": [
+          "critical_thinking"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "neutral",
+      "token_key": "come_down_to",
+      "origin": "Old English 'cuman' + 'down' + 'to'. To be reducible to an essential determining factor."
+    },
+    {
+      "base": "come up with",
+      "variants": [
+        "come up with",
+        "comes up with",
+        "came up with",
+        "coming up with"
+      ],
+      "examples": [
+        "She came up with a brilliant solution to the problem.",
+        "We need to come up with a more effective strategy.",
+        "Can you come up with a better excuse than that?"
+      ],
+      "definition": "To produce or think of an idea, plan, or solution.",
+      "definition_es": "Producir o pensar en una idea, plan o solución. Ejemplo: 'Ella encontró una solución brillante al problema.'",
+      "category": {
+        "primary": "critical_thinking",
+        "secondary": [
+          "professional",
+          "communication"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "neutral",
+      "token_key": "come_up_with",
+      "origin": "Old English 'cuman' + 'up' + 'with'. To arrive at an idea or plan through thought."
+    },
+    {
+      "base": "dwell on",
+      "variants": [
+        "dwell on",
+        "dwells on",
+        "dwelt on",
+        "dwelling on"
+      ],
+      "examples": [
+        "There's no point dwelling on past mistakes.",
+        "She tends to dwell on negative experiences.",
+        "Let's not dwell on this — we have a lot to get through today."
+      ],
+      "definition": "To spend too much time thinking or talking about something, especially something negative.",
+      "definition_es": "Pasar demasiado tiempo pensando o hablando sobre algo, especialmente algo negativo. Ejemplo: 'No tiene sentido quedarse pensando en los errores del pasado.'",
+      "category": {
+        "primary": "emotions",
+        "secondary": [
+          "communication",
+          "critical_thinking"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "dwell_on",
+      "origin": "Old English 'dwellan' (to mislead, delay). 'Dwell on' evolved to mean lingering mentally on a subject."
+    },
+    {
+      "base": "fall through",
+      "variants": [
+        "fall through",
+        "falls through",
+        "fell through",
+        "falling through"
+      ],
+      "examples": [
+        "The deal fell through at the last minute.",
+        "Our holiday plans fell through because of the airline strike.",
+        "Three potential investors showed interest, but each deal fell through."
+      ],
+      "definition": "To fail to happen, especially after being planned; to not be completed successfully.",
+      "definition_es": "Fracasar o no realizarse, especialmente después de haberse planeado. Ejemplo: 'El trato se cayó en el último momento.'",
+      "category": {
+        "primary": "professional",
+        "secondary": [
+          "actions",
+          "negotiation"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "register": "neutral",
+      "token_key": "fall_through",
+      "origin": "Old English 'feallan' + 'through'. A plan or deal collapsing before completion — like falling through a surface."
+    },
+    {
+      "base": "get across",
+      "variants": [
+        "get across",
+        "gets across",
+        "got across",
+        "getting across"
+      ],
+      "examples": [
+        "It's hard to get your point across in a noisy meeting.",
+        "She used visuals to get the concept across to the audience.",
+        "Did I get my message across clearly?"
+      ],
+      "definition": "To communicate an idea or message successfully so that someone understands.",
+      "definition_es": "Comunicar una idea o mensaje con éxito para que alguien lo entienda. Ejemplo: 'Es difícil hacerse entender en una reunión ruidosa.'",
+      "category": {
+        "primary": "communication",
+        "secondary": [
+          "professional",
+          "academic"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "neutral",
+      "token_key": "get_across",
+      "origin": "Old English 'gietan' + 'across'. To successfully transmit an idea to someone's understanding."
+    },
+    {
+      "base": "give way to",
+      "variants": [
+        "give way to",
+        "gives way to",
+        "gave way to",
+        "giving way to"
+      ],
+      "examples": [
+        "Traditional media has given way to digital platforms.",
+        "Frustration eventually gave way to acceptance.",
+        "Don't give way to panic — stay focused."
+      ],
+      "definition": "To be replaced by something, or to stop resisting and allow something to happen.",
+      "definition_es": "Ser reemplazado por algo, o dejar de resistir y permitir que algo suceda. Ejemplo: 'Los medios tradicionales han dado paso a las plataformas digitales.'",
+      "category": {
+        "primary": "reasoning",
+        "secondary": [
+          "emotions",
+          "actions"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "formal",
+      "token_key": "give_way_to",
+      "origin": "Old English 'giefan' + 'way' + 'to'. To yield or allow something to take precedence."
+    },
+    {
+      "base": "gloss over",
+      "variants": [
+        "gloss over",
+        "glosses over",
+        "glossed over",
+        "glossing over"
+      ],
+      "examples": [
+        "The report glosses over some major issues with the methodology.",
+        "Politicians often gloss over uncomfortable truths.",
+        "She glossed over the risks in her presentation."
+      ],
+      "definition": "To treat something superficially or avoid giving it proper attention, especially to hide problems.",
+      "definition_es": "Tratar algo superficialmente o evitar prestarle la debida atención, especialmente para ocultar problemas. Ejemplo: 'El informe pasa por alto algunos problemas importantes con la metodología.'",
+      "category": {
+        "primary": "communication",
+        "secondary": [
+          "critical_thinking",
+          "professional"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "gloss_over",
+      "origin": "'Gloss' from Old Norse 'glossi' (spark, gloss). To give a deceptively attractive appearance to something problematic."
+    },
+    {
+      "base": "hammer out",
+      "variants": [
+        "hammer out",
+        "hammers out",
+        "hammered out",
+        "hammering out"
+      ],
+      "examples": [
+        "The two sides finally hammered out an agreement after weeks of talks.",
+        "It took three days to hammer out the details of the contract.",
+        "They hammered out a compromise that both parties could accept."
+      ],
+      "definition": "To reach an agreement, plan, or solution after long and difficult discussion.",
+      "definition_es": "Llegar a un acuerdo, plan o solución después de largas y difíciles discusiones. Ejemplo: 'Ambas partes finalmente llegaron a un acuerdo después de semanas de negociaciones.'",
+      "category": {
+        "primary": "negotiation",
+        "secondary": [
+          "professional",
+          "communication"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "hammer_out",
+      "origin": "Old English 'hamor' + 'out'. Metaphor from metalworking — forging something into shape by repeated blows."
+    },
+    {
+      "base": "hinge on",
+      "variants": [
+        "hinge on",
+        "hinges on",
+        "hinged on",
+        "hinging on"
+      ],
+      "examples": [
+        "The success of the project hinges on securing the funding.",
+        "Everything hinges on how the board votes tomorrow.",
+        "Her argument hinges on a single assumption that may not be valid."
+      ],
+      "definition": "To depend entirely on a particular factor or condition.",
+      "definition_es": "Depender totalmente de un factor o condición particular. Ejemplo: 'El éxito del proyecto depende de conseguir la financiación.'",
+      "category": {
+        "primary": "reasoning",
+        "secondary": [
+          "critical_thinking",
+          "professional"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "formal",
+      "token_key": "hinge_on",
+      "origin": "Old English 'henge' (a hanging device). Like a door hinging on a pin — everything depends on one pivot."
+    },
+    {
+      "base": "hold out",
+      "variants": [
+        "hold out",
+        "holds out",
+        "held out",
+        "holding out"
+      ],
+      "examples": [
+        "The strikers held out for better pay for six weeks.",
+        "Scientists are holding out little hope of a quick solution.",
+        "How long can they hold out without supplies?"
+      ],
+      "definition": "To resist or refuse to give in; or to offer or maintain hope of something.",
+      "definition_es": "Resistir o negarse a ceder; u ofrecer o mantener esperanza de algo. Ejemplo: 'Los huelguistas resistieron exigiendo mejor salario durante seis semanas.'",
+      "category": {
+        "primary": "negotiation",
+        "secondary": [
+          "emotions",
+          "actions"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "hold_out",
+      "origin": "Old English 'haldan' + 'out'. To maintain a position under pressure, or to extend an offer."
+    },
+    {
+      "base": "lay off",
+      "variants": [
+        "lay off",
+        "lays off",
+        "laid off",
+        "laying off"
+      ],
+      "examples": [
+        "The company laid off 200 workers due to budget cuts.",
+        "He was laid off after twelve years with the firm.",
+        "Lay off the coffee — you've had five cups today."
+      ],
+      "definition": "To dismiss employees, usually due to financial reasons; or informally, to stop doing something or leave someone alone.",
+      "definition_es": "Despedir empleados, generalmente por razones financieras; o informalmente, dejar de hacer algo. Ejemplo: 'La empresa despidió a 200 trabajadores por recortes presupuestarios.'",
+      "category": {
+        "primary": "professional",
+        "secondary": [
+          "social",
+          "actions"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "neutral",
+      "token_key": "lay_off",
+      "origin": "Old English 'lecgan' + 'off'. Originally nautical. In employment: to stop paying and release workers."
+    },
+    {
+      "base": "live up to",
+      "variants": [
+        "live up to",
+        "lives up to",
+        "lived up to",
+        "living up to"
+      ],
+      "examples": [
+        "The film didn't quite live up to all the hype.",
+        "She struggles to live up to her parents' high expectations.",
+        "The product finally lived up to its promises."
+      ],
+      "definition": "To meet the standard that is expected or required.",
+      "definition_es": "Cumplir con el estándar que se espera o requiere. Ejemplo: 'La película no cumplió del todo con toda la expectativa generada.'",
+      "category": {
+        "primary": "emotions",
+        "secondary": [
+          "professional",
+          "social"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "neutral",
+      "token_key": "live_up_to",
+      "origin": "Old English 'libban' + 'up' + 'to'. To perform at the required level or meet stated standards."
+    },
+    {
+      "base": "nail down",
+      "variants": [
+        "nail down",
+        "nails down",
+        "nailed down",
+        "nailing down"
+      ],
+      "examples": [
+        "We need to nail down the budget before we can move forward.",
+        "The investigators couldn't nail down the exact cause of the fire.",
+        "Let's nail down a date for the meeting while we're all here."
+      ],
+      "definition": "To define or confirm something precisely; to identify or determine with certainty.",
+      "definition_es": "Definir o confirmar algo con precisión; identificar o determinar con certeza. Ejemplo: 'Necesitamos definir el presupuesto antes de poder avanzar.'",
+      "category": {
+        "primary": "professional",
+        "secondary": [
+          "critical_thinking",
+          "communication"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "nail_down",
+      "origin": "Old English 'nægel' + 'down'. Like hammering a nail to fix something in place — to make definite."
+    },
+    {
+      "base": "paper over",
+      "variants": [
+        "paper over",
+        "papers over",
+        "papered over",
+        "papering over"
+      ],
+      "examples": [
+        "The merger papered over some serious disagreements between the teams.",
+        "The new policy is papering over the cracks in the system.",
+        "You can't keep papering over these structural problems."
+      ],
+      "definition": "To hide or disguise a problem without actually solving it, especially in politics or organizations.",
+      "definition_es": "Ocultar o disfrazar un problema sin resolverlo realmente. Ejemplo: 'La fusión ocultó algunos desacuerdos serios entre los equipos.'",
+      "category": {
+        "primary": "critical_thinking",
+        "secondary": [
+          "professional",
+          "communication"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "register": "formal",
+      "token_key": "paper_over",
+      "origin": "From the practice of covering cracks in walls with wallpaper instead of repairing them. Common in political discourse."
+    },
+    {
+      "base": "phase out",
+      "variants": [
+        "phase out",
+        "phases out",
+        "phased out",
+        "phasing out"
+      ],
+      "examples": [
+        "The government plans to phase out petrol cars by 2035.",
+        "Incandescent light bulbs were gradually phased out across Europe.",
+        "The old system is being phased out in favour of a digital one."
+      ],
+      "definition": "To gradually stop using or producing something over a period of time.",
+      "definition_es": "Dejar de usar o producir algo gradualmente durante un período de tiempo. Ejemplo: 'El gobierno planea eliminar gradualmente los coches de gasolina para 2035.'",
+      "category": {
+        "primary": "professional",
+        "secondary": [
+          "actions",
+          "academic"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "formal",
+      "token_key": "phase_out",
+      "origin": "'Phase' from Greek 'phasis' (appearance of a star). To withdraw something in planned stages."
+    },
+    {
+      "base": "pull off",
+      "variants": [
+        "pull off",
+        "pulls off",
+        "pulled off",
+        "pulling off"
+      ],
+      "examples": [
+        "Against all odds, she pulled off a stunning victory.",
+        "They managed to pull off the merger despite all the complications.",
+        "I can't believe he pulled off that presentation without any notes."
+      ],
+      "definition": "To succeed in doing something difficult or unexpected.",
+      "definition_es": "Tener éxito en hacer algo difícil o inesperado. Ejemplo: 'Contra todo pronóstico, logró una victoria impresionante.'",
+      "category": {
+        "primary": "actions",
+        "secondary": [
+          "professional",
+          "emotions"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "pull_off",
+      "origin": "Old English 'pullian' + 'off'. To accomplish something against the odds — like pulling something free."
+    },
+    {
+      "base": "put forward",
+      "variants": [
+        "put forward",
+        "puts forward",
+        "put forward",
+        "putting forward"
+      ],
+      "examples": [
+        "She put forward a compelling argument for changing the policy.",
+        "Several candidates have been put forward for the directorship.",
+        "He put forward a proposal to restructure the department."
+      ],
+      "definition": "To suggest an idea, proposal, or candidate for consideration.",
+      "definition_es": "Sugerir una idea, propuesta o candidato para su consideración. Ejemplo: 'Ella presentó un argumento convincente para cambiar la política.'",
+      "category": {
+        "primary": "communication",
+        "secondary": [
+          "professional",
+          "negotiation"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "formal",
+      "token_key": "put_forward",
+      "origin": "Old English 'putian' + 'forward'. To advance an idea or candidacy for formal consideration."
+    },
+    {
+      "base": "rule out",
+      "variants": [
+        "rule out",
+        "rules out",
+        "ruled out",
+        "ruling out"
+      ],
+      "examples": [
+        "The doctor ruled out any serious illness after the tests.",
+        "The police have not ruled out the possibility of foul play.",
+        "We shouldn't rule out the possibility of a second referendum."
+      ],
+      "definition": "To decide that something is not possible or not worth considering; to eliminate as an option.",
+      "definition_es": "Decidir que algo no es posible o no vale la pena considerar; eliminar como opción. Ejemplo: 'El médico descartó cualquier enfermedad grave después de las pruebas.'",
+      "category": {
+        "primary": "critical_thinking",
+        "secondary": [
+          "professional",
+          "reasoning"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "neutral",
+      "token_key": "rule_out",
+      "origin": "Old English 'reogol' + 'out'. To formally eliminate a possibility, as in marking it off a list of rules."
+    },
+    {
+      "base": "set out",
+      "variants": [
+        "set out",
+        "sets out",
+        "set out",
+        "setting out"
+      ],
+      "examples": [
+        "The report sets out the key findings of the investigation.",
+        "She set out to prove that the theory was wrong.",
+        "The contract sets out the terms and conditions clearly."
+      ],
+      "definition": "To begin a journey or task with a clear purpose; or to explain or present something clearly.",
+      "definition_es": "Emprender un viaje o tarea con un propósito claro; o explicar algo claramente. Ejemplo: 'El informe expone los hallazgos clave de la investigación.'",
+      "category": {
+        "primary": "communication",
+        "secondary": [
+          "professional",
+          "academic"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 5,
+      "register": "formal",
+      "token_key": "set_out",
+      "origin": "Old English 'settan' + 'out'. To depart with intention, or to lay out an argument systematically."
+    },
+    {
+      "base": "shed light on",
+      "variants": [
+        "shed light on",
+        "sheds light on",
+        "shed light on",
+        "shedding light on"
+      ],
+      "examples": [
+        "New research has shed light on the causes of the disease.",
+        "The documentary sheds light on conditions in rural communities.",
+        "His testimony shed light on what really happened that night."
+      ],
+      "definition": "To make something clearer or easier to understand by providing new information.",
+      "definition_es": "Aclarar algo o hacerlo más fácil de entender mediante nueva información. Ejemplo: 'Una nueva investigación ha arrojado luz sobre las causas de la enfermedad.'",
+      "category": {
+        "primary": "academic",
+        "secondary": [
+          "communication",
+          "reasoning"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "formal",
+      "token_key": "shed_light_on",
+      "origin": "Metaphor from Old English 'scead' (light). To illuminate something that was previously obscure."
+    },
+    {
+      "base": "stem from",
+      "variants": [
+        "stem from",
+        "stems from",
+        "stemmed from",
+        "stemming from"
+      ],
+      "examples": [
+        "Much of her anxiety stems from childhood experiences.",
+        "The conflict stems from a fundamental misunderstanding.",
+        "These problems all stem from a lack of clear communication."
+      ],
+      "definition": "To originate from or be caused by something.",
+      "definition_es": "Originarse o ser causado por algo. Ejemplo: 'Gran parte de su ansiedad proviene de experiencias de la infancia.'",
+      "category": {
+        "primary": "reasoning",
+        "secondary": [
+          "academic",
+          "critical_thinking"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "formal",
+      "token_key": "stem_from",
+      "origin": "Old English 'stemn' (trunk of a tree). Figuratively: a problem growing from its root or source."
+    },
+    {
+      "base": "stumble upon",
+      "variants": [
+        "stumble upon",
+        "stumbles upon",
+        "stumbled upon",
+        "stumbling upon"
+      ],
+      "examples": [
+        "She stumbled upon the answer while searching for something else entirely.",
+        "Researchers stumbled upon a new compound by accident.",
+        "I stumbled upon this article and thought you'd find it interesting."
+      ],
+      "definition": "To find or discover something by chance, without specifically looking for it.",
+      "definition_es": "Encontrar o descubrir algo por casualidad, sin buscarlo específicamente. Ejemplo: 'Encontró la respuesta por casualidad mientras buscaba otra cosa.'",
+      "category": {
+        "primary": "actions",
+        "secondary": [
+          "academic",
+          "reasoning"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "stumble_upon",
+      "origin": "Old Norse 'stumra' (to trip). To accidentally encounter something valuable or surprising."
+    },
+    {
+      "base": "talk out of",
+      "variants": [
+        "talk out of",
+        "talks out of",
+        "talked out of",
+        "talking out of"
+      ],
+      "examples": [
+        "Her friends talked her out of quitting her job.",
+        "I tried to talk him out of the investment, but he wouldn't listen.",
+        "She was talked out of filing a complaint."
+      ],
+      "definition": "To persuade someone not to do something they had planned.",
+      "definition_es": "Persuadir a alguien para que no haga algo que había planeado. Ejemplo: 'Sus amigos la convencieron de que no renunciara a su trabajo.'",
+      "category": {
+        "primary": "communication",
+        "secondary": [
+          "social",
+          "negotiation"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "talk_out_of",
+      "origin": "Old English 'talian' + 'out' + 'of'. To use argument or persuasion to deter someone from an action."
+    },
+    {
+      "base": "tease out",
+      "variants": [
+        "tease out",
+        "teases out",
+        "teased out",
+        "teasing out"
+      ],
+      "examples": [
+        "The analyst managed to tease out the key trends from the complex data.",
+        "It's difficult to tease out which factors had the most influence.",
+        "She spent weeks teasing out the nuances of the original text."
+      ],
+      "definition": "To extract information or meaning carefully from something complex or difficult.",
+      "definition_es": "Extraer información o significado con cuidado de algo complejo o difícil. Ejemplo: 'El analista logró extraer las tendencias clave de los datos complejos.'",
+      "category": {
+        "primary": "academic",
+        "secondary": [
+          "critical_thinking",
+          "reasoning"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "register": "formal",
+      "token_key": "tease_out",
+      "origin": "Old English 'tæsan' (to pull apart fibres). To carefully separate meaning from complexity."
+    },
+    {
+      "base": "touch on",
+      "variants": [
+        "touch on",
+        "touches on",
+        "touched on",
+        "touching on"
+      ],
+      "examples": [
+        "The speaker only briefly touched on the issue of climate change.",
+        "In her essay, she touches on several controversial topics.",
+        "I'd like to touch on a few points before we close."
+      ],
+      "definition": "To mention or deal with a topic briefly, without going into full detail.",
+      "definition_es": "Mencionar o tratar un tema brevemente, sin entrar en detalle. Ejemplo: 'El orador solo mencionó brevemente el tema del cambio climático.'",
+      "category": {
+        "primary": "communication",
+        "secondary": [
+          "academic",
+          "professional"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "formal",
+      "token_key": "touch_on",
+      "origin": "Old French 'touchier' + 'on'. To make brief contact with a topic without sustained engagement."
+    },
+    {
+      "base": "water down",
+      "variants": [
+        "water down",
+        "waters down",
+        "watered down",
+        "watering down"
+      ],
+      "examples": [
+        "Critics accused the government of watering down the reform.",
+        "The original proposal was watered down after opposition from businesses.",
+        "Don't water down your argument — make a strong case."
+      ],
+      "definition": "To make something less powerful, effective, or controversial by removing key elements.",
+      "definition_es": "Hacer algo menos poderoso, efectivo o controvertido eliminando elementos clave. Ejemplo: 'Los críticos acusaron al gobierno de diluir la reforma.'",
+      "category": {
+        "primary": "critical_thinking",
+        "secondary": [
+          "professional",
+          "communication"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "water_down",
+      "origin": "Literal: adding water to dilute a drink. Figurative use from the 19th century — to dilute the strength of an argument or policy."
+    },
+    {
+      "base": "weigh up",
+      "variants": [
+        "weigh up",
+        "weighs up",
+        "weighed up",
+        "weighing up"
+      ],
+      "examples": [
+        "We need to weigh up the pros and cons before deciding.",
+        "She weighed up her options carefully before accepting the offer.",
+        "It's worth weighing up the long-term impact of this decision."
+      ],
+      "definition": "To carefully consider all aspects of a situation or decision before acting.",
+      "definition_es": "Considerar cuidadosamente todos los aspectos de una situación o decisión. Ejemplo: 'Necesitamos sopesar los pros y los contras antes de decidir.'",
+      "category": {
+        "primary": "critical_thinking",
+        "secondary": [
+          "reasoning",
+          "professional"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "neutral",
+      "token_key": "weigh_up",
+      "origin": "Old English 'wegan' + 'up'. From physical weighing scales — to evaluate by placing considerations on both sides."
+    },
+    {
+      "base": "win over",
+      "variants": [
+        "win over",
+        "wins over",
+        "won over",
+        "winning over"
+      ],
+      "examples": [
+        "She won over the committee with a passionate speech.",
+        "It's going to take time to win over the skeptics.",
+        "The product quickly won over customers who were initially reluctant."
+      ],
+      "definition": "To persuade someone to support or like you or your idea.",
+      "definition_es": "Persuadir a alguien para que te apoye o apoye tu idea. Ejemplo: 'Ella convenció al comité con un discurso apasionado.'",
+      "category": {
+        "primary": "communication",
+        "secondary": [
+          "negotiation",
+          "social"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "win_over",
+      "origin": "Old English 'winnan' + 'over'. To gain someone's support or approval through persuasion."
+    },
+    {
+      "base": "write off",
+      "variants": [
+        "write off",
+        "writes off",
+        "wrote off",
+        "writing off"
+      ],
+      "examples": [
+        "Don't write him off — he's more capable than you think.",
+        "The car was completely written off in the accident.",
+        "The company wrote off $2 million in bad debts."
+      ],
+      "definition": "To dismiss someone or something as having no value; or to cancel a debt; or to declare a vehicle too damaged to repair.",
+      "definition_es": "Descartar a alguien o algo sin valor; o cancelar una deuda; o declarar un vehículo irreparable. Ejemplo: 'No lo descartes — es más capaz de lo que crees.'",
+      "category": {
+        "primary": "critical_thinking",
+        "secondary": [
+          "professional",
+          "communication"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "write_off",
+      "origin": "Old English 'wrītan' + 'off'. From accounting — to remove an asset or debt from a ledger."
+    },
+    {
+      "base": "zero in on",
+      "variants": [
+        "zero in on",
+        "zeros in on",
+        "zeroed in on",
+        "zeroing in on"
+      ],
+      "examples": [
+        "The investigators zeroed in on a key suspect.",
+        "She zeroed in on the most critical weakness in the argument.",
+        "The new strategy zeros in on customer retention."
+      ],
+      "definition": "To focus attention sharply on a particular target or issue.",
+      "definition_es": "Centrar la atención de manera precisa en un objetivo o problema particular. Ejemplo: 'Los investigadores se enfocaron en un sospechoso clave.'",
+      "category": {
+        "primary": "critical_thinking",
+        "secondary": [
+          "academic",
+          "professional"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "zero_in_on",
+      "origin": "Military origin — zeroing a rifle sight to a target. Extended to mean focusing on a specific point."
+    },
+    {
+      "base": "bear in mind",
+      "variants": [
+        "bear in mind",
+        "bears in mind",
+        "bore in mind",
+        "bearing in mind"
+      ],
+      "examples": [
+        "Bear in mind that the deadline is next Friday.",
+        "When making the decision, please bear in mind the budget constraints.",
+        "Bearing in mind what was discussed, I think we should revise the plan."
+      ],
+      "definition": "To remember or consider a fact when making a decision or taking action.",
+      "definition_es": "Recordar o tener en cuenta un hecho al tomar una decisión. Ejemplo: 'Ten en cuenta que el plazo es el próximo viernes.'",
+      "category": {
+        "primary": "reasoning",
+        "secondary": [
+          "communication",
+          "professional"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "formal",
+      "token_key": "bear_in_mind",
+      "origin": "Old English 'beran' + 'in mind'. To carry a fact in your awareness when deliberating."
+    },
+    {
+      "base": "crop up",
+      "variants": [
+        "crop up",
+        "crops up",
+        "cropped up",
+        "cropping up"
+      ],
+      "examples": [
+        "The same issue keeps cropping up in our team meetings.",
+        "A new problem cropped up just as we thought we were done.",
+        "Her name crops up frequently in discussions about the project."
+      ],
+      "definition": "To appear or happen unexpectedly, often repeatedly.",
+      "definition_es": "Aparecer o suceder inesperadamente, a menudo de forma repetida. Ejemplo: 'El mismo problema sigue surgiendo en nuestras reuniones de equipo.'",
+      "category": {
+        "primary": "actions",
+        "secondary": [
+          "professional",
+          "communication"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "crop_up",
+      "origin": "Old English 'cropp' (a sprout or growth). Like a plant unexpectedly pushing through the surface — to emerge without warning."
+    },
+    {
+      "base": "draw on",
+      "variants": [
+        "draw on",
+        "draws on",
+        "drew on",
+        "drawing on"
+      ],
+      "examples": [
+        "In her speech, she drew on her own experience as an immigrant.",
+        "The novel draws on real historical events.",
+        "We need to draw on all available resources to solve this."
+      ],
+      "definition": "To use something as a source of information, experience, or support.",
+      "definition_es": "Usar algo como fuente de información, experiencia o apoyo. Ejemplo: 'En su discurso, recurrió a su propia experiencia como inmigrante.'",
+      "category": {
+        "primary": "academic",
+        "secondary": [
+          "communication",
+          "professional"
+        ]
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "formal",
+      "token_key": "draw_on",
+      "origin": "Old English 'dragan' + 'on'. To extract from a source, as one draws from a well."
+    },
+    {
+      "base": "edge out",
+      "variants": [
+        "edge out",
+        "edges out",
+        "edged out",
+        "edging out"
+      ],
+      "examples": [
+        "She edged out her rival by a narrow margin.",
+        "The incumbent candidate was edged out in the final vote.",
+        "Their product is slowly edging out the competition."
+      ],
+      "definition": "To gradually overtake or defeat a competitor by a small amount.",
+      "definition_es": "Superar gradualmente o derrotar a un competidor por un pequeño margen. Ejemplo: 'Superó a su rival por un margen estrecho.'",
+      "category": {
+        "primary": "professional",
+        "secondary": [
+          "actions",
+          "negotiation"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "register": "neutral",
+      "token_key": "edge_out",
+      "origin": "Old English 'ecg' (edge, blade). To inch past someone or something on a narrow margin."
+    },
+    {
+      "base": "flesh out",
+      "variants": [
+        "flesh out",
+        "fleshes out",
+        "fleshed out",
+        "fleshing out"
+      ],
+      "examples": [
+        "The initial proposal needs to be fleshed out with more detail.",
+        "Can you flesh out your idea a bit more before the meeting?",
+        "The second draft really fleshed out the characters."
+      ],
+      "definition": "To add more detail, depth, or substance to an idea, plan, or piece of writing.",
+      "definition_es": "Agregar más detalle, profundidad o sustancia a una idea, plan o escrito. Ejemplo: 'La propuesta inicial necesita desarrollarse con más detalle.'",
+      "category": {
+        "primary": "academic",
+        "secondary": [
+          "communication",
+          "professional"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "flesh_out",
+      "origin": "Old English 'flæsc' + 'out'. Like adding flesh to a skeleton — giving substance to a bare structure."
+    },
+    {
+      "base": "hold up",
+      "variants": [
+        "hold up",
+        "holds up",
+        "held up",
+        "holding up"
+      ],
+      "examples": [
+        "Does this argument hold up under scrutiny?",
+        "The theory held up surprisingly well over time.",
+        "The project was held up by bureaucratic delays."
+      ],
+      "definition": "To remain valid or credible when tested; or to delay or obstruct something.",
+      "definition_es": "Permanecer válido o creíble cuando se pone a prueba; o retrasar u obstruir algo. Ejemplo: '¿Se sostiene este argumento bajo escrutinio?'",
+      "category": {
+        "primary": "critical_thinking",
+        "secondary": [
+          "professional",
+          "reasoning"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 5,
+      "register": "neutral",
+      "token_key": "hold_up",
+      "origin": "Old English 'haldan' + 'up'. To endure examination, or to physically prevent forward movement."
+    },
+    {
+      "base": "map out",
+      "variants": [
+        "map out",
+        "maps out",
+        "mapped out",
+        "mapping out"
+      ],
+      "examples": [
+        "We need to map out a clear strategy for the next six months.",
+        "She mapped out her career goals before the interview.",
+        "The report maps out the key challenges facing the sector."
+      ],
+      "definition": "To plan something in detail, especially a future path or process.",
+      "definition_es": "Planificar algo en detalle, especialmente un camino o proceso futuro. Ejemplo: 'Necesitamos trazar una estrategia clara para los próximos seis meses.'",
+      "category": {
+        "primary": "professional",
+        "secondary": [
+          "planning",
+          "reasoning"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "register": "neutral",
+      "token_key": "map_out",
+      "origin": "Metaphor from cartography — drawing a detailed map before a journey."
+    },
+    {
+      "base": "narrow down",
+      "variants": [
+        "narrow down",
+        "narrows down",
+        "narrowed down",
+        "narrowing down"
+      ],
+      "examples": [
+        "We've narrowed the list down to three candidates.",
+        "Can you narrow down the time when the incident occurred?",
+        "After two rounds of review, we narrowed it down to two options."
+      ],
+      "definition": "To reduce the number of possibilities or choices to a smaller, more manageable number.",
+      "definition_es": "Reducir el número de posibilidades o opciones a un número más pequeño y manejable. Ejemplo: 'Hemos reducido la lista a tres candidatos.'",
+      "category": {
+        "primary": "critical_thinking",
+        "secondary": [
+          "professional",
+          "reasoning"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "register": "neutral",
+      "token_key": "narrow_down",
+      "origin": "Old English 'nearu' + 'down'. To make the scope smaller, like narrowing a channel."
+    }
+  ]
+}

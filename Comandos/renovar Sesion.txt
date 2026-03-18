@@ -1,0 +1,3 @@
+taskkill /F /IM httpd.exe 2>$null; taskkill /F /IM node.exe 2>$null; Write-Host "Servidores detenidos"
+# Reinicia http-server con CORS habilitado para evitar problemas de acceso
+npx http-server . -p 8081 --cors

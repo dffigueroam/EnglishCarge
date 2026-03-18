@@ -1,0 +1,7 @@
+[
+  {"root": "justification", "noun": "justification", "verb": "justify", "adj": "justifiable", "adv": "justifiably"},
+  {"root": "modification", "noun": "modification", "verb": "modify", "adj": "modifiable", "adv": "modifiably"},
+  {"root": "observation", "noun": "observation", "verb": "observe", "adj": "observational", "adv": "observationally"},
+  {"root": "perception", "noun": "perception", "verb": "perceive", "adj": "perceptive", "adv": "perceptively"},
+  {"root": "specification", "noun": "specification", "verb": "specify", "adj": "specific", "adv": "specifically"}
+]

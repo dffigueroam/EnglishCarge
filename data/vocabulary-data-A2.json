@@ -1,0 +1,896 @@
+{
+  "metadata": {
+    "level": "A2",
+    "total_words": 65,
+    "language": "English",
+    "definitions": [
+      "English",
+      "Spanish"
+    ],
+    "description": "A2 vocabulary list. Completely rebuilt — original file contained 200 placeholder entries (a2_word_1 through a2_word_200) with no real content. This version contains real A2-level words not already covered in A1, organized by part of speech, with dual-language definitions and contextual examples.",
+    "changelog": "v1.3 (2026-03-13): Added 7 practical A2 words (borrow, lend, crowded, quiet, carefully, suddenly, movement). Updated totals and POS breakdown for consistency.",
+    "pos_breakdown": {
+      "Noun": 25,
+      "Adjective": 21,
+      "Verb": 10,
+      "Adverb": 9
+    }
+  },
+  "vocabulary": [
+    {
+      "word": "apartment",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "French 'appartement' (separate room/flat)",
+      "meanings": [
+        {
+          "context": "housing",
+          "definition_en": "A set of rooms for living in, usually on one floor of a building. Example: 'She rents an apartment downtown'",
+          "definition_es": "Un conjunto de habitaciones para vivir, generalmente en un edificio. Ejemplo: 'Ella alquila un apartamento en el centro'"
+        },
+        {
+          "context": "real_estate",
+          "definition_en": "A self-contained residential unit. Example: 'The apartment has two bedrooms and a kitchen'",
+          "definition_es": "Una unidad residencial independiente. Ejemplo: 'El apartamento tiene dos habitaciones y una cocina'"
+        }
+      ]
+    },
+    {
+      "word": "neighborhood",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Old English 'neahgebur' (near dweller)",
+      "meanings": [
+        {
+          "context": "place",
+          "definition_en": "The area around where you live. Example: 'It's a quiet neighborhood'",
+          "definition_es": "El área alrededor de donde vives. Ejemplo: 'Es un vecindario tranquilo'"
+        }
+      ]
+    },
+    {
+      "word": "office",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Latin 'officium' (duty, function, workplace)",
+      "meanings": [
+        {
+          "context": "work",
+          "definition_en": "A room or building where people do desk work. Example: 'She works in an office downtown'",
+          "definition_es": "Una habitación o edificio donde se trabaja en escritorio. Ejemplo: 'Ella trabaja en una oficina en el centro'"
+        }
+      ]
+    },
+    {
+      "word": "hospital",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Latin 'hospitale' (place for guests or sick people)",
+      "meanings": [
+        {
+          "context": "health",
+          "definition_en": "A building where sick or injured people receive medical treatment. Example: 'She was taken to the hospital after the accident'",
+          "definition_es": "Un edificio donde los enfermos o heridos reciben tratamiento médico. Ejemplo: 'Fue llevada al hospital después del accidente'"
+        }
+      ]
+    },
+    {
+      "word": "library",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Latin 'libraria' (bookshop, collection of books)",
+      "meanings": [
+        {
+          "context": "education",
+          "definition_en": "A building where books and other materials are kept for borrowing. Example: 'I study at the library every evening'",
+          "definition_es": "Un edificio donde se guardan libros para prestar. Ejemplo: 'Estudio en la biblioteca todas las noches'"
+        }
+      ]
+    },
+    {
+      "word": "supermarket",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Latin 'super' (above) + 'market'. A large self-service store",
+      "meanings": [
+        {
+          "context": "shopping",
+          "definition_en": "A large shop where you buy food and household items. Example: 'I go to the supermarket every Saturday'",
+          "definition_es": "Una tienda grande donde compras comida y artículos del hogar. Ejemplo: 'Voy al supermercado todos los sábados'"
+        }
+      ]
+    },
+    {
+      "word": "airport",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Old English 'air' + 'port' (place for aircraft)",
+      "meanings": [
+        {
+          "context": "travel",
+          "definition_en": "A place where planes take off and land. Example: 'We need to arrive at the airport two hours early'",
+          "definition_es": "Un lugar donde los aviones despegan y aterrizan. Ejemplo: 'Debemos llegar al aeropuerto dos horas antes'"
+        }
+      ]
+    },
+    {
+      "word": "station",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Latin 'statio' (standing place, post)",
+      "meanings": [
+        {
+          "context": "transport",
+          "definition_en": "A place where trains or buses stop to let passengers on and off. Example: 'Meet me at the train station at 5'",
+          "definition_es": "Un lugar donde los trenes o buses paran para subir y bajar pasajeros. Ejemplo: 'Encuéntrame en la estación de tren a las 5'"
+        }
+      ]
+    },
+    {
+      "word": "hotel",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "French 'hôtel' (large house, inn)",
+      "meanings": [
+        {
+          "context": "travel",
+          "definition_en": "A building with rooms for paying guests to sleep in. Example: 'We stayed at a nice hotel near the beach'",
+          "definition_es": "Un edificio con habitaciones para huéspedes de pago. Ejemplo: 'Nos quedamos en un buen hotel cerca de la playa'"
+        }
+      ]
+    },
+    {
+      "word": "museum",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Greek 'mouseion' (seat of the Muses, place of study)",
+      "meanings": [
+        {
+          "context": "culture",
+          "definition_en": "A building where important objects of art, history, or science are kept and displayed. Example: 'We visited the history museum on Saturday'",
+          "definition_es": "Un edificio donde se guardan y exhiben objetos importantes de arte, historia o ciencia. Ejemplo: 'Visitamos el museo de historia el sábado'"
+        }
+      ]
+    },
+    {
+      "word": "ticket",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Old French 'etiquet' (label, notice)",
+      "meanings": [
+        {
+          "context": "transport",
+          "definition_en": "A piece of paper or card that allows you to travel or enter a place. Example: 'I need to buy a train ticket'",
+          "definition_es": "Un papel o tarjeta que te permite viajar o entrar a un lugar. Ejemplo: 'Necesito comprar un tiquete de tren'"
+        },
+        {
+          "context": "event",
+          "definition_en": "A document allowing entry to a show or event. Example: 'Do you have tickets for the concert?'",
+          "definition_es": "Un documento que permite entrar a un espectáculo. Ejemplo: '¿Tienes boletas para el concierto?'"
+        }
+      ]
+    },
+    {
+      "word": "passport",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "French 'passe-port' (permission to pass through a port)",
+      "meanings": [
+        {
+          "context": "travel",
+          "definition_en": "An official document that proves your identity and nationality when traveling abroad. Example: 'Don't forget your passport at the airport'",
+          "definition_es": "Un documento oficial que prueba tu identidad al viajar al extranjero. Ejemplo: 'No olvides tu pasaporte en el aeropuerto'"
+        }
+      ]
+    },
+    {
+      "word": "schedule",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Latin 'schedula' (strip of paper, note)",
+      "meanings": [
+        {
+          "context": "time",
+          "definition_en": "A plan showing when things will happen. Example: 'What is your class schedule this semester?'",
+          "definition_es": "Un plan que muestra cuándo ocurrirán las cosas. Ejemplo: '¿Cuál es tu horario de clases este semestre?'"
+        }
+      ]
+    },
+    {
+      "word": "problem",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Greek 'problema' (task, obstacle)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A difficult situation that needs to be solved. Example: 'What is the problem?'",
+          "definition_es": "Una situación difícil que necesita resolverse. Ejemplo: '¿Cuál es el problema?'"
+        }
+      ]
+    },
+    {
+      "word": "idea",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Greek 'idea' (form, pattern, notion)",
+      "meanings": [
+        {
+          "context": "thought",
+          "definition_en": "A thought or suggestion about something. Example: 'That's a great idea!'",
+          "definition_es": "Un pensamiento o sugerencia sobre algo. Ejemplo: '¡Esa es una gran idea!'"
+        }
+      ]
+    },
+    {
+      "word": "message",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Old French 'message' (a sending, communication)",
+      "meanings": [
+        {
+          "context": "communication",
+          "definition_en": "A piece of written or spoken information sent to someone. Example: 'Leave me a message if I don't answer'",
+          "definition_es": "Un mensaje escrito o hablado enviado a alguien. Ejemplo: 'Déjame un mensaje si no contesto'"
+        }
+      ]
+    },
+    {
+      "word": "weekend",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Old English 'wice ende' (end of the week)",
+      "meanings": [
+        {
+          "context": "time",
+          "definition_en": "Saturday and Sunday. Example: 'What do you usually do on weekends?'",
+          "definition_es": "El sábado y el domingo. Ejemplo: '¿Qué haces normalmente los fines de semana?'"
+        }
+      ]
+    },
+    {
+      "word": "vacation",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Latin 'vacatio' (freedom, rest from work)",
+      "meanings": [
+        {
+          "context": "travel",
+          "definition_en": "A period of time away from work or school for rest and travel. Example: 'We are going to Colombia for vacation'",
+          "definition_es": "Un período de descanso y viaje lejos del trabajo o escuela. Ejemplo: 'Vamos a Colombia de vacaciones'"
+        }
+      ]
+    },
+    {
+      "word": "weather",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Old English 'weder' (air, sky conditions)",
+      "meanings": [
+        {
+          "context": "nature",
+          "definition_en": "The conditions in the atmosphere at a particular time. Example: 'What is the weather like today?'",
+          "definition_es": "Las condiciones atmosféricas en un momento dado. Ejemplo: '¿Cómo está el tiempo hoy?'"
+        }
+      ]
+    },
+    {
+      "word": "season",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Old French 'saison' (sowing time, period of year)",
+      "meanings": [
+        {
+          "context": "time",
+          "definition_en": "One of the four parts of the year: spring, summer, autumn, winter. Example: 'My favorite season is summer'",
+          "definition_es": "Una de las cuatro partes del año: primavera, verano, otoño, invierno. Ejemplo: 'Mi estación favorita es el verano'"
+        }
+      ]
+    },
+    {
+      "word": "hobby",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "English dialect 'hoby' (small horse, pastime)",
+      "meanings": [
+        {
+          "context": "leisure",
+          "definition_en": "An activity you enjoy doing in your free time. Example: 'What is your hobby?'",
+          "definition_es": "Una actividad que disfrutas en tu tiempo libre. Ejemplo: '¿Cuál es tu pasatiempo?'"
+        }
+      ]
+    },
+    {
+      "word": "sport",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Old French 'desport' (diversion, amusement)",
+      "meanings": [
+        {
+          "context": "activity",
+          "definition_en": "A physical activity done for exercise or competition. Example: 'What sport do you play?'",
+          "definition_es": "Una actividad física hecha por ejercicio o competencia. Ejemplo: '¿Qué deporte practicas?'"
+        }
+      ]
+    },
+    {
+      "word": "subject",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Latin 'subjectum' (what is placed under, topic)",
+      "meanings": [
+        {
+          "context": "education",
+          "definition_en": "A topic or area of study at school. Example: 'Math is my favorite subject'",
+          "definition_es": "Una asignatura o área de estudio en la escuela. Ejemplo: 'Las matemáticas son mi materia favorita'"
+        }
+      ]
+    },
+    {
+      "word": "exercise",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Latin 'exercere' (to keep busy, practice)",
+      "meanings": [
+        {
+          "context": "health",
+          "definition_en": "Physical activity done to stay healthy. Example: 'I do exercise three times a week'",
+          "definition_es": "Actividad física para mantenerse saludable. Ejemplo: 'Hago ejercicio tres veces a la semana'"
+        },
+        {
+          "context": "education",
+          "definition_en": "A task done to practice a skill. Example: 'Complete exercises 3 and 4 in your book'",
+          "definition_es": "Una tarea para practicar una habilidad. Ejemplo: 'Completa los ejercicios 3 y 4 de tu libro'"
+        }
+      ]
+    },
+    {
+      "word": "movement",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "From Latin 'movere' (to move)",
+      "meanings": [
+        {
+          "context": "physical_action",
+          "definition_en": "The act of changing position or place. Example: 'The movement of the dancers was very smooth'",
+          "definition_es": "El acto de cambiar de posicion o lugar. Ejemplo: 'El movimiento de los bailarines fue muy fluido'"
+        },
+        {
+          "context": "group_action",
+          "definition_en": "A group of people working together to support an idea or change. Example: 'The environmental movement has many young supporters'",
+          "definition_es": "Un grupo de personas que trabajan juntas para apoyar una idea o cambio. Ejemplo: 'El movimiento ambiental tiene muchos jovenes seguidores'"
+        }
+      ]
+    },
+    {
+      "word": "tired",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Old English 'teorian' (to fail, weary)",
+      "meanings": [
+        {
+          "context": "feeling",
+          "definition_en": "Feeling a need to rest or sleep. Example: 'I'm very tired after work'",
+          "definition_es": "Sentir necesidad de descansar o dormir. Ejemplo: 'Estoy muy cansado/a después del trabajo'"
+        }
+      ]
+    },
+    {
+      "word": "hungry",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Old English 'hungrig' (feeling hunger)",
+      "meanings": [
+        {
+          "context": "feeling",
+          "definition_en": "Feeling a need to eat. Example: 'I'm so hungry — let's have lunch'",
+          "definition_es": "Sentir necesidad de comer. Ejemplo: 'Tengo mucha hambre — vamos a almorzar'"
+        }
+      ]
+    },
+    {
+      "word": "thirsty",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Old English 'þurstig' (having thirst)",
+      "meanings": [
+        {
+          "context": "feeling",
+          "definition_en": "Feeling a need to drink. Example: 'Can I have water? I'm very thirsty'",
+          "definition_es": "Sentir necesidad de beber. Ejemplo: '¿Me das agua? Tengo mucha sed'"
+        }
+      ]
+    },
+    {
+      "word": "excited",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Latin 'excitare' (to rouse, stir up)",
+      "meanings": [
+        {
+          "context": "emotion",
+          "definition_en": "Feeling very happy and enthusiastic about something. Example: 'She is excited about her trip'",
+          "definition_es": "Sentirse muy feliz y entusiasmado por algo. Ejemplo: 'Ella está emocionada por su viaje'"
+        }
+      ]
+    },
+    {
+      "word": "worried",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Old English 'wyrgan' (to strangle, harass)",
+      "meanings": [
+        {
+          "context": "emotion",
+          "definition_en": "Feeling anxious or troubled about something. Example: 'Are you worried about the exam?'",
+          "definition_es": "Sentirse ansioso o preocupado por algo. Ejemplo: '¿Estás preocupado por el examen?'"
+        }
+      ]
+    },
+    {
+      "word": "bored",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Unknown origin, 18th century English",
+      "meanings": [
+        {
+          "context": "emotion",
+          "definition_en": "Feeling uninterested because nothing interesting is happening. Example: 'I'm so bored — let's do something'",
+          "definition_es": "Sentirse desinteresado porque nada interesante pasa. Ejemplo: 'Estoy muy aburrido — hagamos algo'"
+        }
+      ]
+    },
+    {
+      "word": "surprised",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Old French 'surpris' (taken unawares)",
+      "meanings": [
+        {
+          "context": "emotion",
+          "definition_en": "Feeling a sudden reaction to something unexpected. Example: 'She was surprised by the party'",
+          "definition_es": "Sentir una reacción repentina ante algo inesperado. Ejemplo: 'Ella se sorprendió con la fiesta'"
+        }
+      ]
+    },
+    {
+      "word": "late",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Old English 'læt' (slow, behind schedule)",
+      "meanings": [
+        {
+          "context": "time",
+          "definition_en": "After the expected or usual time. Example: 'Sorry, I'm late — the traffic was terrible'",
+          "definition_es": "Después de la hora esperada o habitual. Ejemplo: 'Perdón, llegué tarde — el tráfico estaba terrible'"
+        },
+        {
+          "context": "time_of_day",
+          "definition_en": "Far into the night or end of day. Example: 'It's very late, we should go to bed'",
+          "definition_es": "Avanzado en la noche. Ejemplo: 'Es muy tarde, deberíamos dormir'"
+        }
+      ]
+    },
+    {
+      "word": "early",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Old English 'ærlic' (happening before the usual time)",
+      "meanings": [
+        {
+          "context": "time",
+          "definition_en": "Before the expected or usual time. Example: 'She always arrives early to class'",
+          "definition_es": "Antes de la hora esperada o habitual. Ejemplo: 'Ella siempre llega temprano a clase'"
+        }
+      ]
+    },
+    {
+      "word": "busy",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Old English 'bisig' (occupied, active)",
+      "meanings": [
+        {
+          "context": "activity",
+          "definition_en": "Having a lot of things to do. Example: 'I'm very busy this week'",
+          "definition_es": "Tener muchas cosas que hacer. Ejemplo: 'Estoy muy ocupado/a esta semana'"
+        }
+      ]
+    },
+    {
+      "word": "cheap",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Old English 'ceap' (bargain, trade)",
+      "meanings": [
+        {
+          "context": "price",
+          "definition_en": "Low in price; not expensive. Example: 'This restaurant is good and cheap'",
+          "definition_es": "De precio bajo; no caro. Ejemplo: 'Este restaurante es bueno y barato'"
+        }
+      ]
+    },
+    {
+      "word": "expensive",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Latin 'expensa' (money spent out)",
+      "meanings": [
+        {
+          "context": "price",
+          "definition_en": "Costing a lot of money. Example: 'That jacket is very expensive'",
+          "definition_es": "Que cuesta mucho dinero. Ejemplo: 'Esa chaqueta es muy cara'"
+        }
+      ]
+    },
+    {
+      "word": "comfortable",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Latin 'confortare' (to strengthen greatly)",
+      "meanings": [
+        {
+          "context": "feeling",
+          "definition_en": "Physically relaxed and at ease. Example: 'This chair is very comfortable'",
+          "definition_es": "Físicamente relajado y cómodo. Ejemplo: 'Esta silla es muy cómoda'"
+        }
+      ]
+    },
+    {
+      "word": "difficult",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Latin 'difficilis' (not easy, hard)",
+      "meanings": [
+        {
+          "context": "challenge",
+          "definition_en": "Not easy to do or understand. Example: 'This exercise is very difficult'",
+          "definition_es": "No fácil de hacer o entender. Ejemplo: 'Este ejercicio es muy difícil'"
+        }
+      ]
+    },
+    {
+      "word": "interesting",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Latin 'interesse' (to be between, matter)",
+      "meanings": [
+        {
+          "context": "opinion",
+          "definition_en": "Attracting attention or curiosity; holding your interest. Example: 'This book is very interesting'",
+          "definition_es": "Que atrae la atención o curiosidad. Ejemplo: 'Este libro es muy interesante'"
+        }
+      ]
+    },
+    {
+      "word": "healthy",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Old English 'hælþ' (wholeness, being well)",
+      "meanings": [
+        {
+          "context": "health",
+          "definition_en": "In good physical condition; good for your health. Example: 'Try to eat healthy food'",
+          "definition_es": "En buena condición física; bueno para la salud. Ejemplo: 'Trata de comer comida saludable'"
+        }
+      ]
+    },
+    {
+      "word": "popular",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Latin 'popularis' (belonging to the people)",
+      "meanings": [
+        {
+          "context": "social",
+          "definition_en": "Liked or enjoyed by many people. Example: 'This singer is very popular in Colombia'",
+          "definition_es": "Gustado o disfrutado por mucha gente. Ejemplo: 'Este cantante es muy popular en Colombia'"
+        }
+      ]
+    },
+    {
+      "word": "similar",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Latin 'similis' (like, resembling)",
+      "meanings": [
+        {
+          "context": "comparison",
+          "definition_en": "Almost the same as something else. Example: 'Our opinions are very similar'",
+          "definition_es": "Casi igual a algo más. Ejemplo: 'Nuestras opiniones son muy similares'"
+        }
+      ]
+    },
+    {
+      "word": "different",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Latin 'differens' (carrying apart, unlike)",
+      "meanings": [
+        {
+          "context": "comparison",
+          "definition_en": "Not the same as another thing. Example: 'These two products are very different'",
+          "definition_es": "No igual a otra cosa. Ejemplo: 'Estos dos productos son muy diferentes'"
+        }
+      ]
+    },
+    {
+      "word": "disagree",
+      "pos": "Verb",
+      "level": "A2",
+      "origin": "Old French 'des' (not) + 'agreer' (to please)",
+      "meanings": [
+        {
+          "context": "opinion",
+          "definition_en": "To have a different opinion from someone. Example: 'I disagree with that idea'",
+          "definition_es": "Tener una opinión diferente a alguien. Ejemplo: 'No estoy de acuerdo con esa idea'"
+        }
+      ]
+    },
+    {
+      "word": "describe",
+      "pos": "Verb",
+      "level": "A2",
+      "origin": "Latin 'describere' (to write down, copy)",
+      "meanings": [
+        {
+          "context": "communication",
+          "definition_en": "To say what something or someone is like. Example: 'Describe your ideal vacation'",
+          "definition_es": "Decir cómo es algo o alguien. Ejemplo: 'Describe tus vacaciones ideales'"
+        }
+      ]
+    },
+    {
+      "word": "compare",
+      "pos": "Verb",
+      "level": "A2",
+      "origin": "Latin 'comparare' (to pair, match)",
+      "meanings": [
+        {
+          "context": "analysis",
+          "definition_en": "To look at how two things are similar or different. Example: 'Compare these two prices'",
+          "definition_es": "Observar en qué se parecen o diferencian dos cosas. Ejemplo: 'Compara estos dos precios'"
+        }
+      ]
+    },
+    {
+      "word": "borrow",
+      "pos": "Verb",
+      "level": "A2",
+      "origin": "Old English 'borgian' (to pledge, take on loan)",
+      "meanings": [
+        {
+          "context": "objects",
+          "definition_en": "To use something that belongs to someone else temporarily. Example: 'Can I borrow your pen?'",
+          "definition_es": "Usar temporalmente algo que pertenece a otra persona. Ejemplo: '¿Me prestas tu bolígrafo?'"
+        }
+      ]
+    },
+    {
+      "word": "lend",
+      "pos": "Verb",
+      "level": "A2",
+      "origin": "Old English 'lænan' (to give temporarily)",
+      "meanings": [
+        {
+          "context": "objects",
+          "definition_en": "To let someone use something that belongs to you temporarily. Example: 'Can you lend me your umbrella?'",
+          "definition_es": "Dejar a alguien usar algo tuyo temporalmente. Ejemplo: '¿Me puedes prestar tu paraguas?'"
+        }
+      ]
+    },
+    {
+      "word": "practice",
+      "pos": "Verb",
+      "level": "A2",
+      "origin": "Greek 'praktike' (practical action, exercise)",
+      "meanings": [
+        {
+          "context": "learning",
+          "definition_en": "To do an activity regularly to improve at it. Example: 'I practice English every day'",
+          "definition_es": "Hacer una actividad regularmente para mejorar. Ejemplo: 'Practico inglés todos los días'"
+        }
+      ]
+    },
+    {
+      "word": "forget",
+      "pos": "Verb",
+      "level": "A2",
+      "origin": "Old English 'forgietan' (to fail to retain in memory)",
+      "meanings": [
+        {
+          "context": "memory",
+          "definition_en": "To fail to remember something. Example: 'I always forget where I put my keys'",
+          "definition_es": "No poder recordar algo. Ejemplo: 'Siempre olvido dónde pongo mis llaves'"
+        }
+      ]
+    },
+    {
+      "word": "prefer",
+      "pos": "Verb",
+      "level": "A2",
+      "origin": "Latin 'praeferre' (to carry before, favor)",
+      "meanings": [
+        {
+          "context": "preference",
+          "definition_en": "To like one thing more than another. Example: 'I prefer coffee to tea'",
+          "definition_es": "Gustarle más una cosa que otra. Ejemplo: 'Prefiero el café al té'"
+        }
+      ]
+    },
+    {
+      "word": "enjoy",
+      "pos": "Verb",
+      "level": "A2",
+      "origin": "Old French 'enjoir' (to give joy, delight in)",
+      "meanings": [
+        {
+          "context": "leisure",
+          "definition_en": "To get pleasure from something. Example: 'I enjoy cooking on weekends'",
+          "definition_es": "Obtener placer de algo. Ejemplo: 'Disfruto cocinar los fines de semana'"
+        }
+      ]
+    },
+    {
+      "word": "plan",
+      "pos": "Verb",
+      "level": "A2",
+      "origin": "French 'plan' (flat surface, map, project)",
+      "meanings": [
+        {
+          "context": "organization",
+          "definition_en": "To decide in advance what to do. Example: 'We are planning a trip for next month'",
+          "definition_es": "Decidir con anticipación qué hacer. Ejemplo: 'Estamos planeando un viaje para el próximo mes'"
+        }
+      ]
+    },
+    {
+      "word": "rarely",
+      "pos": "Adverb",
+      "level": "A2",
+      "origin": "Latin 'raro' (not dense, not often)",
+      "meanings": [
+        {
+          "context": "frequency",
+          "definition_en": "Not very often; almost never. Example: 'I rarely eat fast food'",
+          "definition_es": "No muy seguido; casi nunca. Ejemplo: 'Rara vez como comida rápida'"
+        }
+      ]
+    },
+    {
+      "word": "quite",
+      "pos": "Adverb",
+      "level": "A2",
+      "origin": "Old French 'quite' (free, clear, entirely)",
+      "meanings": [
+        {
+          "context": "degree",
+          "definition_en": "To a fairly large degree; rather. Example: 'This coffee is quite strong'",
+          "definition_es": "En un grado bastante grande; bastante. Ejemplo: 'Este café es bastante fuerte'"
+        }
+      ]
+    },
+    {
+      "word": "enough",
+      "pos": "Adverb",
+      "level": "A2",
+      "origin": "Old English 'genoh' (sufficient)",
+      "meanings": [
+        {
+          "context": "quantity",
+          "definition_en": "As much as needed; sufficient. Example: 'Is there enough food for everyone?'",
+          "definition_es": "Tan como se necesita; suficiente. Ejemplo: '¿Hay suficiente comida para todos?'"
+        },
+        {
+          "context": "degree",
+          "definition_en": "To the required degree. Example: 'I'm not tall enough to reach the top shelf'",
+          "definition_es": "Al grado requerido. Ejemplo: 'No soy lo suficientemente alto para alcanzar el estante de arriba'"
+        }
+      ]
+    },
+    {
+      "word": "probably",
+      "pos": "Adverb",
+      "level": "A2",
+      "origin": "Latin 'probabilis' (provable, likely)",
+      "meanings": [
+        {
+          "context": "certainty",
+          "definition_en": "Almost certainly; very likely. Example: 'It will probably rain tomorrow'",
+          "definition_es": "Casi con seguridad; muy probablemente. Ejemplo: 'Probablemente lloverá mañana'"
+        }
+      ]
+    },
+    {
+      "word": "already",
+      "pos": "Adverb",
+      "level": "A2",
+      "origin": "Old English 'eall ræde' (all ready, before now)",
+      "meanings": [
+        {
+          "context": "time",
+          "definition_en": "Before now; sooner than expected. Example: 'I've already eaten — thanks'",
+          "definition_es": "Antes de ahora; más pronto de lo esperado. Ejemplo: 'Ya comí — gracias'"
+        }
+      ]
+    },
+    {
+      "word": "yet",
+      "pos": "Adverb",
+      "level": "A2",
+      "origin": "Old English 'giet' (up to now, still)",
+      "meanings": [
+        {
+          "context": "time",
+          "definition_en": "Used in questions and negatives to talk about something expected. Example: 'Have you finished yet?'",
+          "definition_es": "Usado en preguntas y negativas sobre algo esperado. Ejemplo: '¿Ya terminaste?'"
+        }
+      ]
+    },
+    {
+      "word": "still",
+      "pos": "Adverb",
+      "level": "A2",
+      "origin": "Old English 'stille' (motionless, up to this point)",
+      "meanings": [
+        {
+          "context": "time",
+          "definition_en": "Continuing up to now, not having stopped. Example: 'Are you still studying?'",
+          "definition_es": "Continuando hasta ahora, sin haberse detenido. Ejemplo: '¿Todavía estás estudiando?'"
+        }
+      ]
+    },
+    {
+      "word": "crowded",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "From 'crowd' + -ed, Middle English",
+      "meanings": [
+        {
+          "context": "places",
+          "definition_en": "Full of people, often so that there is little space to move. Example: 'The bus is usually crowded at 8 a.m.'",
+          "definition_es": "Lleno de gente, a menudo con poco espacio para moverse. Ejemplo: 'El bus suele estar lleno a las 8 a. m.'"
+        }
+      ]
+    },
+    {
+      "word": "quiet",
+      "pos": "Adjective",
+      "level": "A2",
+      "origin": "Latin 'quietus' (calm, at rest)",
+      "meanings": [
+        {
+          "context": "places",
+          "definition_en": "Making little noise; calm and peaceful. Example: 'I prefer studying in a quiet place.'",
+          "definition_es": "Que hace poco ruido; calmado y tranquilo. Ejemplo: 'Prefiero estudiar en un lugar silencioso.'"
+        }
+      ]
+    },
+    {
+      "word": "carefully",
+      "pos": "Adverb",
+      "level": "A2",
+      "origin": "From 'careful' + -ly",
+      "meanings": [
+        {
+          "context": "actions",
+          "definition_en": "In a way that avoids mistakes or accidents. Example: 'Read the instructions carefully before starting.'",
+          "definition_es": "De una manera que evita errores o accidentes. Ejemplo: 'Lee las instrucciones cuidadosamente antes de empezar.'"
+        }
+      ]
+    },
+    {
+      "word": "suddenly",
+      "pos": "Adverb",
+      "level": "A2",
+      "origin": "From Latin 'subitus' (unexpected)",
+      "meanings": [
+        {
+          "context": "time",
+          "definition_en": "Quickly and unexpectedly. Example: 'It suddenly started to rain.'",
+          "definition_es": "R?pida e inesperadamente. Ejemplo: 'De repente empez? a llover.'"
+        }
+      ]
+    }
+  ]
+}

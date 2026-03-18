@@ -1,0 +1,1354 @@
+{
+  "metadata": {
+    "version": "2.0-C3",
+    "total_entries": 22,
+    "structure": "Professional scalable architecture",
+    "optimized_for": [
+      "Web tokenization",
+      "Adaptive learning",
+      "Fast lookup"
+    ],
+    "level": "C3",
+    "description": "Curated C3 phrasal verb dataset. C3 distinction: these verbs are selected not merely for difficulty but for conceptual precision — each carries a pragmatic, rhetorical, or ideological payload that cannot be recovered from its components. They appear in high-level academic prose, literary criticism, political philosophy, and sophisticated journalistic writing. Many are semi-opaque (the particle modifies in non-obvious ways) or carry strong register constraints that make misuse conspicuous.",
+    "last_updated": "2025",
+    "selection_criteria": "Verbs must (a) be genuinely phrasal (particle contributes non-compositional meaning), (b) appear in C3-level discourse contexts, (c) carry register or pragmatic constraints that require explicit instruction, and (d) not be recoverable from their C2 equivalents."
+  },
+  "taxonomy": {
+    "categories": [
+      "argumentation",
+      "intellectual_process",
+      "power_resistance",
+      "discourse_management",
+      "moral_philosophical",
+      "critical_analysis",
+      "institutional",
+      "epistemic"
+    ],
+    "levels": ["C3"],
+    "frequency_scale": {
+      "1": "Very rare — specialist philosophical or critical contexts only",
+      "2": "Uncommon — advanced scholarly and literary prose",
+      "3": "Common in C3-level academic, critical, and serious journalistic discourse",
+      "4": "High frequency across C3 registers"
+    },
+    "register_scale": {
+      "philosophical": "Metaphysics, epistemology, ethics, philosophy of language",
+      "critical_theory": "Cultural studies, literary theory, political philosophy",
+      "academic": "Scholarly writing across disciplines",
+      "literary": "Essays, criticism, sophisticated narrative prose",
+      "formal_journalistic": "Long-form journalism, editorials, analytical commentary",
+      "legal_formal": "Jurisprudence, constitutional law, formal argumentation"
+    },
+    "fields_explained": {
+      "separable": "Whether object can appear between verb and particle.",
+      "transitivity": "Whether verb requires an object.",
+      "token_key": "Optimized key for fast matching in tokenization engines.",
+      "pragmatic_function": "The communicative or rhetorical function the phrasal verb performs in discourse.",
+      "usage_note": "Precision notes on context, collocates, and register constraints."
+    }
+  },
+  "detection_engine": {
+    "matching_strategy": "token_key_hash",
+    "case_sensitive": false,
+    "ignore_punctuation": true,
+    "max_ngram": 4,
+    "description": "Uses normalized token_key for O(1) lookup after tokenization."
+  },
+  "adaptive_system": {
+    "progress_tracking": true,
+    "track_by": ["category.primary", "level", "frequency"],
+    "recommendation_logic": "Prioritize high-frequency and weak categories.",
+    "spaced_repetition": true
+  },
+  "phrasal_verbs": [
+    {
+      "id": "pv_c3_001",
+      "base": "abstract from",
+      "variants": [
+        "abstract from",
+        "abstract away from",
+        "be abstracted from"
+      ],
+      "definitions": {
+        "abstract from": {
+          "en": "To deliberately set aside particular details or concrete features in order to derive a general principle or work at a higher level of analysis",
+          "es": "Hacer deliberadamente a un lado detalles particulares o características concretas con el fin de derivar un principio general o trabajar a un nivel más alto de análisis"
+        },
+        "abstract away from": {
+          "en": "To move progressively further from concrete particulars toward theoretical generality, often with a sense of necessary methodological sacrifice",
+          "es": "Alejarse progresivamente de los particulares concretos hacia la generalidad teórica, a menudo con un sentido de sacrificio metodológico necesario"
+        },
+        "be abstracted from": {
+          "en": "To be derived or lifted out of a specific context — often implying that the abstraction loses something of the original's particularity",
+          "es": "Ser derivado o extraído de un contexto específico — con la implicación frecuente de que la abstracción pierde algo de la particularidad del original"
+        }
+      },
+      "examples": {
+        "abstract from": [
+          "To do comparative ethics, one must abstract from the specificities of each tradition and ask what structural features all attempts to regulate conduct share.",
+          "The model abstracts from individual variation to describe aggregate behaviour — a legitimate simplification, but one whose costs must be acknowledged."
+        ],
+        "abstract away from": [
+          "As the argument abstracts further and further away from the cases that motivated it, the reader begins to wonder whether the generalisation still tracks anything real.",
+          "Formal logic abstracts away from natural language not to impoverish it but to isolate the inferential structures that hold regardless of semantic content."
+        ],
+        "be abstracted from": [
+          "The concept of 'the market' is abstracted from millions of individual exchanges — and the abstraction, useful as it is, tends to obscure the power asymmetries that structure those exchanges.",
+          "When a principle is abstracted from its historical context and stated as a universal truth, something essential to its meaning is invariably lost."
+        ]
+      },
+      "category": {
+        "primary": "intellectual_process",
+        "secondary": "epistemic"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "academic",
+      "separable": {
+        "abstract from": false,
+        "abstract away from": false,
+        "be abstracted from": false
+      },
+      "transitivity": {
+        "abstract from": "transitive",
+        "abstract away from": "intransitive",
+        "be abstracted from": "passive"
+      },
+      "pragmatic_function": "Signals methodological self-awareness: the speaker acknowledges the theoretical move of generalisation and its costs. Used in philosophical and social-scientific argumentation to mark where theoretical work begins and empirical particularity is left behind.",
+      "usage_note": "Distinguished from 'generalise from' — abstracting involves not just generalisation but the deliberate suspension of specific features. Distinguished from 'derive from' — what is abstracted may not follow logically from the particulars but requires a theoretical move. The passive 'be abstracted from' often carries critical force.",
+      "common_error": "Do not use 'abstract from' where 'derive from' or 'infer from' would be more precise — abstraction is a stronger move, implying deliberate departure from particulars, not logical inference from them.",
+      "token_key": "abstract_from|abstract_away_from|be_abstracted_from"
+    },
+    {
+      "id": "pv_c3_002",
+      "base": "arrogate to",
+      "variants": [
+        "arrogate to oneself",
+        "arrogate to",
+        "be arrogated to"
+      ],
+      "definitions": {
+        "arrogate to oneself": {
+          "en": "To claim or assume a right, authority, or attribute for oneself without justification — to appropriate power or status that is not legitimately one's own",
+          "es": "Reclamar o asumir un derecho, autoridad o atributo para sí mismo sin justificación — apropiarse de poder o estatus que legítimamente no le corresponde a uno"
+        },
+        "arrogate to": {
+          "en": "To assign or attribute a power or function to a particular entity or role in a way that exceeds its legitimate scope",
+          "es": "Asignar o atribuir un poder o función a una entidad o rol particular de una manera que excede su ámbito legítimo"
+        },
+        "be arrogated to": {
+          "en": "To have a right or power claimed by or assigned to someone without legitimate authority",
+          "es": "Tener un derecho o poder reclamado por o asignado a alguien sin autoridad legítima"
+        }
+      },
+      "examples": {
+        "arrogate to oneself": [
+          "The executive arrogated to itself powers that the constitution had expressly reserved to the legislature — a usurpation visible in its consequences long before it was named.",
+          "By arrogating to herself the sole right to interpret the archive, she effectively foreclosed collective inquiry into a shared history."
+        ],
+        "arrogate to": [
+          "The state arrogated to medicine the authority to define what counted as mental illness — a move that transformed social nonconformity into pathology.",
+          "No philosopher should arrogate to reason the authority to adjudicate questions that lie beyond its legitimate domain."
+        ],
+        "be arrogated to": [
+          "The power of life and death was arrogated to a committee of twelve, whose deliberations were held in secret and whose decisions admitted of no appeal.",
+          "Interpretive authority over sacred texts was gradually arrogated to a priestly caste, displacing the communal reading practices of the early community."
+        ]
+      },
+      "category": {
+        "primary": "power_resistance",
+        "secondary": "institutional"
+      },
+      "level": "C3",
+      "frequency": 2,
+      "register": "formal_journalistic",
+      "separable": {
+        "arrogate to oneself": false,
+        "arrogate to": false,
+        "be arrogated to": false
+      },
+      "transitivity": {
+        "arrogate to oneself": "reflexive",
+        "arrogate to": "transitive",
+        "be arrogated to": "passive"
+      },
+      "pragmatic_function": "Critical and accusatory — arrogate almost always implies illegitimacy. To say that an institution has 'arrogated' a power is to make a normative claim that the assumption of that power was unjustified. Used in constitutional law, political philosophy, and critical analysis of institutional overreach.",
+      "usage_note": "Carries strong negative connotation — choosing 'arrogate' rather than 'assume' or 'claim' is itself an act of criticism. The reflexive 'arrogate to oneself' is the most common form and the most directly accusatory.",
+      "common_error": "Not interchangeable with 'appropriate' — appropriation can be neutral or positive; arrogation always implies unjustified seizure of something that does not legitimately belong to the agent.",
+      "token_key": "arrogate_to|arrogate_to_oneself|be_arrogated_to"
+    },
+    {
+      "id": "pv_c3_003",
+      "base": "cohere around",
+      "variants": [
+        "cohere around",
+        "cohere into",
+        "cohere with",
+        "fail to cohere"
+      ],
+      "definitions": {
+        "cohere around": {
+          "en": "To organise, unify, or take shape around a central principle, concept, or figure — to achieve structural and intellectual coherence through a shared organising point",
+          "es": "Organizarse, unificarse o tomar forma alrededor de un principio, concepto o figura central — lograr coherencia estructural e intelectual a través de un punto organizador compartido"
+        },
+        "cohere into": {
+          "en": "To come together as disparate elements and form a unified, intelligible whole",
+          "es": "Confluir como elementos dispares y formar un todo unificado e inteligible"
+        },
+        "cohere with": {
+          "en": "To be logically consistent with or structurally compatible with another element or system",
+          "es": "Ser lógicamente consistente o estructuralmente compatible con otro elemento o sistema"
+        },
+        "fail to cohere": {
+          "en": "To remain fragmented, internally contradictory, or unable to form a unified whole — often used as critical diagnosis of a theoretical or argumentative structure",
+          "es": "Permanecer fragmentado, internamente contradictorio, o incapaz de formar un todo unificado — usado frecuentemente como diagnóstico crítico de una estructura teórica o argumentativa"
+        }
+      },
+      "examples": {
+        "cohere around": [
+          "Gramsci's political thought coheres around the concept of hegemony: every dimension of his analysis — education, culture, intellectuals, civil society — is oriented toward understanding how consent is manufactured and how it might be contested.",
+          "The disparate essays in the collection cohere around a single methodological commitment: the refusal to separate aesthetic from political judgement."
+        ],
+        "cohere into": [
+          "The fragments of testimony, initially opaque in isolation, cohere into a narrative of systematic abuse once the temporal sequence is established.",
+          "It took three decades for the inchoate observations to cohere into a theory robust enough to generate testable predictions."
+        ],
+        "cohere with": [
+          "The empirical findings fail to cohere with the model's predictions in ways that cannot be attributed to measurement error alone.",
+          "For a political philosophy to be actionable, its normative principles must cohere with a realistic account of how institutions actually function."
+        ],
+        "fail to cohere": [
+          "The theoretical framework fails to cohere because it assigns incompatible explanatory roles to the same concept in different chapters.",
+          "What presents itself as a unified argument fails to cohere: the first half rests on methodological individualism while the second requires structural explanation."
+        ]
+      },
+      "category": {
+        "primary": "intellectual_process",
+        "secondary": "argumentation"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "academic",
+      "separable": {
+        "cohere around": false,
+        "cohere into": false,
+        "cohere with": false,
+        "fail to cohere": false
+      },
+      "transitivity": {
+        "cohere around": "intransitive",
+        "cohere into": "intransitive",
+        "cohere with": "intransitive",
+        "fail to cohere": "intransitive"
+      },
+      "pragmatic_function": "Analytical and evaluative — used to assess the structural integrity of arguments, theories, or collections of evidence. 'Cohere around' is diagnostic (what is the organising principle?); 'fail to cohere' is critical. Central to the vocabulary of philosophical and literary review.",
+      "usage_note": "More precise than 'hang together' or 'hold together' — 'cohere' implies that the unity achieved is logical or structural, not merely associative. The ability to identify what a text or argument coheres around is itself a C3 analytical skill.",
+      "common_error": "Do not use 'cohere' where 'agree with' or 'fit with' would suffice — coherence implies a stronger structural relationship than mere compatibility.",
+      "token_key": "cohere_around|cohere_into|cohere_with|fail_to_cohere"
+    },
+    {
+      "id": "pv_c3_004",
+      "base": "divest of",
+      "variants": [
+        "divest of",
+        "divest oneself of",
+        "be divested of"
+      ],
+      "definitions": {
+        "divest of": {
+          "en": "To strip something or someone of a quality, power, attribute, or right — to remove what was previously possessed, often with the implication of deprivation or loss of legitimacy",
+          "es": "Despojar a algo o a alguien de una cualidad, poder, atributo o derecho — eliminar lo que se poseía previamente, frecuentemente con la implicación de privación o pérdida de legitimidad"
+        },
+        "divest oneself of": {
+          "en": "To deliberately rid oneself of a belief, assumption, prejudice, or prior commitment — a reflective act of intellectual self-clearing",
+          "es": "Deshacerse deliberadamente de una creencia, suposición, prejuicio o compromiso previo — un acto reflexivo de despeje intelectual de sí mismo"
+        },
+        "be divested of": {
+          "en": "To have something removed or stripped away — authority, meaning, content — often through a critical or political process",
+          "es": "Que se le quite o despoje algo — autoridad, significado, contenido — a menudo a través de un proceso crítico o político"
+        }
+      },
+      "examples": {
+        "divest of": [
+          "The court ruling divested the corporation of the intellectual property rights it had claimed over traditional medicinal knowledge — a decision with implications far beyond the immediate case.",
+          "Colonial historiography systematically divested indigenous peoples of historical agency, rendering them objects of events rather than agents within them."
+        ],
+        "divest oneself of": [
+          "The analyst must divest herself of the assumption that her own cultural framework provides a neutral standpoint from which to assess others.",
+          "It is easier to call for divestment of prior assumptions than to actually achieve it: the prejudices one cannot see are precisely those that have been most fully internalised."
+        ],
+        "be divested of": [
+          "Once divested of its theological underpinnings, the concept of human dignity struggles to find secular foundations that carry equivalent normative force.",
+          "The argument, when divested of its rhetorical framing, reduces to a claim that has been refuted in the literature for decades."
+        ]
+      },
+      "category": {
+        "primary": "power_resistance",
+        "secondary": "critical_analysis"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "academic",
+      "separable": {
+        "divest of": true,
+        "divest oneself of": true,
+        "be divested of": false
+      },
+      "transitivity": {
+        "divest of": "transitive",
+        "divest oneself of": "reflexive",
+        "be divested of": "passive"
+      },
+      "pragmatic_function": "Critical and analytical — 'divest of' performs the intellectual work of stripping away, whether of power, assumption, or rhetorical decoration. The reflexive form is epistemological; the passive is often critical. Both have strong currency in philosophical and political analysis.",
+      "usage_note": "'Divest oneself of' is epistemologically demanding — it names what Husserl's epoché attempts to do, and carries a similar sense of methodological rigour. 'Be divested of' in critical analysis often exposes what a position lacks once its rhetoric is stripped away.",
+      "common_error": "Not interchangeable with 'deprive of' — 'deprive' implies something wrongfully taken from outside; 'divest' can be either external stripping or voluntary self-clearing. The reflexive form is only available with 'divest'.",
+      "token_key": "divest_of|divest_oneself_of|be_divested_of"
+    },
+    {
+      "id": "pv_c3_005",
+      "base": "elide over",
+      "variants": [
+        "elide over",
+        "elide the distinction between",
+        "be elided"
+      ],
+      "definitions": {
+        "elide over": {
+          "en": "To pass over, omit, or suppress a difficulty, distinction, or contradiction in an argument — to create an appearance of continuity by glossing over what would otherwise require confrontation",
+          "es": "Pasar por alto, omitir o suprimir una dificultad, distinción o contradicción en un argumento — crear una apariencia de continuidad pasando por alto lo que de otro modo requeriría confrontación"
+        },
+        "elide the distinction between": {
+          "en": "To collapse or ignore a conceptual distinction that is necessary for rigorous analysis — often a critical charge against an argument that depends on conflation",
+          "es": "Colapsar o ignorar una distinción conceptual que es necesaria para un análisis riguroso — frecuentemente un cargo crítico contra un argumento que depende de la confusión"
+        },
+        "be elided": {
+          "en": "To be omitted or suppressed in an argument or text — often implying that the suppression is consequential or revealing",
+          "es": "Ser omitido o suprimido en un argumento o texto — con la implicación frecuente de que la supresión es significativa o reveladora"
+        }
+      },
+      "examples": {
+        "elide over": [
+          "The report elides over the period between the initial findings and the public announcement — a gap of eleven months during which the regulator had full knowledge of the risk.",
+          "The argument elides over its own most vulnerable step: the transition from descriptive to normative claims is made in a single sentence, without acknowledgement that this is where the real work needs to be done."
+        ],
+        "elide the distinction between": [
+          "By eliding the distinction between correlation and causation, the study produces conclusions that its data cannot support.",
+          "Critical theory has been accused of eliding the distinction between the representation of violence and violence itself — a conflation with real political consequences."
+        ],
+        "be elided": [
+          "The question of who benefits from this arrangement is almost entirely elided in the official account.",
+          "In the official history, the role of workers in achieving the settlement is elided — their collective action reduced to a footnote, their demands absorbed into the narrative of managerial enlightenment."
+        ]
+      },
+      "category": {
+        "primary": "critical_analysis",
+        "secondary": "argumentation"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "academic",
+      "separable": {
+        "elide over": false,
+        "elide the distinction between": false,
+        "be elided": false
+      },
+      "transitivity": {
+        "elide over": "transitive",
+        "elide the distinction between": "transitive",
+        "be elided": "passive"
+      },
+      "pragmatic_function": "Critical and analytical — 'elide' is a term of intellectual diagnosis, pointing to where an argument achieves apparent coherence by suppression. It is almost always a critical charge: to say that a text elides something is to claim that the something matters and was deliberately or negligently omitted.",
+      "usage_note": "More pointed than 'overlook' or 'ignore' — 'elide' implies that the omission creates a false appearance of continuity or completeness, and that the missing element would require the argument to confront a difficulty. Strong term in academic review.",
+      "common_error": "Not simply 'to omit' — elision implies that the omission is consequential and that it serves the purpose of smoothing over a problem. A neutral omission is not an elision.",
+      "token_key": "elide_over|elide_the_distinction_between|be_elided"
+    },
+    {
+      "id": "pv_c3_006",
+      "base": "foreground",
+      "variants": [
+        "foreground",
+        "be foregrounded",
+        "foreground against"
+      ],
+      "definitions": {
+        "foreground": {
+          "en": "To bring a particular element, concern, or dimension to the centre of attention in an argument, analysis, or text — to make it prominent in a way that directs interpretation",
+          "es": "Traer un elemento, preocupación o dimensión particular al centro de atención en un argumento, análisis o texto — hacerlo prominente de una manera que dirige la interpretación"
+        },
+        "be foregrounded": {
+          "en": "To be made prominent or central in a text or argument — often used to describe an effect in the reader's experience of a work",
+          "es": "Ser destacado o central en un texto o argumento — usado frecuentemente para describir un efecto en la experiencia del lector de una obra"
+        },
+        "foreground against": {
+          "en": "To make something prominent by placing it against a contrasting background that defines it by opposition",
+          "es": "Hacer algo prominente colocándolo contra un fondo contrastante que lo define por oposición"
+        }
+      },
+      "examples": {
+        "foreground": [
+          "The analysis foregrounds the role of translation in the transmission of philosophical concepts, arguing that what appears to be philosophical universality is often a product of specific translational choices.",
+          "By foregrounding the material conditions of literary production, the essay makes visible what idealist criticism systematically suppresses."
+        ],
+        "be foregrounded": [
+          "In Brecht's theatre, the artificiality of the theatrical apparatus is foregrounded — the audience is never permitted to forget that they are watching a performance rather than experiencing reality.",
+          "The body's vulnerability is foregrounded in Levinas's ethics: the face of the other does not make an argument for recognition but makes a demand that precedes all argumentation."
+        ],
+        "foreground against": [
+          "The architect foregrounds the new structure against the historic skyline, making the juxtaposition itself the statement.",
+          "The poem foregrounds its own formal constraints against the apparent spontaneity of the confessional mode, creating an irony that undermines the genre's truth-claims."
+        ]
+      },
+      "category": {
+        "primary": "discourse_management",
+        "secondary": "critical_analysis"
+      },
+      "level": "C3",
+      "frequency": 4,
+      "register": "academic",
+      "separable": {
+        "foreground": true,
+        "be foregrounded": false,
+        "foreground against": true
+      },
+      "transitivity": {
+        "foreground": "transitive",
+        "be foregrounded": "passive",
+        "foreground against": "transitive"
+      },
+      "pragmatic_function": "Methodological and critical — to foreground is to make an interpretive choice about what matters, and to name that choice. Used both as description (this text foregrounds X) and as methodological declaration (this analysis will foreground X). Central to literary and cultural theory.",
+      "usage_note": "Derives from Russian Formalism — foregrounding (ostranenie-related) names the defamiliarising prominence given to devices in literary language. In critical use, it has expanded to describe any deliberate act of making something prominent against a suppressed background.",
+      "common_error": "Not the same as 'emphasise' — foregrounding implies a structured relation between foreground and background; emphasis can be additive. To foreground X is implicitly to background Y.",
+      "token_key": "foreground|be_foregrounded|foreground_against"
+    },
+    {
+      "id": "pv_c3_007",
+      "base": "impute to",
+      "variants": [
+        "impute to",
+        "be imputed to",
+        "impute bad faith to"
+      ],
+      "definitions": {
+        "impute to": {
+          "en": "To attribute a cause, quality, responsibility, or intention to a person or thing — often with the implication that the attribution may be contested or that it involves a normative charge",
+          "es": "Atribuir una causa, cualidad, responsabilidad o intención a una persona o cosa — frecuentemente con la implicación de que la atribución puede ser contestada o que involucra una carga normativa"
+        },
+        "be imputed to": {
+          "en": "To have a quality, cause, or responsibility attributed to one — often carrying the force of accusation or diagnosis",
+          "es": "Tener una cualidad, causa o responsabilidad atribuida — frecuentemente con la fuerza de una acusación o diagnóstico"
+        },
+        "impute bad faith to": {
+          "en": "To attribute dishonest, self-serving, or deliberately misleading intentions to someone — a serious accusatory charge in intellectual and political discourse",
+          "es": "Atribuir intenciones deshonestas, interesadas o deliberadamente engañosas a alguien — un cargo acusatorio serio en el discurso intelectual y político"
+        }
+      },
+      "examples": {
+        "impute to": [
+          "It would be a mistake to impute to the author intentions that the text cannot support — the hermeneutic of charity requires that we read for the strongest available interpretation first.",
+          "The prosecution imputed to the defendant a degree of premeditation that the evidence, reviewed carefully, simply did not establish."
+        ],
+        "be imputed to": [
+          "The responsibility for the failure was imputed to a mid-level official who lacked the authority to have prevented it — a displacement of accountability that protected those who had.",
+          "Causal responsibility for the displacement was imputed to climate change, but the more proximate cause — a failure of international protection frameworks — was left unaddressed."
+        ],
+        "impute bad faith to": [
+          "To impute bad faith to every argument one disagrees with is to abandon the possibility of genuine intellectual exchange and to reduce all disagreement to a contest of interests.",
+          "The review imputed bad faith to the researchers without providing evidence that their conclusions were distorted by anything other than genuine analytical error."
+        ]
+      },
+      "category": {
+        "primary": "argumentation",
+        "secondary": "moral_philosophical"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "academic",
+      "separable": {
+        "impute to": true,
+        "be imputed to": false,
+        "impute bad faith to": true
+      },
+      "transitivity": {
+        "impute to": "transitive",
+        "be imputed to": "passive",
+        "impute bad faith to": "transitive"
+      },
+      "pragmatic_function": "Epistemic and normative — 'impute to' performs attribution and simultaneously signals that the attribution may be controversial. It is more precise than 'attribute' in contexts where the attribution involves contested responsibility, motive, or causation. The charge of 'imputing bad faith' is itself a move in intellectual debate.",
+      "usage_note": "Stronger and more contested than 'attribute' — to impute is almost always to make a claim that the imputed party may deny. In philosophical and literary contexts, imputation of intentions to an author is methodologically fraught and naming it as imputation (rather than reading) signals awareness of this.",
+      "common_error": "Not neutral like 'attribute' — 'impute' carries the suggestion that the attribution is either contested or involves blame, responsibility, or negative qualities. Using 'impute' where 'attribute' is sufficient makes the charge unnecessarily pointed.",
+      "token_key": "impute_to|be_imputed_to|impute_bad_faith_to"
+    },
+    {
+      "id": "pv_c3_008",
+      "base": "instantiate",
+      "variants": [
+        "instantiate",
+        "be instantiated in",
+        "instantiate as"
+      ],
+      "definitions": {
+        "instantiate": {
+          "en": "To represent a general principle, concept, or universal by means of a concrete example — to be or provide a particular instance of something general",
+          "es": "Representar un principio, concepto o universal general por medio de un ejemplo concreto — ser o proveer una instancia particular de algo general"
+        },
+        "be instantiated in": {
+          "en": "To be given concrete form or realised in a specific case, medium, or context",
+          "es": "Recibir forma concreta o realizarse en un caso, medio o contexto específico"
+        },
+        "instantiate as": {
+          "en": "To take on a particular concrete form or configuration — to realise a general category in a specific guise",
+          "es": "Asumir una forma o configuración concreta particular — realizar una categoría general bajo una apariencia específica"
+        }
+      },
+      "examples": {
+        "instantiate": [
+          "The novel instantiates the abstract claim about the unrepresentability of trauma more powerfully than any theoretical argument could: it produces the experience of unrepresentability rather than describing it.",
+          "Each of the case studies is chosen to instantiate a different configuration of the structural model, ensuring that the full range of its implications is visible."
+        ],
+        "be instantiated in": [
+          "The principle of non-interference is instantiated in international law through a set of conventions whose scope and enforceability remain contested.",
+          "Power is never abstract — it is always instantiated in specific arrangements of bodies, spaces, and knowledges that must be analysed concretely."
+        ],
+        "instantiate as": [
+          "The anxiety about cultural authenticity instantiates as a policing of borders — linguistic, sartorial, sexual — that would be laughable if its effects on actual people were not so severe.",
+          "What is theorised at the level of structure instantiates as individual suffering at the level of experience."
+        ]
+      },
+      "category": {
+        "primary": "intellectual_process",
+        "secondary": "argumentation"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "academic",
+      "separable": {
+        "instantiate": true,
+        "be instantiated in": false,
+        "instantiate as": false
+      },
+      "transitivity": {
+        "instantiate": "transitive",
+        "be instantiated in": "passive",
+        "instantiate as": "intransitive"
+      },
+      "pragmatic_function": "Mediates between abstract and concrete — to instantiate is to move from the general to the particular in a way that both illustrates the general and gives it force. 'Be instantiated in' performs the same movement from the direction of the particular. Central to philosophical argumentation and critical analysis.",
+      "usage_note": "More precise than 'exemplify' — exemplification is illustrative; instantiation is ontological. To say a case instantiates a principle is to say that the case is a real occurrence of the principle, not merely an analogy for it.",
+      "common_error": "Do not use 'instantiate' where 'illustrate' or 'exemplify' would suffice — instantiation implies that the particular case is a genuine instance of the general (logically entailed by it), not merely a useful illustration.",
+      "token_key": "instantiate|be_instantiated_in|instantiate_as"
+    },
+    {
+      "id": "pv_c3_009",
+      "base": "militate against",
+      "variants": [
+        "militate against",
+        "militate in favour of",
+        "militate toward"
+      ],
+      "definitions": {
+        "militate against": {
+          "en": "To serve as a strong argument or powerful influence against something — to make something significantly less likely, appropriate, or defensible",
+          "es": "Servir como argumento fuerte o influencia poderosa en contra de algo — hacer que algo sea significativamente menos probable, apropiado o defendible"
+        },
+        "militate in favour of": {
+          "en": "To constitute a strong reason or powerful influence in support of something — to make a course of action or conclusion significantly more compelling",
+          "es": "Constituir una razón fuerte o influencia poderosa a favor de algo — hacer que una línea de acción o conclusión sea significativamente más convincente"
+        },
+        "militate toward": {
+          "en": "To tend or incline strongly toward a particular outcome or conclusion — used when the force is directional rather than simply for or against",
+          "es": "Tender o inclinarse fuertemente hacia un resultado o conclusión particular — usado cuando la fuerza es direccional en lugar de simplemente a favor o en contra"
+        }
+      },
+      "examples": {
+        "militate against": [
+          "The epistemic conditions of the 17th century — the absence of any framework for statistical inference, the reliance on testimony, the pervasive influence of theological categories — militated strongly against the emergence of the kind of evidence-based medicine that seems so obvious in retrospect.",
+          "The very success of the intervention militates against honest evaluation: no institution is willing to fund research that might demonstrate the ineffectiveness of a programme it has staked its reputation on."
+        ],
+        "militate in favour of": [
+          "Several considerations militate in favour of the more cautious interpretation: the textual evidence is thin, the historical context is contested, and the stakes of misattribution are high.",
+          "The severity of the harm and the irreversibility of the decision militate strongly in favour of delaying action until the full range of consequences can be assessed."
+        ],
+        "militate toward": [
+          "The structural conditions of academic publishing militate toward a kind of intellectual conservatism — the incentives systematically reward the refinement of existing frameworks over the proposal of genuinely new ones.",
+          "The historical conditions of the late 19th century militated toward the emergence of new forms of mass politics, regardless of which specific ideological content came to fill them."
+        ]
+      },
+      "category": {
+        "primary": "argumentation",
+        "secondary": "intellectual_process"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "formal_journalistic",
+      "separable": {
+        "militate against": false,
+        "militate in favour of": false,
+        "militate toward": false
+      },
+      "transitivity": {
+        "militate against": "intransitive",
+        "militate in favour of": "intransitive",
+        "militate toward": "intransitive"
+      },
+      "pragmatic_function": "Argumentative force — 'militate against' is one of the most precise terms for naming structural or evidential pressure against a position. It implies that the force is significant and not easily dismissed, but stops short of logical entailment. Heavily used in formal argumentation and scholarly review.",
+      "usage_note": "Commonly confused with 'mitigate' — completely different words and meanings. 'Militate against' means to work powerfully against; 'mitigate' means to lessen or soften. The confusion is one of the most persistent errors at C2–C3 level.",
+      "common_error": "Do NOT confuse with 'mitigate' — this is the single most common error with this verb. 'The evidence militates against this conclusion' (argues strongly against) vs. 'the evidence mitigates the severity of the conclusion' (softens it). They are antonyms in effect.",
+      "token_key": "militate_against|militate_in_favour_of|militate_toward"
+    },
+    {
+      "id": "pv_c3_010",
+      "base": "occlude",
+      "variants": [
+        "occlude",
+        "be occluded by",
+        "occlude from view"
+      ],
+      "definitions": {
+        "occlude": {
+          "en": "To block, obstruct, or render invisible — in analytical contexts, to prevent something from being seen, recognised, or theorised by the dominant framework",
+          "es": "Bloquear, obstruir o hacer invisible — en contextos analíticos, impedir que algo sea visto, reconocido o teorizado por el marco dominante"
+        },
+        "be occluded by": {
+          "en": "To be rendered invisible, suppressed, or theoretically unavailable by a particular framework, assumption, or structure of discourse",
+          "es": "Ser vuelto invisible, suprimido o teóricamente inaccesible por un marco particular, suposición o estructura de discurso"
+        },
+        "occlude from view": {
+          "en": "To place out of sight or out of analytical reach — to create a blind spot within a system of knowledge or representation",
+          "es": "Colocar fuera de la vista o del alcance analítico — crear un punto ciego dentro de un sistema de conocimiento o representación"
+        }
+      },
+      "examples": {
+        "occlude": [
+          "The language of 'fiscal responsibility' occludes the distributional question: responsible for whom, across what time horizon, and at whose expense?",
+          "The very success of a theoretical paradigm tends to occlude the anomalies that will eventually overturn it — the paradigm provides the concepts through which evidence is interpreted, and those concepts cannot register what they have no category for."
+        ],
+        "be occluded by": [
+          "The structural causes of poverty are systematically occluded by a discourse of individual responsibility that locates the problem in personal behaviour rather than institutional arrangement.",
+          "In orthodox economic analysis, the question of power is occluded by the assumption that all exchanges are voluntary — an assumption that renders visible only what it already knows."
+        ],
+        "occlude from view": [
+          "The archive's organising principle occludes from view precisely the populations whose history it was designed to manage — they appear in the documents only as objects of administrative concern, never as subjects of their own accounts.",
+          "By foregrounding individual heroism, the narrative occludes from view the collective organisation that made individual acts possible."
+        ]
+      },
+      "category": {
+        "primary": "critical_analysis",
+        "secondary": "power_resistance"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "academic",
+      "separable": {
+        "occlude": true,
+        "be occluded by": false,
+        "occlude from view": true
+      },
+      "transitivity": {
+        "occlude": "transitive",
+        "be occluded by": "passive",
+        "occlude from view": "transitive"
+      },
+      "pragmatic_function": "Critical and diagnostic — to name something as an occlusion is to claim that the dominant framework actively prevents its recognition. More pointed than 'hide' or 'conceal' because occlusion implies a structural mechanism of invisibility, not mere omission. Central to ideology critique.",
+      "usage_note": "Stronger than 'obscure' or 'overlook' — occlusion implies a structural mechanism (a framework, a discourse, an architecture of knowledge) that systematically prevents what it occludes from being theorised. It is a claim about the politics of visibility.",
+      "common_error": "Not simply 'to hide' in an intentional sense — occlusion can be structural and unintentional; the point is not that someone chose to hide something but that the framework makes it invisible.",
+      "token_key": "occlude|be_occluded_by|occlude_from_view"
+    },
+    {
+      "id": "pv_c3_011",
+      "base": "prefigure",
+      "variants": [
+        "prefigure",
+        "be prefigured in",
+        "prefigure as"
+      ],
+      "definitions": {
+        "prefigure": {
+          "en": "To foreshadow, anticipate, or represent in an earlier form something that will develop more fully later — to contain the structural conditions for a later development",
+          "es": "Presagiar, anticipar o representar en una forma anterior algo que se desarrollará más plenamente después — contener las condiciones estructurales para un desarrollo posterior"
+        },
+        "be prefigured in": {
+          "en": "To have an earlier anticipatory form or precedent in something that precedes it — to be structurally adumbrated before it fully appears",
+          "es": "Tener una forma anticipatoria o precedente anterior en algo que lo precede — estar estructuralmente esbozado antes de aparecer plenamente"
+        },
+        "prefigure as": {
+          "en": "To present or construct an earlier instance as a type or anticipation of what is to come — to interpret the earlier in terms of the later it prefigures",
+          "es": "Presentar o construir una instancia anterior como un tipo o anticipación de lo que ha de venir — interpretar lo anterior en términos de lo posterior que prefigura"
+        }
+      },
+      "examples": {
+        "prefigure": [
+          "The decentralised structure of the early commune was designed not only to be effective but to prefigure the social relations of the world it was trying to bring into being.",
+          "The 1848 revolutions prefigure the revolutionary conjunctures of the 20th century not as cause but as structural type — revealing the conditions under which democratic impulses confront the limits of liberal institutions."
+        ],
+        "be prefigured in": [
+          "The crisis of representation that defines postmodern culture is prefigured in the late Romantic period — in the growing anxiety that language cannot adequately capture experience.",
+          "The administrative apparatus of the modern nation-state is prefigured in the colonial management of subject populations — a genealogy that the official history of liberal governance prefers not to trace."
+        ],
+        "prefigure as": [
+          "Christian typological reading prefigures the events of the Hebrew Bible as fulfilled in the New Testament — a hermeneutic that subordinates the prior text to the later one.",
+          "The critic reads the early work as prefiguring the mature style, but this is always a retrospective construction: the early work did not know what it was prefiguring."
+        ]
+      },
+      "category": {
+        "primary": "intellectual_process",
+        "secondary": "critical_analysis"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "academic",
+      "separable": {
+        "prefigure": true,
+        "be prefigured in": false,
+        "prefigure as": true
+      },
+      "transitivity": {
+        "prefigure": "transitive",
+        "be prefigured in": "passive",
+        "prefigure as": "transitive"
+      },
+      "pragmatic_function": "Temporal and hermeneutic — 'prefigure' performs a specific kind of historical analysis that reads backward from later developments to earlier ones, identifying structural anticipations. It has both descriptive (this earlier thing contains the germ of the later) and interpretive (we are reading the earlier through the later) functions.",
+      "usage_note": "Important in both literary history and political theory. In literary criticism, to claim that X prefigures Y is to make a claim about structural continuity across time. The retrospective character of all prefiguration is itself analytically important.",
+      "common_error": "Not simply 'foreshadow' — foreshadowing implies intention and narrative function; prefiguration can be structural, unintentional, and only legible retrospectively. The distinction matters for historical analysis.",
+      "token_key": "prefigure|be_prefigured_in|prefigure_as"
+    },
+    {
+      "id": "pv_c3_012",
+      "base": "sublimate into",
+      "variants": [
+        "sublimate into",
+        "be sublimated into",
+        "sublimate as"
+      ],
+      "definitions": {
+        "sublimate into": {
+          "en": "To transform a raw, primitive, or unacceptable impulse, desire, or conflict into a more refined, socially acceptable, or productive form — to redirect energy from a lower to a higher or more complex channel",
+          "es": "Transformar un impulso, deseo o conflicto crudo, primitivo o inaceptable en una forma más refinada, socialmente aceptable o productiva — redirigir energía de un canal inferior a uno superior o más complejo"
+        },
+        "be sublimated into": {
+          "en": "To have one's original character transformed and redirected into a different form — often losing its original quality in the process",
+          "es": "Tener el carácter original transformado y redirigido hacia una forma diferente — a menudo perdiendo su calidad original en el proceso"
+        },
+        "sublimate as": {
+          "en": "To present or experience something in a sublimated form — where the underlying drive or conflict is present but transformed and encoded",
+          "es": "Presentar o experimentar algo en forma sublimada — donde el impulso o conflicto subyacente está presente pero transformado y codificado"
+        }
+      },
+      "examples": {
+        "sublimate into": [
+          "The rage that could find no direct expression in the political constraints of the period was sublimated into art — but the art bore the pressure of what it could not name.",
+          "Freud's account of civilisation as a whole is one of collective sublimation: the erotic and aggressive drives are sublimated into work, culture, and social obligation — at a cost that the individual body pays in neurosis."
+        ],
+        "be sublimated into": [
+          "The desire for social recognition that cannot be fulfilled in the economic sphere is sublimated into political identity — a compensatory investment that makes identity politics both powerful and volatile.",
+          "Religious fervour is not eliminated by secularisation but sublimated into political movements that retain its affective intensity while discarding its metaphysical content."
+        ],
+        "sublimate as": [
+          "The text sublimates its political anxiety as aesthetic formalism — the obsessive attention to surface and structure is a symptom of what cannot be said directly.",
+          "What began as personal grief was gradually sublimated as collective ritual — the private loss transformed into the shared liturgy of mourning."
+        ]
+      },
+      "category": {
+        "primary": "moral_philosophical",
+        "secondary": "critical_analysis"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "academic",
+      "separable": {
+        "sublimate into": true,
+        "be sublimated into": false,
+        "sublimate as": true
+      },
+      "transitivity": {
+        "sublimate into": "transitive",
+        "be sublimated into": "passive",
+        "sublimate as": "transitive"
+      },
+      "pragmatic_function": "Psychoanalytic and critical — 'sublimate' performs the analytical move of identifying what a text, practice, or social formation is doing with energies or drives that cannot be expressed directly. It is both descriptive (this is the sublimated form) and explanatory (this is what produces it).",
+      "usage_note": "Freudian origin — sublimation is the psychoanalytic mechanism by which libidinal energy is redirected from sexual aims to culturally valued ones. In critical theory, 'sublimate' has been extended to describe any transformation of unacceptable or raw energy into culturally mediated form.",
+      "common_error": "Not the same as 'channel' or 'redirect' in a neutral sense — sublimation implies that the transformation involves a change of register or quality (from lower to higher, from raw to refined), and that something of the original is preserved in altered form.",
+      "token_key": "sublimate_into|be_sublimated_into|sublimate_as"
+    },
+    {
+      "id": "pv_c3_013",
+      "base": "foreclose on",
+      "variants": [
+        "foreclose on",
+        "foreclose the possibility of",
+        "be foreclosed"
+      ],
+      "definitions": {
+        "foreclose on": {
+          "en": "To permanently prevent a possibility, option, or path from being available — to close off a future by actions or decisions taken in the present",
+          "es": "Impedir permanentemente que una posibilidad, opción o camino esté disponible — cerrar un futuro mediante acciones o decisiones tomadas en el presente"
+        },
+        "foreclose the possibility of": {
+          "en": "To make a particular outcome or interpretation structurally unavailable — to eliminate it as a viable option through prior commitments or framings",
+          "es": "Hacer que un resultado o interpretación particular sea estructuralmente inaccesible — eliminarlo como una opción viable a través de compromisos o enmarques previos"
+        },
+        "be foreclosed": {
+          "en": "To have been made unavailable or impossible by prior decisions, framings, or structural conditions",
+          "es": "Haber sido vuelto inaccesible o imposible por decisiones, enmarques o condiciones estructurales previas"
+        }
+      },
+      "examples": {
+        "foreclose on": [
+          "The decision to privatise the water infrastructure in the 1990s foreclosed on a range of regulatory options that would have been available had the network remained in public hands.",
+          "By accepting the terms of the debate as given, the opposition foreclosed on the very reframing that might have allowed an alternative politics to emerge."
+        ],
+        "foreclose the possibility of": [
+          "The act of naming itself can foreclose the possibility of a more adequate description: to call something a 'crisis' already determines the kind of response that seems appropriate.",
+          "Signing the treaty forecloses the possibility of unilateral action — which is precisely its purpose, and precisely why the powerful resist it."
+        ],
+        "be foreclosed": [
+          "The more radical implications of the original theory were foreclosed by its institutionalisation — what began as a destabilising critique became a methodological tool that the institution could safely absorb.",
+          "For those born into certain structural positions, an enormous range of developmental possibilities is foreclosed before any individual choice is made."
+        ]
+      },
+      "category": {
+        "primary": "power_resistance",
+        "secondary": "argumentation"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "academic",
+      "separable": {
+        "foreclose on": false,
+        "foreclose the possibility of": false,
+        "be foreclosed": false
+      },
+      "transitivity": {
+        "foreclose on": "transitive",
+        "foreclose the possibility of": "transitive",
+        "be foreclosed": "passive"
+      },
+      "pragmatic_function": "Critical and analytical — 'foreclose' names the permanent closure of possibility rather than mere blocking. It implies that what is foreclosed cannot be recovered by later decisions — the option has not merely been set aside but eliminated. Used heavily in political philosophy and institutional analysis.",
+      "usage_note": "More definitive than 'prevent' or 'obstruct' — foreclosure is permanent, structural, and often retrospectively invisible. What has been foreclosed tends not to appear as a possibility that was available but was not chosen — it disappears from the field of options.",
+      "common_error": "Not interchangeable with 'prevent' — prevention can be temporary and reversible; foreclosure implies permanent structural closure. The financial sense (mortgage foreclosure) provides a useful analogy: the property is gone, not merely inaccessible.",
+      "token_key": "foreclose_on|foreclose_the_possibility_of|be_foreclosed"
+    },
+    {
+      "id": "pv_c3_014",
+      "base": "articulate with",
+      "variants": [
+        "articulate with",
+        "be articulated with",
+        "articulate into"
+      ],
+      "definitions": {
+        "articulate with": {
+          "en": "To connect, join, or relate in a way that allows different elements to work together while maintaining their distinctness — in the Gramscian/Laclau sense, to link different social forces, practices, or discourses into a contingent but functional unity",
+          "es": "Conectar, unir o relacionar de una manera que permite que diferentes elementos trabajen juntos manteniendo su distinción — en el sentido gramsciano/Laclau, vincular diferentes fuerzas sociales, prácticas o discursos en una unidad contingente pero funcional"
+        },
+        "be articulated with": {
+          "en": "To be linked or connected with other elements in a contingent but operative relationship — to function as part of a larger assembled structure",
+          "es": "Estar vinculado o conectado con otros elementos en una relación contingente pero operativa — funcionar como parte de una estructura ensamblada más grande"
+        },
+        "articulate into": {
+          "en": "To form into a coherent structure by linking previously disparate elements — to assemble components into an organised whole",
+          "es": "Formar en una estructura coherente vinculando elementos previamente dispares — ensamblar componentes en un todo organizado"
+        }
+      },
+      "examples": {
+        "articulate with": [
+          "Laclau and Mouffe argue that socialist politics must articulate with other social movements — feminism, anti-racism, ecology — not subordinate them to a class politics that claims to be their foundation.",
+          "In Hall's analysis, racist ideology articulates with economic crisis in specific ways at specific moments: the connection is not structural necessity but historical contingency."
+        ],
+        "be articulated with": [
+          "Environmental concern can be articulated with nationalist politics, with cosmopolitan ethics, or with indigenous land rights — the content of environmentalism is determined by the political forces it is articulated with, not by any intrinsic essence.",
+          "The demand for recognition becomes politically effective only when it is articulated with demands for redistribution — the two logics must be held together."
+        ],
+        "articulate into": [
+          "The disparate grievances that had circulated separately for a decade were finally articulated into a coherent political programme by a new generation of organisers.",
+          "The task of ideology is to articulate diverse and contradictory elements into a seemingly unified and natural worldview."
+        ]
+      },
+      "category": {
+        "primary": "critical_analysis",
+        "secondary": "power_resistance"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "critical_theory",
+      "separable": {
+        "articulate with": false,
+        "be articulated with": false,
+        "articulate into": true
+      },
+      "transitivity": {
+        "articulate with": "transitive",
+        "be articulated with": "passive",
+        "articulate into": "transitive"
+      },
+      "pragmatic_function": "Theoretical and analytical — in Gramscian and post-structuralist cultural theory, 'articulate' names the contingent linking of social forces, discourses, or practices. The key claim is that the connection is non-necessary: what is articulated together could have been articulated otherwise. This is central to understanding hegemony and political identity.",
+      "usage_note": "The technical Gramscian/Laclau-Mouffe sense of 'articulate' is distinct from its everyday sense — it describes the contingent linking of social or political elements, not merely their expression. Stuart Hall's use in cultural studies is the most accessible introduction.",
+      "common_error": "Do not use 'articulate with' in the Gramscian sense where the everyday sense of 'express clearly' is what is meant — context usually determines which sense is intended, but in academic writing the technical sense should be made explicit if there is risk of confusion.",
+      "token_key": "articulate_with|be_articulated_with|articulate_into"
+    },
+    {
+      "id": "pv_c3_015",
+      "base": "reify",
+      "variants": [
+        "reify",
+        "be reified",
+        "reify into"
+      ],
+      "definitions": {
+        "reify": {
+          "en": "To treat an abstraction, social relation, or process as if it were a concrete, independently existing thing — to convert what is actually a human construction or historical product into something that appears natural, fixed, and beyond critique",
+          "es": "Tratar una abstracción, relación social o proceso como si fuera una cosa concreta que existe independientemente — convertir lo que en realidad es una construcción humana o producto histórico en algo que parece natural, fijo y más allá de la crítica"
+        },
+        "be reified": {
+          "en": "To have been transformed from a process or relation into an apparently fixed, natural thing — to have undergone the process by which historical constructs come to appear as givens",
+          "es": "Haber sido transformado de un proceso o relación en una cosa aparentemente fija y natural — haber pasado por el proceso por el cual los constructos históricos llegan a aparecer como datos"
+        },
+        "reify into": {
+          "en": "To transform a process, relation, or abstract concept into a fixed entity — specifying what the result of the reification becomes",
+          "es": "Transformar un proceso, relación o concepto abstracto en una entidad fija — especificando en qué se convierte el resultado de la reificación"
+        }
+      },
+      "examples": {
+        "reify": [
+          "To reify 'the economy' as an entity with its own interests and demands is to naturalise what is actually a particular historical arrangement of social relations — and thereby to insulate it from democratic contestation.",
+          "Gender studies began as a critique of the tendency to reify gender — to treat historically contingent arrangements of sexual difference as natural facts — but the discipline has itself been accused of reifying the very categories it sought to deconstruct."
+        ],
+        "be reified": [
+          "What began as a historically specific set of practices has been reified into a universal human nature — a process that serves ideological functions that critical theory must expose.",
+          "Race has been reified as biology across centuries of pseudo-science, despite the fact that it is a social construction with no stable referent in genetic reality."
+        ],
+        "reify into": [
+          "The lived experience of uncertainty is reified into statistical risk, and once reified, it can be managed, priced, and distributed — but at the cost of what made the experience what it was.",
+          "Bureaucratic procedure reifies complex social judgements into checkboxes — a transformation that makes administration scalable but destroys the very discretion on which just outcomes depend."
+        ]
+      },
+      "category": {
+        "primary": "critical_analysis",
+        "secondary": "moral_philosophical"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "critical_theory",
+      "separable": {
+        "reify": true,
+        "be reified": false,
+        "reify into": true
+      },
+      "transitivity": {
+        "reify": "transitive",
+        "be reified": "passive",
+        "reify into": "transitive"
+      },
+      "pragmatic_function": "Ideological critique — to accuse something of being a reification is to make a claim about its political function: it has naturalised what is historically contingent, making it resistant to critique by making it appear necessary. One of the most important critical moves in Marxist and post-Marxist theory.",
+      "usage_note": "From Lukács's 'History and Class Consciousness' (1923) — reification (Verdinglichung) is the extension of Marx's concept of commodity fetishism to consciousness generally. Distinguishable from 'hypostatise' (treating an abstraction as concrete) by the additional claim that reification serves ideological functions.",
+      "common_error": "Not simply 'concretise' or 'make real' — reification always implies a critical diagnosis: what has been reified has been falsely naturalised, and this naturalisation conceals its historical and political character.",
+      "token_key": "reify|be_reified|reify_into"
+    },
+    {
+      "id": "pv_c3_016",
+      "base": "obtain",
+      "variants": [
+        "obtain (intransitive)",
+        "no longer obtain",
+        "conditions obtain"
+      ],
+      "definitions": {
+        "obtain (intransitive)": {
+          "en": "To be in effect, to prevail, or to hold — said of conditions, situations, rules, or states of affairs that exist or are operative at a given time",
+          "es": "Estar en vigor, prevalecer o ser válido — dicho de condiciones, situaciones, reglas o estados de cosas que existen o son operativos en un momento dado"
+        },
+        "no longer obtain": {
+          "en": "To have ceased to be in effect, operative, or valid — used to mark that a previously prevailing situation or condition has ended",
+          "es": "Haber dejado de estar en vigor, ser operativo o válido — usado para señalar que una situación o condición previamente prevalente ha terminado"
+        },
+        "conditions obtain": {
+          "en": "A fixed collocation — 'when X conditions obtain' means 'when X conditions are in effect or prevail' — marks the formal specification of a state of affairs",
+          "es": "Una colocación fija — 'cuando obtienen condiciones X' significa 'cuando las condiciones X están en vigor o prevalecen' — marca la especificación formal de un estado de cosas"
+        }
+      },
+      "examples": {
+        "obtain (intransitive)": [
+          "The rights that obtain in times of peace are not the same as those that obtain in a formally declared emergency — a distinction that governments have learned to exploit.",
+          "A different calculus obtains when the consequences of error are irreversible: the burden of proof that is appropriate in reversible decisions becomes insufficient when what is at stake cannot be undone."
+        ],
+        "no longer obtain": [
+          "The framework was developed under conditions that no longer obtain — the geopolitical settlement it assumed has collapsed, and the institutions it authorised now operate in a context they were not designed to address.",
+          "The argument rested on an assumption about comparative advantage that no longer obtains once production has been offshored and the relevant knowledge base has been dispersed."
+        ],
+        "conditions obtain": [
+          "The treaty specifies with considerable precision the conditions under which each party's obligations obtain and the conditions under which they lapse.",
+          "Rawls's principles of justice are designed to be action-guiding under conditions that actually obtain in modern societies — not as ideals for a perfectly just world."
+        ]
+      },
+      "category": {
+        "primary": "epistemic",
+        "secondary": "argumentation"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "legal_formal",
+      "separable": {
+        "obtain (intransitive)": false,
+        "no longer obtain": false,
+        "conditions obtain": false
+      },
+      "transitivity": {
+        "obtain (intransitive)": "intransitive",
+        "no longer obtain": "intransitive",
+        "conditions obtain": "intransitive"
+      },
+      "pragmatic_function": "Formal and precise — the intransitive use of 'obtain' (meaning 'to hold' or 'to prevail') is a marker of formal philosophical and legal register. It allows precise statement of the conditions under which something is operative without colloquial looseness. Almost never taught explicitly but immediately recognisable as a C3 register marker.",
+      "usage_note": "The intransitive 'obtain' (meaning 'to be in effect') is entirely distinct from the more common transitive 'obtain' (meaning 'to get or acquire'). It is a false friend for learners at all levels below C3. The collocation 'conditions obtain' is highly formal and appears most frequently in philosophical and legal argumentation.",
+      "common_error": "Do not confuse intransitive 'obtain' (to hold, to prevail) with transitive 'obtain' (to get, to acquire) — they are entirely different senses. 'The conditions that obtain' means 'the conditions that prevail', not 'the conditions that someone acquires'.",
+      "token_key": "obtain_intransitive|no_longer_obtain|conditions_obtain"
+    },
+    {
+      "id": "pv_c3_017",
+      "base": "countenance",
+      "variants": [
+        "countenance",
+        "not countenance",
+        "refuse to countenance"
+      ],
+      "definitions": {
+        "countenance": {
+          "en": "To tolerate, permit, or give approval to something — to refrain from opposing or prohibiting an action, position, or state of affairs",
+          "es": "Tolerar, permitir o dar aprobación a algo — abstenerse de oponerse o prohibir una acción, posición o estado de cosas"
+        },
+        "not countenance": {
+          "en": "To refuse to permit, tolerate, or give any sanction to — a formal and often absolute expression of refusal",
+          "es": "Negarse a permitir, tolerar o dar cualquier sanción a — una expresión formal y a menudo absoluta de rechazo"
+        },
+        "refuse to countenance": {
+          "en": "To actively and explicitly withhold permission, approval, or tolerance — often with the implication that the refusal reflects a principled or absolute position",
+          "es": "Retirar activa y explícitamente permiso, aprobación o tolerancia — frecuentemente con la implicación de que el rechazo refleja una posición de principios o absoluta"
+        }
+      },
+      "examples": {
+        "countenance": [
+          "The original drafters of the convention could not have countenanced the range of applications that subsequent interpretation has produced.",
+          "No legitimate government can countenance the systematic violation of the rights it was constituted to protect — at the point where it does, its claim to legitimacy is forfeit."
+        ],
+        "not countenance": [
+          "The court did not countenance the argument that emergency conditions suspend constitutional constraints — it held that the constitution is designed precisely for such moments.",
+          "The committee would not countenance any revision that altered the foundational principles, however pragmatically compelling the case for adjustment."
+        ],
+        "refuse to countenance": [
+          "She refused to countenance the suggestion that the violence was somehow provoked — not because she denied the complexity of the situation but because the framing itself was a form of complicity.",
+          "The institution refuses to countenance the possibility that its founding decisions were unjust — a refusal that forecloses the self-examination that genuine reform would require."
+        ]
+      },
+      "category": {
+        "primary": "moral_philosophical",
+        "secondary": "institutional"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "legal_formal",
+      "separable": {
+        "countenance": true,
+        "not countenance": true,
+        "refuse to countenance": true
+      },
+      "transitivity": {
+        "countenance": "transitive",
+        "not countenance": "transitive",
+        "refuse to countenance": "transitive"
+      },
+      "pragmatic_function": "Normative and formal — 'countenance' is a term of institutional and moral permission. To say that something is not to be countenanced is to claim that it falls outside the range of what can be tolerated within a framework of legitimate action. Almost always used in the negative at C3.",
+      "usage_note": "More formal and absolute than 'tolerate' or 'permit' — to countenance is to give moral or institutional sanction, not merely to allow. The most common C3 form is 'not countenance' or 'refuse to countenance', expressing principled exclusion rather than practical prevention.",
+      "common_error": "Not simply 'to consider' — 'countenance' implies a normative dimension of permission and approval that 'consider' lacks. 'I would not countenance this' means 'I refuse to sanction it', not 'I would not think about it'.",
+      "token_key": "countenance|not_countenance|refuse_to_countenance"
+    },
+    {
+      "id": "pv_c3_018",
+      "base": "traverse",
+      "variants": [
+        "traverse",
+        "traverse the terrain of",
+        "be traversed by"
+      ],
+      "definitions": {
+        "traverse": {
+          "en": "To move across, through, or over — in analytical contexts, to pass through a range of positions, questions, or domains in the course of an argument or investigation",
+          "es": "Moverse a través de, por, o sobre — en contextos analíticos, pasar por una gama de posiciones, preguntas o dominios en el curso de un argumento o investigación"
+        },
+        "traverse the terrain of": {
+          "en": "To systematically cover or survey a conceptual or discursive field — to engage with its key positions, debates, and difficulties",
+          "es": "Cubrir o examinar sistemáticamente un campo conceptual o discursivo — involucrarse con sus posiciones, debates y dificultades clave"
+        },
+        "be traversed by": {
+          "en": "To be cut across, disrupted, or constituted by a tension, difference, or force that runs through it — to have one's apparent unity interrupted by structural division",
+          "es": "Ser atravesado, interrumpido o constituido por una tensión, diferencia o fuerza que lo recorre — tener la unidad aparente interrumpida por una división estructural"
+        }
+      },
+      "examples": {
+        "traverse": [
+          "The argument traverses several disciplines — economics, sociology, legal theory, and political philosophy — without ever becoming merely interdisciplinary in the sense of borrowing eclectically from each.",
+          "In his intellectual autobiography, he traverses the full arc from orthodox Marxism through structural anthropology to a late-period engagement with theology — each transition legible as a response to the failures of the previous position."
+        ],
+        "traverse the terrain of": [
+          "Before proposing a new account of justice, the book traverses the terrain of existing theories, identifying what each gets right and where each fails — a survey that takes up nearly half its length.",
+          "Any serious engagement with the question must traverse the difficult terrain of competing rights claims, historical injustices, and institutional constraints."
+        ],
+        "be traversed by": [
+          "The text is traversed by an unresolved tension between its explicitly egalitarian commitments and the hierarchical assumptions embedded in its argumentative structure.",
+          "Every national identity is traversed by internal differences — of class, region, religion, language — that the nationalist narrative must continuously suppress in order to project an image of unity."
+        ]
+      },
+      "category": {
+        "primary": "intellectual_process",
+        "secondary": "discourse_management"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "academic",
+      "separable": {
+        "traverse": true,
+        "traverse the terrain of": false,
+        "be traversed by": false
+      },
+      "transitivity": {
+        "traverse": "transitive",
+        "traverse the terrain of": "transitive",
+        "be traversed by": "passive"
+      },
+      "pragmatic_function": "Spatial and analytical — 'traverse' applies a spatial metaphor to intellectual movement, suggesting systematic coverage rather than selective engagement. 'Be traversed by' performs the critical move of identifying an internal division or tension that the text or formation has not resolved.",
+      "usage_note": "The passive 'be traversed by' is particularly productive in critical analysis — it names the internal contradictions that cut across apparently unified texts, identities, or positions without resolving them. Closely related to the Lacanian concept of split subjectivity.",
+      "common_error": "Not simply 'go through' or 'cover' — traversal implies a more systematic movement across a terrain, and 'be traversed by' implies a structural tension that disrupts unity, not merely a qualification or nuance.",
+      "token_key": "traverse|traverse_the_terrain_of|be_traversed_by"
+    },
+    {
+      "id": "pv_c3_019",
+      "base": "underwrite",
+      "variants": [
+        "underwrite",
+        "be underwritten by",
+        "underwrite the possibility of"
+      ],
+      "definitions": {
+        "underwrite": {
+          "en": "To provide the foundational guarantee, assumption, or enabling condition for something — to supply the background commitment without which the foreground activity could not proceed",
+          "es": "Proporcionar la garantía fundacional, suposición o condición habilitante para algo — suministrar el compromiso de fondo sin el cual la actividad de primer plano no podría proceder"
+        },
+        "be underwritten by": {
+          "en": "To have as one's hidden foundation or enabling condition — to depend upon an assumption or commitment that is not made explicit in the argument itself",
+          "es": "Tener como fundamento oculto o condición habilitante — depender de una suposición o compromiso que no se hace explícito en el argumento mismo"
+        },
+        "underwrite the possibility of": {
+          "en": "To provide the conditions that make something possible — to serve as the background guarantee that a given outcome or practice can occur",
+          "es": "Proporcionar las condiciones que hacen posible algo — servir como garantía de fondo de que un resultado o práctica determinada puede ocurrir"
+        }
+      },
+      "examples": {
+        "underwrite": [
+          "The fiction of the rational autonomous subject underwrites an entire tradition of contract theory — once the fiction is exposed, the theory does not collapse but requires reconstruction on more adequate foundations.",
+          "It is the state's monopoly on legitimate violence that underwrites the possibility of civil contract: without the ultimate sanction of enforcement, voluntary agreement alone cannot sustain complex social cooperation."
+        ],
+        "be underwritten by": [
+          "The apparent neutrality of the market is underwritten by a set of property rights that are far from neutral in their distributional effects.",
+          "Every claim to universal validity is underwritten by a particular standpoint — the challenge of philosophy is not to eliminate this particularity but to account for it."
+        ],
+        "underwrite the possibility of": [
+          "The principle of non-contradiction underwrites the possibility of rational discourse: without it, no argument could ever be assessed or refuted.",
+          "The global financial system underwrites the possibility of long-distance trade not through trust between parties but through the guarantee of institutional backing that neither party need examine."
+        ]
+      },
+      "category": {
+        "primary": "argumentation",
+        "secondary": "epistemic"
+      },
+      "level": "C3",
+      "frequency": 3,
+      "register": "academic",
+      "separable": {
+        "underwrite": true,
+        "be underwritten by": false,
+        "underwrite the possibility of": true
+      },
+      "transitivity": {
+        "underwrite": "transitive",
+        "be underwritten by": "passive",
+        "underwrite the possibility of": "transitive"
+      },
+      "pragmatic_function": "Foundational and critical — to identify what underwrites an argument or practice is to expose its dependency on enabling conditions it typically does not acknowledge. 'Be underwritten by' is a critical move: it names the hidden guarantee that holds the visible structure in place.",
+      "usage_note": "More specific than 'support' or 'depend on' — what underwrites something provides the guarantee of last resort, the silent background assumption without which the foreground could not function. Exposing what underwrites something is an act of ideological or philosophical critique.",
+      "common_error": "Not simply 'support' or 'enable' in a neutral causal sense — to underwrite is specifically to provide a background guarantee or enabling condition that the dependent structure does not acknowledge or examine.",
+      "token_key": "underwrite|be_underwritten_by|underwrite_the_possibility_of"
+    },
+    {
+      "id": "pv_c3_020",
+      "base": "vitiate",
+      "variants": [
+        "vitiate",
+        "be vitiated by",
+        "vitiate the force of"
+      ],
+      "definitions": {
+        "vitiate": {
+          "en": "To impair, corrupt, or fundamentally undermine the validity or effectiveness of something — to introduce a flaw that is severe enough to make something invalid, worthless, or inoperative",
+          "es": "Menoscabar, corromper o socavar fundamentalmente la validez o efectividad de algo — introducir un defecto lo suficientemente grave como para hacer que algo sea inválido, sin valor u inoperante"
+        },
+        "be vitiated by": {
+          "en": "To have one's validity, force, or effectiveness fundamentally undermined by a flaw, error, or contamination",
+          "es": "Tener la validez, fuerza o efectividad fundamentalmente socavada por un defecto, error o contaminación"
+        },
+        "vitiate the force of": {
+          "en": "To undermine or remove the persuasive, logical, or normative force of an argument or claim",
+          "es": "Socavar o eliminar la fuerza persuasiva, lógica o normativa de un argumento o afirmación"
+        }
+      },
+      "examples": {
+        "vitiate": [
+          "The systematic exclusion of women from the deliberative processes vitiates the claim that the resulting social contract represents the consent of all those bound by it.",
+          "A single undisclosed conflict of interest can vitiate an entire body of research — not because the research is necessarily wrong but because its conditions of production can no longer be treated as disinterested."
+        ],
+        "be vitiated by": [
+          "The most careful empirical work can be vitiated by a flawed sampling procedure — all the precision in the world cannot compensate for a biased selection of cases.",
+          "The argument is vitiated by an equivocation at its centre: the term on which the conclusion depends shifts meaning between the premise and the conclusion without the shift being acknowledged."
+        ],
+        "vitiate the force of": [
+          "The admission that the evidence was obtained illegally does not vitiate the force of the moral argument — but it does complicate the question of what can legitimately be done with the knowledge.",
+          "One decisive counter-example is enough to vitiate the force of a universal claim, even if it cannot overturn the more modest generalisation the author might retreat to."
+        ]
+      },
+      "category": {
+        "primary": "argumentation",
+        "secondary": "critical_analysis"
+      },
+      "level": "C3",
+      "frequency": 2,
+      "register": "legal_formal",
+      "separable": {
+        "vitiate": true,
+        "be vitiated by": false,
+        "vitiate the force of": true
+      },
+      "transitivity": {
+        "vitiate": "transitive",
+        "be vitiated by": "passive",
+        "vitiate the force of": "transitive"
+      },
+      "pragmatic_function": "Critical and forensic — to say that an argument or evidence is vitiated is to make a very strong claim: that a flaw is not merely a weakness that can be addressed but a fundamental corruption of validity. Used in philosophical refutation, legal argument, and scientific criticism.",
+      "usage_note": "Stronger than 'undermine' or 'weaken' — vitiation implies that the flaw is fundamental, not incidental; the resulting invalid is not merely less strong but structurally compromised. Particularly important in legal contexts where vitiation of consent renders a contract void.",
+      "common_error": "Not simply 'weaken' or 'compromise' — vitiation implies a more fundamental corruption. A vitiated argument cannot be repaired by qualification; it must be reconstructed from different foundations.",
+      "token_key": "vitiate|be_vitiated_by|vitiate_the_force_of"
+    },
+    {
+      "id": "pv_c3_021",
+      "base": "adumbrate",
+      "variants": [
+        "adumbrate",
+        "be adumbrated in",
+        "adumbrate the outlines of"
+      ],
+      "definitions": {
+        "adumbrate": {
+          "en": "To outline or sketch in a preliminary way; to foreshadow or indicate in an incomplete but suggestive form — to present the shadow or silhouette of an idea before its full development",
+          "es": "Esbozar o trazar de manera preliminar; presagiar o indicar de forma incompleta pero sugestiva — presentar la sombra o silueta de una idea antes de su pleno desarrollo"
+        },
+        "be adumbrated in": {
+          "en": "To be foreshadowed, sketched, or incompletely anticipated in an earlier work, text, or moment",
+          "es": "Estar presagiado, esbozado o anticipado de manera incompleta en una obra, texto o momento anterior"
+        },
+        "adumbrate the outlines of": {
+          "en": "To sketch the basic shape or structure of something — to provide a preliminary mapping without claiming completeness or definitiveness",
+          "es": "Esbozar la forma o estructura básica de algo — proporcionar un mapa preliminar sin reivindicar completitud o definitividad"
+        }
+      },
+      "examples": {
+        "adumbrate": [
+          "The introduction can only adumbrate the theoretical framework that the subsequent chapters develop in full — the reader should treat it as a map, not as the territory.",
+          "Rather than arguing the case fully here, I will merely adumbrate the line of reasoning and leave its detailed justification to the body of the work."
+        ],
+        "be adumbrated in": [
+          "The concept of intersectionality, though fully theorised only in Crenshaw's 1989 essay, is adumbrated in the writing of Black feminist activists decades earlier.",
+          "The full critique of Enlightenment rationality is adumbrated in Nietzsche — but it takes the Frankfurt School to draw out the systematic implications of what Nietzsche stated in fragments and aphorisms."
+        ],
+        "adumbrate the outlines of": [
+          "This paper can only adumbrate the outlines of an argument that a full monograph would need to develop — the present aim is to establish that the argument is worth making, not to make it completely.",
+          "The commission's report adumbrates the outlines of a new regulatory framework without specifying how its key provisions would operate in practice."
+        ]
+      },
+      "category": {
+        "primary": "discourse_management",
+        "secondary": "intellectual_process"
+      },
+      "level": "C3",
+      "frequency": 2,
+      "register": "academic",
+      "separable": {
+        "adumbrate": true,
+        "be adumbrated in": false,
+        "adumbrate the outlines of": true
+      },
+      "transitivity": {
+        "adumbrate": "transitive",
+        "be adumbrated in": "passive",
+        "adumbrate the outlines of": "transitive"
+      },
+      "pragmatic_function": "Methodological and metatextual — used both to describe what an earlier text does (adumbrating what later work will develop fully) and as a self-reflexive move within academic writing (acknowledging that one is sketching rather than completing). Signals scholarly awareness of the distinction between suggestion and argument.",
+      "usage_note": "More precise than 'outline' or 'sketch' — adumbration implies a specific relationship between the preliminary form and the fuller development it anticipates. It is characteristically humble in register: to adumbrate is to acknowledge that one is not yet making the full argument.",
+      "common_error": "Not the same as 'summarise' — summarisation reduces what is fully developed; adumbration sketches what has not yet been fully developed. The temporal and developmental direction is different.",
+      "token_key": "adumbrate|be_adumbrated_in|adumbrate_the_outlines_of"
+    },
+    {
+      "id": "pv_c3_022",
+      "base": "perpetuate",
+      "variants": [
+        "perpetuate",
+        "be perpetuated through",
+        "perpetuate itself"
+      ],
+      "definitions": {
+        "perpetuate": {
+          "en": "To cause something to continue indefinitely — especially to maintain and reproduce a structure, condition, injustice, or ideology across time and generations",
+          "es": "Causar que algo continúe indefinidamente — especialmente mantener y reproducir una estructura, condición, injusticia o ideología a través del tiempo y las generaciones"
+        },
+        "be perpetuated through": {
+          "en": "To be reproduced and maintained across time through a specific mechanism, institution, or practice — to have one's continuity dependent on a particular vehicle of reproduction",
+          "es": "Ser reproducido y mantenido a través del tiempo mediante un mecanismo, institución o práctica específica — tener la continuidad dependiente de un vehículo particular de reproducción"
+        },
+        "perpetuate itself": {
+          "en": "To sustain its own continuity through mechanisms that reproduce the conditions of its own existence — said of structures, ideologies, and institutions that generate the conditions for their own persistence",
+          "es": "Sostener su propia continuidad a través de mecanismos que reproducen las condiciones de su propia existencia — dicho de estructuras, ideologías e instituciones que generan las condiciones para su propia persistencia"
+        }
+      },
+      "examples": {
+        "perpetuate": [
+          "By treating poverty as a problem of individual deficit rather than structural arrangement, welfare policy perpetuates the conditions it claims to address — producing subjects who are permanently in need of management rather than capable of self-determination.",
+          "Educational systems that teach the canon as a neutral inheritance perpetuate an exclusion that is all the more effective for being invisible."
+        ],
+        "be perpetuated through": [
+          "Racial hierarchy is not perpetuated through overt discrimination alone — it is perpetuated through the distribution of assets, the structure of credit, the geography of schooling, and the patterns of hiring that constitute the ordinary operation of institutions.",
+          "Gender norms are perpetuated through the socialisation of children, the organisation of labour, the structure of legal entitlement, and the aesthetics of representation — simultaneously in all these registers, and in their mutual reinforcement."
+        ],
+        "perpetuate itself": {
+          "en": [
+            "Hegemony perpetuates itself not through force alone but through the manufacture of consent — the production of subjects who experience their own subordination as natural, inevitable, and even desirable.",
+            "The myth of meritocracy perpetuates itself by attributing success to individual talent while systematically obscuring the structural advantages that make certain kinds of talent visible and valued."
+          ]
+        }
+      },
+      "category": {
+        "primary": "power_resistance",
+        "secondary": "critical_analysis"
+      },
+      "level": "C3",
+      "frequency": 4,
+      "register": "academic",
+      "separable": {
+        "perpetuate": true,
+        "be perpetuated through": false,
+        "perpetuate itself": false
+      },
+      "transitivity": {
+        "perpetuate": "transitive",
+        "be perpetuated through": "passive",
+        "perpetuate itself": "reflexive"
+      },
+      "pragmatic_function": "Critical and structural — at C3, 'perpetuate' functions as a critical analytical term for identifying self-reproducing structures of domination. 'Perpetuate itself' is particularly powerful because it names the auto-reproductive logic of ideology: the structure generates the conditions for its own continuation.",
+      "usage_note": "More structurally oriented than 'maintain' or 'sustain' — perpetuation implies a mechanism of reproduction across time and scale, not merely that something continues. 'Be perpetuated through' names the specific mechanisms; 'perpetuate itself' names the auto-reproductive logic.",
+      "common_error": "Not simply 'continue' or 'sustain' — perpetuation specifically implies active reproduction across time and often across generations, through mechanisms that must be identified and analysed. The critical use always asks: what is the mechanism of perpetuation?",
+      "token_key": "perpetuate|be_perpetuated_through|perpetuate_itself"
+    }
+  ]
+}

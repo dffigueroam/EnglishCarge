@@ -1,0 +1,13 @@
+.item-title {
+  color: var(--color-noun);
+  font-size: 1.25em;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.item-title-blue {
+  color: #0b5fff !important;
+  font-size: 1.25em;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
