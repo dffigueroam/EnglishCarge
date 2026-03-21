@@ -1,118 +1,4 @@
 ﻿/**
-/* --- INICIO BLOQUE ESTILOS WORD FAMILY 18-03-2026 --- */ // 18-03-2026
-const wordFamilyStyles = ` /* 18-03-2026 */
-/* :root variables */ /* 18-03-2026 */
-:root { /* 18-03-2026 */
-  --bg-body: #f4f7fc; /* 18-03-2026 */
-  --bg-section: #fff; /* 18-03-2026 */
-  --bg-preview: #f8fafd; /* 18-03-2026 */
-  --border-color: #dfe6f2; /* 18-03-2026 */
-  --text-primary: #000; /* 18-03-2026 */
-  --text-secondary: #555; /* 18-03-2026 */
-  --text-tertiary: #888; /* 18-03-2026 */
-} /* 18-03-2026 */
-body.dark-mode { /* 18-03-2026 */
-  --bg-body: #0e1116; /* 18-03-2026 */
-  --bg-section: #1e2228; /* 18-03-2026 */
-  --bg-preview: #16191e; /* 18-03-2026 */
-  --border-color: #30363d; /* 18-03-2026 */
-  --text-primary: #c9d1d9; /* 18-03-2026 */
-  --text-secondary: #8b949e; /* 18-03-2026 */
-  --text-tertiary: #6e7681; /* 18-03-2026 */
-} /* 18-03-2026 */
-.item { /* 18-03-2026 */
-  background: var(--bg-preview); /* 18-03-2026 */
-  padding: 6px 30px 6px 6px; /* 18-03-2026 */
-  margin-top: 6px; /* 18-03-2026 */
-  border-radius: 6px; /* 18-03-2026 */
-  border: 1px solid var(--border-color); /* 18-03-2026 */
-  color: var(--text-primary); /* 18-03-2026 */
-  position: relative; /* 18-03-2026 */
-} /* 18-03-2026 */
-.wf-item { /* 18-03-2026 */
-  display: grid; /* 18-03-2026 */
-  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr; /* 18-03-2026 */
-  gap: 12px; /* 18-03-2026 */
-  align-items: center; /* 18-03-2026 */
-  padding: 15px; /* 18-03-2026 */
-  background: var(--bg-preview); /* 18-03-2026 */
-  border-radius: 8px; /* 18-03-2026 */
-  overflow-wrap: anywhere; /* 18-03-2026 */
-} /* 18-03-2026 */
-.wf-root-section { /* 18-03-2026 */
-  display: flex; /* 18-03-2026 */
-  align-items: center; /* 18-03-2026 */
-  justify-content: space-between; /* 18-03-2026 */
-  min-height: 100%; /* 18-03-2026 */
-  padding: 15px; /* 18-03-2026 */
-  border-radius: 6px; /* 18-03-2026 */
-  gap: 12px; /* 18-03-2026 */
-} /* 18-03-2026 */
-.wf-root-value { /* 18-03-2026 */
-  font-size: 1.6em; /* 18-03-2026 */
-  font-weight: bold; /* 18-03-2026 */
-  color: var(--text-primary); /* 18-03-2026 */
-  text-align: center; /* 18-03-2026 */
-  word-break: break-word; /* 18-03-2026 */
-  line-height: 1.2; /* 18-03-2026 */
-} /* 18-03-2026 */
-.wf-arrow { /* 18-03-2026 */
-  font-size: 2.5em; /* 18-03-2026 */
-  color: #0b5fff; /* 18-03-2026 */
-  font-weight: bold; /* 18-03-2026 */
-  margin-right: auto; /* 18-03-2026 */
-} /* 18-03-2026 */
-.wf-column { /* 18-03-2026 */
-  border: 2px solid; /* 18-03-2026 */
-  padding: 10px; /* 18-03-2026 */
-  border-radius: 6px; /* 18-03-2026 */
-  background: var(--bg-section); /* 18-03-2026 */
-} /* 18-03-2026 */
-.wf-column-label { /* 18-03-2026 */
-  font-weight: 500; /* 18-03-2026 */
-  margin-bottom: 6px; /* 18-03-2026 */
-  font-size: 0.95em; /* 18-03-2026 */
-} /* 18-03-2026 */
-.wf-column-word { /* 18-03-2026 */
-  font-size: 1.4em; /* 18-03-2026 */
-  font-weight: 600; /* 18-03-2026 */
-  color: var(--text-primary); /* 18-03-2026 */
-} /* 18-03-2026 */
-.wf-column-context { /* 18-03-2026 */
-  font-size: 0.85em; /* 18-03-2026 */
-  color: var(--text-secondary); /* 18-03-2026 */
-  margin-top: 4px; /* 18-03-2026 */
-} /* 18-03-2026 */
-.wf-column-meaning { /* 18-03-2026 */
-  font-size: 0.85em; /* 18-03-2026 */
-  color: var(--text-secondary); /* 18-03-2026 */
-  margin-top: 4px; /* 18-03-2026 */
-  font-style: italic; /* 18-03-2026 */
-} /* 18-03-2026 */
-.wf-example { /* 18-03-2026 */
-  grid-column: 1 / -1; /* 18-03-2026 */
-  margin-top: 4px; /* 18-03-2026 */
-  padding: 10px 12px; /* 18-03-2026 */
-  border: 1px solid var(--border-color); /* 18-03-2026 */
-  border-radius: 6px; /* 18-03-2026 */
-  background: var(--bg-section); /* 18-03-2026 */
-  white-space: pre-wrap; /* 18-03-2026 */
-  word-break: break-word; /* 18-03-2026 */
-  overflow-wrap: anywhere; /* 18-03-2026 */
-} /* 18-03-2026 */
-.wf-example-label { /* 18-03-2026 */
-  font-weight: 600; /* 18-03-2026 */
-  color: #678dd3; /* 18-03-2026 */
-} /* 18-03-2026 */
-.wf-highlight { /* 18-03-2026 */
-  background-color: #FFD700; /* 18-03-2026 */
-  color: #000; /* 18-03-2026 */
-  font-weight: bold; /* 18-03-2026 */
-  padding: 1px 3px; /* 18-03-2026 */
-  border-radius: 2px; /* 18-03-2026 */
-} /* 18-03-2026 */
-`; /* 18-03-2026 */
-/* --- FIN BLOQUE ESTILOS WORD FAMILY 18-03-2026 --- */ // 18-03-2026
  * EXPORTER.JS
  * Módulo de exportación para ChargeLearn
  * Genera HTML interactivo con colores funcionales, JSON estructurado, y anti-copia
@@ -146,17 +32,6 @@ if (typeof require !== 'undefined') {
 }
 
 (function() {
-    // Importar función para extraer guía de colores y word family
-    let extractColorGuideAndWordFamily;
-    if (typeof require === 'function') {
-      try {
-        extractColorGuideAndWordFamily = require('./functions/extractColorGuideAndWordFamily.js');
-      } catch (error) {
-        console.warn('⚠️ extractColorGuideAndWordFamily.js no disponible en este entorno');
-      }
-    } else if (typeof window !== 'undefined' && window.extractColorGuideAndWordFamily) {
-      extractColorGuideAndWordFamily = window.extractColorGuideAndWordFamily;
-    }
   'use strict';
 
   console.log('🔵 exporter.js cargando...');
@@ -192,18 +67,6 @@ if (typeof require !== 'undefined') {
   // ============================================================
   // translateText: importado de api-translation.js
   // checkGrammarWithLanguageTool: importado de api-grammar.js
-
-  // Importar generateWordRibbon
-  let generateWordRibbon;
-  if (typeof require === 'function') {
-    try {
-      generateWordRibbon = require('./functions/generateWordRibbon.js');
-    } catch (error) {
-      console.warn('⚠️ generateWordRibbon.js no disponible en este entorno');
-    }
-  } else if (typeof window !== 'undefined' && window.generateWordRibbon) {
-    generateWordRibbon = window.generateWordRibbon;
-  }
 
   // ============================================================
   // 1. FUNCIÓN PRINCIPAL DE EXPORTACIÓN
@@ -253,20 +116,23 @@ if (typeof require !== 'undefined') {
   // 2. EXPORTAR COMO HTML INTERACTIVO
   // ============================================================
   async function exportAsHTML({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail }) {
-        // Extraer guía de colores y word family del index
-        let colorGuideHTML = '', wordFamilyHTML = '';
-        if (extractColorGuideAndWordFamily) {
-          const extracted = extractColorGuideAndWordFamily();
-          colorGuideHTML = extracted.colorGuideHTML;
-          wordFamilyHTML = extracted.wordFamilyHTML;
-        }
     console.log("========== INICIO EXPORTACIÓN ==========");
+
+    // Inyectar script para limpiar cache/localStorage/sessionStorage al abrir el archivo exportado
+    const clearCacheScript = `<script>
+      try {
+        localStorage.clear();
+        sessionStorage.clear();
+        if ('caches' in window) { caches.keys().then(keys => keys.forEach(k => caches.delete(k))); }
+        console.log('[INFO] Cache, localStorage y sessionStorage limpiados al cargar.');
+      } catch (e) { console.warn('No se pudo limpiar cache:', e); }
+    </script>`;
     
     const now = new Date();
     const ddMmYyyy = `${String(now.getDate()).padStart(2, '0')}_${String(now.getMonth() + 1).padStart(2, '0')}_${now.getFullYear()}`;
-    const hh = String(now.getHours()).padStart(2, '0');
-    const mm = String(now.getMinutes()).padStart(2, '0');
-    const fileName = `contenido_${slugify(theme)}_${ddMmYyyy}_${hh}_${mm}.html`;
+    const hour = String(now.getHours()).padStart(2, '0');
+    const minute = String(now.getMinutes()).padStart(2, '0');
+    const fileName = `contenido_${slugify(theme)}_${ddMmYyyy}_${hour}${minute}.html`;
 
     console.log("📄 Nombre de archivo:", fileName);
 
@@ -284,17 +150,10 @@ if (typeof require !== 'undefined') {
     console.log("   summary_en:", content.summary_en ? `${content.summary_en.length} chars` : "(no existe)");
     console.log("   summary_en_interactive:", content.summary_en_interactive ? `${content.summary_en_interactive.length} chars` : "(no existe)");
 
-    // Generar cintilla de palabras, phrasal verbs y expresiones
-    let ribbonWords = [], ribbonPhrasal = [], ribbonExpressions = [];
-    if (generateWordRibbon) {
-      ribbonWords = await generateWordRibbon(level, 'vocabulary');
-      ribbonPhrasal = await generateWordRibbon(level, 'phrasal');
-      ribbonExpressions = await generateWordRibbon(level, 'expressions');
-    }
-
+    // Generar HTML
     try {
       console.log("🔧 Generando HTML interactivo...");
-      const html = generateInteractiveHTML({
+      let html = generateInteractiveHTML({
         theme,
         description,
         author,
@@ -303,27 +162,170 @@ if (typeof require !== 'undefined') {
         content,
         recipientName,
         recipientEmail,
-        generatedAt: now.toISOString(),
-        ribbonWords,
-        ribbonPhrasal,
-        ribbonExpressions,
-        colorGuideHTML,
-        wordFamilyHTML
+        generatedAt: now.toISOString()
       });
 
-      // Verificar si WebCrypto está disponible
+      // Inyectar el correo del destinatario como atributo y el script de limpieza de cache en <body> en un solo reemplazo
+      html = html.replace('<body>', `<body data-recipient-email="${recipientEmail}">`);
+      html = html.replace(/<body[^>]*>/, match => match + clearCacheScript + '<!-- cache clear injected -->');
+
+      // --- Encuesta: sección y botón flotante ---
+      const surveySectionHtml = '\n<section id="surveySection" class="survey-section" style="display:none; position:relative; z-index:1000; background:#fff; border:2px solid #0b5fff; border-radius:10px; margin:30px auto 20px auto; max-width:600px; box-shadow:0 4px 24px rgba(11,95,255,0.08); padding:24px;">' +
+        '<h2 style="margin-bottom: 0.5em;">Encuesta de Satisfacción</h2>' +
+        '<div style="margin-bottom:1em;font-size:1.05em;color:#0b5fff;max-width:520px;">La encuesta servirá para mejorar los contenidos e identificar cuándo es el momento para avisarte sobre contenido nuevo.</div>' +
+        `<style>
+        #surveySection .survey-btn {
+          font-size: 1.3em !important;
+          padding: 0.7em 2.2em !important;
+          border-radius: 8px !important;
+          margin-top: 1.2em !important;
+          background: linear-gradient(90deg,#0b5fff 60%,#3a7cff 100%) !important;
+          color: #fff !important;
+          box-shadow: 0 2px 8px rgba(11,95,255,0.10);
+          border: none !important;
+          font-weight: 600;
+          letter-spacing: 0.03em;
+          transition: background 0.2s, transform 0.2s;
+        }
+        #surveySection .survey-btn:active {
+          transform: scale(0.97);
+        }
+        @media (prefers-color-scheme: dark) {
+          #surveySection.survey-section {
+            background: #181c24 !important;
+            color: #f3f3f3 !important;
+            border-color: #3a7cff !important;
+            box-shadow: 0 4px 24px rgba(58,124,255,0.18);
+          }
+          #surveySection.survey-section input,
+          #surveySection.survey-section button {
+            background: #23283a !important;
+            color: #f3f3f3 !important;
+            border-color: #3a7cff !important;
+          }
+        }
+        #surveySection .stars span {
+          font-size: 2.2em !important;
+          cursor: pointer;
+          transition: color 0.2s;
+        }
+        #surveySection .stars span.active {
+          color: #ffb300 !important;
+          text-shadow: 0 0 6px #ffb30055;
+        }
+        #surveySection .stars span:hover {
+          color: #ffd966 !important;
+        }
+        #showSurveyBtn {
+          right: -12px !important;
+          bottom: -12px !important;
+          opacity: 0.7;
+        }
+        #showSurveyBtn:hover {
+          opacity: 1;
+        }
+        </style>` +
+        '<div style="margin-bottom: 1em;">' +
+        '<strong>Destinatario:</strong> <span id="surveyRecipient">' +
+        (recipientName ? String(recipientName).replace(/</g, '&lt;').replace(/"/g, '&quot;') : 'Sin destinatario') +
+        '</span><br>' +
+        '<strong>Correo de origen:</strong> <span id="surveySender">' +
+        (recipientEmail ? String(recipientEmail).replace(/</g, '&lt;').replace(/"/g, '&quot;') : 'Sin correo') +
+        '</span>' +
+        '</div>' +
+        '<div style="margin-bottom: 1em;">' +
+        '<div data-id="q1" class="stars" style="margin-bottom: 0.5em;">Como funcionó la activación del archivo:' +
+        '<span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>' +
+        '</div>' +
+        '<div data-id="q2" class="stars" style="margin-bottom: 0.5em;">Fue útil el contenido textual?' +
+        '<span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>' +
+        '</div>' +
+        '<div data-id="q3" class="stars" style="margin-bottom: 0.5em;">las Interacciones ayudaron a tu aprendizaje?' +
+        '<span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>' +
+        '</div>' +
+        '<div data-id="q4" class="stars" style="margin-bottom: 0.5em;">¿Califica el rendimiento del contenido?' +
+        '<span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>' +
+        '</div>' +
+        '</div>' +
+        '<div style="margin-bottom: 1em;">' +
+        '<strong>Puntuación total:</strong> <span id="totalScore">0.00</span> / 5.00' +
+        '</div>' +
+        '<div class="survey-auth-row">' +
+        '<input type="checkbox" id="authCheck" style="margin:0;" />' +
+        '<label for="authCheck" style="margin-left:0.4em; cursor:pointer;">Autorizo</label>' +
+        '</div>' +
+        '<button id="gmailBtn" disabled class="survey-btn">Se envia encuesta</button>' +
+        '</section>\n';
+
+      // Floating button HTML
+      const floatingBtnHtml = `<button id="showSurveyBtn" style="position:fixed;right:-12px;bottom:-12px;z-index:2000;background:#0b5fff;color:#fff;border:none;border-radius:50%;width:60px;height:60px;box-shadow:0 4px 16px rgba(11,95,255,0.18);font-size:2.1em;cursor:pointer;display:block;transition:background 0.2s;opacity:0.7;">📝</button>`;
+
+      // Survey JS (init, show/hide, ratings, Gmail, error feedback)
+        // Escapar valores para JS seguro
+        // Escapar valores para JS seguro (reforzado)
+        function escapeForJs(str) {
+          return String(str || '')
+            .replace(/\\/g, '\\\\')
+            .replace(/'/g, "\\'")
+            .replace(/\n/g, ' ')
+            .replace(/\r/g, ' ');
+        }
+        const safeAuthor = escapeForJs(author || 'ChargeLearn');
+        const safeTheme = escapeForJs(theme || '');
+        const safeRefIndex = JSON.stringify(content.refIndex || []);
+        const surveyScript = `<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n  var surveySection=document.getElementById('surveySection');\n  var showBtn=document.getElementById('showSurveyBtn');\n  if(showBtn&&surveySection){\n    showBtn.addEventListener('click',function(){\n      surveySection.style.display=surveySection.style.display==='none'?'block':'none';\n      if(surveySection.style.display==='block'){window.scrollTo({top:surveySection.offsetTop-40,behavior:'smooth'});}\n    });\n  }\n  var ratings={q1:0,q2:0,q3:0,q4:0};var weights={q1:0.2,q2:0.35,q3:0.25,q4:0.2};\n  function updateSurveyInfo(){\n    var recipient=document.getElementById('surveyRecipient');\n    var sender=document.getElementById('surveySender');\n    var name=document.getElementById('recipientName');\n    var email=document.getElementById('recipientEmail');\n    if(recipient&&name)recipient.textContent=name.value||'Sin destinatario';\n    if(sender&&email)sender.textContent=email.value||'Sin correo';\n  }\n  updateSurveyInfo();\n  var nameInput=document.getElementById('recipientName');\n  var emailInput=document.getElementById('recipientEmail');\n  if(nameInput)nameInput.addEventListener('input',updateSurveyInfo);\n  if(emailInput)emailInput.addEventListener('input',updateSurveyInfo);\n  Array.prototype.forEach.call(document.querySelectorAll('#surveySection .stars span'),function(star){\n    star.addEventListener('click',function(){\n      var container=this.parentElement;\n      var qId=container.getAttribute('data-id');\n      var value=parseInt(this.getAttribute('data-v'));\n      ratings[qId]=value;\n      Array.prototype.forEach.call(container.children,function(s){\n        s.textContent=parseInt(s.getAttribute('data-v'))<=value?'★':'☆';\n        s.classList.toggle('active',parseInt(s.getAttribute('data-v'))<=value);\n      });\n      calculateTotal();\n    });\n  });\n  function calculateTotal(){\n    var total=0;\n    for(var key in ratings){total+=ratings[key]*weights[key];}\n    var totalScore=document.getElementById('totalScore');\n    if(totalScore)totalScore.textContent=total.toFixed(2);\n  }\n  var check=document.getElementById('authCheck');\n  var btn=document.getElementById('gmailBtn');\n  if(check&&btn){\n    check.addEventListener('change',function(){\n      btn.disabled=!check.checked;\n      btn.style.cursor=check.checked?'pointer':'not-allowed';\n      btn.style.opacity=check.checked?'1':'0.6';\n    });\n    btn.addEventListener('click',function(){\n      var tema=document.getElementById('themeTitle')?document.getElementById('themeTitle').value:'Sin_Titulo';\n      var nivel=document.getElementById('level')?document.getElementById('level').value:'Sin_Nivel';\n      var total=document.getElementById('totalScore')?document.getElementById('totalScore').textContent:'0.00';\n      var author=document.getElementById('author')?document.getElementById('author').value:'Anonimo';\n      var email=document.getElementById('recipientEmail')?document.getElementById('recipientEmail').value:'Sin correo';\n      var subject='Calificación: '+tema;\n      var body='RESUMEN DE EVALUACIÓN\\n'+'Tema: '+tema+'\\n\\n'+'Nivel: '+nivel+'\\n\\n'+'★ 1. Activación (20%): '+ratings.q1+' estrellas\\n'+'★ 2. Contenido (35%): '+ratings.q2+' estrellas\\n'+'★ 3. Interacciones (25%): '+ratings.q3+' estrellas\\n'+'★ 4. Rendimiento (20%): '+ratings.q4+' estrellas\\n'+'\\nPUNTUACIÓN TOTAL: '+total+' / 5.0\\n'+'Autor: '+author+'\\n'+'Correo de origen: '+email+'\\n'+'Estudiante: '+(document.getElementById('recipientName')?document.getElementById('recipientName').value:'Sin nombre')+'\\n';\n      body=encodeURIComponent(body);\n      var emaildestino=email;\n      var gmailUrl='https://mail.google.com/mail/?view=cm&fs=1&to='+emaildestino+'&su='+encodeURIComponent(subject)+'&body='+body;\n      window.open(gmailUrl,'_blank');\n    });\n  }\n  // refIndex seguro\n  window.refIndex = ${safeRefIndex};\n});\n<\/script>`;
+
+      // Insert survey section and floating button after shortcuts-section, then footer below shortcuts-section
+      let shortcutsIdx = html.indexOf('<div class="section shortcuts-section"');
+      let shortcutsEnd = shortcutsIdx !== -1 ? html.indexOf('</div>', shortcutsIdx) + 6 : -1;
+      let footerIdx = html.indexOf('<footer');
+      let htmlWithSurvey = html;
+      const copyrightFooter = '\n<footer style="width:100%;text-align:center;padding:1em 0;background:#f4f4f4;font-size:0.85em;color:#888;">Archivo generado por ChargeLearn &copy; 2026</footer>\n';
+      if(shortcutsIdx!==-1 && shortcutsEnd!==-1){
+        // Insert survey after shortcuts-section, then footer, then floating button
+        htmlWithSurvey = html.slice(0,shortcutsEnd)
+          + '\n<!-- 🔓 INICIO BLOQUE NO ENCRIPTADO: ENCUESTA -->' + surveySectionHtml + '\n<!-- 🔓 FIN BLOQUE NO ENCRIPTADO: ENCUESTA -->'
+          + copyrightFooter
+          + '\n<!-- 🔓 INICIO BLOQUE NO ENCRIPTADO: BOTÓN ENCUESTA -->' + floatingBtnHtml + '\n<!-- 🔓 FIN BLOQUE NO ENCRIPTADO: BOTÓN ENCUESTA -->'
+          + html.slice(shortcutsEnd);
+        // Remove any previous footer if present
+        htmlWithSurvey = htmlWithSurvey.replace(/<footer[^>]*>.*?<\/footer>/s, '');
+      } else {
+        // Fallback: append at end
+        htmlWithSurvey = html + '\n<!-- 🔓 INICIO BLOQUE NO ENCRIPTADO: ENCUESTA -->' + surveySectionHtml + '\n<!-- 🔓 FIN BLOQUE NO ENCRIPTADO: ENCUESTA -->' + copyrightFooter + floatingBtnHtml;
+      }
+
+      // Insert surveyScript before </body>
+      const bodyCloseTag = '</body>';
+      const bodyCloseIndex = htmlWithSurvey.toLowerCase().lastIndexOf('</body>');
+      let htmlFinal = htmlWithSurvey;
+      if(bodyCloseIndex!==-1){
+        htmlFinal = htmlWithSurvey.slice(0,bodyCloseIndex) + surveyScript + bodyCloseTag + htmlWithSurvey.slice(bodyCloseIndex+bodyCloseTag.length);
+      } else {
+        htmlFinal = htmlWithSurvey + surveyScript;
+      }
+
+      // --- Encriptar solo el resto del contenido (como antes) ---
       const hasWebCrypto = window.crypto && window.crypto.subtle;
       let finalHtml;
-
+      // Separar la sección de práctica de escritura
+      const practiceSectionStart = htmlFinal.indexOf('<div class="section practice-section">');
+      const practiceSectionEnd = htmlFinal.indexOf('</div>', practiceSectionStart) + 6;
+      let practiceSectionHtml = '';
+      let htmlWithoutPractice = htmlFinal;
+      if (practiceSectionStart !== -1 && practiceSectionEnd !== -1) {
+        practiceSectionHtml = htmlFinal.substring(practiceSectionStart, practiceSectionEnd);
+        htmlWithoutPractice = htmlFinal.substring(0, practiceSectionStart) + htmlFinal.substring(practiceSectionEnd);
+      }
       if (hasWebCrypto) {
-        finalHtml = await buildEncryptedExportShell(html, recipientEmail);
-        console.log("✅ HTML generado. Longitud:", html.length);
-        console.log("🔐 HTML encriptado. Longitud:", finalHtml.length);
+        let encryptedHtml = await buildEncryptedExportShell(htmlWithoutPractice, recipientEmail);
+        finalHtml = practiceSectionHtml + encryptedHtml;
+        console.log("✅ HTML generado. Longitud:", htmlFinal.length);
+        console.log("🔐 HTML encriptado (excepto práctica de escritura). Longitud:", finalHtml.length);
       } else {
         console.warn("⚠️ WebCrypto no disponible. Generando HTML sin cifrar.");
-        finalHtml = html;
-        console.log("✅ HTML generado sin cifrar. Longitud:", html.length);
-        alert("⚠️ IMPORTANTE: Para usar el cifrado, abre esta aplicación desde:\nhttp://localhost:8080/index.html\n\nEl archivo se generará sin cifrar.");
+        finalHtml = htmlFinal;
+        console.log("✅ HTML generado sin cifrar. Longitud:", htmlFinal.length);
       }
 
       // Descargar
@@ -357,10 +359,6 @@ if (typeof require !== 'undefined') {
         format: "json_estruturado"
       },
       color_guide: getColorGuideState(),
-      vocabulary: content.vocabulary,
-      phrasal_verbs: content.phrasal_verbs,
-      modal_verbs: content.modal_verbs,
-      verb_tenses: content.verb_tenses,
       grammar: content.grammar,
       word_family: content.word_family,
       section_titles: content.section_titles || {},
@@ -593,16 +591,42 @@ if (typeof require !== 'undefined') {
     // Función recursiva para procesar nodos de texto
     function processNode(node) {
       if (node.nodeType === Node.TEXT_NODE) {
-        const text = node.textContent.trim();
+        let text = node.textContent;
+        // Solo marcar para pronunciación si es inglés (sin acentos ni caracteres no-ASCII)
+        // Además, marcar la letra 'I' (yo en inglés) solo si está sola o rodeada de espacios/puntuación
         if (text && text.length > 0) {
-          // Solo procesar si contiene letras (inglés)
-          if (/[a-zA-Z]/.test(text)) {
+          // Marcar frases/palabras en inglés
+          if (/^[a-zA-Z0-9 ,.'"!?;:()\-]+$/.test(text) && text.trim().length > 1) {
             const span = document.createElement('span');
             span.className = 'pronounce-text';
-            span.setAttribute('data-speak', node.textContent);
-            span.textContent = node.textContent;
+            span.setAttribute('data-speak', text);
+            span.textContent = text;
             span.title = '🔊 Click para escuchar pronunciación';
             node.parentNode.replaceChild(span, node);
+            return;
+          }
+          // Marcar la letra 'I' como pronuncible solo si es la palabra sola (no parte de otra palabra)
+          // Usar regex para encontrar ' I ' o al inicio/fin de frase
+          const iRegex = /(^|[\s"'\(\[\{\-])I([\s\.,!?:;\)\]\}\-]|$)/g;
+          let replaced = false;
+          if (iRegex.test(text)) {
+            // Fragmentar el texto y envolver solo la 'I' válida
+            const parts = text.split(/(\bI\b)/);
+            const frag = document.createDocumentFragment();
+            parts.forEach(part => {
+              if (part === 'I') {
+                const span = document.createElement('span');
+                span.className = 'pronounce-text';
+                span.setAttribute('data-speak', 'I');
+                span.textContent = 'I';
+                span.title = '🔊 Click para escuchar pronunciación';
+                frag.appendChild(span);
+                replaced = true;
+              } else if (part) {
+                frag.appendChild(document.createTextNode(part));
+              }
+            });
+            if (replaced) node.parentNode.replaceChild(frag, node);
           }
         }
       } else if (node.nodeType === Node.ELEMENT_NODE) {
@@ -695,9 +719,12 @@ if (typeof require !== 'undefined') {
       return '';
     }
 
+
     // Escapar HTML primero
     let processedSummary = escapeHtml(summaryText);
-    
+    // Reemplazar &quot; por comillas reales para visualización
+    processedSummary = processedSummary.replace(/&quot;/g, '"');
+
     // Crear un mapa de vocabulario de referencia para tooltips
     const vocabMap = {};
     if (refIndex && refIndex.length > 0) {
@@ -711,10 +738,9 @@ if (typeof require !== 'undefined') {
       });
     }
 
-    // Patrón para detectar palabras en inglés (evitar palabras en español del resumen)
-    // Buscar palabras que típicamente aparecen en contextos de ejemplos
-    const englishWordPattern = /\b([a-zA-Z]{2,}(?:\s+[a-z]{2,}){0,2})\b/g;
-    
+    // Patrón para detectar palabras/frases en inglés (evitar palabras en español del resumen)
+    const englishWordPattern = /\b([a-zA-Z]{2,}(?:\s+[a-zA-Z]{2,})*)\b/g;
+
     // Lista de palabras comunes en español para excluir
     const spanishWords = new Set([
       'el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas',
@@ -729,48 +755,76 @@ if (typeof require !== 'undefined') {
       'expresar', 'eventos', 'pasado', 'presente', 'futuro', 'texto'
     ]);
 
-    // Buscar y marcar solo las palabras que aparecen después de ciertos marcadores
-    // como "Por ejemplo:", "destacan:", dentro de comillas, etc.
-    const exampleMarkers = [
-      /Por ejemplo[:\s]+([^\.]+)/gi,
-      /destacan[:\s]+([^\.]+)/gi,
-      /[""]([^""]+)[""]/g,
-      /Entre ellas[:\s]+([^\.]+)/gi,
-      /\(([^)]+)\)/g
-    ];
 
-    exampleMarkers.forEach(marker => {
-      processedSummary = processedSummary.replace(marker, (match, capturedText) => {
-        if (!capturedText) return match;
-        
-        // Procesar las palabras capturadas
-        let processedText = capturedText;
-        processedText = processedText.replace(englishWordPattern, (word) => {
-          const lowerWord = word.toLowerCase().trim();
-          
-          // Excluir palabras en español
-          if (spanishWords.has(lowerWord) || /^[0-9]+$/.test(word)) {
-            return word;
-          }
-          
-          // Verificar si tiene caracteres válidos en inglés
-          if (!/^[a-zA-Z\s-]+$/.test(word)) {
-            return word;
-          }
-          
-          // Si está en el vocabulario, agregar referencia
-          if (vocabMap[lowerWord]) {
-            const refInfo = vocabMap[lowerWord];
-            return `<span class="ref-link pronounce-text" data-ref-id="${refInfo.id}" data-speak="${word}" title="🔊 ${word} | Click para más info">${word}</span>`;
-          }
-          
-          // Si no, solo agregar pronunciación
-          return `<span class="pronounce-text" data-speak="${word}" title="🔊 Click para escuchar: ${word}">${word}</span>`;
-        });
-        
-        return match.replace(capturedText, processedText);
-      });
+    // Marcar frases largas en inglés entre comillas dobles como bloque pronunciable SOLO si no están ya dentro de un span
+    processedSummary = processedSummary.replace(/"([^"]{4,})"/g, function(match, phrase) {
+      // Obtener el offset de la coincidencia
+      const offset = arguments[arguments.length - 2];
+      // processedSummary es el string fuente
+      const before = processedSummary.slice(0, offset);
+      const openSpan = before.lastIndexOf('<span');
+      const closeSpan = before.lastIndexOf('</span>');
+      if (openSpan > closeSpan) return match; // Ya está dentro de un span
+      if (/^[a-zA-Z0-9 ,.'"!?;:()\-]+$/.test(phrase) && !/[áéíóúñüàèìòùâêîôûãõç]/i.test(phrase)) {
+        return `<span class="pronounce-text" data-speak="${phrase}" title="🔊 Click para escuchar: ${phrase}">"${phrase}"</span>`;
+      }
+      return match;
     });
+
+    processedSummary = processedSummary.replace(englishWordPattern, function(word) {
+      const offset = arguments[arguments.length - 2];
+      const before = processedSummary.slice(0, offset);
+      const openSpan = before.lastIndexOf('<span');
+      const closeSpan = before.lastIndexOf('</span>');
+      if (openSpan > closeSpan) return word; // Ya está dentro de un span
+      const lowerWord = word.toLowerCase().trim();
+      if (spanishWords.has(lowerWord) || /^[0-9]+$/.test(word)) {
+        return word;
+      }
+      if (!/^[a-zA-Z\s-]+$/.test(word)) {
+        return word;
+      }
+      return `<span class="pronounce-text" data-speak="${word}" title="🔊 Click para escuchar: ${word}">${word}</span>`;
+    });
+
+    // --- Mejorado: Marcar secuencias de palabras clave seguidas como frase pronunciable ---
+    if (window.SummaryGenerator && window.SummaryGenerator.gatherContentData) {
+      try {
+        const data = window.SummaryGenerator.gatherContentData();
+        let allKeywords = [];
+        if (data.keywords && data.keywords.vocab) allKeywords.push(...data.keywords.vocab);
+        if (data.keywords && data.keywords.phrase) allKeywords.push(...data.keywords.phrase);
+        if (data.keywords && data.keywords.modal) allKeywords.push(...data.keywords.modal);
+        // Ordenar por longitud descendente para priorizar frases largas
+        allKeywords = allKeywords.sort((a, b) => b.length - a.length);
+
+        // Construir una expresión regular para encontrar secuencias de 2 o más palabras clave seguidas
+        if (allKeywords.length > 1) {
+          // Escapar palabras para regex
+          const esc = w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+          // Buscar secuencias de 2 o más palabras clave seguidas
+          for (let n = Math.min(4, allKeywords.length); n >= 2; n--) {
+            for (let i = 0; i <= allKeywords.length - n; i++) {
+              const seq = allKeywords.slice(i, i + n);
+              const seqPattern = seq.map(esc).join('\\s+');
+              const seqRegex = new RegExp(`(?!<[^>]*)\\b${seqPattern}\\b(?![^<]*>)`, 'g');
+              processedSummary = processedSummary.replace(seqRegex, (match) => {
+                if (/<span[^>]+pronounce-text/.test(match)) return match;
+                return `<span class=\"pronounce-text\" data-speak=\"${match}\" title=\"🔊 Click para escuchar: ${match}\">${match}</span>`;
+              });
+            }
+          }
+        }
+        // Luego marcar palabras individuales que no estén ya marcadas
+        allKeywords.forEach(word => {
+          const wordRegex = new RegExp(`(?!<[^>]*)\\b${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b(?![^<]*>)`, 'g');
+          processedSummary = processedSummary.replace(wordRegex, (match) => {
+            if (/<span[^>]+pronounce-text/.test(match)) return match;
+            return `<span class=\"pronounce-text\" data-speak=\"${word}\" title=\"🔊 Click para escuchar: ${word}\">${word}</span>`;
+          });
+        });
+      } catch (e) { /* ignorar errores */ }
+    }
 
     return processedSummary;
   }
@@ -794,7 +848,7 @@ if (typeof require !== 'undefined') {
   // ============================================================
   // 6. GENERAR HTML INTERACTIVO
   // ============================================================
-  function generateInteractiveHTML({ theme, description, author, level, deliveryNumber, content, recipientName, recipientEmail, generatedAt, ribbonWords = [], ribbonPhrasal = [], ribbonExpressions = [], colorGuideHTML = '', wordFamilyHTML = '' }) {
+  function generateInteractiveHTML({ theme, description, author, level, deliveryNumber, content, recipientName, recipientEmail, generatedAt }) {
     console.log('🔧 GENERANDO HTML INTERACTIVO');
     console.log('   summary_en_interactive recibido:', content.summary_en_interactive ? `${content.summary_en_interactive.length} chars` : '(no existe)');
     console.log('   summary_en recibido:', content.summary_en ? `${content.summary_en.length} chars` : '(no existe)');
@@ -814,11 +868,6 @@ if (typeof require !== 'undefined') {
     const safeDeliveryNumber = String(deliveryNumber || "").trim();
     
     // Crear índice de referencias
-    // Incluir datos en el HTML exportado
-    // Normalizar datos para la cintilla
-    const vocabData = JSON.stringify((content.vocabulary || []).map(item => ({ word: item.text || item.word || item }))); 
-    const phrasalData = JSON.stringify((content.phrasal_verbs || []).map(item => ({ base: item.text || item.base || item }))); 
-    const expressionData = JSON.stringify((content.expressions || []).map(item => ({ phrase: item.text || item.phrase || item }))); 
     const refIndex = createRefIndex(content);
     
     // Primero: Agregar sistema de pronunciación a los items
@@ -999,24 +1048,38 @@ if (typeof require !== 'undefined') {
     const html = `<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8"> <!-- 18-03-2026 -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 18-03-2026 -->
-  <title>${escapeHtml(theme)} - English Content</title> <!-- 18-03-2026 -->
-  <script> // 18-03-2026
-    // Datos exportados para la cintilla // 18-03-2026
-    window.vocabularyBase = { vocabulary: ${vocabData} }; // 18-03-2026
-    window.phrasalBase = { phrasal_verbs: ${phrasalData} }; // 18-03-2026
-    window.expressionBase = { expressions: ${expressionData} }; // 18-03-2026
-    console.log('DEBUG: Datos exportados', window.vocabularyBase, window.phrasalBase, window.expressionBase); // 18-03-2026
-  </script> // 18-03-2026
-  <style> /* 18-03-2026 */
-    * { margin: 0; padding: 0; box-sizing: border-box; } /* 18-03-2026 */
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); color: #333; line-height: 1.6; padding: 20px; } /* 18-03-2026 */
-    .container { max-width: 1300px; margin: 0 auto; background: white; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); overflow: hidden; position: relative; } /* 18-03-2026 */
-    .theme-description { background: #f0f4ff; border-left: 4px solid #0b5fff; padding: 15px 20px; } /* 18-03-2026 */
-    /* --- INICIO BLOQUE ESTILOS WORD FAMILY 18-03-2026 --- */ /* 18-03-2026 */
-    ${wordFamilyStyles} /* 18-03-2026 */
-    /* --- FIN BLOQUE ESTILOS WORD FAMILY 18-03-2026 --- */ /* 18-03-2026 */
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>${escapeHtml(theme)} - English Content</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      color: #333;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .theme-description {
+      background: #f0f4ff;
+      border-left: 4px solid #0b5fff;
+      padding: 15px 20px;
       margin: 15px 0;
       border-radius: 6px;
       font-size: 0.95rem;
@@ -1114,12 +1177,11 @@ if (typeof require !== 'undefined') {
       gap: 22px;
       white-space: nowrap;
       will-change: transform;
-          animation: tickerMove 300s linear infinite;
+      animation: tickerMove 30s linear infinite;
       padding-left: 100%;
     }
 
     .ticker-word {
-      // ...existing code...
       font-size: 0.9rem;
       font-weight: 600;
       color: #0b5fff;
@@ -2107,10 +2169,7 @@ if (typeof require !== 'undefined') {
 
     .pronunciation-speed-control-inline {
       background: rgba(255, 255, 255, 0.95);
-      border: 1px solid #d7deeb;
-      border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-      padding: 8px 12px;
+      border: 1px solid #d
       min-width: 220px;
       display: flex;
       flex-direction: column;
@@ -2623,7 +2682,7 @@ if (typeof require !== 'undefined') {
   <div class="container" id="mainContent">
     <!-- HEADER CON SVG DINÁMICO -->
     <div class="header">
-      ${generateDynamicSVG(theme, level, content)}
+      ${generateDynamicSVG(theme, level)}
       <div class="meta" style="margin-top: 15px;">
         <span>Tema: <strong>${escapeHtml(theme)}</strong></span> |
         ${author ? `<span>Autor: <strong>${escapeHtml(author)}</strong></span> |` : ''}
@@ -2633,21 +2692,6 @@ if (typeof require !== 'undefined') {
       </div>
     </div>
 
-    <!-- CINTILLA DE PALABRAS, PHRASAL Y EXPRESIONES -->
-    <div class="svg-strip">
-      <div class="ticker-container">
-        <div class="ticker-wrap">
-          <div class="ticker-track">
-            <!-- Ribbon Words -->
-            ${(ribbonWords && ribbonWords.length > 0) ? ribbonWords.map(word => `<span class="ticker-word">${escapeHtml(word)}</span><span class="ticker-sep">•</span>`).join('') : ''}
-            <!-- Ribbon Phrasal -->
-            ${(ribbonPhrasal && ribbonPhrasal.length > 0) ? ribbonPhrasal.map(phrasal => `<span class="ticker-word">${escapeHtml(phrasal)}</span><span class="ticker-sep">•</span>`).join('') : ''}
-            <!-- Ribbon Expressions -->
-            ${(ribbonExpressions && ribbonExpressions.length > 0) ? ribbonExpressions.map(expr => `<span class="ticker-word">${escapeHtml(expr)}</span><span class="ticker-sep">•</span>`).join('') : ''}
-          </div>
-        </div>
-      </div>
-    </div>
     <div class="content">
       <!-- COLOR GUIDE INTERACTIVO -->
       <div id="colorGuideBar" style="display:flex; flex-wrap:wrap; gap:18px; align-items:center; justify-content:flex-start; padding:10px 20px 6px 20px; margin:0 0 10px 0; overflow-x:auto; border-bottom:1.5px solid #e0e6f0;">
@@ -2737,12 +2781,11 @@ if (typeof require !== 'undefined') {
       <!-- GRAMÁTICA -->
       <div class="section">
         <h2>✍️ Gramática</h2>
-        ${content.section_titles?.grammar ? `<h3 style="margin:6px 0 12px 0;color:#333;font-size:1.08rem;">${escapeHtml(content.section_titles.grammar)}</h3>` : ''}
         ${content.grammar && content.grammar.length > 0 ? `
           ${content.grammar.map((item, idx) => `
             <div class="item" data-section="grammar" data-index="${idx}">
               <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
-              ${item.html || escapeHtml(item.text || item)}
+              ${item.html.replace('<h3 class=\"item-title item-title-blue\">', '<h3 class=\"item-title item-title-blue\" style=\"color:#0b5fff;\">') || escapeHtml(item.text || item)}
             </div>
           `).join('')}
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
@@ -2772,7 +2815,7 @@ if (typeof require !== 'undefined') {
       <div class="section">
         <h2>${escapeHtml(content.section_titles?.paragraph || '📖 Párrafo')}</h2>
         ${processedContent.paragraph && processedContent.paragraph.html && processedContent.paragraph.html.trim() ? `
-          <div class="item">${processedContent.paragraph.html}</div>
+          <div class="item">${processedContent.paragraph.html.replace('<h3 class=\"item-title item-title-blue\">', '<h3 class=\"item-title item-title-blue\" style=\"color:#0b5fff;\">')}</div>
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
 
@@ -2780,7 +2823,7 @@ if (typeof require !== 'undefined') {
       <div class="section">
         <h2>${escapeHtml(content.section_titles?.conversation || '💬 Conversación')}</h2>
         ${processedContent.conversation && processedContent.conversation.html && processedContent.conversation.html.trim() ? `
-          <div class="item">${processedContent.conversation.html}</div>
+          <div class="item">${processedContent.conversation.html.replace('<h3 class=\"item-title item-title-blue\">', '<h3 class=\"item-title item-title-blue\" style=\"color:#0b5fff;\">')}</div>
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
 
@@ -2811,11 +2854,9 @@ if (typeof require !== 'undefined') {
         </div>
         <div class="item summary-content summary-card" data-section="summary" data-lang="es">
           <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
-          <button class="summary-lang-toggle" onclick="toggleSummaryLanguage(this)" title="Cambiar idioma">
-            🌐 Ver en Inglés
-          </button>
+          <!-- Botón de traducir en inglés eliminado -->
           <div class="summary-text" data-es="${encodeURIComponent(processedContent.interactiveSummary)}" data-en="${encodeURIComponent(englishSummary)}">
-            ${processedContent.interactiveSummary}
+            ${wrapContentWithPronunciation(processedContent.interactiveSummary)}
           </div>
         </div>
         <p class="summary-tip">
@@ -2830,7 +2871,7 @@ if (typeof require !== 'undefined') {
       <div class="section practice-section">
         <h2 class="practice-title">✍️ Practica tu Escritura</h2>
         <div class="practice-layout">
-          <div class="practice-panel">
+          <div class="practice-panel practice-panel-left">
             <p class="practice-subtitle">Redacta una descripción aplicando la gramática aprendida y guarda tus notas.</p>
             <input id="practiceTitle" class="practice-input" type="text" maxlength="120" placeholder="Título de tu descripción" />
             <textarea id="practiceInput" class="practice-textarea" placeholder="Escribe tu descripción en inglés o español aquí..." maxlength="1200"></textarea>
@@ -2840,17 +2881,18 @@ if (typeof require !== 'undefined') {
             </div>
             <div id="practiceResults" class="practice-results"></div>
           </div>
-          <div class="practice-panel">
-            <p class="practice-subtitle">Imagen para que la describas)</p>
-            <input id="practiceImage" class="practice-file" type="file" accept="image/*" />
-            <div id="practiceImagePreview" class="practice-image-preview">Selecciona una imagen para previsualizarla</div>
+          <div class="practice-panel practice-panel-right">
+            <p class="practice-subtitle">Seleccione la Imagen que quiera describir</p>
+            <input id="simpleImageInput" class="practice-file" type="file" accept="image/*" onchange="cargarImagenSimple(event)" />
+            <img id="simpleImagePreview" style="max-width:100%;margin-top:10px;border-radius:8px;display:none;" alt="Vista previa simple" />
+            <div id="practiceImagePreview" class="practice-image-preview" style="cursor:pointer;">Selecciona o arrastra una imagen para previsualizarla</div>
             <div class="practice-image-tips">
               Recomendaciones: usa imagen nítida, con buena luz y texto grande. El sistema la ajusta automáticamente para mantenerla legible (encuadre completo, fondo neutro y mejora suave de contraste).
             </div>
           </div>
         </div>
         <div class="practice-cards-wrap">
-          <h3 class="practice-cards-title">🗂️ Textos guardados</h3>
+          <h3 class="practice-cards-title">🗂️ Descripciones guardadas</h3>
           <div id="practiceCards" class="practice-cards"></div>
         </div>
       </div>
@@ -2870,15 +2912,7 @@ if (typeof require !== 'undefined') {
     </button>
 
     <!-- FOOTER -->
-    <div class="footer">
-      <div class="footer-left">
-        <strong>Level:</strong> ${escapeHtml(level)}
-      </div>
-      <div class="footer-right">
-        ${author ? `<small>Autor: ${escapeHtml(author)}</small>` : ''}
-        <small>${new Date(generatedAt).toLocaleDateString('es-ES')}</small>
-      </div>
-    </div>
+    <footer style="width:100%;text-align:center;padding:1em 0;background:#f4f4f4;font-size:0.85em;color:#888;">Archivo generado por ChargeLearn &copy; 2026</footer>
 
     <div class="section shortcuts-section">
       <h2>Atajos y Controles</h2>
@@ -2895,6 +2929,15 @@ if (typeof require !== 'undefined') {
   </div>
 
   <script>
+    // ================= CARGA SIMPLE DE IMAGEN (file:// compatible) =================
+    window.cargarImagenSimple = function(e) {
+      const archivo = e.target.files && e.target.files[0];
+      if (!archivo) return;
+      const url = URL.createObjectURL(archivo);
+      const preview = document.getElementById('simpleImagePreview');
+      preview.src = url;
+      preview.style.display = 'block';
+    };
     // ============================================================
     // SISTEMA DE PROTECCIÓN CON DEVICE ID
     // ============================================================
@@ -2903,8 +2946,9 @@ if (typeof require !== 'undefined') {
 
       // Politica comercial activa: licencia permanente sin vencimiento por tiempo.
       const LICENSE_POLICY = 'no-expiration';
-      const STORAGE_KEY = 'contentActivation_' + btoa(document.body.dataset.recipientEmail || 'default');
-      const recipientEmail = document.body.dataset.recipientEmail || '';
+      // Obtener el correo del destinatario desde el atributo data-recipient-email en <body>
+      const recipientEmail = document.body.dataset.recipientEmail ? document.body.dataset.recipientEmail.trim().toLowerCase() : '';
+      const STORAGE_KEY = 'contentActivation_' + btoa(recipientEmail || 'default');
 
       // Generar Device ID único (fingerprint simplificado)
       function generateDeviceID() {
@@ -3131,11 +3175,124 @@ if (typeof require !== 'undefined') {
     }
 
     // ============================================================
-    // FUNCIONES INTERACTIVAS DE CARDS
+    // FUNCIONES INTERACTIVAS DE CARDS Y PRÁCTICA DE ESCRITURA
     // ============================================================
-    
-    // Variable para trackear la card actualmente activa
     let currentActiveCard = null;
+    let practiceCards = [];
+
+    // Guardar card de práctica
+    const practiceSaveBtn = document.getElementById('practiceSaveBtn');
+    if (practiceSaveBtn) {
+      practiceSaveBtn.addEventListener('click', function() {
+        const title = document.getElementById('practiceTitle')?.value.trim();
+        const desc = document.getElementById('practiceInput')?.value.trim();
+        const imgInput = document.getElementById('simpleImageInput');
+        const imgPreview = document.getElementById('simpleImagePreview');
+        let imgSrc = imgPreview && imgPreview.style.display !== 'none' ? imgPreview.src : null;
+        if (!title && !desc) {
+          alert('Por favor ingresa título o descripción para guardar.');
+          return;
+        }
+        // Crear card
+        const card = {
+          title,
+          desc,
+          imgSrc
+        };
+        practiceCards.push(card);
+        renderPracticeCards();
+        // Limpiar panel de imagen
+        if (imgPreview) {
+          imgPreview.src = '';
+          imgPreview.style.display = 'none';
+        }
+        if (imgInput) {
+          imgInput.value = '';
+        }
+        document.getElementById('practiceImagePreview').textContent = 'Selecciona o arrastra una imagen para previsualizarla';
+      });
+    }
+
+    function renderPracticeCards() {
+      const cardsContainer = document.getElementById('practiceCards');
+      if (!cardsContainer) return;
+      if (practiceCards.length === 0) {
+        cardsContainer.innerHTML = '<div class="practice-empty">No hay textos guardados.</div>';
+        return;
+      }
+      cardsContainer.innerHTML = practiceCards.map(function(card) {
+        return (
+          '<div class="practice-card">' +
+            (card.title ? '<div class="practice-card-title">' + escapeHtml(card.title) + '</div>' : '') +
+            (card.desc ? '<div class="practice-card-body">' + escapeHtml(card.desc) + '</div>' : '') +
+            (card.imgSrc ? '<img class="practice-card-image" src="' + card.imgSrc + '" alt="Imagen asociada" />' : '') +
+            '<div class="practice-card-meta">Guardado: ' + new Date().toLocaleString() + '</div>' +
+          '</div>'
+        );
+      }).join('');
+    }
+
+    // Mejorar validación gramatical: mostrar sugerencias reales
+    window.initGrammarChecker = function() {
+      const practiceInput = document.getElementById('practiceInput');
+      const practiceBtn = document.getElementById('practiceBtn');
+      const practiceResults = document.getElementById('practiceResults');
+      if (!practiceBtn || !practiceInput || !practiceResults) {
+        console.warn('⚠️ Grammar checker: elementos no encontrados en el DOM');
+        return;
+      }
+      practiceBtn.addEventListener('click', async function() {
+        const text = practiceInput.value.trim();
+        // Obtener el correo del usuario desde el campo de item 1
+        const userEmailInput = document.getElementById('recipientEmail');
+        const userEmail = userEmailInput ? userEmailInput.value.trim().toLowerCase() : '';
+        if (!text) {
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Por favor escribe una frase primero</strong></div>';
+          practiceResults.classList.add('show');
+          return;
+        }
+        if (!userEmail) {
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Debes ingresar el correo del destinatario en el item 1 para usar la revisión de escritura.</strong></div>';
+          practiceResults.classList.add('show');
+          return;
+        }
+        practiceBtn.disabled = true;
+        practiceBtn.textContent = '⏳ Validando...';
+        practiceResults.classList.remove('show');
+        try {
+          // Validación local rápida
+          const localErrors = performLocalGrammarCheck(text);
+          // Solicitar LanguageTool API usando el correo del usuario
+          const apiErrors = await checkGrammarWithLanguageTool(text, userEmail);
+          // Combinar y mostrar resultados
+          const allErrors = [...localErrors, ...apiErrors];
+          if (allErrors.length === 0) {
+            practiceResults.innerHTML = '<div class="practice-results success show">✅ <strong>¡Excelente!</strong> No se encontraron errores de gramática u ortografía.</div>';
+          } else {
+            let errorHTML = '<div class="practice-results error show"><strong>🔴 Se encontraron ' + allErrors.length + ' error(es):</strong><br>';
+            allErrors.forEach((err, idx) => {
+              errorHTML += '<div class="practice-error-item">';
+              errorHTML += '<div class="practice-error-text">' + (idx + 1) + '. ' + (err.message || err.rule) + '</div>';
+              if (err.suggestions && err.suggestions.length > 0) {
+                errorHTML += '<div class="practice-suggestion">💡 Sugerencias: ' + err.suggestions.join(', ') + '</div>';
+              }
+              errorHTML += '</div>';
+            });
+            errorHTML += '</div>';
+            practiceResults.innerHTML = errorHTML;
+          }
+          practiceResults.classList.add('show');
+        } catch (error) {
+          console.error('Error en validación:', error);
+          practiceResults.innerHTML = '<div class="practice-results error show">❌ Error al validar: ' + error.message + '</div>';
+          practiceResults.classList.add('show');
+        } finally {
+          practiceBtn.disabled = false;
+          practiceBtn.textContent = '🔍 Verificar Gramática';
+        }
+      });
+      console.log('✅ Grammar checker inicializado');
+    };
     
     // Activar card al hacer hover o touch (solo una activa a la vez)
     document.querySelectorAll('.item').forEach(item => {
@@ -3218,6 +3375,8 @@ if (typeof require !== 'undefined') {
         button.innerHTML = '🌐 Ver en Inglés';
         button.title = 'Cambiar a inglés';
       }
+      // Asegurar declaración de variables de bucle
+      var i = 0;
     };
 
     // ============================================================
@@ -3542,6 +3701,24 @@ if (typeof require !== 'undefined') {
       let selectedImageData = '';
       let selectedImageSource = '';
 
+        // DEBUG: Estado 1 - click al seleccionar foto
+        practiceImage?.addEventListener('click', () => {
+          console.log('[DEBUG 18-03-2026] Estado 1: click al seleccionar foto');
+        });
+
+        // DEBUG: Estado 2 - cargue de la foto
+        practiceImage?.addEventListener('change', (e) => {
+          console.log('[DEBUG 18-03-2026] Estado 2: cargue de la foto');
+          // Estado 3 se activa cuando la imagen se visualiza
+          const file = e.target.files && e.target.files[0];
+          if (file) {
+            const reader = new FileReader();
+            reader.onload = function(evt) {
+              console.log('[DEBUG 18-03-2026] Estado 3: visualización de la foto');
+            };
+            reader.readAsDataURL(file);
+          }
+        });
       if (!practiceBtn || !practiceInput || !practiceResults || !practiceCards) {
         console.warn('⚠️ Grammar checker: elementos no encontrados en el DOM');
         return;
@@ -3552,7 +3729,7 @@ if (typeof require !== 'undefined') {
           .replace(/&/g, '&amp;')
           .replace(/</g, '&lt;')
           .replace(/>/g, '&gt;')
-          .replace(/\"/g, '&quot;')
+          .replace(/"/g, '&quot;')
           .replace(/'/g, '&#39;');
       }
 
@@ -3593,11 +3770,11 @@ if (typeof require !== 'undefined') {
             ctx.fillStyle = '#ffffff';
             ctx.fillRect(0, 0, canvasWidth, canvasHeight);
 
-            const scale = Math.min(canvasWidth / img.width, canvasHeight / img.height);
-            const drawWidth = Math.max(1, Math.round(img.width * scale));
-            const drawHeight = Math.max(1, Math.round(img.height * scale));
-            const offsetX = Math.round((canvasWidth - drawWidth) / 2);
-            const offsetY = Math.round((canvasHeight - drawHeight) / 2);
+            let scale = Math.min(canvasWidth / img.width, canvasHeight / img.height);
+            let drawWidth = Math.max(1, Math.round(img.width * scale));
+            let drawHeight = Math.max(1, Math.round(img.height * scale));
+            let offsetX = Math.round((canvasWidth - drawWidth) / 2);
+            let offsetY = Math.round((canvasHeight - drawHeight) / 2);
 
             // Mejora suave para legibilidad sin alterar demasiado la foto.
             ctx.filter = 'contrast(1.06) saturate(1.03)';
@@ -3619,7 +3796,7 @@ if (typeof require !== 'undefined') {
           return;
         }
 
-        practiceCards.innerHTML = cards.slice().reverse().map((card) => {
+        practiceCards.innerHTML = cards.slice().reverse().map(function(card) {
           const imageMarkup = card.imageData ? '<img class="practice-card-image" src="' + card.imageData + '" alt="Imagen de apoyo" />' : '';
           const dateLabel = card.createdAt ? new Date(card.createdAt).toLocaleString('es-ES') : '';
           const sourceLabel = card.imageSource ? '<div class="practice-card-meta">Fuente foto: ' + escapeHtml(card.imageSource) + '</div>' : '';
@@ -3631,80 +3808,80 @@ if (typeof require !== 'undefined') {
             '<div class="practice-card-meta">Guardado: ' + escapeHtml(dateLabel) + '</div>' +
           '</article>';
         }).join('');
+      // ================= SECURE IMAGE UPLOAD RECOMMENDATIONS =====================
+      //
+      // 1. Always use <input type="file" accept="image/*"> for user uploads (already implemented).
+      // 2. Never upload images to a remote server unless strictly necessary; keep images local (as DataURL) for privacy.
+      // 3. Use FileReader and display previews in-memory, never expose file paths.
+      // 4. Normalize/resize images in-browser before saving or displaying (already implemented).
+      // 5. For extra privacy, do not store images in cloud/localStorage unless user consents.
+      // 6. If server upload is needed, use HTTPS and validate file type/size on server.
+      // 7. Always inform users how their images are used and stored.
+      // ===========================================================================
       }
 
       function setPreview(dataUrl) {
         if (!practiceImagePreview) return;
-        practiceImagePreview.innerHTML = '';
-        selectedImageData = dataUrl || '';
-        if (!dataUrl) {
+        if (dataUrl) {
+          practiceImagePreview.innerHTML = '<img src="' + dataUrl + '" alt="Vista previa de imagen" />';
+          selectedImageData = dataUrl;
+        } else {
+          practiceImagePreview.textContent = 'Selecciona una imagen para previsualizarla';
+          selectedImageData = '';
           selectedImageSource = '';
-          const placeholder = document.createElement('span');
-          placeholder.className = 'placeholder';
-          placeholder.textContent = 'Selecciona una imagen para previsualizarla';
-          practiceImagePreview.appendChild(placeholder);
+        }
+      }
+
+      // Soporte input clásico y drag & drop
+      function handleImageFile(file) {
+        if (!file) {
+          setPreview('');
           return;
         }
-        const img = document.createElement('img');
-        img.style.maxWidth = '100%';
-        img.style.maxHeight = '100%';
-        img.style.display = 'block';
-        img.alt = 'Vista previa de imagen';
-        img.src = dataUrl;
-        practiceImagePreview.appendChild(img);
+        if (!/^image\//i.test(file.type || '')) {
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ El archivo seleccionado no es una imagen válida.</strong></div>';
+          practiceResults.classList.add('show');
+          setPreview('');
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = async function(loadEvent) {
+          const loadedData = loadEvent.target && loadEvent.target.result ? String(loadEvent.target.result) : '';
+          const normalizedData = loadedData ? await normalizeImageDataUrl(loadedData) : '';
+          setPreview(normalizedData);
+          selectedImageSource = file.name || 'Imagen subida por usuario';
+          practiceResults.innerHTML = '<div class="practice-results success show">🖼️ Imagen optimizada para legibilidad y lista para usar en tu descripción.</div>';
+          practiceResults.classList.add('show');
+        };
+        reader.readAsDataURL(file);
       }
 
       if (practiceImage) {
         practiceImage.addEventListener('change', function(event) {
           const file = event.target.files && event.target.files[0];
-          if (!file) {
-            setPreview('');
-            practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ No se seleccionó ningún archivo.</strong></div>';
-            practiceResults.classList.add('show');
-            console.debug('DEBUG: No file selected');
-            return;
-          }
+          handleImageFile(file);
+        });
+      }
 
-          if (!/^image\//i.test(file.type || '')) {
-            setPreview('');
-            practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ El archivo seleccionado no es una imagen válida.</strong></div>';
-            practiceResults.classList.add('show');
-            console.debug('DEBUG: Tipo de archivo inválido:', file.type);
-            return;
-          }
-
-          const reader = new FileReader();
-          reader.onload = async function(loadEvent) {
-            const loadedData = loadEvent.target && loadEvent.target.result ? String(loadEvent.target.result) : '';
-            if (!loadedData) {
-              setPreview('');
-              practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ No se pudo cargar la imagen.</strong></div>';
-              practiceResults.classList.add('show');
-              console.debug('DEBUG: FileReader result vacío');
-              return;
-            }
-            const normalizedData = loadedData ? await normalizeImageDataUrl(loadedData) : '';
-            if (!normalizedData) {
-              setPreview('');
-              practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ No se pudo normalizar la imagen.</strong></div>';
-              practiceResults.classList.add('show');
-              console.debug('DEBUG: Normalized image data vacío');
-              return;
-            }
-            setPreview(normalizedData);
-            selectedImageSource = file.name || 'Imagen subida por usuario';
-
-            practiceResults.innerHTML = '<div class="practice-results success show">🖼️ Imagen optimizada para legibilidad y lista para usar en tu descripción.</div>';
-            practiceResults.classList.add('show');
-            console.debug('DEBUG: Imagen cargada y visualizada correctamente');
-          };
-          reader.onerror = function(e) {
-            setPreview('');
-            practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Error al leer la imagen.</strong></div>';
-            practiceResults.classList.add('show');
-            console.debug('DEBUG: FileReader error', e);
-          };
-          reader.readAsDataURL(file);
+      if (practiceImagePreview) {
+        // Drag & drop
+        practiceImagePreview.addEventListener('dragover', function(e) {
+          e.preventDefault();
+          practiceImagePreview.style.background = '#e3f2fd';
+        });
+        practiceImagePreview.addEventListener('dragleave', function(e) {
+          e.preventDefault();
+          practiceImagePreview.style.background = '';
+        });
+        practiceImagePreview.addEventListener('drop', function(e) {
+          e.preventDefault();
+          practiceImagePreview.style.background = '';
+          const file = e.dataTransfer.files && e.dataTransfer.files[0];
+          handleImageFile(file);
+        });
+        // Click en preview abre input file
+        practiceImagePreview.addEventListener('click', function() {
+          practiceImage && practiceImage.click();
         });
       }
 
@@ -3754,7 +3931,7 @@ if (typeof require !== 'undefined') {
         }
 
         if (!activeUserEmail) {
-          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Debes activar el archivo para usar la revision de escritura.</strong></div>';
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Debes ingresar el correo del destinatario en el item 1 para usar la revision de escritura.</strong></div>';
           practiceResults.classList.add('show');
           return;
         }
@@ -3999,48 +4176,11 @@ if (typeof require !== 'undefined') {
   // ============================================================
   // 9. GENERAR SVG DINÁMICO BASADO EN TEMA Y NIVEL
   // ============================================================
-  function getTickerWordsForLevel(level, theme, content) {
-    let fallbackWords = [];
-    try {
-      // Obtener el nivel desde el index
-      let levelKey = (document.getElementById("level")?.value || "A1").trim();
-      if (!levelKey) levelKey = "A1";
-      // Cargar datos según el nivel
-      const vocabKey = `vocabularyData_${levelKey}`;
-      const phrasalKey = `phrasalData_${levelKey}`;
-      const exprKey = `expressionData_${levelKey}`;
-      if (!window[vocabKey] && typeof fetch === 'function') {
-        fetch(`data/vocabulary-data-${levelKey}.json`)
-          .then(res => res.json())
-          .then(json => {
-            window[vocabKey] = (json.vocabulary || []).map(entry => entry.word).filter(Boolean);
-          });
-      }
-      if (!window[phrasalKey] && typeof fetch === 'function') {
-        fetch(`data/phrasal-data-${levelKey}.json`)
-          .then(res => res.json())
-          .then(json => {
-            window[phrasalKey] = (json.phrasal_verbs || []).map(entry => entry.base).filter(Boolean);
-          });
-      }
-      if (!window[exprKey] && typeof fetch === 'function') {
-        fetch(`data/vocabulario-expresiones-${levelKey}.json`)
-          .then(res => res.json())
-          .then(json => {
-            window[exprKey] = (json.expressions || []).map(entry => entry.phrase).filter(Boolean);
-          });
-      }
-      // Unir todos los datos cargados
-      const vocabWords = window[vocabKey] || [];
-      const phrasalWords = window[phrasalKey] || [];
-      const exprWords = window[exprKey] || [];
-      fallbackWords = [...vocabWords, ...phrasalWords, ...exprWords].slice(0, 40);
-    } catch (e) {
-      fallbackWords = [
-        "learn", "speak", "listen", "read", "write", "practice","level",
-        "vocabulary", "grammar", "fluency", "conversation", "confidence"
-      ];
-    }
+  function getTickerWordsForLevel(level, theme) {
+    const fallbackWords = [
+      "learn", "speak", "listen", "read", "write", "practice",
+      "vocabulary", "grammar", "fluency", "conversation", "confidence"
+    ];
 
     const vocabularyEntries = Array.isArray(window.vocabularyBase?.vocabulary)
       ? window.vocabularyBase.vocabulary
@@ -4070,12 +4210,18 @@ if (typeof require !== 'undefined') {
       return arr;
     };
 
+    const contextualWords = [
+      (theme || "english").toLowerCase(),
+      `level-${(level || "A1").toLowerCase()}`
+    ].filter(Boolean);
+
     const randomLevelWords = shuffle(uniqueLevelWords);
     const randomFallbackWords = shuffle(fallbackWords);
 
     const merged = [
       ...randomLevelWords,
-      ...randomFallbackWords
+      ...randomFallbackWords,
+      ...contextualWords
     ];
 
     return Array.from(new Set(merged));
@@ -4304,10 +4450,13 @@ if (typeof require !== 'undefined') {
       .slice(0, 40) || "contenido";
   }
 
-  function escapeHtml(text) {
-    const div = document.createElement("div");
-    div.textContent = text || "";
-    return div.innerHTML;
+  function escapeHtml(value) {
+    return String(value || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
   }
 
   function capitalizeType(type) {

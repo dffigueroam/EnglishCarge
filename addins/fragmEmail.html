@@ -1,0 +1,62 @@
+<!-- Sección de Calificación Ponderada Disruptiva -->
+<div class="section" style="background:#f8faff; border:2px solid #0b5fff; border-radius:12px; padding:20px; margin-top:30px;">
+  <h2 style="color:#0b5fff; margin-top:0;">⭐ Evaluación de Experiencia</h2>
+  
+  <div id="surveyContainer" style="display:flex; flex-direction:column; gap:15px;">
+    
+    <!-- Item 1 (20%) -->
+    <div class="survey-item">
+      <label>1. Activación del archivo (20%)</label>
+      <div class="stars" data-weight="0.20" data-id="q1">
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+    </div>
+
+    <!-- Item 2 (35%) -->
+    <div class="survey-item">
+      <label>2. Utilidad del contenido textual (35%)</label>
+      <div class="stars" data-weight="0.35" data-id="q2">
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+    </div>
+
+    <!-- Item 3 (25%) -->
+    <div class="survey-item">
+      <label>3. Interacciones (Audio, Escritura, Imágenes) (25%)</label>
+      <div class="stars" data-weight="0.25" data-id="q3">
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+    </div>
+
+    <!-- Item 4 (20%) -->
+    <div class="survey-item">
+      <label>4. Rendimiento y Velocidad (20%)</label>
+      <div class="stars" data-weight="0.20" data-id="q4">
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resultado Ponderado -->
+  <div style="margin-top:20px; padding:10px; background:#fff; border-radius:8px; text-align:center; border:1px solid #ddd;">
+    <span style="font-weight:bold; font-size:1.1rem;">Puntaje Total Ponderado: </span>
+    <span id="totalScore" style="font-size:1.5rem; color:#0b5fff; font-weight:800;">0.0</span>
+  </div>
+
+  <!-- Autorización y Envío -->
+  <div style="margin-top:15px;">
+    <label style="display:flex; align-items:center; gap:8px; font-size:0.9rem; cursor:pointer;">
+      <input type="checkbox" id="authCheck"> Autorizo el envío de esta calificación por Gmail.
+    </label>
+    <button id="gmailBtn" disabled style="width:100%; margin-top:10px; padding:12px; background:#d93025; color:white; border:none; border-radius:6px; font-weight:bold; cursor:not-allowed; opacity:0.6;">
+      ✉️ Enviar vía Gmail
+    </button>
+  </div>
+</div>
+
+<style>
+  .survey-item { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+  .stars span { font-size: 1.6rem; cursor: pointer; color: #ccc; transition: 0.2s; }
+  .stars span.active { color: #ffcc00; }
+  .survey-item label { font-size: 0.95rem; font-weight: 500; max-width: 60%; }
+</style>

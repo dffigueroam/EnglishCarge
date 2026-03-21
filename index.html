@@ -1685,6 +1685,21 @@
         setFieldValue('recipientName', draftData.recipientName || '');
         setFieldValue('recipientEmail', draftData.recipientEmail || '');
 
+        // Actualizar destinatario y correo de origen en la encuesta
+        const surveyRecipient = document.getElementById('surveyRecipient');
+        const surveySender = document.getElementById('surveySender');
+        if (surveyRecipient) surveyRecipient.textContent = draftData.recipientName || 'Sin destinatario';
+        if (surveySender) surveySender.textContent = draftData.recipientEmail || 'Sin correo';
+
+        // Habilitar el botón de enviar si el check está activo
+        const check = document.getElementById('authCheck');
+        const btn = document.getElementById('gmailBtn');
+        if (check && btn) {
+          btn.disabled = !check.checked;
+          btn.style.cursor = check.checked ? 'pointer' : 'not-allowed';
+          btn.style.opacity = check.checked ? '1' : '0.6';
+        }
+
         // Cargar campos de entrada pendientes (no agregados)
         if (draftData.pendingInputs) {
           // Vocabulario
@@ -2128,6 +2143,89 @@
     });
   }
   
+
+  //11 seccion encuesta 
+  
+
+document.addEventListener('DOMContentLoaded', function() {
+  const emaildestino = "dffigueroam@gmail.com";
+  const ratings = { q1: 0, q2: 0, q3: 0, q4: 0 };
+  const weights = { q1: 0.20, q2: 0.35, q3: 0.25, q4: 0.20 };
+
+  function updateSurveyInfo() {
+    const recipient = document.getElementById("surveyRecipient");
+    const sender = document.getElementById("surveySender");
+    const name = document.getElementById("recipientName");
+    const email = document.getElementById("recipientEmail");
+    if (recipient && name) recipient.textContent = name.value || "Sin destinatario";
+    if (sender && email) sender.textContent = email.value || "Sin correo";
+  }
+  updateSurveyInfo();
+  const nameInput = document.getElementById("recipientName");
+  const emailInput = document.getElementById("recipientEmail");
+  if (nameInput) nameInput.addEventListener("input", updateSurveyInfo);
+  if (emailInput) emailInput.addEventListener("input", updateSurveyInfo);
+
+  document.querySelectorAll('#surveySection .stars span').forEach(star => {
+    star.addEventListener('click', function() {
+      const container = this.parentElement;
+      const qId = container.getAttribute('data-id');
+      const value = parseInt(this.getAttribute('data-v'));
+      ratings[qId] = value;
+      Array.from(container.children).forEach(s => {
+        s.textContent = parseInt(s.getAttribute('data-v')) <= value ? '★' : '☆';
+        s.classList.toggle('active', parseInt(s.getAttribute('data-v')) <= value);
+      });
+      calculateTotal();
+    });
+  });
+
+  function calculateTotal() {
+    let total = 0;
+    for (let key in ratings) {
+      total += ratings[key] * weights[key];
+    }
+    const totalScore = document.getElementById('totalScore');
+    if (totalScore) totalScore.textContent = total.toFixed(2);
+  }
+
+  const check = document.getElementById('authCheck');
+  const btn = document.getElementById('gmailBtn');
+  if (check && btn) {
+    check.addEventListener('change', () => {
+      btn.disabled = !check.checked;
+      btn.style.cursor = check.checked ? 'pointer' : 'not-allowed';
+      btn.style.opacity = check.checked ? '1' : '0.6';
+    });
+
+    btn.addEventListener('click', () => {
+      const tema = document.getElementById('themeTitle')?.value || "Sin_Titulo";
+      const nivel = document.getElementById('level')?.value || "Sin_Nivel";
+      const total = document.getElementById('totalScore')?.textContent || "0.00";
+      const author = document.getElementById('author')?.value || "Anonimo";
+      const email = document.getElementById('recipientEmail')?.value || "Sin correo";
+      const subject = `Calificación: ${tema}`;
+      let body = `RESUMEN DE EVALUACIÓN\n`;
+      body += `Tema: ${tema}\n\n`;
+      body += `Nivel: ${nivel}\n\n`;
+      body += `⭐ 1. Activación (20%): ${ratings.q1} estrellas\n`;
+      body += `⭐ 2. Contenido (35%): ${ratings.q2} estrellas\n`;
+      body += `⭐ 3. Interacciones (25%): ${ratings.q3} estrellas\n`;
+      body += `⭐ 4. Rendimiento (20%): ${ratings.q4} estrellas\n`;
+      body += `\nPUNTUACIÓN TOTAL: ${total} / 5.0\n`;
+      body += `Autor: ${author}\n`;
+      body += `Correo de origen: ${email}\n`;
+      body += `Estudiante: ${document.getElementById('recipientName')?.value || "Sin nombre"}\n`;
+      body = encodeURIComponent(body);
+
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${emaildestino}&su=${encodeURIComponent(subject)}&body=${body}`;
+      window.open(gmailUrl, '_blank');
+    });
+  }
+});
+
+
+
   // 🎨 Alt+T: Toggle todos los checkboxes de la guía de colores
   document.addEventListener("keydown", function(e) {
     // Detectar Alt+T (atajo disponible)
@@ -2148,4 +2246,35 @@
     }
     });
 </script>
+
+<section id="surveySection" class="survey-section">
+    <h2 style="margin-bottom: 0.5em;">Encuesta de Evaluación</h2>
+    <div style="margin-bottom: 1em;">
+      <strong>Destinatario:</strong> <span id="surveyRecipient">Sin destinatario</span><br>
+      <strong>Correo de origen:</strong> <span id="surveySender">Sin correo</span>
+    </div>
+    <div style="margin-bottom: 1em;">
+      <div data-id="q1" class="stars" style="margin-bottom: 0.5em;">Activación (20%):
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+      <div data-id="q2" class="stars" style="margin-bottom: 0.5em;">Contenido (35%):
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+      <div data-id="q3" class="stars" style="margin-bottom: 0.5em;">Interacciones (25%):
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+      <div data-id="q4" class="stars" style="margin-bottom: 0.5em;">Rendimiento (20%):
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+    </div>
+    <div style="margin-bottom: 1em;">
+      <strong>Puntuación total:</strong> <span id="totalScore">0.00</span> / 5.00
+    </div>
+    <div class="survey-auth-row">
+      <input type="checkbox" id="authCheck" style="margin:0;" />
+      <label for="authCheck" style="margin-left:0.4em; cursor:pointer;">Autorizo</label>
+    </div>
+    <button id="gmailBtn" disabled class="survey-btn">Se envia encuesta</button>
+  </section>
+  
 </body>

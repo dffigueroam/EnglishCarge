@@ -169,35 +169,164 @@ if (typeof require !== 'undefined') {
       html = html.replace('<body>', `<body data-recipient-email="${recipientEmail}">`);
       html = html.replace(/<body[^>]*>/, match => match + clearCacheScript + '<!-- cache clear injected -->');
 
-      // Verificar si WebCrypto está disponible
-      const hasWebCrypto = window.crypto && window.crypto.subtle;
-      let finalHtml;
+      // --- Encuesta: sección y botón flotante ---
+      const surveySectionHtml = '\n<section id="surveySection" class="survey-section" style="display:none; position:relative; z-index:1000; background:#fff; border:2px solid #0b5fff; border-radius:10px; margin:30px auto 20px auto; max-width:600px; box-shadow:0 4px 24px rgba(11,95,255,0.08); padding:24px;">' +
+        '<h2 style="margin-bottom: 0.5em;">Encuesta de Satisfacción</h2>' +
+        '<div style="margin-bottom:1em;font-size:1.05em;color:#0b5fff;max-width:520px;">La encuesta servirá para mejorar los contenidos e identificar cuándo es el momento para avisarte sobre contenido nuevo.</div>' +
+        `<style>
+        #surveySection .survey-btn {
+          font-size: 1.3em !important;
+          padding: 0.7em 2.2em !important;
+          border-radius: 8px !important;
+          margin-top: 1.2em !important;
+          background: linear-gradient(90deg,#0b5fff 60%,#3a7cff 100%) !important;
+          color: #fff !important;
+          box-shadow: 0 2px 8px rgba(11,95,255,0.10);
+          border: none !important;
+          font-weight: 600;
+          letter-spacing: 0.03em;
+          transition: background 0.2s, transform 0.2s;
+        }
+        #surveySection .survey-btn:active {
+          transform: scale(0.97);
+        }
+        @media (prefers-color-scheme: dark) {
+          #surveySection.survey-section {
+            background: #181c24 !important;
+            color: #f3f3f3 !important;
+            border-color: #3a7cff !important;
+            box-shadow: 0 4px 24px rgba(58,124,255,0.18);
+          }
+          #surveySection.survey-section input,
+          #surveySection.survey-section button {
+            background: #23283a !important;
+            color: #f3f3f3 !important;
+            border-color: #3a7cff !important;
+          }
+        }
+        #surveySection .stars span {
+          font-size: 2.2em !important;
+          cursor: pointer;
+          transition: color 0.2s;
+        }
+        #surveySection .stars span.active {
+          color: #ffb300 !important;
+          text-shadow: 0 0 6px #ffb30055;
+        }
+        #surveySection .stars span:hover {
+          color: #ffd966 !important;
+        }
+        #showSurveyBtn {
+          right: -12px !important;
+          bottom: -12px !important;
+          opacity: 0.7;
+        }
+        #showSurveyBtn:hover {
+          opacity: 1;
+        }
+        </style>` +
+        '<div style="margin-bottom: 1em;">' +
+        '<strong>Destinatario:</strong> <span id="surveyRecipient">' +
+        (recipientName ? String(recipientName).replace(/</g, '&lt;').replace(/"/g, '&quot;') : 'Sin destinatario') +
+        '</span><br>' +
+        '<strong>Correo de origen:</strong> <span id="surveySender">' +
+        (recipientEmail ? String(recipientEmail).replace(/</g, '&lt;').replace(/"/g, '&quot;') : 'Sin correo') +
+        '</span>' +
+        '</div>' +
+        '<div style="margin-bottom: 1em;">' +
+        '<div data-id="q1" class="stars" style="margin-bottom: 0.5em;">Como funcionó la activación del archivo:' +
+        '<span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>' +
+        '</div>' +
+        '<div data-id="q2" class="stars" style="margin-bottom: 0.5em;">Fue útil el contenido textual?' +
+        '<span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>' +
+        '</div>' +
+        '<div data-id="q3" class="stars" style="margin-bottom: 0.5em;">las Interacciones ayudaron a tu aprendizaje?' +
+        '<span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>' +
+        '</div>' +
+        '<div data-id="q4" class="stars" style="margin-bottom: 0.5em;">¿Califica el rendimiento del contenido?' +
+        '<span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>' +
+        '</div>' +
+        '</div>' +
+        '<div style="margin-bottom: 1em;">' +
+        '<strong>Puntuación total:</strong> <span id="totalScore">0.00</span> / 5.00' +
+        '</div>' +
+        '<div class="survey-auth-row">' +
+        '<input type="checkbox" id="authCheck" style="margin:0;" />' +
+        '<label for="authCheck" style="margin-left:0.4em; cursor:pointer;">Autorizo</label>' +
+        '</div>' +
+        '<button id="gmailBtn" disabled class="survey-btn">Se envia encuesta</button>' +
+        '</section>\n';
 
-      // Separar la sección de práctica de escritura
-      const practiceSectionStart = html.indexOf('<div class="section practice-section">');
-      const practiceSectionEnd = html.indexOf('</div>', practiceSectionStart) + 6;
-      let practiceSectionHtml = '';
-      let htmlWithoutPractice = html;
-      if (practiceSectionStart !== -1 && practiceSectionEnd !== -1) {
-        practiceSectionHtml = html.substring(practiceSectionStart, practiceSectionEnd);
-        htmlWithoutPractice = html.substring(0, practiceSectionStart) + html.substring(practiceSectionEnd);
+      // Floating button HTML
+      const floatingBtnHtml = `<button id="showSurveyBtn" style="position:fixed;right:-12px;bottom:-12px;z-index:2000;background:#0b5fff;color:#fff;border:none;border-radius:50%;width:60px;height:60px;box-shadow:0 4px 16px rgba(11,95,255,0.18);font-size:2.1em;cursor:pointer;display:block;transition:background 0.2s;opacity:0.7;">📝</button>`;
+
+      // Survey JS (init, show/hide, ratings, Gmail, error feedback)
+        // Escapar valores para JS seguro
+        // Escapar valores para JS seguro (reforzado)
+        function escapeForJs(str) {
+          return String(str || '')
+            .replace(/\\/g, '\\\\')
+            .replace(/'/g, "\\'")
+            .replace(/\n/g, ' ')
+            .replace(/\r/g, ' ');
+        }
+        const safeAuthor = escapeForJs(author || 'ChargeLearn');
+        const safeTheme = escapeForJs(theme || '');
+        const safeRefIndex = JSON.stringify(content.refIndex || []);
+        const surveyScript = `<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n  var surveySection=document.getElementById('surveySection');\n  var showBtn=document.getElementById('showSurveyBtn');\n  if(showBtn&&surveySection){\n    showBtn.addEventListener('click',function(){\n      surveySection.style.display=surveySection.style.display==='none'?'block':'none';\n      if(surveySection.style.display==='block'){window.scrollTo({top:surveySection.offsetTop-40,behavior:'smooth'});}\n    });\n  }\n  var ratings={q1:0,q2:0,q3:0,q4:0};var weights={q1:0.2,q2:0.35,q3:0.25,q4:0.2};\n  function updateSurveyInfo(){\n    var recipient=document.getElementById('surveyRecipient');\n    var sender=document.getElementById('surveySender');\n    var name=document.getElementById('recipientName');\n    var email=document.getElementById('recipientEmail');\n    if(recipient&&name)recipient.textContent=name.value||'Sin destinatario';\n    if(sender&&email)sender.textContent=email.value||'Sin correo';\n  }\n  updateSurveyInfo();\n  var nameInput=document.getElementById('recipientName');\n  var emailInput=document.getElementById('recipientEmail');\n  if(nameInput)nameInput.addEventListener('input',updateSurveyInfo);\n  if(emailInput)emailInput.addEventListener('input',updateSurveyInfo);\n  Array.prototype.forEach.call(document.querySelectorAll('#surveySection .stars span'),function(star){\n    star.addEventListener('click',function(){\n      var container=this.parentElement;\n      var qId=container.getAttribute('data-id');\n      var value=parseInt(this.getAttribute('data-v'));\n      ratings[qId]=value;\n      Array.prototype.forEach.call(container.children,function(s){\n        s.textContent=parseInt(s.getAttribute('data-v'))<=value?'★':'☆';\n        s.classList.toggle('active',parseInt(s.getAttribute('data-v'))<=value);\n      });\n      calculateTotal();\n    });\n  });\n  function calculateTotal(){\n    var total=0;\n    for(var key in ratings){total+=ratings[key]*weights[key];}\n    var totalScore=document.getElementById('totalScore');\n    if(totalScore)totalScore.textContent=total.toFixed(2);\n  }\n  var check=document.getElementById('authCheck');\n  var btn=document.getElementById('gmailBtn');\n  if(check&&btn){\n    check.addEventListener('change',function(){\n      btn.disabled=!check.checked;\n      btn.style.cursor=check.checked?'pointer':'not-allowed';\n      btn.style.opacity=check.checked?'1':'0.6';\n    });\n    btn.addEventListener('click',function(){\n      var tema=document.getElementById('themeTitle')?document.getElementById('themeTitle').value:'Sin_Titulo';\n      var nivel=document.getElementById('level')?document.getElementById('level').value:'Sin_Nivel';\n      var total=document.getElementById('totalScore')?document.getElementById('totalScore').textContent:'0.00';\n      var author=document.getElementById('author')?document.getElementById('author').value:'Anonimo';\n      var email=document.getElementById('recipientEmail')?document.getElementById('recipientEmail').value:'Sin correo';\n      var subject='Calificación: '+tema;\n      var body='RESUMEN DE EVALUACIÓN\\n'+'Tema: '+tema+'\\n\\n'+'Nivel: '+nivel+'\\n\\n'+'★ 1. Activación (20%): '+ratings.q1+' estrellas\\n'+'★ 2. Contenido (35%): '+ratings.q2+' estrellas\\n'+'★ 3. Interacciones (25%): '+ratings.q3+' estrellas\\n'+'★ 4. Rendimiento (20%): '+ratings.q4+' estrellas\\n'+'\\nPUNTUACIÓN TOTAL: '+total+' / 5.0\\n'+'Autor: '+author+'\\n'+'Correo de origen: '+email+'\\n'+'Estudiante: '+(document.getElementById('recipientName')?document.getElementById('recipientName').value:'Sin nombre')+'\\n';\n      body=encodeURIComponent(body);\n      var emaildestino=email;\n      var gmailUrl='https://mail.google.com/mail/?view=cm&fs=1&to='+emaildestino+'&su='+encodeURIComponent(subject)+'&body='+body;\n      window.open(gmailUrl,'_blank');\n    });\n  }\n  // refIndex seguro\n  window.refIndex = ${safeRefIndex};\n});\n<\/script>`;
+
+      // Insert survey section and floating button after shortcuts-section, then footer below shortcuts-section
+      let shortcutsIdx = html.indexOf('<div class="section shortcuts-section"');
+      let shortcutsEnd = shortcutsIdx !== -1 ? html.indexOf('</div>', shortcutsIdx) + 6 : -1;
+      let footerIdx = html.indexOf('<footer');
+      let htmlWithSurvey = html;
+      const copyrightFooter = '\n<footer style="width:100%;text-align:center;padding:1em 0;background:#f4f4f4;font-size:0.85em;color:#888;">Archivo generado por ChargeLearn &copy; 2026</footer>\n';
+      if(shortcutsIdx!==-1 && shortcutsEnd!==-1){
+        // Insert survey after shortcuts-section, then footer, then floating button
+        htmlWithSurvey = html.slice(0,shortcutsEnd)
+          + '\n<!-- 🔓 INICIO BLOQUE NO ENCRIPTADO: ENCUESTA -->' + surveySectionHtml + '\n<!-- 🔓 FIN BLOQUE NO ENCRIPTADO: ENCUESTA -->'
+          + copyrightFooter
+          + '\n<!-- 🔓 INICIO BLOQUE NO ENCRIPTADO: BOTÓN ENCUESTA -->' + floatingBtnHtml + '\n<!-- 🔓 FIN BLOQUE NO ENCRIPTADO: BOTÓN ENCUESTA -->'
+          + html.slice(shortcutsEnd);
+        // Remove any previous footer if present
+        htmlWithSurvey = htmlWithSurvey.replace(/<footer[^>]*>.*?<\/footer>/s, '');
+      } else {
+        // Fallback: append at end
+        htmlWithSurvey = html + '\n<!-- 🔓 INICIO BLOQUE NO ENCRIPTADO: ENCUESTA -->' + surveySectionHtml + '\n<!-- 🔓 FIN BLOQUE NO ENCRIPTADO: ENCUESTA -->' + copyrightFooter + floatingBtnHtml;
       }
 
-      // Encriptar solo el resto del contenido
+      // Insert surveyScript before </body>
+      const bodyCloseTag = '</body>';
+      const bodyCloseIndex = htmlWithSurvey.toLowerCase().lastIndexOf('</body>');
+      let htmlFinal = htmlWithSurvey;
+      if(bodyCloseIndex!==-1){
+        htmlFinal = htmlWithSurvey.slice(0,bodyCloseIndex) + surveyScript + bodyCloseTag + htmlWithSurvey.slice(bodyCloseIndex+bodyCloseTag.length);
+      } else {
+        htmlFinal = htmlWithSurvey + surveyScript;
+      }
+
+      // --- Encriptar solo el resto del contenido (como antes) ---
+      const hasWebCrypto = window.crypto && window.crypto.subtle;
+      let finalHtml;
+      // Separar la sección de práctica de escritura
+      const practiceSectionStart = htmlFinal.indexOf('<div class="section practice-section">');
+      const practiceSectionEnd = htmlFinal.indexOf('</div>', practiceSectionStart) + 6;
+      let practiceSectionHtml = '';
+      let htmlWithoutPractice = htmlFinal;
+      if (practiceSectionStart !== -1 && practiceSectionEnd !== -1) {
+        practiceSectionHtml = htmlFinal.substring(practiceSectionStart, practiceSectionEnd);
+        htmlWithoutPractice = htmlFinal.substring(0, practiceSectionStart) + htmlFinal.substring(practiceSectionEnd);
+      }
       if (hasWebCrypto) {
         let encryptedHtml = await buildEncryptedExportShell(htmlWithoutPractice, recipientEmail);
-        // Insertar la sección de práctica de escritura antes del contenido protegido
         finalHtml = practiceSectionHtml + encryptedHtml;
-        console.log("✅ HTML generado. Longitud:", html.length);
+        console.log("✅ HTML generado. Longitud:", htmlFinal.length);
         console.log("🔐 HTML encriptado (excepto práctica de escritura). Longitud:", finalHtml.length);
       } else {
         console.warn("⚠️ WebCrypto no disponible. Generando HTML sin cifrar.");
-        finalHtml = html;
-        console.log("✅ HTML generado sin cifrar. Longitud:", html.length);
+        finalHtml = htmlFinal;
+        console.log("✅ HTML generado sin cifrar. Longitud:", htmlFinal.length);
       }
-
-      console.log("   Verificando si contiene 'summary-en-content':", html.includes('summary-en-content') ? "SÍ" : "NO");
-      console.log("   Verificando si contiene traducción inglesa:", html.includes(content.summary_en_interactive) ? "SÍ" : "NO");
 
       // Descargar
       downloadFile(finalHtml, fileName, "text/html");
@@ -230,10 +359,6 @@ if (typeof require !== 'undefined') {
         format: "json_estruturado"
       },
       color_guide: getColorGuideState(),
-      vocabulary: content.vocabulary,
-      phrasal_verbs: content.phrasal_verbs,
-      modal_verbs: content.modal_verbs,
-      verb_tenses: content.verb_tenses,
       grammar: content.grammar,
       word_family: content.word_family,
       section_titles: content.section_titles || {},
@@ -466,16 +591,42 @@ if (typeof require !== 'undefined') {
     // Función recursiva para procesar nodos de texto
     function processNode(node) {
       if (node.nodeType === Node.TEXT_NODE) {
-        const text = node.textContent.trim();
+        let text = node.textContent;
+        // Solo marcar para pronunciación si es inglés (sin acentos ni caracteres no-ASCII)
+        // Además, marcar la letra 'I' (yo en inglés) solo si está sola o rodeada de espacios/puntuación
         if (text && text.length > 0) {
-          // Solo procesar si contiene letras (inglés)
-          if (/[a-zA-Z]/.test(text)) {
+          // Marcar frases/palabras en inglés
+          if (/^[a-zA-Z0-9 ,.'"!?;:()\-]+$/.test(text) && text.trim().length > 1) {
             const span = document.createElement('span');
             span.className = 'pronounce-text';
-            span.setAttribute('data-speak', node.textContent);
-            span.textContent = node.textContent;
+            span.setAttribute('data-speak', text);
+            span.textContent = text;
             span.title = '🔊 Click para escuchar pronunciación';
             node.parentNode.replaceChild(span, node);
+            return;
+          }
+          // Marcar la letra 'I' como pronuncible solo si es la palabra sola (no parte de otra palabra)
+          // Usar regex para encontrar ' I ' o al inicio/fin de frase
+          const iRegex = /(^|[\s"'\(\[\{\-])I([\s\.,!?:;\)\]\}\-]|$)/g;
+          let replaced = false;
+          if (iRegex.test(text)) {
+            // Fragmentar el texto y envolver solo la 'I' válida
+            const parts = text.split(/(\bI\b)/);
+            const frag = document.createDocumentFragment();
+            parts.forEach(part => {
+              if (part === 'I') {
+                const span = document.createElement('span');
+                span.className = 'pronounce-text';
+                span.setAttribute('data-speak', 'I');
+                span.textContent = 'I';
+                span.title = '🔊 Click para escuchar pronunciación';
+                frag.appendChild(span);
+                replaced = true;
+              } else if (part) {
+                frag.appendChild(document.createTextNode(part));
+              }
+            });
+            if (replaced) node.parentNode.replaceChild(frag, node);
           }
         }
       } else if (node.nodeType === Node.ELEMENT_NODE) {
@@ -568,26 +719,15 @@ if (typeof require !== 'undefined') {
       return '';
     }
 
-    // Escapar HTML primero
-    let processedSummary = escapeHtml(summaryText);
-    
-    // Crear un mapa de vocabulario de referencia para tooltips
-    const vocabMap = {};
-    if (refIndex && refIndex.length > 0) {
-      refIndex.forEach(ref => {
-        if (ref.term) {
-          vocabMap[ref.term.toLowerCase()] = {
-            id: ref.id,
-            text: ref.text
-          };
-        }
-      });
-    }
 
-    // Patrón para detectar palabras en inglés (evitar palabras en español del resumen)
-    // Buscar palabras que típicamente aparecen en contextos de ejemplos
-    const englishWordPattern = /\b([a-zA-Z]{2,}(?:\s+[a-z]{2,}){0,2})\b/g;
-    
+
+    // Escapar HTML primero y procesar con DOM temporal para evitar marcas erróneas
+    let processedSummary = escapeHtml(summaryText).replace(/&quot;/g, '"');
+    // Usar un div temporal para procesar solo nodos de texto
+    const tempDiv = document.createElement('div');
+    tempDiv.innerHTML = processedSummary;
+
+    // Utilidades para idioma
     // Lista de palabras comunes en español para excluir
     const spanishWords = new Set([
       'el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas',
@@ -602,48 +742,89 @@ if (typeof require !== 'undefined') {
       'expresar', 'eventos', 'pasado', 'presente', 'futuro', 'texto'
     ]);
 
-    // Buscar y marcar solo las palabras que aparecen después de ciertos marcadores
-    // como "Por ejemplo:", "destacan:", dentro de comillas, etc.
-    const exampleMarkers = [
-      /Por ejemplo[:\s]+([^\.]+)/gi,
-      /destacan[:\s]+([^\.]+)/gi,
-      /[""]([^""]+)[""]/g,
-      /Entre ellas[:\s]+([^\.]+)/gi,
-      /\(([^)]+)\)/g
-    ];
+    const isEnglish = (text) => {
+      // No debe tener caracteres españoles
+      if (/[áéíóúñüàèìòùâêîôûãõç]/i.test(text)) return false;
+      // No debe ser palabra común en español
+      if (spanishWords.has(text.trim().toLowerCase())) return false;
+      // Solo letras y signos válidos
+      return /^[a-zA-Z0-9 ,.'"!?;:()\-]+$/.test(text);
+    };
+    const isSpanish = (text) => {
+      return /[áéíóúñüàèìòùâêîôûãõç]/i.test(text) || spanishWords.has(text.trim().toLowerCase());
+    };
 
-    exampleMarkers.forEach(marker => {
-      processedSummary = processedSummary.replace(marker, (match, capturedText) => {
-        if (!capturedText) return match;
-        
-        // Procesar las palabras capturadas
-        let processedText = capturedText;
-        processedText = processedText.replace(englishWordPattern, (word) => {
-          const lowerWord = word.toLowerCase().trim();
-          
-          // Excluir palabras en español
-          if (spanishWords.has(lowerWord) || /^[0-9]+$/.test(word)) {
-            return word;
+    // Procesar nodos de texto recursivamente
+    function processNode(node) {
+      if (node.nodeType === Node.TEXT_NODE) {
+        let text = node.textContent;
+        if (!text.trim()) return;
+        // Marcar frases largas entre comillas
+        text = text.replace(/"([^"]{4,})"/g, (match, phrase) => {
+          if (isEnglish(phrase)) {
+            return `<span class="pronounce-text" data-speak="${phrase}" title="🔊 Click para escuchar: ${phrase}">"${phrase}"</span>`;
           }
-          
-          // Verificar si tiene caracteres válidos en inglés
-          if (!/^[a-zA-Z\s-]+$/.test(word)) {
-            return word;
-          }
-          
-          // Si está en el vocabulario, agregar referencia
-          if (vocabMap[lowerWord]) {
-            const refInfo = vocabMap[lowerWord];
-            return `<span class="ref-link pronounce-text" data-ref-id="${refInfo.id}" data-speak="${word}" title="🔊 ${word} | Click para más info">${word}</span>`;
-          }
-          
-          // Si no, solo agregar pronunciación
+          return match;
+        });
+        // Marcar palabras individuales en inglés fuera de comillas
+        text = text.replace(/\b([a-zA-Z]{2,}(?:\s+[a-zA-Z]{2,})*)\b/g, (word) => {
+          if (!isEnglish(word)) return word;
           return `<span class="pronounce-text" data-speak="${word}" title="🔊 Click para escuchar: ${word}">${word}</span>`;
         });
-        
-        return match.replace(capturedText, processedText);
-      });
-    });
+        // Reemplazar solo si hubo cambios
+        if (text !== node.textContent) {
+          const frag = document.createElement('span');
+          frag.innerHTML = text;
+          node.parentNode.replaceChild(frag, node);
+        }
+      } else if (node.nodeType === Node.ELEMENT_NODE) {
+        // No procesar spans ya marcados
+        if (!node.classList.contains('pronounce-text') && !node.classList.contains('ref-link')) {
+          Array.from(node.childNodes).forEach(processNode);
+        }
+      }
+    }
+    Array.from(tempDiv.childNodes).forEach(processNode);
+    processedSummary = tempDiv.innerHTML;
+
+    // --- Mejorado: Marcar secuencias de palabras clave seguidas como frase pronunciable ---
+    if (window.SummaryGenerator && window.SummaryGenerator.gatherContentData) {
+      try {
+        const data = window.SummaryGenerator.gatherContentData();
+        let allKeywords = [];
+        if (data.keywords && data.keywords.vocab) allKeywords.push(...data.keywords.vocab);
+        if (data.keywords && data.keywords.phrase) allKeywords.push(...data.keywords.phrase);
+        if (data.keywords && data.keywords.modal) allKeywords.push(...data.keywords.modal);
+        // Ordenar por longitud descendente para priorizar frases largas
+        allKeywords = allKeywords.sort((a, b) => b.length - a.length);
+
+        // Construir una expresión regular para encontrar secuencias de 2 o más palabras clave seguidas
+        if (allKeywords.length > 1) {
+          // Escapar palabras para regex
+          const esc = w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+          // Buscar secuencias de 2 o más palabras clave seguidas
+          for (let n = Math.min(4, allKeywords.length); n >= 2; n--) {
+            for (let i = 0; i <= allKeywords.length - n; i++) {
+              const seq = allKeywords.slice(i, i + n);
+              const seqPattern = seq.map(esc).join('\\s+');
+              const seqRegex = new RegExp(`(?!<[^>]*)\\b${seqPattern}\\b(?![^<]*>)`, 'g');
+              processedSummary = processedSummary.replace(seqRegex, (match) => {
+                if (/<span[^>]+pronounce-text/.test(match)) return match;
+                return `<span class=\"pronounce-text\" data-speak=\"${match}\" title=\"🔊 Click para escuchar: ${match}\">${match}</span>`;
+              });
+            }
+          }
+        }
+        // Luego marcar palabras individuales que no estén ya marcadas
+        allKeywords.forEach(word => {
+          const wordRegex = new RegExp(`(?!<[^>]*)\\b${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b(?![^<]*>)`, 'g');
+          processedSummary = processedSummary.replace(wordRegex, (match) => {
+            if (/<span[^>]+pronounce-text/.test(match)) return match;
+            return `<span class=\"pronounce-text\" data-speak=\"${word}\" title=\"🔊 Click para escuchar: ${word}\">${word}</span>`;
+          });
+        });
+      } catch (e) { /* ignorar errores */ }
+    }
 
     return processedSummary;
   }
@@ -2673,11 +2854,9 @@ if (typeof require !== 'undefined') {
         </div>
         <div class="item summary-content summary-card" data-section="summary" data-lang="es">
           <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
-          <button class="summary-lang-toggle" onclick="toggleSummaryLanguage(this)" title="Cambiar idioma">
-            🌐 Ver en Inglés
-          </button>
+          <!-- Botón de traducir en inglés eliminado -->
           <div class="summary-text" data-es="${encodeURIComponent(processedContent.interactiveSummary)}" data-en="${encodeURIComponent(englishSummary)}">
-            ${processedContent.interactiveSummary}
+            ${wrapContentWithPronunciation(processedContent.interactiveSummary)}
           </div>
         </div>
         <p class="summary-tip">
@@ -2692,7 +2871,7 @@ if (typeof require !== 'undefined') {
       <div class="section practice-section">
         <h2 class="practice-title">✍️ Practica tu Escritura</h2>
         <div class="practice-layout">
-          <div class="practice-panel">
+          <div class="practice-panel practice-panel-left">
             <p class="practice-subtitle">Redacta una descripción aplicando la gramática aprendida y guarda tus notas.</p>
             <input id="practiceTitle" class="practice-input" type="text" maxlength="120" placeholder="Título de tu descripción" />
             <textarea id="practiceInput" class="practice-textarea" placeholder="Escribe tu descripción en inglés o español aquí..." maxlength="1200"></textarea>
@@ -2702,7 +2881,7 @@ if (typeof require !== 'undefined') {
             </div>
             <div id="practiceResults" class="practice-results"></div>
           </div>
-          <div class="practice-panel">
+          <div class="practice-panel practice-panel-right">
             <p class="practice-subtitle">Seleccione la Imagen que quiera describir</p>
             <input id="simpleImageInput" class="practice-file" type="file" accept="image/*" onchange="cargarImagenSimple(event)" />
             <img id="simpleImagePreview" style="max-width:100%;margin-top:10px;border-radius:8px;display:none;" alt="Vista previa simple" />
@@ -2713,7 +2892,7 @@ if (typeof require !== 'undefined') {
           </div>
         </div>
         <div class="practice-cards-wrap">
-          <h3 class="practice-cards-title">🗂️ Textos guardados</h3>
+          <h3 class="practice-cards-title">🗂️ Descripciones guardadas</h3>
           <div id="practiceCards" class="practice-cards"></div>
         </div>
       </div>
@@ -2733,15 +2912,7 @@ if (typeof require !== 'undefined') {
     </button>
 
     <!-- FOOTER -->
-    <div class="footer">
-      <div class="footer-left">
-        <strong>Level:</strong> ${escapeHtml(level)}
-      </div>
-      <div class="footer-right">
-        ${author ? `<small>Autor: ${escapeHtml(author)}</small>` : ''}
-        <small>${new Date(generatedAt).toLocaleDateString('es-ES')}</small>
-      </div>
-    </div>
+    <footer style="width:100%;text-align:center;padding:1em 0;background:#f4f4f4;font-size:0.85em;color:#888;">Archivo generado por ChargeLearn &copy; 2026</footer>
 
     <div class="section shortcuts-section">
       <h2>Atajos y Controles</h2>
@@ -3558,7 +3729,7 @@ if (typeof require !== 'undefined') {
           .replace(/&/g, '&amp;')
           .replace(/</g, '&lt;')
           .replace(/>/g, '&gt;')
-          .replace(/\"/g, '&quot;')
+          .replace(/"/g, '&quot;')
           .replace(/'/g, '&#39;');
       }
 
@@ -3760,7 +3931,7 @@ if (typeof require !== 'undefined') {
         }
 
         if (!activeUserEmail) {
-          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Debes activar el archivo para usar la revision de escritura.</strong></div>';
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Debes ingresar el correo del destinatario en el item 1 para usar la revision de escritura.</strong></div>';
           practiceResults.classList.add('show');
           return;
         }
@@ -4279,10 +4450,13 @@ if (typeof require !== 'undefined') {
       .slice(0, 40) || "contenido";
   }
 
-  function escapeHtml(text) {
-    const div = document.createElement("div");
-    div.textContent = text || "";
-    return div.innerHTML;
+  function escapeHtml(value) {
+    return String(value || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
   }
 
   function capitalizeType(type) {
