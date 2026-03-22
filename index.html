@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -9,6 +10,9 @@
 <link rel="stylesheet" href="styles.css?v=9">
 <link rel="stylesheet" href="item-title.css">
 
+
+<!-- IMPORTANTE: Este script debe estar fuera de cualquier zona encriptada/protegida para que los botones de cards funcionen siempre -->
+<script src="exporter.js"></script>
 <body class="academic">
 
 <!-- 1️⃣ Información General (ya existe como #metadata) -->
@@ -316,8 +320,7 @@
             </select>
           </div>
           <button type="button" id="btnExportJSON">Generar y Guardar</button>
-          <button type="button" id="btnImportJSON">Cargar JSON</button>
-          <input id="importJsonFile" type="file" accept="application/json,.json" style="display:none;" />
+          <!-- El botón 'Cargar JSON' y el input de archivo serán generados por JavaScript para máxima portabilidad. -->
         </div>
         <div style="margin:-4px 0 12px 0;padding:10px 12px;border-radius:8px;border:1px solid #f6c96f;background:#fff7e6;color:#8a5a00;font-size:.92rem;">
           Advertencia: al activar un archivo recibido, este solo podra verse en ese mismo equipo.

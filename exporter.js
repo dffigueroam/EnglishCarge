@@ -1,4 +1,181 @@
-﻿/**
+﻿// NOTA: Los botones y la lógica de exportar/importar cards de práctica deben generarse y gestionarse SIEMPRE desde este archivo (exporter.js),
+// nunca desde el HTML. Así, la UI es portable y funciona igual en archivos exportados o en la app principal.
+
+// (Eliminado: la lógica de los botones y render se gestiona en el HTML exportado, donde practiceCards es accesible)
+// --- Generar dinámicamente la sección de gestión de cards de práctica ---
+// Insertar dinámicamente los botones de cards de práctica junto a los de exportar/importar JSON
+document.addEventListener('DOMContentLoaded', function() {
+  // Buscar la sección de exportación
+  const exportSection = Array.from(document.querySelectorAll('.section')).find(sec =>
+    sec.querySelector('h2') && sec.querySelector('h2').textContent.includes('Exportar Contenido')
+  );
+  if (exportSection) {
+    const btnExportJSON = exportSection.querySelector('#btnExportJSON');
+    const btnImportJSON = exportSection.querySelector('#btnImportJSON');
+    if (btnExportJSON && btnImportJSON) {
+      // Crear botones y input si no existen
+      if (!document.getElementById('exportAllPracticeCardsBtn')) {
+        const exportAllBtn = document.createElement('button');
+        exportAllBtn.type = 'button';
+        exportAllBtn.id = 'exportAllPracticeCardsBtn';
+        exportAllBtn.style.background = '#0b5fff';
+        exportAllBtn.style.color = '#fff';
+        exportAllBtn.textContent = '💾 Guardar todas las cards';
+        btnExportJSON.insertAdjacentElement('afterend', exportAllBtn);
+      }
+      if (!document.getElementById('importPracticeCardsBtn')) {
+        const importBtn = document.createElement('button');
+        importBtn.type = 'button';
+        importBtn.id = 'importPracticeCardsBtn';
+        importBtn.style.background = '#059669';
+        importBtn.style.color = '#fff';
+        importBtn.textContent = '📂 Importar cards';
+        btnImportJSON.insertAdjacentElement('afterend', importBtn);
+      }
+      if (!document.getElementById('importPracticeCardsInput')) {
+        const importInput = document.createElement('input');
+        importInput.type = 'file';
+        importInput.id = 'importPracticeCardsInput';
+        importInput.accept = 'application/json,.json';
+        importInput.style.display = 'none';
+        const importBtn = document.getElementById('importPracticeCardsBtn');
+        importBtn.insertAdjacentElement('afterend', importInput);
+      }
+    }
+  }
+
+  // Asignar event listener a 'Guardar todas las cards'
+  const exportAllBtn = document.getElementById('exportAllPracticeCardsBtn');
+  if (exportAllBtn) {
+    exportAllBtn.addEventListener('click', function() {
+      const tema = document.getElementById('practiceTitle')?.value.trim() || 'practica';
+      downloadJSON(practiceCards, `cards_practica_${tema}.json`);
+    });
+  }
+
+  // Asignar event listener a 'Importar cards'
+  const importBtn = document.getElementById('importPracticeCardsBtn');
+  const importInput = document.getElementById('importPracticeCardsInput');
+  if (importBtn && importInput) {
+    importBtn.addEventListener('click', function() {
+      importInput.click();
+    });
+    importInput.addEventListener('change', function(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        try {
+          const imported = JSON.parse(ev.target.result);
+          if (Array.isArray(imported)) {
+            practiceCards = practiceCards.concat(imported);
+            renderPracticeCards();
+            alert('Cards importadas correctamente.');
+          } else {
+            alert('El archivo no contiene un arreglo de cards.');
+          }
+        } catch (err) {
+          alert('Error al importar: ' + err.message);
+        }
+      };
+      reader.readAsText(file);
+    });
+  }
+});
+// --- UTILIDAD: Descargar archivo JSON ---
+function downloadJSON(data, filename) {
+  const blob = new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => {
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  }, 100);
+}
+
+// --- Botón para exportar todas las cards ---
+document.addEventListener('DOMContentLoaded', function() {
+  const exportAllBtn = document.getElementById('exportAllPracticeCardsBtn');
+  if (exportAllBtn) {
+    exportAllBtn.addEventListener('click', function() {
+      const tema = document.getElementById('practiceTitle')?.value.trim() || 'practica';
+      downloadJSON(practiceCards, `cards_practica_${tema}.json`);
+    });
+  }
+});
+
+// --- Botón para exportar cards seleccionadas ---
+// (Eliminado: solo quedan Guardar todas e Importar)
+
+// --- Botón para importar cards ---
+document.addEventListener('DOMContentLoaded', function() {
+  const importBtn = document.getElementById('importPracticeCardsBtn');
+  const importInput = document.getElementById('importPracticeCardsInput');
+  if (importBtn && importInput) {
+    importBtn.addEventListener('click', function() {
+      importInput.click();
+    });
+    importInput.addEventListener('change', function(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        try {
+          const imported = JSON.parse(ev.target.result);
+          if (Array.isArray(imported)) {
+            practiceCards = practiceCards.concat(imported);
+            renderPracticeCards();
+            alert('Cards importadas correctamente.');
+          } else {
+            alert('El archivo no contiene un arreglo de cards.');
+          }
+        } catch (err) {
+          alert('Error al importar: ' + err.message);
+        }
+      };
+      reader.readAsText(file);
+    });
+  }
+});
+
+// --- Selección de cards (checkbox en render) ---
+function renderPracticeCards() {
+  const cardsContainer = document.getElementById('practiceCards');
+  if (!cardsContainer) return;
+  if (practiceCards.length === 0) {
+    cardsContainer.innerHTML = '<div class="practice-empty">No hay textos guardados.</div>';
+    return;
+  }
+  cardsContainer.innerHTML = practiceCards.map(function(card, idx) {
+    return (
+      '<div class="practice-card">' +
+        '<input type="checkbox" class="practice-card-select" data-idx="' + idx + '"' + (card.selected ? ' checked' : '') + ' />' +
+        (card.title ? '<div class="practice-card-title">' + escapeHtmlPractice(card.title) + '</div>' : '') +
+        (card.desc ? '<div class="practice-card-body">' + escapeHtmlPractice(card.desc) + '</div>' : '') +
+        (card.imgSrc ? '<img class="practice-card-image" src="' + card.imgSrc + '" alt="Imagen asociada" />' : '') +
+        '<div class="practice-card-meta">Guardado: ' + new Date().toLocaleString() + '</div>' +
+      '</div>'
+    );
+  }).join('');
+  // Listeners para checkboxes
+  document.querySelectorAll('.practice-card-select').forEach(cb => {
+    cb.addEventListener('change', function() {
+      const idx = parseInt(this.getAttribute('data-idx'), 10);
+      practiceCards[idx].selected = this.checked;
+    });
+  });
+  // Guardar siempre el estado actualizado al renderizar
+  try {
+    localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(practiceCards));
+  } catch (e) {
+    console.warn('No se pudo guardar la card de práctica:', e);
+  }
+}
+/**
  * EXPORTER.JS
  * Módulo de exportación para ChargeLearn
  * Genera HTML interactivo con colores funcionales, JSON estructurado, y anti-copia
@@ -601,7 +778,7 @@ if (typeof require !== 'undefined') {
             span.className = 'pronounce-text';
             span.setAttribute('data-speak', text);
             span.textContent = text;
-            span.title = '🔊 Click para escuchar pronunciación';
+            span.title = '🔊';
             node.parentNode.replaceChild(span, node);
             return;
           }
@@ -619,7 +796,7 @@ if (typeof require !== 'undefined') {
                 span.className = 'pronounce-text';
                 span.setAttribute('data-speak', 'I');
                 span.textContent = 'I';
-                span.title = '🔊 Click para escuchar pronunciación';
+                span.title = '🔊';
                 frag.appendChild(span);
                 replaced = true;
               } else if (part) {
@@ -700,7 +877,7 @@ if (typeof require !== 'undefined') {
             span.className = 'pronounce-text';
             span.setAttribute('data-speak', text);
             span.textContent = text;
-            span.title = '🔊 Click para escuchar: ${text}';
+            span.title = '🔊';
             textNode.parentNode.replaceChild(span, textNode);
           }
         });
@@ -754,78 +931,10 @@ if (typeof require !== 'undefined') {
       return /[áéíóúñüàèìòùâêîôûãõç]/i.test(text) || spanishWords.has(text.trim().toLowerCase());
     };
 
-    // Procesar nodos de texto recursivamente
-    function processNode(node) {
-      if (node.nodeType === Node.TEXT_NODE) {
-        let text = node.textContent;
-        if (!text.trim()) return;
-        // Marcar frases largas entre comillas
-        text = text.replace(/"([^"]{4,})"/g, (match, phrase) => {
-          if (isEnglish(phrase)) {
-            return `<span class="pronounce-text" data-speak="${phrase}" title="🔊 Click para escuchar: ${phrase}">"${phrase}"</span>`;
-          }
-          return match;
-        });
-        // Marcar palabras individuales en inglés fuera de comillas
-        text = text.replace(/\b([a-zA-Z]{2,}(?:\s+[a-zA-Z]{2,})*)\b/g, (word) => {
-          if (!isEnglish(word)) return word;
-          return `<span class="pronounce-text" data-speak="${word}" title="🔊 Click para escuchar: ${word}">${word}</span>`;
-        });
-        // Reemplazar solo si hubo cambios
-        if (text !== node.textContent) {
-          const frag = document.createElement('span');
-          frag.innerHTML = text;
-          node.parentNode.replaceChild(frag, node);
-        }
-      } else if (node.nodeType === Node.ELEMENT_NODE) {
-        // No procesar spans ya marcados
-        if (!node.classList.contains('pronounce-text') && !node.classList.contains('ref-link')) {
-          Array.from(node.childNodes).forEach(processNode);
-        }
-      }
-    }
-    Array.from(tempDiv.childNodes).forEach(processNode);
-    processedSummary = tempDiv.innerHTML;
-
-    // --- Mejorado: Marcar secuencias de palabras clave seguidas como frase pronunciable ---
-    if (window.SummaryGenerator && window.SummaryGenerator.gatherContentData) {
-      try {
-        const data = window.SummaryGenerator.gatherContentData();
-        let allKeywords = [];
-        if (data.keywords && data.keywords.vocab) allKeywords.push(...data.keywords.vocab);
-        if (data.keywords && data.keywords.phrase) allKeywords.push(...data.keywords.phrase);
-        if (data.keywords && data.keywords.modal) allKeywords.push(...data.keywords.modal);
-        // Ordenar por longitud descendente para priorizar frases largas
-        allKeywords = allKeywords.sort((a, b) => b.length - a.length);
-
-        // Construir una expresión regular para encontrar secuencias de 2 o más palabras clave seguidas
-        if (allKeywords.length > 1) {
-          // Escapar palabras para regex
-          const esc = w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-          // Buscar secuencias de 2 o más palabras clave seguidas
-          for (let n = Math.min(4, allKeywords.length); n >= 2; n--) {
-            for (let i = 0; i <= allKeywords.length - n; i++) {
-              const seq = allKeywords.slice(i, i + n);
-              const seqPattern = seq.map(esc).join('\\s+');
-              const seqRegex = new RegExp(`(?!<[^>]*)\\b${seqPattern}\\b(?![^<]*>)`, 'g');
-              processedSummary = processedSummary.replace(seqRegex, (match) => {
-                if (/<span[^>]+pronounce-text/.test(match)) return match;
-                return `<span class=\"pronounce-text\" data-speak=\"${match}\" title=\"🔊 Click para escuchar: ${match}\">${match}</span>`;
-              });
-            }
-          }
-        }
-        // Luego marcar palabras individuales que no estén ya marcadas
-        allKeywords.forEach(word => {
-          const wordRegex = new RegExp(`(?!<[^>]*)\\b${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b(?![^<]*>)`, 'g');
-          processedSummary = processedSummary.replace(wordRegex, (match) => {
-            if (/<span[^>]+pronounce-text/.test(match)) return match;
-            return `<span class=\"pronounce-text\" data-speak=\"${word}\" title=\"🔊 Click para escuchar: ${word}\">${word}</span>`;
-          });
-        });
-      } catch (e) { /* ignorar errores */ }
-    }
-
+    // Marcar SOLO palabras o frases entre comillas dobles, en inglés, con span pronunciable
+    processedSummary = processedSummary.replace(/"([^"]{2,})"/g, (match, phrase) => {
+      return '<span class="pronounce-text" data-speak="' + phrase + '" title="🔊 ' + phrase + '">"' + phrase + '"</span>';
+    });
     return processedSummary;
   }
 
@@ -849,6 +958,100 @@ if (typeof require !== 'undefined') {
   // 6. GENERAR HTML INTERACTIVO
   // ============================================================
   function generateInteractiveHTML({ theme, description, author, level, deliveryNumber, content, recipientName, recipientEmail, generatedAt }) {
+        // --- UTILIDAD: Descargar archivo JSON ---
+        function downloadJSON(data, filename) {
+          const blob = new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'});
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          setTimeout(() => {
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+          }, 100);
+        }
+
+        // --- Cards de práctica: sistema clásico ---
+        window.practiceCards = window.practiceCards || [];
+        function renderPracticeCards() {
+          const cardsContainer = document.getElementById('practiceCards');
+          if (!cardsContainer) return;
+          if (window.practiceCards.length === 0) {
+            cardsContainer.innerHTML = '<div class="practice-empty">No hay textos guardados.</div>';
+            return;
+          }
+          cardsContainer.innerHTML = window.practiceCards.map(function(card, idx) {
+            return (
+              '<div class="practice-card">' +
+                (card.title ? '<div class="practice-card-title">' + escapeHtmlPractice(card.title) + '</div>' : '') +
+                (card.desc ? '<div class="practice-card-body">' + escapeHtmlPractice(card.desc) + '</div>' : '') +
+                (card.imgSrc ? '<img class="practice-card-image" src="' + card.imgSrc + '" alt="Imagen asociada" />' : '') +
+                '<div class="practice-card-meta">Guardado: ' + new Date().toLocaleString() + '</div>' +
+              '</div>'
+            );
+          }).join('');
+          try {
+            localStorage.setItem('practiceCardsData', JSON.stringify(window.practiceCards));
+          } catch (e) {
+            console.warn('No se pudo guardar la card de práctica:', e);
+          }
+        }
+
+        // Listeners para exportar/importar (asegurados en el contexto global)
+        window.onload = function() {
+          const exportAllBtn = document.getElementById('exportAllPracticeCardsBtn');
+          if (exportAllBtn) {
+            exportAllBtn.addEventListener('click', function() {
+              console.log('[DEBUG] Guardar todas las cards - botón presionado');
+              const tema = document.getElementById('practiceTitle')?.value.trim() || 'practica';
+              downloadJSON(window.practiceCards, `cards_practica_${tema}.json`);
+            });
+          }
+          const importBtn = document.getElementById('importPracticeCardsBtn');
+          const importInput = document.getElementById('importPracticeCardsInput');
+          if (importBtn && importInput) {
+            importBtn.addEventListener('click', function() {
+              console.log('[DEBUG] Importar cards - botón presionado');
+              importInput.click();
+            });
+            importInput.addEventListener('change', function(e) {
+              console.log('[DEBUG] Archivo seleccionado para importar');
+              const file = e.target.files[0];
+              if (!file) return;
+              const reader = new FileReader();
+              reader.onload = function(ev) {
+                try {
+                  const imported = JSON.parse(ev.target.result);
+                  if (Array.isArray(imported)) {
+                    window.practiceCards = window.practiceCards.concat(imported);
+                    renderPracticeCards();
+                    alert('Cards importadas correctamente.');
+                  } else {
+                    alert('El archivo no contiene un arreglo de cards.');
+                  }
+                } catch (err) {
+                  alert('Error al importar: ' + err.message);
+                }
+              };
+              reader.readAsText(file);
+            });
+          }
+          // Cargar cards persistentes al iniciar
+          try {
+            const stored = localStorage.getItem('practiceCardsData');
+            if (stored) {
+              const parsed = JSON.parse(stored);
+              if (Array.isArray(parsed)) {
+                window.practiceCards = parsed;
+              }
+            }
+          } catch (e) {
+            console.warn('No se pudo cargar cards de práctica persistentes:', e);
+          }
+          renderPracticeCards();
+        };
     console.log('🔧 GENERANDO HTML INTERACTIVO');
     console.log('   summary_en_interactive recibido:', content.summary_en_interactive ? `${content.summary_en_interactive.length} chars` : '(no existe)');
     console.log('   summary_en recibido:', content.summary_en ? `${content.summary_en.length} chars` : '(no existe)');
@@ -2724,8 +2927,8 @@ if (typeof require !== 'undefined') {
           <div class="pronunciation-speed-control-inline" title="Ajusta la velocidad de pronunciación en inglés">
             <label for="pronunciationRate">Velocidad audio inglés</label>
             <div class="speed-row">
-              <input id="pronunciationRate" type="range" min="0.6" max="1.1" step="0.05" value="0.75" />
-              <span id="pronunciationRateValue" class="pronunciation-speed-value">0.75x</span>
+              <input id="pronunciationRate" type="range" min="0.6" max="1.1" step="0.05" value="0.85" />
+              <span id="pronunciationRateValue" class="pronunciation-speed-value">0.85x</span>
             </div>
           </div>
         </div>
@@ -2890,6 +3093,16 @@ if (typeof require !== 'undefined') {
               Recomendaciones: usa imagen nítida, con buena luz y texto grande. El sistema la ajusta automáticamente para mantenerla legible (encuadre completo, fondo neutro y mejora suave de contraste).
             </div>
           </div>
+        </div>
+        <!-- Gestión de cards de práctica -->
+        <div class="section" id="practiceCardsExportSection" style="margin-top:18px;">
+          <h3 style="color:#0b5fff;">📝 Gestión de Cards de Práctica</h3>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px;">
+            <button type="button" id="exportAllPracticeCardsBtn" style="background:#0b5fff;color:#fff;">💾 Guardar todas las cards</button>
+            <button type="button" id="importPracticeCardsBtn" style="background:#059669;color:#fff;">📂 Importar cards</button>
+            <input type="file" id="importPracticeCardsInput" accept="application/json,.json" style="display:none;" />
+          </div>
+          <div class="mini" style="color:#444;">Puedes guardar todas tus cards, exportar solo las seleccionadas o importar cards desde otro archivo JSON.</div>
         </div>
         <div class="practice-cards-wrap">
           <h3 class="practice-cards-title">🗂️ Descripciones guardadas</h3>
@@ -3178,7 +3391,21 @@ if (typeof require !== 'undefined') {
     // FUNCIONES INTERACTIVAS DE CARDS Y PRÁCTICA DE ESCRITURA
     // ============================================================
     let currentActiveCard = null;
+    const PRACTICE_STORAGE_KEY = 'practiceCardsData';
     let practiceCards = [];
+
+    // Cargar cards persistentes al iniciar
+    try {
+      const stored = localStorage.getItem(PRACTICE_STORAGE_KEY);
+      if (stored) {
+        const parsed = JSON.parse(stored);
+        if (Array.isArray(parsed)) {
+          practiceCards = parsed;
+        }
+      }
+    } catch (e) {
+      console.warn('No se pudo cargar cards de práctica persistentes:', e);
+    }
 
     // Guardar card de práctica
     const practiceSaveBtn = document.getElementById('practiceSaveBtn');
@@ -3188,32 +3415,68 @@ if (typeof require !== 'undefined') {
         const desc = document.getElementById('practiceInput')?.value.trim();
         const imgInput = document.getElementById('simpleImageInput');
         const imgPreview = document.getElementById('simpleImagePreview');
-        let imgSrc = imgPreview && imgPreview.style.display !== 'none' ? imgPreview.src : null;
-        if (!title && !desc) {
-          alert('Por favor ingresa título o descripción para guardar.');
-          return;
+        // Función para guardar la card después de obtener el dataURL
+        function saveCardWithImg(imgSrc) {
+          if (!title && !desc) {
+            alert('Por favor ingresa título o descripción para guardar.');
+            return;
+          }
+          const card = {
+            title,
+            desc,
+            imgSrc
+          };
+          practiceCards.push(card);
+          // Guardar en localStorage
+          try {
+            localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(practiceCards));
+          } catch (e) {
+            console.warn('No se pudo guardar la card de práctica:', e);
+          }
+          renderPracticeCards();
+          // Limpiar panel de imagen
+          if (imgPreview) {
+            imgPreview.src = '';
+            imgPreview.style.display = 'none';
+          }
+          if (imgInput) {
+            imgInput.value = '';
+          }
+          document.getElementById('practiceImagePreview').textContent = 'Selecciona o arrastra una imagen para previsualizarla';
         }
-        // Crear card
-        const card = {
-          title,
-          desc,
-          imgSrc
-        };
-        practiceCards.push(card);
-        renderPracticeCards();
-        // Limpiar panel de imagen
-        if (imgPreview) {
-          imgPreview.src = '';
-          imgPreview.style.display = 'none';
+
+        // Si hay imagen seleccionada, convertir a base64
+        if (imgInput && imgInput.files && imgInput.files[0]) {
+          const file = imgInput.files[0];
+          const reader = new FileReader();
+          reader.onload = function(e) {
+            saveCardWithImg(e.target.result); // e.target.result es el dataURL
+          };
+          reader.readAsDataURL(file);
+        } else {
+          // No hay imagen seleccionada
+          saveCardWithImg(null);
         }
-        if (imgInput) {
-          imgInput.value = '';
-        }
-        document.getElementById('practiceImagePreview').textContent = 'Selecciona o arrastra una imagen para previsualizarla';
       });
     }
 
+    // Función exclusiva para sanitizar HTML en las cards de práctica
+    function escapeHtmlPractice(value) {
+      return String(value || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
     function renderPracticeCards() {
+      // Guardar siempre el estado actualizado al renderizar
+      try {
+        localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(practiceCards));
+      } catch (e) {
+        console.warn('No se pudo guardar la card de práctica:', e);
+      }
       const cardsContainer = document.getElementById('practiceCards');
       if (!cardsContainer) return;
       if (practiceCards.length === 0) {
@@ -3223,8 +3486,8 @@ if (typeof require !== 'undefined') {
       cardsContainer.innerHTML = practiceCards.map(function(card) {
         return (
           '<div class="practice-card">' +
-            (card.title ? '<div class="practice-card-title">' + escapeHtml(card.title) + '</div>' : '') +
-            (card.desc ? '<div class="practice-card-body">' + escapeHtml(card.desc) + '</div>' : '') +
+            (card.title ? '<div class="practice-card-title">' + escapeHtmlPractice(card.title) + '</div>' : '') +
+            (card.desc ? '<div class="practice-card-body">' + escapeHtmlPractice(card.desc) + '</div>' : '') +
             (card.imgSrc ? '<img class="practice-card-image" src="' + card.imgSrc + '" alt="Imagen asociada" />' : '') +
             '<div class="practice-card-meta">Guardado: ' + new Date().toLocaleString() + '</div>' +
           '</div>'
@@ -3534,7 +3797,7 @@ if (typeof require !== 'undefined') {
 
     const clampRate = (rate) => Math.min(1.1, Math.max(0.6, rate));
     const savedRate = Number(localStorage.getItem('chargelearn_pronunciation_rate'));
-    let pronunciationRate = clampRate(Number.isFinite(savedRate) ? savedRate : 0.75);
+    let pronunciationRate = clampRate(Number.isFinite(savedRate) ? savedRate : 0.85);
 
     const renderPronunciationRate = () => {
       if (pronunciationRateInput) pronunciationRateInput.value = String(pronunciationRate);

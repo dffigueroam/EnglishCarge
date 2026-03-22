@@ -1,10 +1,7 @@
 Quiero que hagamos estas mejoras por etapas y validando todo antes de continuar
 
-1. trabajemos en que los id que se crean dinamicamente en la seccion "practica tu escritura" sea único y diferentes, cada elemento es unico y necesarios para llamarlos y almacenarlo en las cards de la misma sección con el boton Guardar, vi que esto empieza en la linea 2890 de exporter.js
-3. en todo el documento tener en cuenta que la letra I es "yo" en ingles y hace parte de una frase y esta letra "I" debera ser escuchada en ingles dentro de la oracion  que este
-3  la idea es que después de activar el archivo interactivo este no debe pedir activarse de nuevo y solo abrirse en esa ruta en esa maquina y con ese usuario de Windows, verificar que sea asi.
-4. establecer la velocidad del audio en 0.80x en el archivo guardado interactivo
-6. pasemos al validar la guia de colores, mucho cuidado con las modificaciones pues he tenido errores repetitivos en este tema
+
+3. pasemos al validar la guia de colores, mucho cuidado con las modificaciones pues he tenido errores repetitivos en este tema
 
 asegurar que el orden, tags y colores vistos en el index se repliquen en el archivo interactivo generado que se hace con exporter.js
 
@@ -25,5 +22,6 @@ Interjección
 Conjunción
 Otro
 
+4. la idea es que después de activar el archivo interactivo este no debe pedir activarse de nuevo y solo abrirse en esa ruta en esa maquina y con ese usuario de Windows, verificar que sea asi.
 
 
