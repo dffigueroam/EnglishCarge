@@ -3,7 +3,8 @@
     "xlsx": "^0.18.5"
   },
   "scripts": {
-    "dev": "http-server . -p 8081"
+    "dev": "http-server . -p 8081",
+    "build": "echo 'No hay proceso de build definido'"
   },
   "devDependencies": {
     "http-server": "^14.1.1"

@@ -400,18 +400,43 @@
 <script src="means.js?v=8"></script>
 <script src="summary-generator.js"></script>
 <script src="exporter.js"></script>
+
 <script>
-      phraseStatus.style.color = '#b30000';
-    
-    // Buscar el phrasal verb
-      const pMeaning = document.getElementById("p_meaning");
-      const pExample = document.getElementById("p_example");
-      const pContext = document.getElementById("p_context");
-      const pPhrase = document.getElementById("p_phrase");
-      const phrase = pPhrase.value.trim();
-      const entry = window.findPhrasalVerb(phrase);
+
+  // Declarar levelSelect solo una vez al inicio absoluto del script principal
+  const levelSelect = document.getElementById("level");
+
+  // Eliminar cualquier declaración duplicada de levelSelect en el resto del archivo (si existe)
+
+
+  // Declarar levelSelect solo una vez al inicio del script principal
+  // (Si ya existe otra declaración, eliminarla más abajo en el archivo)
+
+  // --- Carga de datos por nivel para secciones 2, 3, 6, 7 ---
+  if (levelSelect) {
+    levelSelect.addEventListener("change", function() {
+      if (window.loadVocabularyData) window.loadVocabularyData(this.value);
+      if (window.loadPhrasalData) window.loadPhrasalData(this.value);
+      if (window.loadModalData) window.loadModalData(this.value);
+      if (window.loadVerbTenseData) window.loadVerbTenseData(this.value);
+    });
+    // Cargar al inicio
+    if (window.loadVocabularyData) window.loadVocabularyData(levelSelect.value);
+    if (window.loadPhrasalData) window.loadPhrasalData(levelSelect.value);
+    if (window.loadModalData) window.loadModalData(levelSelect.value);
+    if (window.loadVerbTenseData) window.loadVerbTenseData(levelSelect.value);
+  }
+  const pMeaning = document.getElementById("p_meaning");
+  const pExample = document.getElementById("p_example");
+  const pContext = document.getElementById("p_context");
+  const pPhrase = document.getElementById("p_phrase");
+  const phraseStatus = document.getElementById("phraseStatus");
+
+  function updatePhrasalVerbFields() {
+    if (!pPhrase) return;
+    const phrase = pPhrase.value.trim();
+    const entry = window.findPhrasalVerb(phrase);
     if (entry) {
-      // Autocompletar campos
       pMeaning.value = entry.definition || "";
       pExample.value = entry.examples && entry.examples.length > 0 
         ? entry.examples.join("\n") 
@@ -419,20 +444,29 @@
       pContext.value = entry.category 
         ? `${entry.category.primary}${entry.category.secondary && entry.category.secondary.length > 0 ? ', ' + entry.category.secondary.join(', ') : ""}` 
         : "";
-      
       pPhrase.style.background = '#e6ffe6';
-      phraseStatus.textContent = `✔ Phrasal verb encontrado: ${entry.base}`;
-      phraseStatus.style.color = '#0b5fff';
+      if (phraseStatus) {
+        phraseStatus.textContent = `✔ Phrasal verb encontrado: ${entry.base}`;
+        phraseStatus.style.color = '#0b5fff';
+      }
       console.log(`✔ Phrasal verb encontrado: ${entry.base}`);
     } else {
       pMeaning.value = "";
       pExample.value = "";
       pContext.value = "";
       pPhrase.style.background = '';
-      phraseStatus.textContent = `✖ Phrasal verb no encontrado en el nivel actual`;
-      phraseStatus.style.color = '#b30000';
-      console.log(`✖ Phrasal verb no encontrado`);
+      if (phraseStatus) {
+        phraseStatus.textContent = `✖ Phrasal verb no encontrado en el nivel actual`;
+        phraseStatus.style.color = '#b30000';
       }
+      console.log(`✖ Phrasal verb no encontrado`);
+    }
+  }
+
+  if (pPhrase) {
+    pPhrase.addEventListener("input", updatePhrasalVerbFields);
+    pPhrase.addEventListener("blur", updatePhrasalVerbFields);
+  }
   
   // Agregar phrasal verb con significado y contexto
   document.getElementById("btnAddPhrase").addEventListener("click", () => {
@@ -719,7 +753,6 @@
   }
 
   // Cargar datos al cambiar el nivel
-    const levelSelect = document.getElementById("level");
   if (levelSelect) {
     levelSelect.addEventListener("change", function() {
       loadWordFamilyData(this.value);
@@ -969,6 +1002,26 @@
   const vocabList = document.getElementById("vocabList");
   const vocabStatus = document.getElementById("vocabStatus");
   
+  // Cargar vocabulario al cambiar el nivel
+  if (levelSelect) {
+    levelSelect.addEventListener("change", function() {
+      // Mostrar loader
+      const loader = document.getElementById('vocabLoader');
+      if (loader) loader.style.display = '';
+      if (vWord) vWord.disabled = true;
+      const addButton = document.getElementById('btnAddVocab');
+      if (addButton) addButton.disabled = true;
+      window.loadVocabularyData(this.value);
+    });
+    // Cargar al inicio
+    const loader = document.getElementById('vocabLoader');
+    if (loader) loader.style.display = '';
+    if (vWord) vWord.disabled = true;
+    const addButton = document.getElementById('btnAddVocab');
+    if (addButton) addButton.disabled = true;
+    window.loadVocabularyData(levelSelect.value);
+  }
+
   vWord.addEventListener("blur", function() {
     const word = vWord.value.trim().toLowerCase();
     if (!word) {
