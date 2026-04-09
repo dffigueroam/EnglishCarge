@@ -1,4 +1,357 @@
-﻿// NOTA: Los botones y la lógica de exportar/importar cards de práctica deben generarse y gestionarse SIEMPRE desde este archivo (exporter.js),
+﻿// Función global para listeners de cards de práctica con reintentos y logs robustos
+function setupPracticeCardsListeners(attempt = 1) {
+  const MAX_ATTEMPTS = 12;
+  const DELAY = 180;
+  const practiceSection = document.querySelector('.practice-section');
+  const exportAllBtn = document.getElementById('exportAllPracticeCardsBtn');
+  if (exportAllBtn) exportAllBtn.disabled = false;
+  const importBtn = document.getElementById('importPracticeCardsBtn');
+  const importInput = document.getElementById('importPracticeCardsInput');
+  // Tooltips aclaratorios en español
+  if (exportAllBtn) exportAllBtn.title = 'Exporta solo las cards de práctica en formato JSON plano. No incluye el resto del contenido.';
+  if (importBtn) importBtn.title = 'Importa un archivo JSON plano de cards de práctica. No uses archivos de borrador general.';
+  if (importInput) importInput.title = 'Selecciona un archivo JSON plano exportado desde este mismo botón.';
+  if (practiceSection && (!exportAllBtn || !importBtn || !importInput)) {
+    if (attempt === 1) {
+      console.warn('[DEPURACIÓN] Esperando que los botones de práctica estén en el DOM...');
+    }
+    if (attempt < MAX_ATTEMPTS) {
+      setTimeout(() => setupPracticeCardsListeners(attempt + 1), DELAY);
+    } else {
+      let msg = '[DEPURACIÓN] No se asignaron listeners tras varios intentos:';
+      if (!exportAllBtn) msg += '\n- No se encontró el botón Guardar todas las cards';
+      if (!importBtn) msg += '\n- No se encontró el botón Importar cards';
+      if (!importInput) msg += '\n- No se encontró el input de archivo para importar cards';
+      showDebugMessage(msg);
+      console.error(msg);
+    }
+    return;
+  } else if (!practiceSection) {
+    return;
+  }
+  console.log('[DEPURACIÓN] Listeners de práctica asignados correctamente.');
+  try {
+    const stored = localStorage.getItem('practiceCardsData');
+    if (stored) {
+      const parsed = JSON.parse(stored);
+      if (Array.isArray(parsed)) {
+        window.practiceCards = parsed;
+      }
+    }
+  } catch (e) {
+    console.warn('No se pudo cargar cards de práctica persistentes:', e);
+  }
+  if (!Array.isArray(window.practiceCards)) window.practiceCards = [];
+  renderPracticeCards();
+  exportAllBtn.addEventListener('click', function() {
+      alert('Exporter actualizado: parentFile forzado');
+    // --- EXPORTACIÓN DE CARDS DE PRÁCTICA (PLANO, SIN ENCRIPTAR, SIN CLAVES) ---
+    try {
+      // Obtener nombre base del contenido generado (tema/título), eliminando "contenido" y limpiando
+      let nombreBase = '';
+      const themeTitleInput = document.getElementById('themeTitle');
+      if (themeTitleInput && themeTitleInput.value.trim()) {
+        nombreBase = themeTitleInput.value.trim();
+      }
+      if (!nombreBase) {
+        const mainTitle = document.querySelector('h1, .main-title, #mainTitle');
+        if (mainTitle && mainTitle.textContent) {
+          nombreBase = mainTitle.textContent.trim();
+        }
+      }
+      if (!nombreBase) {
+        nombreBase = document.getElementById('practiceTitle')?.value.trim() || 'practica';
+      }
+      // Si hay window.location.pathname, usar el nombre del archivo HTML actual para el parentFile
+      let ubicacionBase = '';
+      if (window.location && window.location.pathname) {
+        const pathParts = window.location.pathname.split('/');
+        ubicacionBase = pathParts[pathParts.length - 1] || '';
+        // Quitar extensión
+        ubicacionBase = ubicacionBase.replace(/\.html?$/i, '');
+        // Quitar la palabra 'contenido' al inicio (mayúsculas/minúsculas)
+        ubicacionBase = ubicacionBase.replace(/^contenido[_\-]*/i, '').replace(/^Contenido[_\-]*/i, '').replace(/^CONTENIDO[_\-]*/i, '');
+        // Quitar fecha y hora final (busca _YYYY_MM_DD_HHMM o _YYYYMMDD_HHMMSS al final)
+        ubicacionBase = ubicacionBase.replace(/_\d{2}_\d{2}_\d{4}_\d{4}$/i, '');
+        ubicacionBase = ubicacionBase.replace(/_\d{8}_\d{4,6}$/i, '');
+        // Limpiar espacios y caracteres
+        ubicacionBase = ubicacionBase.replace(/\s+/g, '_').replace(/[^\w\-]/g, '');
+        // Forzar minúsculas
+        ubicacionBase = ubicacionBase.toLowerCase();
+      }
+      nombreBase = nombreBase.replace(/^contenido[_\-]*/i, '').replace(/^Contenido[_\-]*/i, '').replace(/^CONTENIDO[_\-]*/i, '').replace(/\s+/g, '_').replace(/[^\w\-]/g, '');
+      // Obtener nivel
+      let nivel = '';
+      const levelInput = document.getElementById('level');
+      if (levelInput && levelInput.value.trim()) {
+        nivel = levelInput.value.trim().toUpperCase();
+      } else {
+        // Buscar en el título si está incluido
+        const match = nombreBase.match(/A[1-3]|B[1-2]|C[1-3]/i);
+        nivel = match ? match[0].toUpperCase() : '';
+      }
+      // Fecha y hora
+      const now = new Date();
+      const fecha = now.toISOString().slice(0,10).replace(/-/g, '');
+      const hora = now.toTimeString().slice(0,6).replace(/:/g, ''); // Solo HHMMSS
+      // El nombre para parentFile: nombreBase + '__' + hora
+      // parentFile y archivo exportado: card_<nombre>.json (forzado y sincronizado)
+      let parentFileName = 'card_';
+      if (ubicacionBase) {
+        parentFileName += ubicacionBase;
+      } else {
+        parentFileName += nombreBase.toLowerCase();
+      }
+      parentFileName += '.json';
+      // archivoJSON ya no se declara dos veces, solo se asigna aquí
+      archivoJSON = parentFileName;
+      const cards = (window.practiceCards || []).map(card => {
+        return {
+          title: card.title || '',
+          desc: card.desc || '',
+          imgSrc: card.imgSrc || '',
+          createdAt: card.createdAt || '',
+          parentFile: archivoJSON, // SIEMPRE igual al nombre del archivo exportado
+          savedAt: card.savedAt || (new Date().toISOString().replace('T', ' ').slice(0, 19))
+        };
+      });
+      if (!cards.length) {
+        alert('No hay cards de práctica para exportar.');
+        return;
+      }
+      // Nombre de archivo interactivo y JSON
+      let archivoInteractivo = `${nombreBase}${nivel ? '_' + nivel : ''}_${fecha}_${hora}.html`;
+      let archivoJSON = `cards_${nombreBase}${nivel ? '_' + nivel : ''}_${fecha}_${hora}.json`;
+      // Solicitar correo para protección
+      let userEmail = '';
+      while (!userEmail || !/^\S+@\S+\.\S+$/.test(userEmail)) {
+        userEmail = prompt('Correo electrónico para certificar y proteger el archivo:', '');
+        if (userEmail === null) return; // Cancelar
+      }
+      // Guardar ubicación (directorio actual)
+      let fileLocation = '';
+      if (window.location && window.location.pathname) {
+        fileLocation = window.location.pathname;
+      }
+      const exportData = {
+        archivoInteractivo,
+        fechaExport: `${fecha}_${hora}`,
+        cards,
+        certificado: {
+          email: userEmail,
+          ubicacion: fileLocation
+        }
+      };
+      // Validación de tamaño antes de exportar
+      try {
+        const jsonStr = JSON.stringify(exportData);
+        const maxSize = 5 * 1024 * 1024; // 5 MB
+        if (jsonStr.length > maxSize) {
+          alert('El archivo a exportar es demasiado grande. Reduce la cantidad o el tamaño de las imágenes asociadas a las cards.');
+          showDebugMessage('Exportación cancelada: archivo demasiado grande (' + (jsonStr.length/1024/1024).toFixed(2) + ' MB)');
+          return;
+        }
+        showDebugMessage('Se exportarán ' + cards.length + ' cards en formato JSON plano.');
+        downloadJSON(exportData, archivoJSON);
+      } catch (err) {
+        alert('Error de memoria al exportar: ' + err.message);
+        showDebugMessage('Error de memoria al exportar: ' + err.message);
+        console.error('[DEBUG] Error de memoria al exportar:', err);
+      }
+    } catch (err) {
+      alert('Error al exportar cards: ' + err.message);
+      showDebugMessage('Error al exportar cards: ' + err.message);
+      console.error('[DEBUG] Error al exportar cards:', err);
+    }
+  });
+  importBtn.addEventListener('click', function() {
+      // --- VERIFICAR GRAMÁTICA EN INGLÉS DE LA DESCRIPCIÓN DE LA CARD SELECCIONADA ---
+      const checkGrammarBtn = document.getElementById('checkPracticeGrammarBtn');
+      const grammarResultDiv = document.getElementById('practiceGrammarResult');
+      if (checkGrammarBtn && grammarResultDiv) {
+        checkGrammarBtn.addEventListener('click', async function() {
+          grammarResultDiv.textContent = '';
+          // Buscar la primera card seleccionada
+          const selectedIdx = (window.practiceCards || []).findIndex(card => card.selected);
+          if (selectedIdx === -1 || !window.practiceCards[selectedIdx]) {
+            grammarResultDiv.textContent = 'Selecciona una card de práctica (checkbox) para verificar.';
+            return;
+          }
+          const desc = window.practiceCards[selectedIdx].desc || '';
+          if (!desc.trim()) {
+            grammarResultDiv.textContent = 'La descripción de la card seleccionada está vacía.';
+            return;
+          }
+          grammarResultDiv.textContent = 'Verificando gramática en inglés...';
+          try {
+            // Llamada directa a LanguageTool API pública
+            const response = await fetch('https://api.languagetool.org/v2/check', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+              body: new URLSearchParams({
+                text: desc,
+                language: 'en-US'
+              })
+            });
+            if (!response.ok) {
+              grammarResultDiv.textContent = 'Error al conectar con LanguageTool.';
+              return;
+            }
+            const data = await response.json();
+            if (!data.matches || data.matches.length === 0) {
+              grammarResultDiv.textContent = '✅ Sin errores gramaticales detectados.';
+            } else {
+              grammarResultDiv.innerHTML = '<b>Errores encontrados:</b><ul style="margin-top:6px;">' +
+                data.matches.map(match => `<li>${match.message} <br><i style='color:#0b5fff;'>Sugerencia:</i> <b>${(match.replacements && match.replacements[0] && match.replacements[0].value) || 'N/A'}</b></li>`).join('') + '</ul>';
+            }
+          } catch (err) {
+            grammarResultDiv.textContent = 'Error al verificar gramática: ' + err.message;
+          }
+        });
+      }
+    try {
+      // console.log('[DEBUG] Click en Importar cards (abre selector)');
+      importInput.click();
+    } catch (err) {
+      const errorMsg = '[ERROR] al hacer click en Importar cards: ' + (err && err.message ? err.message : err);
+      alert(errorMsg);
+      showDebugMessage(errorMsg);
+      console.error(errorMsg, err);
+    }
+  });
+  importInput.addEventListener('change', function(e) {
+    // --- IMPORTACIÓN DE CARDS DE PRÁCTICA (PLANO, SIN ENCRIPTAR, SIN CLAVES) ---
+    try {
+      const file = e.target.files[0];
+      if (!file) {
+        showDebugMessage('No se seleccionó archivo para importar.');
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        try {
+          let imported = JSON.parse(ev.target.result);
+          // Validar protección/certificación
+          if (!imported.certificado || !imported.certificado.email || !imported.certificado.ubicacion) {
+            alert('Este archivo no tiene certificación de protección. No se puede abrir.');
+            showDebugMessage('Archivo sin certificación.');
+            return;
+          }
+          // Validar correo
+          let correo = prompt('Introduce el correo certificado para abrir este archivo:', '');
+          if (correo !== imported.certificado.email) {
+            alert('Correo incorrecto. No se puede abrir el archivo.');
+            showDebugMessage('Correo incorrecto.');
+            return;
+          }
+          // Validar ubicación
+          let ubicacionActual = '';
+          if (window.location && window.location.pathname) {
+            ubicacionActual = window.location.pathname;
+          }
+          if (ubicacionActual !== imported.certificado.ubicacion) {
+            alert('Este archivo solo puede abrirse en la ubicación original donde fue generado.');
+            showDebugMessage('Ubicación inválida.');
+            return;
+          }
+          // Validar que sea un array plano de objetos
+          if (!Array.isArray(imported.cards)) {
+            alert('El archivo debe contener un arreglo plano de cards.');
+            showDebugMessage('El archivo debe contener un arreglo plano de cards.');
+            return;
+          }
+          let importedCards = imported.cards;
+          // Validar campos mínimos
+          importedCards = importedCards.filter(card => typeof card === 'object' && card && ('title' in card || 'desc' in card));
+          if (!importedCards.length) {
+            alert('No se encontraron cards válidas en el archivo.');
+            showDebugMessage('No se encontraron cards válidas en el archivo.');
+            return;
+          }
+          // Limpiar campos extraños y normalizar
+          importedCards = importedCards.map(card => ({
+            title: card.title || '',
+            desc: card.desc || '',
+            imgSrc: card.imgSrc || '',
+            createdAt: card.createdAt || ''
+          }));
+          // Asegura que window.practiceCards es un array
+          if (!Array.isArray(window.practiceCards)) {
+            window.practiceCards = [];
+          }
+          const prevCount = window.practiceCards.length;
+          window.practiceCards = window.practiceCards.concat(importedCards);
+          practiceCards = window.practiceCards;
+          renderPracticeCards();
+          const added = window.practiceCards.length - prevCount;
+          alert('Se importaron ' + added + ' cards correctamente.');
+          showDebugMessage('Se importaron ' + added + ' cards correctamente.');
+        } catch (err) {
+          alert('Error al importar: ' + err.message);
+          showDebugMessage('Error al importar: ' + err.message);
+        }
+      };
+      reader.readAsText(file);
+    } catch (err) {
+      alert('Error al leer el archivo: ' + err.message);
+      showDebugMessage('Error al leer archivo de importación: ' + err.message);
+    }
+  });
+}
+// Función global para mostrar mensajes de depuración en la UI
+function showDebugMessage(msg) {
+  let dbgContainer = document.getElementById('debugMessageContainer');
+  if (!dbgContainer) {
+    dbgContainer = document.createElement('div');
+    dbgContainer.id = 'debugMessageContainer';
+    dbgContainer.style.position = 'fixed';
+    dbgContainer.style.top = '50%';
+    dbgContainer.style.left = '50%';
+    dbgContainer.style.transform = 'translate(-50%, -50%)';
+    dbgContainer.style.zIndex = 99999;
+    dbgContainer.style.pointerEvents = 'none';
+    document.body.appendChild(dbgContainer);
+  }
+  const dbg = document.createElement('div');
+  dbg.className = 'debugMessageBox';
+  dbg.style.background = 'linear-gradient(90deg,#ff9800,#f44336)';
+  dbg.style.color = '#fff';
+  dbg.style.padding = '22px 32px';
+  dbg.style.borderRadius = '16px';
+  dbg.style.margin = '12px auto';
+  dbg.style.fontSize = '1.5em';
+  dbg.style.boxShadow = '0 8px 32px rgba(0,0,0,0.25)';
+  dbg.style.maxWidth = '90vw';
+  dbg.style.wordBreak = 'break-word';
+  dbg.style.textAlign = 'center';
+  dbg.style.pointerEvents = 'auto';
+  dbg.style.opacity = '0.98';
+  // Si el mensaje contiene 'DEBUG', mostrarlo tal cual. Si no, eliminar el prefijo 'DEBUG:' si existe.
+  if (msg.includes('DEBUG')) {
+    dbg.textContent = msg;
+  } else {
+    dbg.textContent = msg.replace(/^DEBUG:\s*/i, '');
+  }
+  dbgContainer.appendChild(dbg);
+  setTimeout(() => {
+    dbg.style.transition = 'opacity 0.7s';
+    dbg.style.opacity = '0';
+    setTimeout(() => {
+      dbg.remove();
+    }, 700);
+  }, 5000);
+}
+// Función global para sanitizar HTML en las cards de práctica
+function escapeHtmlPractice(value) {
+  return String(value || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+// NOTA: Los botones y la lógica de exportar/importar cards de práctica deben generarse y gestionarse SIEMPRE desde este archivo (exporter.js),
 // nunca desde el HTML. Así, la UI es portable y funciona igual en archivos exportados o en la app principal.
 
 // --- UTILIDAD: Descargar archivo JSON ---
@@ -19,7 +372,19 @@ function downloadJSON(data, filename) {
 
 // --- Selección de cards (checkbox en render) ---
 function renderPracticeCards() {
+    // Limpieza de datos: asegurar solo strings simples y evitar referencias circulares
+    practiceCards = practiceCards.map(card => {
+      let safeCard = {};
+      safeCard.title = typeof card.title === 'string' ? card.title : String(card.title ?? '');
+      safeCard.desc = typeof card.desc === 'string' ? card.desc : String(card.desc ?? '');
+      safeCard.imgSrc = typeof card.imgSrc === 'string' ? card.imgSrc : '';
+      safeCard.createdAt = typeof card.createdAt === 'string' ? card.createdAt : String(card.createdAt ?? '');
+      safeCard.selected = !!card.selected;
+      // Eliminar propiedades inesperadas
+      return safeCard;
+    });
   const cardsContainer = document.getElementById('practiceCards');
+  if (!Array.isArray(practiceCards)) practiceCards = [];
   if (!cardsContainer) return;
   if (practiceCards.length === 0) {
     cardsContainer.innerHTML = '<div class="practice-empty">No hay textos guardados.</div>';
@@ -51,13 +416,11 @@ function renderPracticeCards() {
   try {
     localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(practiceCards));
   } catch (e) {
+    alert('No se pudo guardar la card de práctica. Puede que el almacenamiento esté lleno o haya datos inválidos.');
     console.warn('No se pudo guardar la card de práctica:', e);
   }
 
-  // Asegura que los listeners de los botones de práctica se asignen después de renderizar el HTML
-  if (typeof setupPracticeCardsListeners === 'function') {
-    setupPracticeCardsListeners(1);
-  }
+  // (Eliminado: evitar recursión infinita llamando a setupPracticeCardsListeners desde renderPracticeCards)
 }
 /**
  * EXPORTER.JS
@@ -73,17 +436,21 @@ function exportarTodasLasCards() {
   if (typeof window !== 'undefined') {
     window.exportarTodasLasCards = exportarTodasLasCards;
   }
-  try {
-    // Usa window.practiceCards si existe, si no, usa practiceCards
-    const cards = (typeof window !== 'undefined' && window.practiceCards) ? window.practiceCards : (typeof practiceCards !== 'undefined' ? practiceCards : []);
-    if (!cards || !cards.length) {
-      alert('No hay cards de práctica para exportar.');
-      return;
-    }
-    downloadJSON(cards, 'practice-cards-export.json');
-  } catch (err) {
-    alert('Error al exportar las cards: ' + err.message);
+  let cards = (typeof window !== 'undefined' && window.practiceCards) ? window.practiceCards : (typeof practiceCards !== 'undefined' ? practiceCards : []);
+  // Limpieza de datos antes de exportar
+  cards = Array.isArray(cards) ? cards.map(card => {
+    let safeCard = {};
+    safeCard.title = typeof card.title === 'string' ? card.title : String(card.title ?? '');
+    safeCard.desc = typeof card.desc === 'string' ? card.desc : String(card.desc ?? '');
+    safeCard.imgSrc = typeof card.imgSrc === 'string' ? card.imgSrc : '';
+    safeCard.createdAt = typeof card.createdAt === 'string' ? card.createdAt : String(card.createdAt ?? '');
+    return safeCard;
+  }) : [];
+  if (!Array.isArray(cards) || !cards.length) {
+    alert('No hay cards de práctica para exportar.');
+    return;
   }
+  downloadJSON(cards, 'practice-cards-export.json');
 }
   var apiConfig = null;
 }
@@ -381,15 +748,15 @@ if (typeof require !== 'undefined') {
       }
 
       // --- Incrustar función exportarTodasLasCards para archivos hijos ---
-      const exportarTodasLasCardsFn = `\n<script>\nfunction downloadJSON(data, filename) {\n  const blob = new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'});\n  const url = URL.createObjectURL(blob);\n  const a = document.createElement('a');\n  a.href = url;\n  a.download = filename;\n  document.body.appendChild(a);\n  a.click();\n  setTimeout(() => {\n    document.body.removeChild(a);\n    URL.revokeObjectURL(url);\n  }, 100);\n}\nfunction exportarTodasLasCards() {\n  try {\n    var cards = (typeof window !== 'undefined' && window.practiceCards) ? window.practiceCards : (typeof practiceCards !== 'undefined' ? practiceCards : []);\n    if (!cards || !cards.length) {\n      alert('No hay cards de práctica para exportar.');\n      return;\n    }\n    downloadJSON(cards, 'practice-cards-export.json');\n  } catch (err) {\n    alert('Error al exportar las cards: ' + err.message);\n  }\n}\nwindow.exportarTodasLasCards = exportarTodasLasCards;\n// Asegura que los listeners de práctica se asignen tras el DOM listo\ndocument.addEventListener('DOMContentLoaded', function() {\n  if (typeof setupPracticeCardsListeners === 'function') {\n    setupPracticeCardsListeners(1);\n  }\n});\n<\/script>\n`;
+      const practiceCardsScript = `\n<script>\n${downloadJSON.toString()}\n${escapeHtmlPractice ? escapeHtmlPractice.toString() : ''}\n${showDebugMessage.toString()}\n${renderPracticeCards.toString()}\n${setupPracticeCardsListeners.toString()}\nfunction exportarTodasLasCards() {\n  try {\n    var cards = (typeof window !== 'undefined' && window.practiceCards) ? window.practiceCards : (typeof practiceCards !== 'undefined' ? practiceCards : []);\n    if (!cards || !cards.length) {\n      alert('No hay cards de práctica para exportar.');\n      return;\n    }\n    downloadJSON(cards, 'practice-cards-export.json');\n  } catch (err) {\n    alert('Error al exportar las cards: ' + err.message);\n  }\n}\nwindow.exportarTodasLasCards = exportarTodasLasCards;\nwindow.renderPracticeCards = renderPracticeCards;\nwindow.showDebugMessage = showDebugMessage;\nwindow.setupPracticeCardsListeners = setupPracticeCardsListeners;\n// Inicializar listeners tras DOM listo\ndocument.addEventListener('DOMContentLoaded', function() {\n  if (typeof setupPracticeCardsListeners === 'function') {\n    setupPracticeCardsListeners(1);\n  }\n});\n<\/script>\n`;
       // Insert surveyScript and exportarTodasLasCardsFn before </body>
       const bodyCloseTag = '</body>';
       const bodyCloseIndex = htmlWithSurvey.toLowerCase().lastIndexOf('</body>');
       let htmlFinal = htmlWithSurvey;
       if(bodyCloseIndex!==-1){
-        htmlFinal = htmlWithSurvey.slice(0,bodyCloseIndex) + surveyScript + exportarTodasLasCardsFn + bodyCloseTag + htmlWithSurvey.slice(bodyCloseIndex+bodyCloseTag.length);
+        htmlFinal = htmlWithSurvey.slice(0,bodyCloseIndex) + surveyScript + practiceCardsScript + bodyCloseTag + htmlWithSurvey.slice(bodyCloseIndex+bodyCloseTag.length);
       } else {
-        htmlFinal = htmlWithSurvey + surveyScript + exportarTodasLasCardsFn;
+        htmlFinal = htmlWithSurvey + surveyScript + practiceCardsScript;
       }
 
       // --- Encriptar solo el resto del contenido (como antes) ---
@@ -412,8 +779,12 @@ if (typeof require !== 'undefined') {
       let practiceSectionHtml = '';
       let htmlWithoutPractice = htmlFinal;
       if (practiceSectionStart !== -1 && practiceSectionEnd !== -1) {
+        // Siempre incluir la sección de práctica ANTES de la encuesta y fuera de la zona encriptada
         practiceSectionHtml = htmlFinal.substring(practiceSectionStart, practiceSectionEnd);
+        // Eliminar la sección de práctica del resto del HTML para no duplicar
         htmlWithoutPractice = htmlFinal.substring(0, practiceSectionStart) + htmlFinal.substring(practiceSectionEnd);
+        // Si la encuesta también está fuera de la encriptación, asegúrate de que el orden sea: práctica, encuesta, resto encriptado
+        // (esto ya lo hace el código al concatenar practiceSectionHtml + encryptedHtml)
       }
       if (hasWebCrypto) {
         let encryptedHtml = await buildEncryptedExportShell(htmlWithoutPractice, recipientEmail);
@@ -898,12 +1269,13 @@ if (typeof require !== 'undefined') {
         window.practiceCards = window.practiceCards || [];
         function renderPracticeCards() {
           const cardsContainer = document.getElementById('practiceCards');
+          if (!Array.isArray(practiceCards)) practiceCards = [];
           if (!cardsContainer) return;
-          if (window.practiceCards.length === 0) {
+          if (practiceCards.length === 0) {
             cardsContainer.innerHTML = '<div class="practice-empty">No hay textos guardados.</div>';
             return;
           }
-          cardsContainer.innerHTML = window.practiceCards.map(function(card, idx) {
+          cardsContainer.innerHTML = practiceCards.map(function(card, idx) {
             return (
               '<div class="practice-card">' +
                 (card.title ? '<div class="practice-card-title">' + escapeHtmlPractice(card.title) + '</div>' : '') +
@@ -1022,14 +1394,15 @@ if (typeof require !== 'undefined') {
             }
           });
           importBtn.addEventListener('click', function() {
-            console.log('[DEBUG] Click en Importar cards (abre selector)');
-            showDebugMessage('DEBUG: Click en Importar cards (abre selector)');
             try {
+              console.log('[DEBUG] Click en Importar cards (abre selector)');
+              showDebugMessage('DEBUG: Click en Importar cards (abre selector)');
               importInput.click();
             } catch (err) {
-              alert('Error al abrir el selector de archivos: ' + err.message);
-              showDebugMessage('DEBUG: Error al abrir selector de archivos: ' + err.message);
-              console.error('[DEBUG] Error al abrir selector de archivos:', err);
+              const errorMsg = '[ERROR] al hacer click en Importar cards: ' + (err && err.message ? err.message : err);
+              alert(errorMsg);
+              showDebugMessage(errorMsg);
+              console.error(errorMsg, err);
             }
           });
           importInput.addEventListener('change', function(e) {
@@ -1049,10 +1422,17 @@ if (typeof require !== 'undefined') {
                   console.log('[DEBUG] Cards importadas desde archivo:', imported);
                   showDebugMessage('DEBUG: Cards importadas desde archivo: ' + JSON.stringify(imported));
                   if (Array.isArray(imported)) {
+                    const prevCount = window.practiceCards.length;
                     window.practiceCards = window.practiceCards.concat(imported);
                     renderPracticeCards();
-                    alert('Cards importadas correctamente.');
-                    showDebugMessage('DEBUG: Cards importadas correctamente.');
+                    const added = window.practiceCards.length - prevCount;
+                    if (added > 0) {
+                      alert('Cards importadas correctamente. Se agregaron ' + added + ' cards.');
+                      showDebugMessage('DEBUG: Cards importadas correctamente. Se agregaron ' + added + ' cards.');
+                    } else {
+                      alert('No se agregaron nuevas cards.');
+                      showDebugMessage('DEBUG: No se agregaron nuevas cards.');
+                    }
                   } else {
                     alert('El archivo no contiene un arreglo de cards.');
                     showDebugMessage('DEBUG: El archivo no contiene un arreglo de cards.');
@@ -1395,7 +1775,7 @@ if (typeof require !== 'undefined') {
       gap: 22px;
       white-space: nowrap;
       will-change: transform;
-      animation: tickerMove 30s linear infinite;
+      animation: tickerMove 2620.8s linear infinite;
       padding-left: 100%;
     }
 
@@ -3113,10 +3493,8 @@ if (typeof require !== 'undefined') {
         <div class="section" id="practiceCardsExportSection" style="margin-top:18px;">
           <h3 style="color:#0b5fff;">📝 Gestión de Cards de Práctica</h3>
           <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px;">
-            <button type="button" id="exportAllPracticeCardsBtn" style="background:#0b5fff;color:#fff;" onclick="exportarTodasLasCards()">💾 Guardar todas las cards</button>
-            <label for="importPracticeCardsInput" style="margin:0;">
-              <button type="button" id="importPracticeCardsBtn" style="background:#059669;color:#fff;">📂 Importar cards</button>
-            </label>
+            <button type="button" id="exportAllPracticeCardsBtn" style="background:#0b5fff;color:#fff;">💾 Guardar todas las cards</button>
+            <button type="button" id="importPracticeCardsBtn" style="background:#059669;color:#fff;">📂 Importar cards</button>
             <input type="file" id="importPracticeCardsInput" accept="application/json,.json" style="display:none;" />
           </div>
           <div class="mini" style="color:#444;">Puedes guardar todas tus cards, exportar solo las seleccionadas o importar cards desde otro archivo JSON.</div>
@@ -3424,52 +3802,82 @@ if (typeof require !== 'undefined') {
         const desc = document.getElementById('practiceInput')?.value.trim();
         const imgInput = document.getElementById('simpleImageInput');
         const imgPreview = document.getElementById('simpleImagePreview');
-        // Función para guardar la card después de obtener el dataURL
-        function saveCardWithImg(imgSrc) {
-          if (!title && !desc) {
-            alert('Por favor ingresa título o descripción para guardar.');
-            return;
-          }
-          const card = {
-            title,
-            desc,
-            imgSrc
-          };
-          practiceCards.push(card);
-          // Sincroniza window.practiceCards con practiceCards
-          if (typeof window !== 'undefined') {
-            window.practiceCards = practiceCards;
-          }
-          // Guardar en localStorage
-          try {
-            localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(practiceCards));
-          } catch (e) {
-            console.warn('No se pudo guardar la card de práctica:', e);
-          }
-          renderPracticeCards();
-          alert('¡Card guardada temporalmente! Ahora puedes exportarla o guardarla en el JSON.');
-          // Limpiar panel de imagen
-          if (imgPreview) {
-            imgPreview.src = '';
-            imgPreview.style.display = 'none';
-          }
-          if (imgInput) {
-            imgInput.value = '';
-          }
-          document.getElementById('practiceImagePreview').textContent = 'Selecciona o arrastra una imagen para previsualizarla';
+        const practiceResults = document.getElementById('practiceResults');
+        if (!title && !desc) {
+          alert('Por favor ingresa título o descripción para guardar.');
+          return;
         }
-
+        practiceSaveBtn.disabled = true;
+        practiceSaveBtn.textContent = '⏳ Guardando...';
+        if (practiceResults) {
+          practiceResults.innerHTML = '<div class="practice-results info show">Creando tarjeta con imagen...</div>';
+          practiceResults.classList.add('show');
+        }
+        let finalized = false;
+        function finalizeCardSave(imgSrc) {
+          finalized = true;
+          try {
+            // Obtener nombre de archivo HTML actual
+            let parentFile = '';
+            if (window.location && window.location.pathname) {
+              const pathParts = window.location.pathname.split('/');
+              parentFile = pathParts[pathParts.length - 1] || '';
+            }
+            const now = new Date();
+            const fechaHora = now.toISOString().replace('T', ' ').slice(0, 19);
+            const card = {
+              title,
+              desc,
+              imgSrc,
+              parentFile,
+              savedAt: fechaHora
+            };
+            practiceCards.push(card);
+            if (typeof window !== 'undefined') {
+              window.practiceCards = practiceCards;
+            }
+            try {
+              localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(practiceCards));
+            } catch (e) {
+              console.warn('No se pudo guardar la card de práctica:', e);
+            }
+            renderPracticeCards();
+            // Limpiar panel de imagen
+            if (imgPreview) {
+              imgPreview.src = '';
+              imgPreview.style.display = 'none';
+            }
+            if (imgInput) {
+              imgInput.value = '';
+            }
+            document.getElementById('practiceImagePreview').textContent = 'Selecciona o arrastra una imagen para previsualizarla';
+          } finally {
+            practiceSaveBtn.disabled = false;
+            practiceSaveBtn.textContent = '💾 Guardar Card';
+          }
+        }
         // Si hay imagen seleccionada, convertir a base64
-        if (imgInput && imgInput.files && imgInput.files[0]) {
-          const file = imgInput.files[0];
-          const reader = new FileReader();
-          reader.onload = function(e) {
-            saveCardWithImg(e.target.result); // e.target.result es el dataURL
-          };
-          reader.readAsDataURL(file);
-        } else {
-          // No hay imagen seleccionada
-          saveCardWithImg(null);
+        try {
+          if (imgInput && imgInput.files && imgInput.files[0]) {
+            const file = imgInput.files[0];
+            const reader = new FileReader();
+            reader.onload = function(e) {
+              finalizeCardSave(e.target.result); // e.target.result es el dataURL
+            };
+            reader.onerror = function() {
+              alert('Error al leer la imagen.');
+              finalizeCardSave(null);
+            };
+            reader.readAsDataURL(file);
+          } else {
+            // No hay imagen seleccionada
+            finalizeCardSave(null);
+          }
+        } catch (err) {
+          // Cualquier error inesperado
+          if (!finalized) {
+            finalizeCardSave(null);
+          }
         }
       });
     }
@@ -3492,6 +3900,7 @@ if (typeof require !== 'undefined') {
         console.warn('No se pudo guardar la card de práctica:', e);
       }
       const cardsContainer = document.getElementById('practiceCards');
+      if (!Array.isArray(practiceCards)) practiceCards = [];
       if (!cardsContainer) return;
       if (practiceCards.length === 0) {
         cardsContainer.innerHTML = '<div class="practice-empty">No hay textos guardados.</div>';

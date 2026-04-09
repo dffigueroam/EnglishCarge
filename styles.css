@@ -1,3 +1,7 @@
+/* Contraste mejorado para texto de ayuda en modo oscuro en la sección de práctica */
+body.dark-mode .section .mini {
+  color: #e0e6f0 !important;
+}
 /* Encuesta de Evaluación */
 .survey-section {
   margin: 2em auto;

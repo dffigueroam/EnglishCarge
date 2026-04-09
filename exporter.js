@@ -4,7 +4,7 @@ function setupPracticeCardsListeners(attempt = 1) {
   const DELAY = 180;
   const practiceSection = document.querySelector('.practice-section');
   const exportAllBtn = document.getElementById('exportAllPracticeCardsBtn');
-  if (exportAllBtn) exportAllBtn.disabled = true;
+  if (exportAllBtn) exportAllBtn.disabled = false;
   const importBtn = document.getElementById('importPracticeCardsBtn');
   const importInput = document.getElementById('importPracticeCardsInput');
   // Tooltips aclaratorios en español
@@ -44,23 +44,44 @@ function setupPracticeCardsListeners(attempt = 1) {
   if (!Array.isArray(window.practiceCards)) window.practiceCards = [];
   renderPracticeCards();
   exportAllBtn.addEventListener('click', function() {
+      // alert('Exporter actualizado: parentFile forzado');
     // --- EXPORTACIÓN DE CARDS DE PRÁCTICA (PLANO, SIN ENCRIPTAR, SIN CLAVES) ---
     try {
-      // Obtener nombre base del contenido generado (tema/título)
+      // Declarar archivoJSON al inicio para evitar errores de hoisting
+      let archivoJSON = '';
+      // Obtener nombre base del contenido generado (tema/título), eliminando "contenido" y limpiando
       let nombreBase = '';
       const themeTitleInput = document.getElementById('themeTitle');
       if (themeTitleInput && themeTitleInput.value.trim()) {
-        nombreBase = themeTitleInput.value.trim().replace(/^contenido[_-]*/i, '').replace(/\s+/g, '_').replace(/[^\w\-]/g, '');
+        nombreBase = themeTitleInput.value.trim();
       }
       if (!nombreBase) {
         const mainTitle = document.querySelector('h1, .main-title, #mainTitle');
         if (mainTitle && mainTitle.textContent) {
-          nombreBase = mainTitle.textContent.trim().replace(/^contenido[_-]*/i, '').replace(/\s+/g, '_').replace(/[^\w\-]/g, '');
+          nombreBase = mainTitle.textContent.trim();
         }
       }
       if (!nombreBase) {
-        nombreBase = document.getElementById('practiceTitle')?.value.trim().replace(/^contenido[_-]*/i, '').replace(/\s+/g, '_').replace(/[^\w\-]/g, '') || 'practica';
+        nombreBase = document.getElementById('practiceTitle')?.value.trim() || 'practica';
       }
+      // Si hay window.location.pathname, usar el nombre del archivo HTML actual para el parentFile
+      let ubicacionBase = '';
+      if (window.location && window.location.pathname) {
+        const pathParts = window.location.pathname.split('/');
+        ubicacionBase = pathParts[pathParts.length - 1] || '';
+        // Quitar extensión
+        ubicacionBase = ubicacionBase.replace(/\.html?$/i, '');
+        // Quitar la palabra 'contenido' al inicio (mayúsculas/minúsculas)
+        ubicacionBase = ubicacionBase.replace(/^contenido[_\-]*/i, '').replace(/^Contenido[_\-]*/i, '').replace(/^CONTENIDO[_\-]*/i, '');
+        // Quitar fecha y hora final (busca _YYYY_MM_DD_HHMM o _YYYYMMDD_HHMMSS al final)
+        ubicacionBase = ubicacionBase.replace(/_\d{2}_\d{2}_\d{4}_\d{4}$/i, '');
+        ubicacionBase = ubicacionBase.replace(/_\d{8}_\d{4,6}$/i, '');
+        // Limpiar espacios y caracteres
+        ubicacionBase = ubicacionBase.replace(/\s+/g, '_').replace(/[^\w\-]/g, '');
+        // Forzar minúsculas
+        ubicacionBase = ubicacionBase.toLowerCase();
+      }
+      nombreBase = nombreBase.replace(/^contenido[_\-]*/i, '').replace(/^Contenido[_\-]*/i, '').replace(/^CONTENIDO[_\-]*/i, '').replace(/\s+/g, '_').replace(/[^\w\-]/g, '');
       // Obtener nivel
       let nivel = '';
       const levelInput = document.getElementById('level');
@@ -74,20 +95,34 @@ function setupPracticeCardsListeners(attempt = 1) {
       // Fecha y hora
       const now = new Date();
       const fecha = now.toISOString().slice(0,10).replace(/-/g, '');
-      const hora = now.toTimeString().slice(0,8).replace(/:/g, '');
-      const cards = (window.practiceCards || []).map(card => ({
-        title: card.title || '',
-        desc: card.desc || '',
-        imgSrc: card.imgSrc || '',
-        createdAt: card.createdAt || '',
-      }));
+      const hora = now.toTimeString().slice(0,6).replace(/:/g, ''); // Solo HHMMSS
+      // El nombre para parentFile: nombreBase + '__' + hora
+      // parentFile y archivo exportado: card_<nombre>.json (forzado y sincronizado)
+      let parentFileName = 'card_';
+      if (ubicacionBase) {
+        parentFileName += ubicacionBase;
+      } else {
+        parentFileName += nombreBase.toLowerCase();
+      }
+      parentFileName += '.json';
+      archivoJSON = parentFileName;
+      const cards = (window.practiceCards || []).map(card => {
+        return {
+          title: card.title || '',
+          desc: card.desc || '',
+          imgSrc: card.imgSrc || '',
+          createdAt: card.createdAt || '',
+          parentFile: archivoJSON, // SIEMPRE igual al nombre del archivo exportado
+          savedAt: card.savedAt || (new Date().toISOString().replace('T', ' ').slice(0, 19))
+        };
+      });
       if (!cards.length) {
         alert('No hay cards de práctica para exportar.');
         return;
       }
       // Nombre de archivo interactivo y JSON
       let archivoInteractivo = `${nombreBase}${nivel ? '_' + nivel : ''}_${fecha}_${hora}.html`;
-      let archivoJSON = `cards_${nombreBase}${nivel ? '_' + nivel : ''}_${fecha}_${hora}.json`;
+      // archivoJSON ya fue declarado y asignado arriba
       // Solicitar correo para protección
       let userEmail = '';
       while (!userEmail || !/^\S+@\S+\.\S+$/.test(userEmail)) {
@@ -134,10 +169,9 @@ function setupPracticeCardsListeners(attempt = 1) {
       // --- VERIFICAR GRAMÁTICA EN INGLÉS DE LA DESCRIPCIÓN DE LA CARD SELECCIONADA ---
       const checkGrammarBtn = document.getElementById('checkPracticeGrammarBtn');
       const grammarResultDiv = document.getElementById('practiceGrammarResult');
-      if (checkGrammarBtn && grammarResultDiv && exportAllBtn) {
+      if (checkGrammarBtn && grammarResultDiv) {
         checkGrammarBtn.addEventListener('click', async function() {
           grammarResultDiv.textContent = '';
-          exportAllBtn.disabled = true;
           // Buscar la primera card seleccionada
           const selectedIdx = (window.practiceCards || []).findIndex(card => card.selected);
           if (selectedIdx === -1 || !window.practiceCards[selectedIdx]) {
@@ -162,27 +196,22 @@ function setupPracticeCardsListeners(attempt = 1) {
             });
             if (!response.ok) {
               grammarResultDiv.textContent = 'Error al conectar con LanguageTool.';
-              exportAllBtn.disabled = true;
               return;
             }
             const data = await response.json();
             if (!data.matches || data.matches.length === 0) {
               grammarResultDiv.textContent = '✅ Sin errores gramaticales detectados.';
-              exportAllBtn.disabled = false;
             } else {
               grammarResultDiv.innerHTML = '<b>Errores encontrados:</b><ul style="margin-top:6px;">' +
                 data.matches.map(match => `<li>${match.message} <br><i style='color:#0b5fff;'>Sugerencia:</i> <b>${(match.replacements && match.replacements[0] && match.replacements[0].value) || 'N/A'}</b></li>`).join('') + '</ul>';
-              exportAllBtn.disabled = true;
             }
           } catch (err) {
             grammarResultDiv.textContent = 'Error al verificar gramática: ' + err.message;
-            exportAllBtn.disabled = true;
           }
         });
       }
     try {
-      console.log('[DEBUG] Click en Importar cards (abre selector)');
-      showDebugMessage('DEBUG: Click en Importar cards (abre selector)');
+      // console.log('[DEBUG] Click en Importar cards (abre selector)');
       importInput.click();
     } catch (err) {
       const errorMsg = '[ERROR] al hacer click en Importar cards: ' + (err && err.message ? err.message : err);
@@ -253,6 +282,7 @@ function setupPracticeCardsListeners(attempt = 1) {
           }
           const prevCount = window.practiceCards.length;
           window.practiceCards = window.practiceCards.concat(importedCards);
+          practiceCards = window.practiceCards;
           renderPracticeCards();
           const added = window.practiceCards.length - prevCount;
           alert('Se importaron ' + added + ' cards correctamente.');
@@ -297,7 +327,12 @@ function showDebugMessage(msg) {
   dbg.style.textAlign = 'center';
   dbg.style.pointerEvents = 'auto';
   dbg.style.opacity = '0.98';
-  dbg.textContent = msg;
+  // Si el mensaje contiene 'DEBUG', mostrarlo tal cual. Si no, eliminar el prefijo 'DEBUG:' si existe.
+  if (msg.includes('DEBUG')) {
+    dbg.textContent = msg;
+  } else {
+    dbg.textContent = msg.replace(/^DEBUG:\s*/i, '');
+  }
   dbgContainer.appendChild(dbg);
   setTimeout(() => {
     dbg.style.transition = 'opacity 0.7s';
@@ -386,10 +421,7 @@ function renderPracticeCards() {
     console.warn('No se pudo guardar la card de práctica:', e);
   }
 
-  // Asegura que los listeners de los botones de práctica se asignen después de renderizar el HTML
-  if (typeof setupPracticeCardsListeners === 'function') {
-    setupPracticeCardsListeners(1);
-  }
+  // (Eliminado: evitar recursión infinita llamando a setupPracticeCardsListeners desde renderPracticeCards)
 }
 /**
  * EXPORTER.JS
@@ -3462,7 +3494,7 @@ if (typeof require !== 'undefined') {
         <div class="section" id="practiceCardsExportSection" style="margin-top:18px;">
           <h3 style="color:#0b5fff;">📝 Gestión de Cards de Práctica</h3>
           <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px;">
-            <button type="button" id="exportAllPracticeCardsBtn" style="background:#0b5fff;color:#fff;" onclick="exportarTodasLasCards()">💾 Guardar todas las cards</button>
+            <button type="button" id="exportAllPracticeCardsBtn" style="background:#0b5fff;color:#fff;">💾 Guardar todas las cards</button>
             <button type="button" id="importPracticeCardsBtn" style="background:#059669;color:#fff;">📂 Importar cards</button>
             <input type="file" id="importPracticeCardsInput" accept="application/json,.json" style="display:none;" />
           </div>
@@ -3786,10 +3818,20 @@ if (typeof require !== 'undefined') {
         function finalizeCardSave(imgSrc) {
           finalized = true;
           try {
+            // Obtener nombre de archivo HTML actual
+            let parentFile = '';
+            if (window.location && window.location.pathname) {
+              const pathParts = window.location.pathname.split('/');
+              parentFile = pathParts[pathParts.length - 1] || '';
+            }
+            const now = new Date();
+            const fechaHora = now.toISOString().replace('T', ' ').slice(0, 19);
             const card = {
               title,
               desc,
-              imgSrc
+              imgSrc,
+              parentFile,
+              savedAt: fechaHora
             };
             practiceCards.push(card);
             if (typeof window !== 'undefined') {

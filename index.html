@@ -28,7 +28,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 <!-- IMPORTANTE: Este script debe estar fuera de cualquier zona encriptada/protegida para que los botones de cards funcionen siempre -->
-<script src="exporter.js"></script>
 <body class="academic">
 
 <!-- 1️⃣ Información General (ya existe como #metadata) -->
@@ -70,9 +69,7 @@ document.addEventListener('DOMContentLoaded', function() {
           <button class="secondary">Solicitar almacenamiento persistente</button>
           <span class="mini">Destino: (sin carpeta)</span>
           <!-- Botón para crear el ejecutable, ahora en la sección de exportación -->
-              <div style="margin-top:18px;">
-                <button id="btnEmpaquetar" class="secondary" style="background:#0b5fff;color:#fff;">Crear ejecutable (.exe)</button>
-              </div>
+              <!-- Botón de crear ejecutable (.exe) eliminado -->
         </div>
         <div id="colorGuideBar" style="display:flex; flex-wrap:wrap;gap:18px;align-items:center;justify-content:flex-start;padding:10px 0 6px 0;margin:0 0 10px 0;overflow-x:auto;border-bottom:1.5px solid #e0e6f0;">
           <div class="legend-item"><label class="color-check interrogative"><input type="checkbox" checked data-type="interrogative"><span class="checkmark"></span></label>Interrogativo</div>
@@ -350,12 +347,7 @@ document.addEventListener('DOMContentLoaded', function() {
               <option value="json">JSON Estructurado</option>
             </select>
           </div>
-          <div style="display:flex;flex-direction:column;align-items:flex-start;gap:2px;">
-            <label style="font-size:.97em;cursor:pointer;user-select:none;">
-              <input type="checkbox" id="includeExeCheckbox" style="vertical-align:middle;margin-right:6px;">
-              Incluir instalador <b>.exe</b> para protección avanzada (solo Windows)
-            </label>
-          </div>
+          <!-- Opción de incluir instalador .exe eliminada -->
           <button type="button" id="btnExportJSON">Generar y Guardar</button>
           <!-- El botón 'Cargar JSON' y el input de archivo serán generados por JavaScript para máxima portabilidad. -->
         </div>
@@ -2353,35 +2345,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 </script>
 
-      <script>
-      // Botón para ejecutar el empaquetador
-      document.addEventListener('DOMContentLoaded', function() {
-        const btnEmpaquetar = document.getElementById('btnEmpaquetar');
-        if (btnEmpaquetar) {
-          btnEmpaquetar.addEventListener('click', function() {
-            const msg =
-              'Para crear el ejecutable (.exe):\n\n' +
-              '1. Asegúrate de tener Node.js y pkg instalado (npm install -g pkg).\n' +
-              '2. Abre una terminal en la carpeta del proyecto.\n' +
-              '3. Ejecuta: node empaquetador.js\n\n' +
-              '✔️ El archivo exportador-protegido.exe se generará en la misma carpeta donde ejecutaste el comando.\n' +
-              'Cuando termine, verás el archivo .exe listo para entregar al usuario final.';
-            alert(msg);
-            // Mensaje visual en la UI
-            let status = document.getElementById('exeStatusMessage');
-            if (!status) {
-              status = document.createElement('div');
-              status.id = 'exeStatusMessage';
-              status.style.margin = '12px 0 0 0';
-              status.style.color = '#0b5fff';
-              status.style.fontWeight = 'bold';
-              btnEmpaquetar.parentNode.appendChild(status);
-            }
-            status.textContent = 'Cuando ejecutes el comando, el archivo exportador-protegido.exe aparecerá en esta misma carpeta.';
-          });
-        }
-      });
-      </script>
+      <!-- Script de empaquetador .exe eliminado -->
 
 <section id="surveySection" class="survey-section">
     <h2 style="margin-bottom: 0.5em;">Encuesta de Evaluación</h2>
