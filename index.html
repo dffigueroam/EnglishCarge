@@ -1,4 +1,20 @@
-﻿
+﻿<script>
+// Habilita el botón de exportar si el campo Tema tiene valor
+document.addEventListener('DOMContentLoaded', function() {
+  const btnExportJSON = document.getElementById('btnExportJSON');
+  const themeTitleInput = document.getElementById('themeTitle');
+  function checkExportButton() {
+    if (!btnExportJSON || !themeTitleInput) return;
+    btnExportJSON.disabled = !themeTitleInput.value.trim();
+    btnExportJSON.title = btnExportJSON.disabled ? "⚠️ Completa el campo 'Tema' (Item 1) para exportar" : "Generar y descargar contenido";
+  }
+  if (themeTitleInput) {
+    themeTitleInput.addEventListener('input', checkExportButton);
+    checkExportButton();
+  }
+});
+</script>
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -53,6 +69,10 @@
           <button class="secondary">Elegir carpeta base</button>
           <button class="secondary">Solicitar almacenamiento persistente</button>
           <span class="mini">Destino: (sin carpeta)</span>
+          <!-- Botón para crear el ejecutable, ahora en la sección de exportación -->
+              <div style="margin-top:18px;">
+                <button id="btnEmpaquetar" class="secondary" style="background:#0b5fff;color:#fff;">Crear ejecutable (.exe)</button>
+              </div>
         </div>
         <div id="colorGuideBar" style="display:flex; flex-wrap:wrap;gap:18px;align-items:center;justify-content:flex-start;padding:10px 0 6px 0;margin:0 0 10px 0;overflow-x:auto;border-bottom:1.5px solid #e0e6f0;">
           <div class="legend-item"><label class="color-check interrogative"><input type="checkbox" checked data-type="interrogative"><span class="checkmark"></span></label>Interrogativo</div>
@@ -191,7 +211,18 @@
         <div id="grammarPreview" class="preview" data-tokenized="true"></div>
         <div id="grammarList"></div>
       </div>
-      <!-- 5. Cuento o parte de historia de un Libros -->
+      <!-- Sección de práctica interactiva (cards) -->
+      <div class="section practice-section">
+        <h2>🗂️ Práctica de Escritura y Cards</h2>
+        <div id="practiceCards" class="practice-cards"></div>
+        <div style="margin-top:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+          <button type="button" id="exportAllPracticeCardsBtn" style="background:#0b5fff;color:#fff;padding:10px 22px;border-radius:8px;font-size:1.1em;font-weight:600;box-shadow:0 2px 8px rgba(11,95,255,0.10);border:none;cursor:pointer;">💾 Exportar solo cards de práctica</button>
+          <button type="button" id="checkPracticeGrammarBtn" style="background:#16A085;color:#fff;padding:10px 22px;border-radius:8px;font-size:1.1em;font-weight:600;box-shadow:0 2px 8px rgba(22,160,133,0.10);border:none;cursor:pointer;">📝 Verificar gramática (inglés)</button>
+        </div>
+        <div id="practiceGrammarResult" style="margin-top:10px;font-size:1em;color:#b54708;"></div>
+        <input type="file" id="importPracticeCardsInput" accept=".json,application/json" style="display:none;" />
+        <button type="button" id="importPracticeCardsBtn" style="margin-top:10px;background:#16A085;color:#fff;padding:8px 18px;border-radius:8px;font-size:1em;border:none;cursor:pointer;">📂 Importar cards de práctica</button>
+      </div>
       <div class="section">
         <h2>5️⃣ Cuento o parte de historia de un Libros</h2>
         <input id="paragraph_title" placeholder="Título del ítem 5 (subtítulo relacionado con el tema)">
@@ -318,6 +349,12 @@
               <option value="html">Visor Interactivo (HTML)</option>
               <option value="json">JSON Estructurado</option>
             </select>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:flex-start;gap:2px;">
+            <label style="font-size:.97em;cursor:pointer;user-select:none;">
+              <input type="checkbox" id="includeExeCheckbox" style="vertical-align:middle;margin-right:6px;">
+              Incluir instalador <b>.exe</b> para protección avanzada (solo Windows)
+            </label>
           </div>
           <button type="button" id="btnExportJSON">Generar y Guardar</button>
           <!-- El botón 'Cargar JSON' y el input de archivo serán generados por JavaScript para máxima portabilidad. -->
@@ -1196,6 +1233,19 @@
       document.getElementById("paragraphInput").value = "";
       preview.innerHTML = "";
       preview.style.display = "none";
+
+        // NUEVO: Guardar también como card de práctica y actualizar sección práctica
+        if (typeof window.practiceCards === 'undefined') window.practiceCards = [];
+        window.practiceCards.push({
+          title: sectionTitle || '',
+          desc: text,
+          imgSrc: '',
+          createdAt: new Date().toISOString(),
+          selected: false
+        });
+        if (typeof renderPracticeCards === 'function') {
+          renderPracticeCards();
+        }
     });
   }
   
@@ -2302,6 +2352,36 @@ document.addEventListener('DOMContentLoaded', function() {
     }
     });
 </script>
+
+      <script>
+      // Botón para ejecutar el empaquetador
+      document.addEventListener('DOMContentLoaded', function() {
+        const btnEmpaquetar = document.getElementById('btnEmpaquetar');
+        if (btnEmpaquetar) {
+          btnEmpaquetar.addEventListener('click', function() {
+            const msg =
+              'Para crear el ejecutable (.exe):\n\n' +
+              '1. Asegúrate de tener Node.js y pkg instalado (npm install -g pkg).\n' +
+              '2. Abre una terminal en la carpeta del proyecto.\n' +
+              '3. Ejecuta: node empaquetador.js\n\n' +
+              '✔️ El archivo exportador-protegido.exe se generará en la misma carpeta donde ejecutaste el comando.\n' +
+              'Cuando termine, verás el archivo .exe listo para entregar al usuario final.';
+            alert(msg);
+            // Mensaje visual en la UI
+            let status = document.getElementById('exeStatusMessage');
+            if (!status) {
+              status = document.createElement('div');
+              status.id = 'exeStatusMessage';
+              status.style.margin = '12px 0 0 0';
+              status.style.color = '#0b5fff';
+              status.style.fontWeight = 'bold';
+              btnEmpaquetar.parentNode.appendChild(status);
+            }
+            status.textContent = 'Cuando ejecutes el comando, el archivo exportador-protegido.exe aparecerá en esta misma carpeta.';
+          });
+        }
+      });
+      </script>
 
 <section id="surveySection" class="survey-section">
     <h2 style="margin-bottom: 0.5em;">Encuesta de Evaluación</h2>

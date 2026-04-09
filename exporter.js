@@ -4,6 +4,7 @@ function setupPracticeCardsListeners(attempt = 1) {
   const DELAY = 180;
   const practiceSection = document.querySelector('.practice-section');
   const exportAllBtn = document.getElementById('exportAllPracticeCardsBtn');
+  if (exportAllBtn) exportAllBtn.disabled = true;
   const importBtn = document.getElementById('importPracticeCardsBtn');
   const importInput = document.getElementById('importPracticeCardsInput');
   // Tooltips aclaratorios en español
@@ -40,24 +41,35 @@ function setupPracticeCardsListeners(attempt = 1) {
   } catch (e) {
     console.warn('No se pudo cargar cards de práctica persistentes:', e);
   }
+  if (!Array.isArray(window.practiceCards)) window.practiceCards = [];
   renderPracticeCards();
   exportAllBtn.addEventListener('click', function() {
     // --- EXPORTACIÓN DE CARDS DE PRÁCTICA (PLANO, SIN ENCRIPTAR, SIN CLAVES) ---
     try {
-      // Obtener nombre base del contenido generado (por ejemplo, del título principal)
+      // Obtener nombre base del contenido generado (tema/título)
       let nombreBase = '';
       const themeTitleInput = document.getElementById('themeTitle');
       if (themeTitleInput && themeTitleInput.value.trim()) {
-        nombreBase = themeTitleInput.value.trim().replace(/\s+/g, '_').replace(/[^\w\-]/g, '');
+        nombreBase = themeTitleInput.value.trim().replace(/^contenido[_-]*/i, '').replace(/\s+/g, '_').replace(/[^\w\-]/g, '');
       }
       if (!nombreBase) {
         const mainTitle = document.querySelector('h1, .main-title, #mainTitle');
         if (mainTitle && mainTitle.textContent) {
-          nombreBase = mainTitle.textContent.trim().replace(/\s+/g, '_').replace(/[^\w\-]/g, '');
+          nombreBase = mainTitle.textContent.trim().replace(/^contenido[_-]*/i, '').replace(/\s+/g, '_').replace(/[^\w\-]/g, '');
         }
       }
       if (!nombreBase) {
-        nombreBase = document.getElementById('practiceTitle')?.value.trim().replace(/\s+/g, '_').replace(/[^\w\-]/g, '') || 'practica';
+        nombreBase = document.getElementById('practiceTitle')?.value.trim().replace(/^contenido[_-]*/i, '').replace(/\s+/g, '_').replace(/[^\w\-]/g, '') || 'practica';
+      }
+      // Obtener nivel
+      let nivel = '';
+      const levelInput = document.getElementById('level');
+      if (levelInput && levelInput.value.trim()) {
+        nivel = levelInput.value.trim().toUpperCase();
+      } else {
+        // Buscar en el título si está incluido
+        const match = nombreBase.match(/A[1-3]|B[1-2]|C[1-3]/i);
+        nivel = match ? match[0].toUpperCase() : '';
       }
       // Fecha y hora
       const now = new Date();
@@ -73,18 +85,45 @@ function setupPracticeCardsListeners(attempt = 1) {
         alert('No hay cards de práctica para exportar.');
         return;
       }
-      // Obtener el nombre del archivo interactivo (HTML)
-      let archivoInteractivo = '';
+      // Nombre de archivo interactivo y JSON
+      let archivoInteractivo = `${nombreBase}${nivel ? '_' + nivel : ''}_${fecha}_${hora}.html`;
+      let archivoJSON = `cards_${nombreBase}${nivel ? '_' + nivel : ''}_${fecha}_${hora}.json`;
+      // Solicitar correo para protección
+      let userEmail = '';
+      while (!userEmail || !/^\S+@\S+\.\S+$/.test(userEmail)) {
+        userEmail = prompt('Correo electrónico para certificar y proteger el archivo:', '');
+        if (userEmail === null) return; // Cancelar
+      }
+      // Guardar ubicación (directorio actual)
+      let fileLocation = '';
       if (window.location && window.location.pathname) {
-        archivoInteractivo = window.location.pathname.split('/').pop();
+        fileLocation = window.location.pathname;
       }
       const exportData = {
         archivoInteractivo,
         fechaExport: `${fecha}_${hora}`,
-        cards
+        cards,
+        certificado: {
+          email: userEmail,
+          ubicacion: fileLocation
+        }
       };
-      showDebugMessage('Se exportarán ' + cards.length + ' cards en formato JSON plano.');
-      downloadJSON(exportData, `cards_${nombreBase}_${fecha}_${hora}.json`);
+      // Validación de tamaño antes de exportar
+      try {
+        const jsonStr = JSON.stringify(exportData);
+        const maxSize = 5 * 1024 * 1024; // 5 MB
+        if (jsonStr.length > maxSize) {
+          alert('El archivo a exportar es demasiado grande. Reduce la cantidad o el tamaño de las imágenes asociadas a las cards.');
+          showDebugMessage('Exportación cancelada: archivo demasiado grande (' + (jsonStr.length/1024/1024).toFixed(2) + ' MB)');
+          return;
+        }
+        showDebugMessage('Se exportarán ' + cards.length + ' cards en formato JSON plano.');
+        downloadJSON(exportData, archivoJSON);
+      } catch (err) {
+        alert('Error de memoria al exportar: ' + err.message);
+        showDebugMessage('Error de memoria al exportar: ' + err.message);
+        console.error('[DEBUG] Error de memoria al exportar:', err);
+      }
     } catch (err) {
       alert('Error al exportar cards: ' + err.message);
       showDebugMessage('Error al exportar cards: ' + err.message);
@@ -92,6 +131,55 @@ function setupPracticeCardsListeners(attempt = 1) {
     }
   });
   importBtn.addEventListener('click', function() {
+      // --- VERIFICAR GRAMÁTICA EN INGLÉS DE LA DESCRIPCIÓN DE LA CARD SELECCIONADA ---
+      const checkGrammarBtn = document.getElementById('checkPracticeGrammarBtn');
+      const grammarResultDiv = document.getElementById('practiceGrammarResult');
+      if (checkGrammarBtn && grammarResultDiv && exportAllBtn) {
+        checkGrammarBtn.addEventListener('click', async function() {
+          grammarResultDiv.textContent = '';
+          exportAllBtn.disabled = true;
+          // Buscar la primera card seleccionada
+          const selectedIdx = (window.practiceCards || []).findIndex(card => card.selected);
+          if (selectedIdx === -1 || !window.practiceCards[selectedIdx]) {
+            grammarResultDiv.textContent = 'Selecciona una card de práctica (checkbox) para verificar.';
+            return;
+          }
+          const desc = window.practiceCards[selectedIdx].desc || '';
+          if (!desc.trim()) {
+            grammarResultDiv.textContent = 'La descripción de la card seleccionada está vacía.';
+            return;
+          }
+          grammarResultDiv.textContent = 'Verificando gramática en inglés...';
+          try {
+            // Llamada directa a LanguageTool API pública
+            const response = await fetch('https://api.languagetool.org/v2/check', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+              body: new URLSearchParams({
+                text: desc,
+                language: 'en-US'
+              })
+            });
+            if (!response.ok) {
+              grammarResultDiv.textContent = 'Error al conectar con LanguageTool.';
+              exportAllBtn.disabled = true;
+              return;
+            }
+            const data = await response.json();
+            if (!data.matches || data.matches.length === 0) {
+              grammarResultDiv.textContent = '✅ Sin errores gramaticales detectados.';
+              exportAllBtn.disabled = false;
+            } else {
+              grammarResultDiv.innerHTML = '<b>Errores encontrados:</b><ul style="margin-top:6px;">' +
+                data.matches.map(match => `<li>${match.message} <br><i style='color:#0b5fff;'>Sugerencia:</i> <b>${(match.replacements && match.replacements[0] && match.replacements[0].value) || 'N/A'}</b></li>`).join('') + '</ul>';
+              exportAllBtn.disabled = true;
+            }
+          } catch (err) {
+            grammarResultDiv.textContent = 'Error al verificar gramática: ' + err.message;
+            exportAllBtn.disabled = true;
+          }
+        });
+      }
     try {
       console.log('[DEBUG] Click en Importar cards (abre selector)');
       showDebugMessage('DEBUG: Click en Importar cards (abre selector)');
@@ -115,21 +203,45 @@ function setupPracticeCardsListeners(attempt = 1) {
       reader.onload = function(ev) {
         try {
           let imported = JSON.parse(ev.target.result);
-          // Validar que sea un array plano de objetos
-          if (!Array.isArray(imported)) {
-            alert('El archivo debe ser un arreglo plano de cards.');
-            showDebugMessage('El archivo debe ser un arreglo plano de cards.');
+          // Validar protección/certificación
+          if (!imported.certificado || !imported.certificado.email || !imported.certificado.ubicacion) {
+            alert('Este archivo no tiene certificación de protección. No se puede abrir.');
+            showDebugMessage('Archivo sin certificación.');
             return;
           }
+          // Validar correo
+          let correo = prompt('Introduce el correo certificado para abrir este archivo:', '');
+          if (correo !== imported.certificado.email) {
+            alert('Correo incorrecto. No se puede abrir el archivo.');
+            showDebugMessage('Correo incorrecto.');
+            return;
+          }
+          // Validar ubicación
+          let ubicacionActual = '';
+          if (window.location && window.location.pathname) {
+            ubicacionActual = window.location.pathname;
+          }
+          if (ubicacionActual !== imported.certificado.ubicacion) {
+            alert('Este archivo solo puede abrirse en la ubicación original donde fue generado.');
+            showDebugMessage('Ubicación inválida.');
+            return;
+          }
+          // Validar que sea un array plano de objetos
+          if (!Array.isArray(imported.cards)) {
+            alert('El archivo debe contener un arreglo plano de cards.');
+            showDebugMessage('El archivo debe contener un arreglo plano de cards.');
+            return;
+          }
+          let importedCards = imported.cards;
           // Validar campos mínimos
-          imported = imported.filter(card => typeof card === 'object' && card && ('title' in card || 'desc' in card));
-          if (!imported.length) {
+          importedCards = importedCards.filter(card => typeof card === 'object' && card && ('title' in card || 'desc' in card));
+          if (!importedCards.length) {
             alert('No se encontraron cards válidas en el archivo.');
             showDebugMessage('No se encontraron cards válidas en el archivo.');
             return;
           }
           // Limpiar campos extraños y normalizar
-          imported = imported.map(card => ({
+          importedCards = importedCards.map(card => ({
             title: card.title || '',
             desc: card.desc || '',
             imgSrc: card.imgSrc || '',
@@ -140,7 +252,7 @@ function setupPracticeCardsListeners(attempt = 1) {
             window.practiceCards = [];
           }
           const prevCount = window.practiceCards.length;
-          window.practiceCards = window.practiceCards.concat(imported);
+          window.practiceCards = window.practiceCards.concat(importedCards);
           renderPracticeCards();
           const added = window.practiceCards.length - prevCount;
           alert('Se importaron ' + added + ' cards correctamente.');
@@ -226,7 +338,19 @@ function downloadJSON(data, filename) {
 
 // --- Selección de cards (checkbox en render) ---
 function renderPracticeCards() {
+    // Limpieza de datos: asegurar solo strings simples y evitar referencias circulares
+    practiceCards = practiceCards.map(card => {
+      let safeCard = {};
+      safeCard.title = typeof card.title === 'string' ? card.title : String(card.title ?? '');
+      safeCard.desc = typeof card.desc === 'string' ? card.desc : String(card.desc ?? '');
+      safeCard.imgSrc = typeof card.imgSrc === 'string' ? card.imgSrc : '';
+      safeCard.createdAt = typeof card.createdAt === 'string' ? card.createdAt : String(card.createdAt ?? '');
+      safeCard.selected = !!card.selected;
+      // Eliminar propiedades inesperadas
+      return safeCard;
+    });
   const cardsContainer = document.getElementById('practiceCards');
+  if (!Array.isArray(practiceCards)) practiceCards = [];
   if (!cardsContainer) return;
   if (practiceCards.length === 0) {
     cardsContainer.innerHTML = '<div class="practice-empty">No hay textos guardados.</div>';
@@ -258,6 +382,7 @@ function renderPracticeCards() {
   try {
     localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(practiceCards));
   } catch (e) {
+    alert('No se pudo guardar la card de práctica. Puede que el almacenamiento esté lleno o haya datos inválidos.');
     console.warn('No se pudo guardar la card de práctica:', e);
   }
 
@@ -280,17 +405,21 @@ function exportarTodasLasCards() {
   if (typeof window !== 'undefined') {
     window.exportarTodasLasCards = exportarTodasLasCards;
   }
-  try {
-    // Usa window.practiceCards si existe, si no, usa practiceCards
-    const cards = (typeof window !== 'undefined' && window.practiceCards) ? window.practiceCards : (typeof practiceCards !== 'undefined' ? practiceCards : []);
-    if (!cards || !cards.length) {
-      alert('No hay cards de práctica para exportar.');
-      return;
-    }
-    downloadJSON(cards, 'practice-cards-export.json');
-  } catch (err) {
-    alert('Error al exportar las cards: ' + err.message);
+  let cards = (typeof window !== 'undefined' && window.practiceCards) ? window.practiceCards : (typeof practiceCards !== 'undefined' ? practiceCards : []);
+  // Limpieza de datos antes de exportar
+  cards = Array.isArray(cards) ? cards.map(card => {
+    let safeCard = {};
+    safeCard.title = typeof card.title === 'string' ? card.title : String(card.title ?? '');
+    safeCard.desc = typeof card.desc === 'string' ? card.desc : String(card.desc ?? '');
+    safeCard.imgSrc = typeof card.imgSrc === 'string' ? card.imgSrc : '';
+    safeCard.createdAt = typeof card.createdAt === 'string' ? card.createdAt : String(card.createdAt ?? '');
+    return safeCard;
+  }) : [];
+  if (!Array.isArray(cards) || !cards.length) {
+    alert('No hay cards de práctica para exportar.');
+    return;
   }
+  downloadJSON(cards, 'practice-cards-export.json');
 }
   var apiConfig = null;
 }
@@ -1109,12 +1238,13 @@ if (typeof require !== 'undefined') {
         window.practiceCards = window.practiceCards || [];
         function renderPracticeCards() {
           const cardsContainer = document.getElementById('practiceCards');
+          if (!Array.isArray(practiceCards)) practiceCards = [];
           if (!cardsContainer) return;
-          if (window.practiceCards.length === 0) {
+          if (practiceCards.length === 0) {
             cardsContainer.innerHTML = '<div class="practice-empty">No hay textos guardados.</div>';
             return;
           }
-          cardsContainer.innerHTML = window.practiceCards.map(function(card, idx) {
+          cardsContainer.innerHTML = practiceCards.map(function(card, idx) {
             return (
               '<div class="practice-card">' +
                 (card.title ? '<div class="practice-card-title">' + escapeHtmlPractice(card.title) + '</div>' : '') +
@@ -1614,7 +1744,7 @@ if (typeof require !== 'undefined') {
       gap: 22px;
       white-space: nowrap;
       will-change: transform;
-      animation: tickerMove 655.2s linear infinite;
+      animation: tickerMove 2620.8s linear infinite;
       padding-left: 100%;
     }
 
@@ -3729,6 +3859,7 @@ if (typeof require !== 'undefined') {
         console.warn('No se pudo guardar la card de práctica:', e);
       }
       const cardsContainer = document.getElementById('practiceCards');
+      if (!Array.isArray(practiceCards)) practiceCards = [];
       if (!cardsContainer) return;
       if (practiceCards.length === 0) {
         cardsContainer.innerHTML = '<div class="practice-empty">No hay textos guardados.</div>';
