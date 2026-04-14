@@ -17,6 +17,7 @@ window.addEventListener('DOMContentLoaded', () => {
         <button type="submit">Proteger y generar paquete</button>
       </form>
       <div id="protectMsg" class="hidden"></div>
+      <div id="cardsContainer" style="margin-top:32px;"></div>
     </div>
   `;
 
@@ -26,7 +27,20 @@ window.addEventListener('DOMContentLoaded', () => {
   const clientNameInput = document.getElementById('clientName');
   const clientEmailInput = document.getElementById('clientEmail');
   const protectMsg = document.getElementById('protectMsg');
+  const cardsContainer = document.getElementById('cardsContainer');
   let selectedHtmlPath = '';
+
+  // Cargar y mostrar los JSON de Cards
+  async function loadCards() {
+    const cards = await window.authAPI.getCardsJson();
+    if (!cards.length) {
+      cardsContainer.innerHTML = '<em>No hay tarjetas (JSON) en la carpeta Cards.</em>';
+      return;
+    }
+    cardsContainer.innerHTML = '<h3>Tarjetas encontradas:</h3>' +
+      cards.map(card => `<div style="border:1px solid #ccc;padding:10px;margin-bottom:10px;"><b>${card.file}</b><pre style="white-space:pre-wrap;">${JSON.stringify(card.data, null, 2)}</pre></div>`).join('');
+  }
+  loadCards();
 
   selectHtmlBtn.onclick = async (e) => {
     e.preventDefault();

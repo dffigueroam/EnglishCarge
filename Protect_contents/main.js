@@ -1,3 +1,18 @@
+// Handler para obtener todos los archivos JSON de la carpeta Cards
+ipcMain.handle('get-cards-json', async () => {
+  try {
+    const cardsDir = path.join(__dirname, 'Cards');
+    if (!fs.existsSync(cardsDir)) return [];
+    const files = fs.readdirSync(cardsDir).filter(f => f.endsWith('.json'));
+    const cards = files.map(f => {
+      const content = fs.readFileSync(path.join(cardsDir, f), 'utf8');
+      return { file: f, data: JSON.parse(content) };
+    });
+    return cards;
+  } catch (err) {
+    return [];
+  }
+});
 // main.js
 // Electron main process for MAC/email authentication app
 
