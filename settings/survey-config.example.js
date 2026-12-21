@@ -7,3 +7,8 @@
 //
 // settings/survey-config.js está en .gitignore, así que tu correo no se sube a GitHub.
 window.CHARGELEARN_SURVEY_EMAIL = '';
+
+// Clave para firmar certificados (opcional). Genérala en index.html con
+// "🎓 Certificados → 🔑 Generar clave" y pega aquí la línea que te da.
+// No la compartas ni la subas a GitHub. Guárdala también en un lugar seguro.
+// window.CHARGELEARN_CERT_SECRET = '';

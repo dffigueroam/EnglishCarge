@@ -36,6 +36,9 @@
 .ca-check { display: block; margin: 4px 0; font-size: .95rem; cursor: pointer; }
 .ca-check input { width: auto; margin-right: 6px; }
 .ca-status-now { font-weight: 600; margin-left: auto; }
+.ca-insecure { background: #fff1f0; border: 1.5px solid #d1242f; color: #8a1f1f; border-radius: 8px; padding: 10px 14px; margin-bottom: 12px; font-weight: 600; }
+.ca-insecure a { color: #0b5fff; }
+body.dark-mode .ca-insecure { background: #3a1416; color: #ffb4b0; }
 .ca-backup { border-top: 1px dashed #d8e3f2; padding-top: 10px; margin-top: 10px; }
 
 body.dark-mode .ca-panel { background: #142033; border-color: #2b4a75; }

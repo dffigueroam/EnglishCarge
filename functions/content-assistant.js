@@ -642,6 +642,15 @@
     const anchor = $('contentAssistant');
     if (!anchor) return;
     anchor.innerHTML = panelHtml();
+    // Chrome solo permite cifrar en localhost/https. Desde una IP de la red
+    // (http://192.168.x.x) los archivos se exportarían sin cifrar.
+    if (!window.isSecureContext || !(window.crypto && window.crypto.subtle)) {
+      const warn = document.createElement('div');
+      warn.className = 'ca-insecure';
+      const local = 'http://localhost:' + (location.port || '8081') + location.pathname;
+      warn.innerHTML = '⚠️ Estás abriendo esta página desde <b>' + esc(location.host) + '</b>. Así Chrome no permite cifrar y los archivos se exportan <b>sin cifrar</b>. Ábrela como <a href="' + esc(local) + '">' + esc(local) + '</a>.';
+      anchor.insertBefore(warn, anchor.firstChild);
+    }
     try {
       const [r, p] = await Promise.all([
         fetch(ROADMAP_URL, { cache: 'no-store' }).then((x) => { if (!x.ok) throw new Error(ROADMAP_URL + ' (' + x.status + ')'); return x.json(); }),

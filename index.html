@@ -98,6 +98,8 @@ document.addEventListener('DOMContentLoaded', function() {
       </div>
       <!-- 🧭 Asistente de contenido (functions/content-assistant.js) -->
       <div id="contentAssistant"></div>
+      <!-- 🎓 Certificados (functions/certificates.js) -->
+      <div id="certificatesTool"></div>
       <!-- Botón para generar archivo encriptado -->
       <div class="section">
         <h2>1️⃣ Información General</h2>
@@ -129,6 +131,10 @@ document.addEventListener('DOMContentLoaded', function() {
               <option value="C2">C2</option>
               <option value="C3">C3 – Ruta profesional (especialización)</option>
             </select>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:4px;font-weight:500;">N.º de delivery</label>
+            <input id="deliveryNumber" type="number" min="1" placeholder="Ej: 2 (lo llena el Asistente)" style="margin-top:0;" title="Número del delivery en el roadmap. Lo usa el pasaporte del estudiante." />
           </div>
           <div>
             <label style="display:block;margin-bottom:4px;font-weight:500;">Fecha</label>
@@ -431,6 +437,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <script src="settings/survey-config.js" onerror="void 0"></script>
 <script src="exporter.js"></script>
 <script src="functions/content-assistant.js"></script>
+<script src="functions/certificates.js"></script>
 
 <script>
 
