@@ -1580,6 +1580,308 @@ if (typeof require !== 'undefined') {
   }
 
   // ============================================================
+  // 5c. 🎭 INTERPRETA LA ESCENA (rol + voz + grabación)
+  // ============================================================
+  // Saca los diálogos de la sección Conversación con el formato
+  // "Personaje: texto". Cada escena necesita al menos 2 personajes y 3 líneas.
+  function buildSceneData(content) {
+    const scenes = [];
+    (content.conversation || []).forEach((item, n) => {
+      const html = item && item.html ? item.html : '';
+      if (!html) return;
+      const withBreaks = html
+        .replace(/<button[\s\S]*?<\/button>/gi, '')
+        .replace(/<h[1-6][^>]*>([\s\S]*?)<\/h[1-6]>/gi, '')
+        .replace(/<br\s*\/?>/gi, '\n')
+        .replace(/<\/(div|p|li)>/gi, '\n');
+      const doc = new DOMParser().parseFromString('<div id="r">' + withBreaks + '</div>', 'text/html');
+      const titleMatch = html.match(/<h[1-6][^>]*>([\s\S]*?)<\/h[1-6]>/i);
+      const title = titleMatch ? titleMatch[1].replace(/<[^>]*>/g, '').trim() : '';
+      const lines = [];
+      (doc.getElementById('r').textContent || '').split('\n').forEach(raw => {
+        const line = raw.replace(/\s+/g, ' ').trim();
+        const m = line.match(/^([A-Z][A-Za-z0-9 .'’-]{0,28}?)\s*:\s*(.+)$/);
+        if (m && m[2].trim()) lines.push({ who: m[1].trim(), text: m[2].trim() });
+      });
+      const speakers = [];
+      lines.forEach(l => { if (speakers.indexOf(l.who) === -1) speakers.push(l.who); });
+      if (lines.length >= 3 && speakers.length >= 2) {
+        scenes.push({ title: title || ('Escena ' + (n + 1)), speakers: speakers.slice(0, 6), lines: lines.slice(0, 30) });
+      }
+    });
+    return scenes;
+  }
+
+  // Script de la escena. Corre dentro del archivo exportado (toString).
+  function sceneRuntime(DATA) {
+    var root = document.getElementById('escenaSection');
+    if (!root || !DATA || !DATA.scenes || !DATA.scenes.length) return;
+    var el = function (id) { return document.getElementById(id); };
+    var synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
+    var canRecord = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+    var sceneIdx = 0, role = null, pos = -1, recordings = {}, recorder = null, stream = null, playingAll = false;
+
+    function rate() {
+      var r = Number(localStorage.getItem('chargelearn_pronunciation_rate'));
+      return r >= 0.6 && r <= 1.1 ? r : 0.9;
+    }
+    function voiceFor(who) {
+      var s = DATA.scenes[sceneIdx];
+      var i = Math.max(0, s.speakers.indexOf(who));
+      var voices = synth ? synth.getVoices().filter(function (v) { return /^en/i.test(v.lang); }) : [];
+      return { voice: voices.length ? voices[i % voices.length] : null, pitch: [1, 0.8, 1.2, 0.9, 1.1, 0.7][i % 6] };
+    }
+    // Habla y resuelve al terminar. Si el navegador no avisa el final, sigue
+    // después de un tiempo estimado para no quedarse esperando.
+    function speak(text, who) {
+      return new Promise(function (resolve) {
+        if (!synth) { setTimeout(resolve, 400); return; }
+        var done = false;
+        var finish = function () { if (!done) { done = true; resolve(); } };
+        try { synth.cancel(); } catch (e) {}
+        var u = new SpeechSynthesisUtterance(text);
+        var v = voiceFor(who);
+        u.lang = 'en-US'; u.rate = rate(); u.pitch = v.pitch;
+        if (v.voice) u.voice = v.voice;
+        u.onend = finish; u.onerror = finish;
+        synth.speak(u);
+        setTimeout(finish, 1500 + text.split(/\s+/).length * 520 / rate());
+      });
+    }
+    function playBlob(blob) {
+      return new Promise(function (resolve) {
+        var a = new Audio(URL.createObjectURL(blob));
+        var done = false;
+        var finish = function () { if (!done) { done = true; resolve(); } };
+        a.onended = finish; a.onerror = finish;
+        a.play().catch(finish);
+        setTimeout(finish, 60000);
+      });
+    }
+
+    function renderSceneTabs() {
+      var tabs = el('escenaTabs');
+      tabs.innerHTML = '';
+      if (DATA.scenes.length < 2) { tabs.style.display = 'none'; return; }
+      DATA.scenes.forEach(function (s, i) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'escena-tab' + (i === sceneIdx ? ' active' : '');
+        b.textContent = s.title;
+        b.addEventListener('click', function () { stopAll(); sceneIdx = i; role = null; pos = -1; recordings = {}; renderAll(); });
+        tabs.appendChild(b);
+      });
+    }
+    function renderRoles() {
+      var s = DATA.scenes[sceneIdx];
+      var box = el('escenaRoles');
+      box.innerHTML = '';
+      s.speakers.forEach(function (who) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'escena-role' + (who === role ? ' active' : '');
+        b.textContent = '🎭 ' + who;
+        b.addEventListener('click', function () { stopAll(); role = who; pos = -1; recordings = {}; renderAll(); });
+        box.appendChild(b);
+      });
+    }
+    function renderLines() {
+      var s = DATA.scenes[sceneIdx];
+      var box = el('escenaLines');
+      box.innerHTML = '';
+      s.lines.forEach(function (l, i) {
+        var row = document.createElement('div');
+        var mine = role && l.who === role;
+        row.className = 'escena-line' + (mine ? ' mine' : '') + (i === pos ? ' current' : '') + (i < pos ? ' done' : '');
+        row.id = 'escenaLine' + i;
+        var who = document.createElement('span'); who.className = 'escena-who'; who.textContent = l.who + ':';
+        var txt = document.createElement('span'); txt.className = 'escena-text'; txt.textContent = ' ' + l.text;
+        row.appendChild(who); row.appendChild(txt);
+        if (mine && recordings[i]) {
+          var badge = document.createElement('span'); badge.className = 'escena-badge'; badge.textContent = '🎙 grabada';
+          row.appendChild(badge);
+        }
+        box.appendChild(row);
+      });
+    }
+    function setStatus(msg, cls) {
+      var r = el('escenaStatus');
+      r.textContent = msg; r.className = 'escena-status' + (cls ? ' ' + cls : '');
+    }
+    function renderControls() {
+      var s = DATA.scenes[sceneIdx];
+      var started = pos >= 0 && pos < s.lines.length;
+      var myTurn = started && s.lines[pos].who === role;
+      el('escenaStart').style.display = role && !started ? '' : 'none';
+      el('escenaStart').textContent = pos >= s.lines.length ? '↺ Repetir la escena' : '▶ Empezar la escena';
+      el('escenaTurn').style.display = myTurn ? '' : 'none';
+      el('escenaRecord').style.display = myTurn && canRecord && !recorder ? '' : 'none';
+      el('escenaStop').style.display = myTurn && recorder ? '' : 'none';
+      el('escenaMine').style.display = myTurn && recordings[pos] && !recorder ? '' : 'none';
+      el('escenaNext').disabled = !!recorder;
+      var anyRec = Object.keys(recordings).length > 0;
+      el('escenaPlayAll').style.display = pos >= s.lines.length && anyRec ? '' : 'none';
+      if (!role) setStatus('Elige tu personaje para empezar.');
+    }
+    function renderAll() { renderSceneTabs(); renderRoles(); renderLines(); renderControls(); }
+
+    function stopAll() {
+      playingAll = false;
+      if (synth) { try { synth.cancel(); } catch (e) {} }
+      if (recorder && recorder.state !== 'inactive') { try { recorder.stop(); } catch (e) {} }
+      recorder = null;
+      if (stream) { stream.getTracks().forEach(function (t) { t.stop(); }); stream = null; }
+    }
+
+    // Avanza: lee las líneas de los otros personajes hasta llegar a una del
+    // estudiante (o al final de la escena).
+    function advance() {
+      var s = DATA.scenes[sceneIdx];
+      pos++;
+      if (pos >= s.lines.length) {
+        renderAll();
+        var n = Object.keys(recordings).length;
+        setStatus('🎬 ¡Fin de la escena! ' + (n ? 'Escúchala completa con tu voz.' : 'Repítela y graba tus líneas.'), 'good');
+        return;
+      }
+      renderAll();
+      var line = s.lines[pos];
+      var row = el('escenaLine' + pos);
+      if (row && row.scrollIntoView) row.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      if (line.who === role) {
+        setStatus(canRecord ? 'Tu turno: lee la línea en voz alta y grábala.' : 'Tu turno: lee la línea en voz alta. (Este navegador no permite grabar.)', 'turn');
+        return;
+      }
+      setStatus('🔊 ' + line.who + ' está hablando…');
+      speak(line.text, line.who).then(function () { if (!playingAll && pos >= 0) advance(); });
+    }
+
+    el('escenaStart').addEventListener('click', function () {
+      if (!role) return;
+      stopAll(); pos = -1; advance();
+    });
+    el('escenaModel').addEventListener('click', function () {
+      var line = DATA.scenes[sceneIdx].lines[pos];
+      if (line) speak(line.text, line.who);
+    });
+    el('escenaRecord').addEventListener('click', function () {
+      navigator.mediaDevices.getUserMedia({ audio: true }).then(function (st) {
+        stream = st;
+        var chunks = [];
+        recorder = new MediaRecorder(st);
+        var linePos = pos;
+        recorder.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
+        recorder.onstop = function () {
+          recordings[linePos] = new Blob(chunks, { type: recorder && recorder.mimeType || 'audio/webm' });
+          if (stream) { stream.getTracks().forEach(function (t) { t.stop(); }); stream = null; }
+          recorder = null;
+          renderAll();
+          setStatus('✔ Grabada. Escúchate, compárala con el modelo o sigue.', 'turn');
+        };
+        recorder.start();
+        renderControls();
+        setStatus('🔴 Grabando… dale Detener cuando termines.', 'rec');
+      }).catch(function () {
+        canRecord = false;
+        renderControls();
+        setStatus('No se pudo usar el micrófono. Puedes leer en voz alta y seguir sin grabar.', 'turn');
+      });
+    });
+    el('escenaStop').addEventListener('click', function () {
+      if (recorder && recorder.state !== 'inactive') recorder.stop();
+    });
+    el('escenaMine').addEventListener('click', function () { if (recordings[pos]) playBlob(recordings[pos]); });
+    el('escenaNext').addEventListener('click', function () { if (!recorder) advance(); });
+    el('escenaPlayAll').addEventListener('click', function () {
+      var s = DATA.scenes[sceneIdx];
+      playingAll = true;
+      var i = 0;
+      var step = function () {
+        if (!playingAll || i >= s.lines.length) { playingAll = false; pos = s.lines.length; renderAll(); setStatus('🎬 Así sonó tu escena.', 'good'); return; }
+        pos = i; renderLines();
+        var l = s.lines[i];
+        var p = (l.who === role && recordings[i]) ? playBlob(recordings[i]) : speak(l.text, l.who);
+        i++;
+        p.then(step);
+      };
+      setStatus('🎧 Reproduciendo la escena con tu voz…');
+      step();
+    });
+    if (synth && synth.onvoiceschanged !== undefined) synth.onvoiceschanged = function () {};
+    renderAll();
+  }
+
+  function buildSceneSectionHtml(content) {
+    let scenes = [];
+    try {
+      scenes = buildSceneData(content);
+    } catch (e) {
+      console.warn('Interpreta la escena: no se pudo leer la conversación', e);
+    }
+    if (!scenes.length) {
+      console.log('🎭 Interpreta la escena: la conversación no tiene el formato "Personaje: texto"; la sección no se incluye.');
+      return '';
+    }
+    console.log('🎭 Interpreta la escena:', scenes.length, 'escena(s)');
+    const data = JSON.stringify({ scenes: scenes }).replace(/</g, '\\u003c');
+    return `
+      <!-- 🎭 INTERPRETA LA ESCENA -->
+      <div class="section escena-section" id="escenaSection">
+        <h2 class="escena-title">🎭 Interpreta la escena</h2>
+        <p class="escena-help">Elige tu personaje. La voz del navegador lee a los demás y, en tu turno, tú lees en voz alta y grabas tu línea. Al final escuchas la escena completa con tu voz. Las grabaciones no se guardan ni se envían: se borran al cerrar el archivo.</p>
+        <div id="escenaTabs" class="escena-tabs"></div>
+        <div id="escenaRoles" class="escena-roles"></div>
+        <div id="escenaLines" class="escena-lines"></div>
+        <div class="escena-actions">
+          <button type="button" id="escenaStart" class="escena-btn">▶ Empezar la escena</button>
+          <span id="escenaTurn" class="escena-turn" style="display:none">
+            <button type="button" id="escenaModel" class="escena-btn secondary">🔊 Escuchar modelo</button>
+            <button type="button" id="escenaRecord" class="escena-btn rec">🎙 Grabar</button>
+            <button type="button" id="escenaStop" class="escena-btn rec" style="display:none">⏹ Detener</button>
+            <button type="button" id="escenaMine" class="escena-btn secondary" style="display:none">▶ Escucharme</button>
+            <button type="button" id="escenaNext" class="escena-btn">Siguiente ➜</button>
+          </span>
+          <button type="button" id="escenaPlayAll" class="escena-btn" style="display:none">🎧 Escuchar mi escena</button>
+        </div>
+        <div id="escenaStatus" class="escena-status" aria-live="polite"></div>
+      </div>
+      <style>
+        .escena-section { border: 2px solid #16A085; }
+        .escena-title { margin-top: 0; }
+        .escena-help { color: #555; margin: 4px 0 10px; }
+        .escena-tabs, .escena-roles { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+        .escena-tab, .escena-role { border: 2px solid #16A085; background: #fff; color: #0e6b59; border-radius: 20px; padding: 6px 14px; font-weight: 600; cursor: pointer; }
+        .escena-tab.active, .escena-role.active { background: #16A085; color: #fff; }
+        .escena-lines { background: #f3faf8; border-radius: 10px; padding: 10px 14px; margin-bottom: 10px; max-height: 360px; overflow-y: auto; }
+        .escena-line { padding: 6px 8px; border-radius: 6px; margin: 2px 0; font-size: 1.08rem; line-height: 1.5; transition: background .2s; }
+        .escena-line.mine { border-left: 4px solid #16A085; }
+        .escena-line.current { background: #fff3c4; }
+        .escena-line.done { opacity: .65; }
+        .escena-who { font-weight: 700; color: #0e6b59; }
+        .escena-badge { margin-left: 8px; font-size: .8rem; color: #0e6b59; background: #d6f2ea; border-radius: 10px; padding: 1px 8px; }
+        .escena-actions, .escena-turn { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+        .escena-btn { background: #16A085; color: #fff; border: none; border-radius: 8px; padding: 8px 14px; font-weight: 600; cursor: pointer; }
+        .escena-btn.secondary { background: #fff; color: #0e6b59; border: 1px solid #16A085; }
+        .escena-btn.rec { background: #d1242f; }
+        .escena-btn:disabled { opacity: .5; cursor: not-allowed; }
+        .escena-status { margin-top: 10px; font-weight: 600; min-height: 1.4em; color: #0e6b59; }
+        .escena-status.turn { color: #8a5a00; }
+        .escena-status.rec { color: #d1242f; }
+        .escena-status.good { color: #1a7f37; }
+        body.dark-mode .escena-lines { background: #16231f; }
+        body.dark-mode .escena-line.current { background: #4a3f12; }
+        body.dark-mode .escena-help { color: #c9cfdd; }
+        body.dark-mode .escena-tab, body.dark-mode .escena-role, body.dark-mode .escena-btn.secondary { background: transparent; color: #7fe0c8; }
+        body.dark-mode .escena-tab.active, body.dark-mode .escena-role.active { background: #16A085; color: #fff; }
+        body.dark-mode .escena-who, body.dark-mode .escena-status { color: #7fe0c8; }
+      </style>
+      <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          (${sceneRuntime.toString()})(${data});
+        });
+      </script>
+`;
+  }
+
+  // ============================================================
   // 6. GENERAR HTML INTERACTIVO
   // ============================================================
   function generateInteractiveHTML({ theme, description, author, level, deliveryNumber, content, recipientName, recipientEmail, generatedAt }) {
@@ -3797,6 +4099,8 @@ if (typeof require !== 'undefined') {
       ` : '';
       })()}
 
+
+      ${buildSceneSectionHtml(content)}
 
       ${buildPaintSectionHtml(content, theme)}
 
