@@ -571,13 +571,12 @@ if (typeof require !== 'undefined') {
   async function exportAsHTML({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail }) {
     console.log("========== INICIO EXPORTACIÓN ==========");
 
-    // Inyectar script para limpiar cache/localStorage/sessionStorage al abrir el archivo exportado
+    // Limpia solo la Cache API al abrir el archivo exportado.
+    // No se toca localStorage: ahí viven la activación, las tarjetas de
+    // práctica, la velocidad de pronunciación y el modo oscuro.
     const clearCacheScript = `<script>
       try {
-        localStorage.clear();
-        sessionStorage.clear();
         if ('caches' in window) { caches.keys().then(keys => keys.forEach(k => caches.delete(k))); }
-        console.log('[INFO] Cache, localStorage y sessionStorage limpiados al cargar.');
       } catch (e) { console.warn('No se pudo limpiar cache:', e); }
     </script>`;
     
@@ -726,7 +725,24 @@ if (typeof require !== 'undefined') {
         const safeAuthor = escapeForJs(author || 'ChargeLearn');
         const safeTheme = escapeForJs(theme || '');
         const safeRefIndex = JSON.stringify(content.refIndex || []);
-        const surveyScript = `<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n  var surveySection=document.getElementById('surveySection');\n  var showBtn=document.getElementById('showSurveyBtn');\n  if(showBtn&&surveySection){\n    showBtn.addEventListener('click',function(){\n      surveySection.style.display=surveySection.style.display==='none'?'block':'none';\n      if(surveySection.style.display==='block'){window.scrollTo({top:surveySection.offsetTop-40,behavior:'smooth'});}\n    });\n  }\n  var ratings={q1:0,q2:0,q3:0,q4:0};var weights={q1:0.2,q2:0.35,q3:0.25,q4:0.2};\n  function updateSurveyInfo(){\n    var recipient=document.getElementById('surveyRecipient');\n    var sender=document.getElementById('surveySender');\n    var name=document.getElementById('recipientName');\n    var email=document.getElementById('recipientEmail');\n    if(recipient&&name)recipient.textContent=name.value||'Sin destinatario';\n    if(sender&&email)sender.textContent=email.value||'Sin correo';\n  }\n  updateSurveyInfo();\n  var nameInput=document.getElementById('recipientName');\n  var emailInput=document.getElementById('recipientEmail');\n  if(nameInput)nameInput.addEventListener('input',updateSurveyInfo);\n  if(emailInput)emailInput.addEventListener('input',updateSurveyInfo);\n  Array.prototype.forEach.call(document.querySelectorAll('#surveySection .stars span'),function(star){\n    star.addEventListener('click',function(){\n      var container=this.parentElement;\n      var qId=container.getAttribute('data-id');\n      var value=parseInt(this.getAttribute('data-v'));\n      ratings[qId]=value;\n      Array.prototype.forEach.call(container.children,function(s){\n        s.textContent=parseInt(s.getAttribute('data-v'))<=value?'★':'☆';\n        s.classList.toggle('active',parseInt(s.getAttribute('data-v'))<=value);\n      });\n      calculateTotal();\n    });\n  });\n  function calculateTotal(){\n    var total=0;\n    for(var key in ratings){total+=ratings[key]*weights[key];}\n    var totalScore=document.getElementById('totalScore');\n    if(totalScore)totalScore.textContent=total.toFixed(2);\n  }\n  var check=document.getElementById('authCheck');\n  var btn=document.getElementById('gmailBtn');\n  if(check&&btn){\n    check.addEventListener('change',function(){\n      btn.disabled=!check.checked;\n      btn.style.cursor=check.checked?'pointer':'not-allowed';\n      btn.style.opacity=check.checked?'1':'0.6';\n    });\n    btn.addEventListener('click',function(){\n      var tema=document.getElementById('themeTitle')?document.getElementById('themeTitle').value:'Sin_Titulo';\n      var nivel=document.getElementById('level')?document.getElementById('level').value:'Sin_Nivel';\n      var total=document.getElementById('totalScore')?document.getElementById('totalScore').textContent:'0.00';\n      var author=document.getElementById('author')?document.getElementById('author').value:'Anonimo';\n      var email=document.getElementById('recipientEmail')?document.getElementById('recipientEmail').value:'Sin correo';\n      var subject='Calificación: '+tema;\n      var body='RESUMEN DE EVALUACIÓN\\n'+'Tema: '+tema+'\\n\\n'+'Nivel: '+nivel+'\\n\\n'+'★ 1. Activación (20%): '+ratings.q1+' estrellas\\n'+'★ 2. Contenido (35%): '+ratings.q2+' estrellas\\n'+'★ 3. Interacciones (25%): '+ratings.q3+' estrellas\\n'+'★ 4. Rendimiento (20%): '+ratings.q4+' estrellas\\n'+'\\nPUNTUACIÓN TOTAL: '+total+' / 5.0\\n'+'Autor: '+author+'\\n'+'Correo de origen: '+email+'\\n'+'Estudiante: '+(document.getElementById('recipientName')?document.getElementById('recipientName').value:'Sin nombre')+'\\n';\n      body=encodeURIComponent(body);\n      var emaildestino=email;\n      var gmailUrl='https://mail.google.com/mail/?view=cm&fs=1&to='+emaildestino+'&su='+encodeURIComponent(subject)+'&body='+body;\n      window.open(gmailUrl,'_blank');\n    });\n  }\n  // refIndex seguro\n  window.refIndex = ${safeRefIndex};\n});\n<\/script>`;
+        // La encuesta llega al correo del proveedor, que se configura en
+        // settings/survey-config.js (archivo local, fuera de Git; ver
+        // settings/survey-config.example.js). Los datos del delivery se fijan
+        // al exportar: el archivo exportado no tiene los campos de index.html.
+        const SURVEY_TO = String(window.CHARGELEARN_SURVEY_EMAIL || '').trim();
+        if (!SURVEY_TO) {
+          console.warn('⚠️ Falta el correo de encuestas: copia settings/survey-config.example.js como settings/survey-config.js y escribe tu correo.');
+          alert('⚠ La encuesta no tiene correo de destino.\nCopia settings/survey-config.example.js como settings/survey-config.js y escribe ahí tu correo. El archivo se exporta igual.');
+        }
+        const surveyDataJson = JSON.stringify({
+          to: SURVEY_TO,
+          theme: theme || '',
+          level: level || '',
+          author: author || '',
+          studentName: recipientName || '',
+          studentEmail: recipientEmail || ''
+        }).replace(/</g, '\\u003c');
+        const surveyScript = `<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n  var surveySection=document.getElementById('surveySection');\n  var showBtn=document.getElementById('showSurveyBtn');\n  if(showBtn&&surveySection){\n    showBtn.addEventListener('click',function(){\n      surveySection.style.display=surveySection.style.display==='none'?'block':'none';\n      if(surveySection.style.display==='block'){window.scrollTo({top:surveySection.offsetTop-40,behavior:'smooth'});}\n    });\n  }\n  var ratings={q1:0,q2:0,q3:0,q4:0};var weights={q1:0.2,q2:0.35,q3:0.25,q4:0.2};\n  var SURVEY=${surveyDataJson};\n  Array.prototype.forEach.call(document.querySelectorAll('#surveySection .stars span'),function(star){\n    star.addEventListener('click',function(){\n      var container=this.parentElement;\n      var qId=container.getAttribute('data-id');\n      var value=parseInt(this.getAttribute('data-v'));\n      ratings[qId]=value;\n      Array.prototype.forEach.call(container.children,function(s){\n        s.textContent=parseInt(s.getAttribute('data-v'))<=value?'★':'☆';\n        s.classList.toggle('active',parseInt(s.getAttribute('data-v'))<=value);\n      });\n      calculateTotal();\n    });\n  });\n  function calculateTotal(){\n    var total=0;\n    for(var key in ratings){total+=ratings[key]*weights[key];}\n    var totalScore=document.getElementById('totalScore');\n    if(totalScore)totalScore.textContent=total.toFixed(2);\n  }\n  var check=document.getElementById('authCheck');\n  var btn=document.getElementById('gmailBtn');\n  if(check&&btn){\n    check.addEventListener('change',function(){\n      btn.disabled=!check.checked;\n      btn.style.cursor=check.checked?'pointer':'not-allowed';\n      btn.style.opacity=check.checked?'1':'0.6';\n    });\n    btn.addEventListener('click',function(){\n      var tema=SURVEY.theme||'Sin_Titulo';\n      var nivel=SURVEY.level||'Sin_Nivel';\n      var total=document.getElementById('totalScore')?document.getElementById('totalScore').textContent:'0.00';\n      var author=SURVEY.author||'Anonimo';\n      var email=SURVEY.studentEmail||'Sin correo';\n      var subject='Calificación: '+tema;\n      var body='RESUMEN DE EVALUACIÓN\\n'+'Tema: '+tema+'\\n\\n'+'Nivel: '+nivel+'\\n\\n'+'★ 1. Activación (20%): '+ratings.q1+' estrellas\\n'+'★ 2. Contenido (35%): '+ratings.q2+' estrellas\\n'+'★ 3. Interacciones (25%): '+ratings.q3+' estrellas\\n'+'★ 4. Rendimiento (20%): '+ratings.q4+' estrellas\\n'+'\\nPUNTUACIÓN TOTAL: '+total+' / 5.0\\n'+'Autor: '+author+'\\n'+'Correo de origen: '+email+'\\n'+'Estudiante: '+(SURVEY.studentName||'Sin nombre')+'\\n';\n      body=encodeURIComponent(body);\n      var emaildestino=SURVEY.to;\n      var gmailUrl='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(emaildestino)+'&su='+encodeURIComponent(subject)+'&body='+body;\n      window.open(gmailUrl,'_blank');\n    });\n  }\n  // refIndex seguro\n  window.refIndex = ${safeRefIndex};\n});\n<\/script>`;
 
       // Insert survey section and floating button after shortcuts-section, then footer below shortcuts-section
       let shortcutsIdx = html.indexOf('<div class="section shortcuts-section"');
@@ -763,35 +779,13 @@ if (typeof require !== 'undefined') {
       // --- Encriptar solo el resto del contenido (como antes) ---
       const hasWebCrypto = window.crypto && window.crypto.subtle;
       let finalHtml;
-      // Extraer TODA la sección practice-section (incluyendo gestión de cards)
-      const practiceSectionStart = htmlFinal.indexOf('<div class="section practice-section">');
-      let practiceSectionEnd = -1;
-      let openDivs = 0;
-      if (practiceSectionStart !== -1) {
-        // Buscar el cierre correcto del div practice-section (anidamiento seguro)
-        let i = practiceSectionStart;
-        while (i < htmlFinal.length) {
-          if (htmlFinal.substr(i, 5) === '<div ') openDivs++;
-          if (htmlFinal.substr(i, 6) === '</div>') openDivs--;
-          if (openDivs === 0) { practiceSectionEnd = i + 6; break; }
-          i++;
-        }
-      }
-      let practiceSectionHtml = '';
-      let htmlWithoutPractice = htmlFinal;
-      if (practiceSectionStart !== -1 && practiceSectionEnd !== -1) {
-        // Siempre incluir la sección de práctica ANTES de la encuesta y fuera de la zona encriptada
-        practiceSectionHtml = htmlFinal.substring(practiceSectionStart, practiceSectionEnd);
-        // Eliminar la sección de práctica del resto del HTML para no duplicar
-        htmlWithoutPractice = htmlFinal.substring(0, practiceSectionStart) + htmlFinal.substring(practiceSectionEnd);
-        // Si la encuesta también está fuera de la encriptación, asegúrate de que el orden sea: práctica, encuesta, resto encriptado
-        // (esto ya lo hace el código al concatenar practiceSectionHtml + encryptedHtml)
-      }
+      // Se cifra el documento completo, incluidas la práctica y la encuesta.
+      // Al descifrar, document.write reemplaza toda la página: cualquier
+      // sección que quedara fuera del contenido cifrado se perdía.
       if (hasWebCrypto) {
-        let encryptedHtml = await buildEncryptedExportShell(htmlWithoutPractice, recipientEmail);
-        finalHtml = practiceSectionHtml + encryptedHtml;
+        finalHtml = await buildEncryptedExportShell(htmlFinal, recipientEmail);
         console.log("✅ HTML generado. Longitud:", htmlFinal.length);
-        console.log("🔐 HTML encriptado (excepto práctica-section completa). Longitud:", finalHtml.length);
+        console.log("🔐 HTML encriptado. Longitud:", finalHtml.length);
       } else {
         console.warn("⚠️ WebCrypto no disponible. Generando HTML sin cifrar.");
         finalHtml = htmlFinal;
@@ -3557,26 +3551,43 @@ if (typeof require !== 'undefined') {
       const LICENSE_POLICY = 'no-expiration';
       // Obtener el correo del destinatario desde el atributo data-recipient-email en <body>
       const recipientEmail = document.body.dataset.recipientEmail ? document.body.dataset.recipientEmail.trim().toLowerCase() : '';
-      const STORAGE_KEY = 'contentActivation_' + btoa(recipientEmail || 'default');
+      // La activación queda amarrada a la ruta del archivo: si se mueve a
+      // otra carpeta, pide activar de nuevo. Cada usuario de Windows tiene su
+      // propio perfil de navegador, así que otro usuario también debe activar.
+      const FILE_PATH = (function() {
+        try { return decodeURIComponent(location.pathname || ''); } catch (e) { return location.pathname || ''; }
+      })();
+      const STORAGE_PREFIX = 'contentActivation_' + btoa(recipientEmail || 'default');
+      const STORAGE_KEY = STORAGE_PREFIX + '_' + hashString(FILE_PATH);
 
-      // Generar Device ID único (fingerprint simplificado)
+      // Device ID persistente: se genera al azar la primera vez y queda
+      // guardado en este navegador. No cambia al actualizar el navegador,
+      // conectar otra pantalla o cambiar la zona horaria.
+      const DEVICE_ID_KEY = 'chargelearn_device_id';
       function generateDeviceID() {
-        const canvas = document.createElement('canvas');
-        const ctx = canvas.getContext('2d');
-        ctx.textBaseline = 'top';
-        ctx.font = '14px Arial';
-        ctx.fillText('Device Fingerprint', 2, 2);
-        const canvasData = canvas.toDataURL();
-        
-        const fingerprint = {
-          canvas: hashString(canvasData),
-          screen: window.screen.width + 'x' + window.screen.height + 'x' + window.screen.colorDepth,
-          timezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
-          cores: navigator.hardwareConcurrency || 0,
-          userAgent: hashString(navigator.userAgent)
-        };
-        
-        return hashString(JSON.stringify(fingerprint));
+        try {
+          let id = localStorage.getItem(DEVICE_ID_KEY);
+          if (!id) {
+            id = (window.crypto && crypto.randomUUID)
+              ? crypto.randomUUID()
+              : 'dev-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 12);
+            localStorage.setItem(DEVICE_ID_KEY, id);
+          }
+          return id;
+        } catch (e) {
+          return 'sin-almacenamiento';
+        }
+      }
+
+      // ¿Este correo ya activó el archivo en otra carpeta de este equipo?
+      function wasActivatedElsewhere() {
+        try {
+          return Object.keys(localStorage).some(function(k) {
+            return k.indexOf(STORAGE_PREFIX + '_') === 0 && k !== STORAGE_KEY;
+          });
+        } catch (e) {
+          return false;
+        }
       }
 
       // Función hash simple
@@ -3614,6 +3625,7 @@ if (typeof require !== 'undefined') {
         const data = {
           email: email,
           deviceID: deviceID,
+          filePath: FILE_PATH,
           licensePolicy: LICENSE_POLICY,
           expiresAt: null,
           activatedAt: new Date().toISOString(),
@@ -3710,23 +3722,25 @@ if (typeof require !== 'undefined') {
         const mainContent = document.getElementById('mainContent');
 
         if (!activation) {
-          // Primera vez - mostrar formulario de activación
+          // Primera vez en esta ruta - mostrar formulario de activación
           mainContent.classList.add('content-protected');
           handleActivation();
-        } else {
-          // Ya está activado - verificar dispositivo
-          if (activation.deviceID === currentDeviceID) {
-            // Mismo dispositivo - permitir acceso
-            overlay.style.display = 'none';
-            mainContent.classList.remove('content-protected');
-            setActiveUserContext(activation.email);
-            
-
-          } else {
-            // Dispositivo diferente - bloquear
-            mainContent.classList.add('content-protected');
-            showBlockedMessage('Este contenido está vinculado a otro dispositivo');
+          if (wasActivatedElsewhere()) {
+            const errorDiv = document.getElementById('activationError');
+            if (errorDiv) {
+              errorDiv.textContent = '[i] Este archivo se activó en otra carpeta. Al moverlo hay que activarlo de nuevo con tu correo.';
+              errorDiv.classList.add('show');
+            }
           }
+        } else {
+          // Ya está activado en esta ruta. Las activaciones con la huella
+          // antigua se migran al ID persistente en lugar de bloquear.
+          if (activation.deviceID !== currentDeviceID) {
+            saveActivation(activation.email, currentDeviceID);
+          }
+          overlay.style.display = 'none';
+          mainContent.classList.remove('content-protected');
+          setActiveUserContext(activation.email);
         }
       });
     })();
@@ -4112,20 +4126,9 @@ if (typeof require !== 'undefined') {
       return false;
     });
 
-    // 5. Detectar apertura de DevTools (método básico)
-    let devtoolsOpen = false;
-    const detectDevTools = () => {
-      const threshold = 160;
-      if (window.outerWidth - window.innerWidth > threshold || 
-          window.outerHeight - window.innerHeight > threshold) {
-        if (!devtoolsOpen) {
-          devtoolsOpen = true;
-          document.body.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100vh;font-size:2rem;color:#e03e2c;">⚠️ DevTools detectado - Contenido protegido</div>';
-        }
-      }
-    };
-    
-    setInterval(detectDevTools, 1000);
+    // 5. Sin detección de DevTools por tamaño de ventana: con zoom, barras
+    //    laterales o pantallas pequeñas daba falsos positivos y borraba la
+    //    página del estudiante. Siguen bloqueados F12 y los atajos de DevTools.
 
     // 6. Nota: evitamos bloquear mouse global para no romper toggles/botones
 

@@ -65,3 +65,12 @@ coverage/
 # Para agregar nuevos archivos sensibles:
 # credentials/
 # my-secret-file.json
+
+# 📨 CONFIGURACIÓN LOCAL DE ENCUESTAS (contiene tu correo)
+settings/survey-config.js
+
+# 📦 BINARIOS DE LA APP PROTEGIDA (GitHub no acepta archivos de más de 100 MB)
+*.exe
+*.7z
+Protect_contents/paquete_protegido_*/
+**/auth-config.json
