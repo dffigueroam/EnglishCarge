@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "http-server . -p 8081",
     "build": "echo 'No hay proceso de build definido'",
-    "validar-roadmap": "node Contents/Planning/validate-roadmap.js"
+    "validar-roadmap": "node Contents/Planning/validate-roadmap.js",
+    "probar-detector": "node tests/spanish-speaker-check.test.js"
   },
   "devDependencies": {
     "http-server": "^14.1.1"
