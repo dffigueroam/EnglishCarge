@@ -8,114 +8,24 @@
   'use strict';
 
   // ============================================================
-  // SISTEMA DE LIMITACIONES (Protección de Servidor)
-  // ============================================================
-  const LIMITS = {
-    maxChecksPerSession: 5,  // Máximo de validaciones por sesión (IP compartida)
-    maxTextLength: 5000,     // Máximo de caracteres por validación
-    resetHours: 24           // Límite se reinicia cada 24 horas
-  };
-
-  // Inicializar o recuperar contador de sesión
-  function initRateLimiter() {
-    let limiter = JSON.parse(localStorage.getItem('grammarLimiter') || '{}');
-    const now = Date.now();
-    
-    // Si pasaron las 24 horas, reiniciar
-    if (limiter.resetTime && (now - limiter.resetTime) > (LIMITS.resetHours * 60 * 60 * 1000)) {
-      limiter = {};
-    }
-    
-    if (!limiter.count) {
-      limiter.count = 0;
-      limiter.resetTime = now;
-      limiter.userApiKey = limiter.userApiKey || '';
-    }
-    
-    return limiter;
-  }
-
-  function saveRateLimiter(limiter) {
-    localStorage.setItem('grammarLimiter', JSON.stringify(limiter));
-  }
-
-  function getRemainingChecks() {
-    const limiter = initRateLimiter();
-    return Math.max(0, LIMITS.maxChecksPerSession - limiter.count);
-  }
-
-  function incrementCheckCount() {
-    const limiter = initRateLimiter();
-    limiter.count++;
-    saveRateLimiter(limiter);
-    return limiter.count;
-  }
-
-  // Panel informativo de limitaciones
-  function createLimitsPanel() {
-    const existing = document.getElementById('grammarLimitsPanel');
-    if (existing) return existing;
-
-    const panel = document.createElement('div');
-    panel.id = 'grammarLimitsPanel';
-    panel.style.cssText = 'background:#f0f8ff;border:1.5px solid #4a90e2;border-radius:8px;padding:12px;margin-bottom:12px;font-size:0.9rem;color:#1c3a7a;';
-    panel.innerHTML = `
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-        <strong>📊 Limitaciones de Validación</strong>
-        <button id="toggleLimitsInfo" style="background:none;border:none;cursor:pointer;font-size:1.1rem;">ℹ️</button>
-      </div>
-      <div id="limitsInfo" style="display:none;background:white;padding:10px;border-radius:6px;margin-top:8px;font-size:0.85rem;">
-        <p style="margin:4px 0;"><strong>Información sobre la API:</strong></p>
-        <ul style="margin:6px 0;padding-left:20px;">
-          <li>🌐 API Gratuita de LanguageTool (pública)</li>
-          <li>⚠️ IP compartida: 5 validaciones por sesión/24h</li>
-          <li>💡 Solución: Proporciona tu propia API key gratuita</li>
-          <li>📝 Válida sin login (solo con clave pública)</li>
-        </ul>
-        <div style="background:#fff3cd;padding:8px;border-radius:4px;margin-top:8px;border-left:3px solid #ffc107;">
-          <p style="margin:4px 0;"><strong>Obtener tu API Key (Opcional):</strong></p>
-          <ol style="margin:4px 0;padding-left:20px;font-size:0.8rem;">
-            <li>Ir a: <a href="https://languagetoolplus.com" target="_blank" style="color:#0066cc;">languagetoolplus.com</a></li>
-            <li>Crear cuenta gratuita (Sign Up)</li>
-            <li>En tu perfil → API Access</li>
-            <li>Copiar "username" y "API Key"</li>
-            <li>Usar formato: <code style="background:#f5f5f5;padding:2px 4px;border-radius:3px;">username:apikey</code></li>
-          </ol>
-          <p style="margin:6px 0 2px 0;font-size:0.75rem;color:#856404;">💡 <strong>Nota:</strong> La API funciona sin key (límites básicos). La key expande límites pero no es obligatoria.</p>
-        </div>
-      </div>
-      <div style="display:flex;gap:8px;align-items:center;margin-top:8px;">
-        <span>✅ Validaciones restantes: <strong id="checksRemaining">5</strong>/${LIMITS.maxChecksPerSession}</span>
-      </div>
-      <div style="margin-top:8px;display:flex;gap:8px;">
-        <input type="password" id="languageToolApiKey" placeholder="Paste tu API Key aquí (opcional)" style="flex:1;padding:6px;border:1px solid #4a90e2;border-radius:4px;font-size:0.85rem;" />
-        <button id="saveApiKey" style="padding:6px 12px;background:#4a90e2;color:white;border:none;border-radius:4px;cursor:pointer;font-size:0.85rem;">Guardar</button>
-      </div>
-      <div id="apiKeyStatus" style="margin-top:4px;font-size:0.8rem;display:none;"></div>
-    `;
-
-    return panel;
-  }
-
-  // ============================================================
-  // SISTEMA DE VALIDACIÓN HÍBRIDO (Local + LanguageTool API)
-  // ============================================================
-  
+  // Inicializa el validador de gramática y ortografía en la sección de práctica
   window.initGrammarChecker = function() {
+    // Obtiene los elementos principales del DOM
     const practiceInput = document.getElementById('practiceInput');
     const practiceBtn = document.getElementById('practiceBtn');
     const practiceResults = document.getElementById('practiceResults');
 
+    // Si falta algún elemento, no se puede inicializar
     if (!practiceBtn || !practiceInput || !practiceResults) {
       console.warn('⚠️ Grammar checker: elementos no encontrados en el DOM');
       return;
     }
 
-    // Insertar panel de limitaciones antes del input
+    // Inserta el panel de límites de uso antes del input de práctica
     const limitsPanel = createLimitsPanel();
     practiceInput.parentNode.insertBefore(limitsPanel, practiceInput);
 
-    // Evento para guardar API key
+    // Configura el evento para guardar la API Key de LanguageTool
     const saveApiKeyBtn = document.getElementById('saveApiKey');
     const apiKeyInput = document.getElementById('languageToolApiKey');
     const apiKeyStatus = document.getElementById('apiKeyStatus');
@@ -129,11 +39,11 @@
           apiKeyStatus.textContent = '❌ Ingresa una API Key válida';
           return;
         }
-        
+        // Guarda la API Key en el limitador de uso
         const limiter = initRateLimiter();
         limiter.userApiKey = key;
         saveRateLimiter(limiter);
-        
+        // Feedback visual de éxito
         apiKeyStatus.style.display = 'block';
         apiKeyStatus.style.color = '#5cb85c';
         apiKeyStatus.textContent = '✅ API Key guardada. Ahora tendrás límites más altos';
@@ -141,9 +51,107 @@
       });
     }
 
-    // Mostrar/ocultar info de limitaciones
+    // Permite mostrar/ocultar información de limitaciones
     const toggleBtn = document.getElementById('toggleLimitsInfo');
     const limitsInfo = document.getElementById('limitsInfo');
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', function() {
+        limitsInfo.style.display = limitsInfo.style.display === 'none' ? 'block' : 'none';
+      });
+    }
+
+    // Evento principal: al hacer click en el botón de validar
+    practiceBtn.addEventListener('click', async function() {
+      const text = practiceInput.value.trim();
+
+      // Si el campo está vacío, muestra error
+      if (!text) {
+        practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Por favor escribe una frase primero</strong></div>';
+        practiceResults.classList.add('show');
+        return;
+      }
+
+      // Verifica que la longitud no exceda el máximo permitido
+      if (text.length > LIMITS.maxTextLength) {
+        practiceResults.innerHTML = '<div class="practice-results error show"><strong>❌ El texto es demasiado largo</strong><br>Máximo: ' + LIMITS.maxTextLength + ' caracteres. Actual: ' + text.length + '</div>';
+        practiceResults.classList.add('show');
+        return;
+      }
+
+      // Verifica los límites de uso (rate limit)
+      const limiter = initRateLimiter();
+      const remaining = getRemainingChecks();
+      // Actualiza el display de checks restantes
+      document.getElementById('checksRemaining').textContent = remaining;
+      if (remaining === 0 && !limiter.userApiKey) {
+        practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Has alcanzado el límite de validaciones</strong><br>Se permiten 5 validaciones cada 24 horas en modo gratuito (IP compartida).<br><strong>Solución:</strong> Proporciona tu propia API Key de LanguageTool (es gratis)</div>';
+        practiceResults.classList.add('show');
+        return;
+      }
+
+      // Deshabilita el botón y muestra estado de validación
+      practiceBtn.disabled = true;
+      practiceBtn.textContent = '⏳ Validando...';
+      practiceResults.classList.remove('show');
+
+      try {
+        // Validación local rápida (errores comunes)
+        const localErrors = performLocalGrammarCheck(text);
+
+        // Llama a la API de LanguageTool para validación avanzada
+        const apiErrors = await checkWithLanguageTool(text);
+
+        // Cuenta esta validación para el rate limit
+        if (apiErrors.length > 0 || apiErrors.length === 0) {
+          incrementCheckCount();
+          document.getElementById('checksRemaining').textContent = getRemainingChecks();
+        }
+
+        // Combina errores locales y de API
+        const allErrors = [...localErrors, ...apiErrors];
+
+        // Muestra resultados al usuario
+        if (allErrors.length === 0) {
+          practiceResults.innerHTML = '<div class="practice-results success show">✅ <strong>¡Excelente!</strong> No se encontraron errores de gramática u ortografía.</div>';
+        } else {
+          let errorHTML = '<div class="practice-results error show"><strong>🔴 Se encontraron ' + allErrors.length + ' error(es):</strong><br>';
+          allErrors.forEach((err, idx) => {
+            errorHTML += '<div class="practice-error-item">';
+            errorHTML += '<div class="practice-error-text">' + (idx + 1) + '. ' + (err.message || err.rule) + '</div>';
+            if (err.suggestions && err.suggestions.length > 0) {
+              errorHTML += '<div class="practice-suggestion">💡 Sugerencias: ' + err.suggestions.join(', ') + '</div>';
+            }
+            errorHTML += '</div>';
+          });
+          errorHTML += '</div>';
+          practiceResults.innerHTML = errorHTML;
+        }
+
+        practiceResults.classList.add('show');
+      } catch (error) {
+        // Manejo de errores de red o API
+        console.error('Error en validación:', error);
+        practiceResults.innerHTML = '<div class="practice-results error show">❌ Error al validar: ' + error.message + '</div>';
+        practiceResults.classList.add('show');
+      } finally {
+        // Restaura el estado del botón
+        practiceBtn.disabled = false;
+        practiceBtn.textContent = '🔍 Verificar Gramática';
+      }
+    });
+
+    // Si existe una API Key guardada, muestra el estado expandido
+    const limiter = initRateLimiter();
+    if (limiter.userApiKey) {
+      const status = document.getElementById('apiKeyStatus');
+      status.style.display = 'block';
+      status.style.color = '#5cb85c';
+      status.textContent = '✅ API Key personal detectada. Límites expandidos.';
+    }
+
+    // Mensaje de éxito en consola
+    console.log('✅ Grammar checker inicializado');
+  };
     if (toggleBtn) {
       toggleBtn.addEventListener('click', function() {
         limitsInfo.style.display = limitsInfo.style.display === 'none' ? 'block' : 'none';

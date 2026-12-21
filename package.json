@@ -4,7 +4,7 @@
   },
   "scripts": {
     "dev": "http-server . -p 8081",
-    "validar-roadmap": "node Contents/Planning/validate-roadmap.js"
+    "build": "echo 'No hay proceso de build definido'"
   },
   "devDependencies": {
     "http-server": "^14.1.1"

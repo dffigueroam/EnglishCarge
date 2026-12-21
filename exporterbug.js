@@ -1,85 +1,284 @@
-﻿// ============================================================
-    // CREAR ÍNDICE DE REFERENCIAS CON DATA ATTRIBUTES
-    // ============================================================
-    function createRefIndex(content) {
-      const refIndex = [];
-      let refId = 0;
+﻿// NOTA: Los botones y la lógica de exportar/importar cards de práctica deben generarse y gestionarse SIEMPRE desde este archivo (exporter.js),
+// nunca desde el HTML. Así, la UI es portable y funciona igual en archivos exportados o en la app principal.
 
-      // Procesar Vocabulario
-      if (content.vocabulary && Array.isArray(content.vocabulary)) {
-        content.vocabulary.forEach(item => {
-          const text = (item.text || item || '').toString().trim();
-          if (text) {
-            refIndex.push({
-              id: `ref-${refId++}`,
-              term: text.split(/[\s,;]+/)[0],
-              text: text,
-              definition: item.definition || item.description || '',
-              example: item.example || item.example_sentence || '',
-              type: 'vocab'
-            });
-          }
-        });
-      }
+// (Eliminado: la lógica de los botones y render se gestiona en el HTML exportado, donde practiceCards es accesible)
+// --- Generar dinámicamente la sección de gestión de cards de práctica ---
+// Insertar dinámicamente los botones de cards de práctica junto a los de exportar/importar JSON
+document.addEventListener('DOMContentLoaded', function() {
 
-      // Procesar Phrasal Verbs
-      if (content.phrasal_verbs && Array.isArray(content.phrasal_verbs)) {
-        content.phrasal_verbs.forEach(item => {
-          const text = (item.text || item || '').toString().trim();
-          if (text) {
-            refIndex.push({
-              id: `ref-${refId++}`,
-              term: text.split(/[\s,;]+/)[0],
-              text: text,
-              definition: item.definition || item.description || '',
-              example: item.example || item.example_sentence || '',
-              type: 'phrasal'
-            });
-          }
-        });
-      }
+  // Buscar la sección de exportación
+  const exportSection = Array.from(document.querySelectorAll('.section')).find(sec =>
+    sec.querySelector('h2') && sec.querySelector('h2').textContent.includes('Exportar Contenido')
+  );
 
-      // Procesar Gramática
-      if (content.grammar && Array.isArray(content.grammar)) {
-        content.grammar.forEach(item => {
-          const text = (item.text || item || '').toString().trim();
-          if (text) {
-            refIndex.push({
-              id: `ref-${refId++}`,
-              term: text.split(/[\s,;]+/)[0],
-              text: text,
-              definition: item.definition || item.description || '',
-              example: item.example || item.example_sentence || '',
-              type: 'grammar'
-            });
-          }
-        });
-      }
-
-      return refIndex;
+  // Solo crear los botones si NO estamos en el index principal
+  // Detectar si es HTML exportado: por ejemplo, si NO existe un elemento con id="mainMenu" (ajusta el id según tu index real)
+  if (exportSection && !document.getElementById('mainMenu')) {
+    const btnExportJSON = exportSection.querySelector('#btnExportJSON');
+    const btnImportJSON = exportSection.querySelector('#btnImportJSON');
+    // Crear botones y input si no existen
+    let exportAllBtn = document.getElementById('exportAllPracticeCardsBtn');
+    if (!exportAllBtn && btnExportJSON) {
+      exportAllBtn = document.createElement('button');
+      exportAllBtn.type = 'button';
+      exportAllBtn.id = 'exportAllPracticeCardsBtn';
+      exportAllBtn.style.background = '#0b5fff';
+      exportAllBtn.style.color = '#fff';
+      exportAllBtn.textContent = '💾 Guardar todas las cards';
+      btnExportJSON.insertAdjacentElement('afterend', exportAllBtn);
     }
-  // ============================================================
-  // LIMPIAR ELEMENTOS DE EDICIÓN (BOTONES DE ELIMINAR)
-  // ============================================================
-  function cleanItemHTML(html) {
-    const tempDiv = document.createElement('div');
-    tempDiv.innerHTML = html;
-    // Remover botones de eliminación
-    const deleteButtons = tempDiv.querySelectorAll('.delete-btn');
-    deleteButtons.forEach(btn => btn.remove());
-    return tempDiv.innerHTML;
+    let importBtn = document.getElementById('importPracticeCardsBtn');
+    if (!importBtn && btnImportJSON) {
+      importBtn = document.createElement('button');
+      importBtn.type = 'button';
+      importBtn.id = 'importPracticeCardsBtn';
+      importBtn.style.background = '#059669';
+      importBtn.style.color = '#fff';
+      importBtn.textContent = '📂 Importar cards';
+      btnImportJSON.insertAdjacentElement('afterend', importBtn);
+    }
+    let importInput = document.getElementById('importPracticeCardsInput');
+    if (!importInput && importBtn) {
+      importInput = document.createElement('input');
+      importInput.type = 'file';
+      importInput.id = 'importPracticeCardsInput';
+      importInput.accept = 'application/json,.json';
+      importInput.style.display = 'none';
+      importBtn.insertAdjacentElement('afterend', importInput);
+    }
+
+    // Asignar listeners SOLO UNA VEZ
+    if (exportAllBtn && !exportAllBtn.dataset.listener) {
+      exportAllBtn.addEventListener('click', function() {
+        const tema = document.getElementById('practiceTitle')?.value.trim() || 'practica';
+        downloadJSON(window.practiceCards || [], `cards_practica_${tema}.json`);
+      });
+      exportAllBtn.dataset.listener = 'true';
+    }
+    if (importBtn && importInput && !importBtn.dataset.listener) {
+      importBtn.addEventListener('click', function() {
+        importInput.click();
+      });
+      importInput.addEventListener('change', function(e) {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function(ev) {
+          try {
+            const imported = JSON.parse(ev.target.result);
+            if (Array.isArray(imported)) {
+              window.practiceCards = (window.practiceCards || []).concat(imported);
+              if (typeof renderPracticeCards === 'function') renderPracticeCards();
+              alert('Cards importadas correctamente.');
+            } else {
+              alert('El archivo no contiene un arreglo de cards.');
+            }
+          } catch (err) {
+            alert('Error al importar: ' + err.message);
+          }
+        };
+        reader.readAsText(file);
+      });
+      importBtn.dataset.listener = 'true';
+    }
   }
+
+  // Asignar event listener a 'Guardar todas las cards' usando window.practiceCards
+  const exportAllBtn = document.getElementById('exportAllPracticeCardsBtn');
+  if (exportAllBtn) {
+    exportAllBtn.addEventListener('click', function() {
+      const tema = document.getElementById('practiceTitle')?.value.trim() || 'practica';
+      downloadJSON(window.practiceCards || [], `cards_practica_${tema}.json`);
+    });
+  }
+
+  // Asignar event listener a 'Importar cards' usando window.practiceCards
+  const importBtn = document.getElementById('importPracticeCardsBtn');
+  const importInput = document.getElementById('importPracticeCardsInput');
+  if (importBtn && importInput) {
+    importBtn.addEventListener('click', function() {
+      importInput.click();
+    });
+    importInput.addEventListener('change', function(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        try {
+          const imported = JSON.parse(ev.target.result);
+          if (Array.isArray(imported)) {
+            window.practiceCards = (window.practiceCards || []).concat(imported);
+            if (typeof renderPracticeCards === 'function') renderPracticeCards();
+            alert('Cards importadas correctamente.');
+          } else {
+            alert('El archivo no contiene un arreglo de cards.');
+          }
+        } catch (err) {
+          alert('Error al importar: ' + err.message);
+        }
+      };
+      reader.readAsText(file);
+    });
+  }
+});
+// --- UTILIDAD: Descargar archivo JSON ---
+function downloadJSON(data, filename) {
+  const blob = new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => {
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  }, 100);
+}
+
+// --- Botón para exportar todas las cards ---
+document.addEventListener('DOMContentLoaded', function() {
+  const exportAllBtn = document.getElementById('exportAllPracticeCardsBtn');
+  if (exportAllBtn) {
+    exportAllBtn.addEventListener('click', function() {
+      const tema = document.getElementById('practiceTitle')?.value.trim() || 'practica';
+      downloadJSON(practiceCards, `cards_practica_${tema}.json`);
+    });
+  }
+});
+
+// --- Botón para exportar cards seleccionadas ---
+// (Eliminado: solo quedan Guardar todas e Importar)
+
+// --- Botón para importar cards ---
+document.addEventListener('DOMContentLoaded', function() {
+  const importBtn = document.getElementById('importPracticeCardsBtn');
+  const importInput = document.getElementById('importPracticeCardsInput');
+  if (importBtn && importInput) {
+    importBtn.addEventListener('click', function() {
+      importInput.click();
+    });
+    importInput.addEventListener('change', function(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        try {
+          const imported = JSON.parse(ev.target.result);
+          if (Array.isArray(imported)) {
+            practiceCards = practiceCards.concat(imported);
+            renderPracticeCards();
+            alert('Cards importadas correctamente.');
+          } else {
+            alert('El archivo no contiene un arreglo de cards.');
+          }
+        } catch (err) {
+          alert('Error al importar: ' + err.message);
+        }
+      };
+      reader.readAsText(file);
+    });
+  }
+});
+
+// --- Selección de cards (checkbox en render) ---
+function renderPracticeCards() {
+  const cardsContainer = document.getElementById('practiceCards');
+  if (!cardsContainer) return;
+  if (practiceCards.length === 0) {
+    cardsContainer.innerHTML = '<div class="practice-empty">No hay textos guardados.</div>';
+    return;
+  }
+  cardsContainer.innerHTML = practiceCards.map(function(card, idx) {
+    return (
+      '<div class="practice-card">' +
+        '<input type="checkbox" class="practice-card-select" data-idx="' + idx + '"' + (card.selected ? ' checked' : '') + ' />' +
+        (card.title ? '<div class="practice-card-title">' + escapeHtmlPractice(card.title) + '</div>' : '') +
+        (card.desc ? '<div class="practice-card-body">' + escapeHtmlPractice(card.desc) + '</div>' : '') +
+        (card.imgSrc ? '<img class="practice-card-image" src="' + card.imgSrc + '" alt="Imagen asociada" />' : '') +
+        '<div class="practice-card-meta">Guardado: ' + new Date().toLocaleString() + '</div>' +
+      '</div>'
+    );
+  }).join('');
+  // Listeners para checkboxes
+  document.querySelectorAll('.practice-card-select').forEach(cb => {
+    cb.addEventListener('change', function() {
+      const idx = parseInt(this.getAttribute('data-idx'), 10);
+      practiceCards[idx].selected = this.checked;
+    });
+  });
+  // Guardar siempre el estado actualizado al renderizar
+  try {
+    localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(practiceCards));
+  } catch (e) {
+    console.warn('No se pudo guardar la card de práctica:', e);
+  }
+}
 /**
  * EXPORTER.JS
  * Módulo de exportación para ChargeLearn
  * Genera HTML interactivo con colores funcionales, JSON estructurado, y anti-copia
  */
 
+// API IMPORTS (Node opcional, navegador seguro)
+if (typeof apiConfig === 'undefined') {
+  var apiConfig = null;
+}
+let translationAPI = null;
+
+if (typeof require === 'function') {
+  try {
+    apiConfig = require('./api-config.js');
+  } catch (error) {
+    console.warn('⚠️ api-config.js no disponible en este entorno');
+  }
+
+  try {
+    translationAPI = require('./api-translation.js');
+  } catch (error) {
+    console.warn('⚠️ api-translation.js no disponible en este entorno');
+  }
+}
+
+let xlsx, fs, path;
+if (typeof require !== 'undefined') {
+  xlsx = require('xlsx'); // Asegúrate de que este módulo esté instalado
+  fs = require('fs');
+  path = require('path');
+} else {
+  console.warn('⚠️ Módulos Node.js no disponibles en este entorno');
+}
 
 (function() {
-// API IMPORTS (Node opcional, navegador seguro)
-let apiConfig = null;
-let translationAPI = null;
+  'use strict';
+
+  console.log('🔵 exporter.js cargando...');
+
+  const MYMEMORY_ENABLED = false;
+
+  async function fallbackTranslateText(text, langFrom, langTo) {
+    if (!text || !text.trim()) {
+      return '';
+    }
+
+    if (!MYMEMORY_ENABLED) {
+      console.warn('[MyMemory] Desactivado: no se realizara traduccion remota.');
+      return '';
+    }
+
+    try {
+      const url = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(text) + '&langpair=' + langFrom + '|' + langTo;
+      const response = await fetch(url);
+      if (!response.ok) {
+        throw new Error('Translation service unavailable (HTTP ' + response.status + ')');
+      }
+      const data = await response.json();
+      return (data && data.responseData && data.responseData.translatedText) || '';
+    } catch (error) {
+      console.warn('⚠️ Fallback de traducción falló:', error.message);
+      return '';
+    }
+  }
 
   // ============================================================
   // 0. FUNCIONES DE API (IMPORTADAS DE MÓDULOS EXTERNOS)
@@ -90,37 +289,9 @@ let translationAPI = null;
   // ============================================================
   // 1. FUNCIÓN PRINCIPAL DE EXPORTACIÓN
   // ============================================================
-
-
-
   window.exportContent = async function(options = {}) {
-    // Diagnóstico: mostrar cuántos items detecta el exportador
-    const contentDiag = getContentFromIndex();
-    const allEmpty = [
-      contentDiag.vocabulary.length,
-      contentDiag.phrasal_verbs.length,
-      contentDiag.modal_verbs.length,
-      contentDiag.verb_tenses.length,
-      contentDiag.grammar.length,
-      contentDiag.word_family.length,
-      Array.isArray(contentDiag.paragraph) ? contentDiag.paragraph.length : 0,
-      Array.isArray(contentDiag.conversation) ? contentDiag.conversation.length : 0
-    ].every(n => n === 0);
-    console.log("Diagnóstico exportación:");
-    console.log("Vocabulario:", contentDiag.vocabulary.length);
-    console.log("Phrasal Verbs:", contentDiag.phrasal_verbs.length);
-    console.log("Modales:", contentDiag.modal_verbs.length);
-    console.log("Tiempos Verbales:", contentDiag.verb_tenses.length);
-    console.log("Gramática:", contentDiag.grammar.length);
-    console.log("Word Family:", contentDiag.word_family.length);
-    console.log("Párrafo:", Array.isArray(contentDiag.paragraph) ? contentDiag.paragraph.length : 0);
-    console.log("Conversación:", Array.isArray(contentDiag.conversation) ? contentDiag.conversation.length : 0);
-    console.log("Resumen:", contentDiag.summary ? contentDiag.summary.length : 0);
-    if (allEmpty) {
-      alert("⚠ El exportador no detecta ningún contenido. Verifica que las cards estén en las listas visibles antes de exportar.");
-      console.warn("⚠ El exportador no detecta ningún contenido. Verifica que las cards estén en las listas visibles antes de exportar.");
-    }
     console.log("✅ exportContent llamado", options);
+    
     const theme = (document.getElementById("themeTitle")?.value || "").trim();
     const description = (document.getElementById("themeDescription")?.value || "").trim();
     const author = (document.getElementById("author")?.value || "").trim();
@@ -145,40 +316,62 @@ let translationAPI = null;
     }
 
     const formatType = options.formatType || document.getElementById("exportFormat")?.value || "html";
+
     console.log("Formato seleccionado:", formatType);
 
-    // (Eliminada la declaración duplicada de contentDiag y sus logs)
     if (formatType === "html") {
       await exportAsHTML({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail });
     } else if (formatType === "json") {
       exportAsJSON({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail });
     }
-  }
+
+    // Generar entregables después de exportar
+    // console.log("Generando entregables para clientes...");
+    // generateDeliverablesFromExcel(); // Función no implementada - comentada temporalmente
+  };
 
   // ============================================================
   // 2. EXPORTAR COMO HTML INTERACTIVO
   // ============================================================
   async function exportAsHTML({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail }) {
     console.log("========== INICIO EXPORTACIÓN ==========");
+
+    // Inyectar script para limpiar cache/localStorage/sessionStorage al abrir el archivo exportado
+    const clearCacheScript = `<script>
+      try {
+        localStorage.clear();
+        sessionStorage.clear();
+        if ('caches' in window) { caches.keys().then(keys => keys.forEach(k => caches.delete(k))); }
+        console.log('[INFO] Cache, localStorage y sessionStorage limpiados al cargar.');
+      } catch (e) { console.warn('No se pudo limpiar cache:', e); }
+    </script>`;
+    
     const now = new Date();
     const ddMmYyyy = `${String(now.getDate()).padStart(2, '0')}_${String(now.getMonth() + 1).padStart(2, '0')}_${now.getFullYear()}`;
-    const fileName = `contenido_${slugify(theme)}_${ddMmYyyy}.html`;
+    const hour = String(now.getHours()).padStart(2, '0');
+    const minute = String(now.getMinutes()).padStart(2, '0');
+    const fileName = `contenido_${slugify(theme)}_${ddMmYyyy}_${hour}${minute}.html`;
+
     console.log("📄 Nombre de archivo:", fileName);
+
     // Recopilar contenido desde index
     let content = getContentFromIndex();
     console.log("📋 Contenido recopilado. Resumen longitud:", content.summary ? content.summary.length : 0);
+
     // Eliminar traducción del resumen
     if (content.summary && content.summary.trim()) {
       console.log("🌍 Traducción del resumen deshabilitada.");
     }
+
     // Mostrar estado antes de generar HTML
     console.log("📊 ESTADO ANTES DE GENERAR HTML:");
     console.log("   summary_en:", content.summary_en ? `${content.summary_en.length} chars` : "(no existe)");
     console.log("   summary_en_interactive:", content.summary_en_interactive ? `${content.summary_en_interactive.length} chars` : "(no existe)");
+
     // Generar HTML
     try {
       console.log("🔧 Generando HTML interactivo...");
-      const html = generateInteractiveHTML({
+      let html = generateInteractiveHTML({
         theme,
         description,
         author,
@@ -189,21 +382,170 @@ let translationAPI = null;
         recipientEmail,
         generatedAt: now.toISOString()
       });
-      // Verificar si WebCrypto está disponible
+
+      // Inyectar el correo del destinatario como atributo y el script de limpieza de cache en <body> en un solo reemplazo
+      html = html.replace('<body>', `<body data-recipient-email="${recipientEmail}">`);
+      html = html.replace(/<body[^>]*>/, match => match + clearCacheScript + '<!-- cache clear injected -->');
+
+      // --- Encuesta: sección y botón flotante ---
+      const surveySectionHtml = '\n<section id="surveySection" class="survey-section" style="display:none; position:relative; z-index:1000; background:#fff; border:2px solid #0b5fff; border-radius:10px; margin:30px auto 20px auto; max-width:600px; box-shadow:0 4px 24px rgba(11,95,255,0.08); padding:24px;">' +
+        '<h2 style="margin-bottom: 0.5em;">Encuesta de Satisfacción</h2>' +
+        '<div style="margin-bottom:1em;font-size:1.05em;color:#0b5fff;max-width:520px;">La encuesta servirá para mejorar los contenidos e identificar cuándo es el momento para avisarte sobre contenido nuevo.</div>' +
+        `<style>
+        #surveySection .survey-btn {
+          font-size: 1.3em !important;
+          padding: 0.7em 2.2em !important;
+          border-radius: 8px !important;
+          margin-top: 1.2em !important;
+          background: linear-gradient(90deg,#0b5fff 60%,#3a7cff 100%) !important;
+          color: #fff !important;
+          box-shadow: 0 2px 8px rgba(11,95,255,0.10);
+          border: none !important;
+          font-weight: 600;
+          letter-spacing: 0.03em;
+          transition: background 0.2s, transform 0.2s;
+        }
+        #surveySection .survey-btn:active {
+          transform: scale(0.97);
+        }
+        @media (prefers-color-scheme: dark) {
+          #surveySection.survey-section {
+            background: #181c24 !important;
+            color: #f3f3f3 !important;
+            border-color: #3a7cff !important;
+            box-shadow: 0 4px 24px rgba(58,124,255,0.18);
+          }
+          #surveySection.survey-section input,
+          #surveySection.survey-section button {
+            background: #23283a !important;
+            color: #f3f3f3 !important;
+            border-color: #3a7cff !important;
+          }
+        }
+        #surveySection .stars span {
+          font-size: 2.2em !important;
+          cursor: pointer;
+          transition: color 0.2s;
+        }
+        #surveySection .stars span.active {
+          color: #ffb300 !important;
+          text-shadow: 0 0 6px #ffb30055;
+        }
+        #surveySection .stars span:hover {
+          color: #ffd966 !important;
+        }
+        #showSurveyBtn {
+          right: -12px !important;
+          bottom: -12px !important;
+          opacity: 0.7;
+        }
+        #showSurveyBtn:hover {
+          opacity: 1;
+        }
+        </style>` +
+        '<div style="margin-bottom: 1em;">' +
+        '<strong>Destinatario:</strong> <span id="surveyRecipient">' +
+        (recipientName ? String(recipientName).replace(/</g, '&lt;').replace(/"/g, '&quot;') : 'Sin destinatario') +
+        '</span><br>' +
+        '<strong>Correo de origen:</strong> <span id="surveySender">' +
+        (recipientEmail ? String(recipientEmail).replace(/</g, '&lt;').replace(/"/g, '&quot;') : 'Sin correo') +
+        '</span>' +
+        '</div>' +
+        '<div style="margin-bottom: 1em;">' +
+        '<div data-id="q1" class="stars" style="margin-bottom: 0.5em;">Como funcionó la activación del archivo:' +
+        '<span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>' +
+        '</div>' +
+        '<div data-id="q2" class="stars" style="margin-bottom: 0.5em;">Fue útil el contenido textual?' +
+        '<span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>' +
+        '</div>' +
+        '<div data-id="q3" class="stars" style="margin-bottom: 0.5em;">las Interacciones ayudaron a tu aprendizaje?' +
+        '<span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>' +
+        '</div>' +
+        '<div data-id="q4" class="stars" style="margin-bottom: 0.5em;">¿Califica el rendimiento del contenido?' +
+        '<span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>' +
+        '</div>' +
+        '</div>' +
+        '<div style="margin-bottom: 1em;">' +
+        '<strong>Puntuación total:</strong> <span id="totalScore">0.00</span> / 5.00' +
+        '</div>' +
+        '<div class="survey-auth-row">' +
+        '<input type="checkbox" id="authCheck" style="margin:0;" />' +
+        '<label for="authCheck" style="margin-left:0.4em; cursor:pointer;">Autorizo</label>' +
+        '</div>' +
+        '<button id="gmailBtn" disabled class="survey-btn">Se envia encuesta</button>' +
+        '</section>\n';
+
+      // Floating button HTML
+      const floatingBtnHtml = `<button id="showSurveyBtn" style="position:fixed;right:-12px;bottom:-12px;z-index:2000;background:#0b5fff;color:#fff;border:none;border-radius:50%;width:60px;height:60px;box-shadow:0 4px 16px rgba(11,95,255,0.18);font-size:2.1em;cursor:pointer;display:block;transition:background 0.2s;opacity:0.7;">📝</button>`;
+
+      // Survey JS (init, show/hide, ratings, Gmail, error feedback)
+        // Escapar valores para JS seguro
+        // Escapar valores para JS seguro (reforzado)
+        function escapeForJs(str) {
+          return String(str || '')
+            .replace(/\\/g, '\\\\')
+            .replace(/'/g, "\\'")
+            .replace(/\n/g, ' ')
+            .replace(/\r/g, ' ');
+        }
+        const safeAuthor = escapeForJs(author || 'ChargeLearn');
+        const safeTheme = escapeForJs(theme || '');
+        const safeRefIndex = JSON.stringify(content.refIndex || []);
+        const surveyScript = `<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n  var surveySection=document.getElementById('surveySection');\n  var showBtn=document.getElementById('showSurveyBtn');\n  if(showBtn&&surveySection){\n    showBtn.addEventListener('click',function(){\n      surveySection.style.display=surveySection.style.display==='none'?'block':'none';\n      if(surveySection.style.display==='block'){window.scrollTo({top:surveySection.offsetTop-40,behavior:'smooth'});}\n    });\n  }\n  var ratings={q1:0,q2:0,q3:0,q4:0};var weights={q1:0.2,q2:0.35,q3:0.25,q4:0.2};\n  function updateSurveyInfo(){\n    var recipient=document.getElementById('surveyRecipient');\n    var sender=document.getElementById('surveySender');\n    var name=document.getElementById('recipientName');\n    var email=document.getElementById('recipientEmail');\n    if(recipient&&name)recipient.textContent=name.value||'Sin destinatario';\n    if(sender&&email)sender.textContent=email.value||'Sin correo';\n  }\n  updateSurveyInfo();\n  var nameInput=document.getElementById('recipientName');\n  var emailInput=document.getElementById('recipientEmail');\n  if(nameInput)nameInput.addEventListener('input',updateSurveyInfo);\n  if(emailInput)emailInput.addEventListener('input',updateSurveyInfo);\n  Array.prototype.forEach.call(document.querySelectorAll('#surveySection .stars span'),function(star){\n    star.addEventListener('click',function(){\n      var container=this.parentElement;\n      var qId=container.getAttribute('data-id');\n      var value=parseInt(this.getAttribute('data-v'));\n      ratings[qId]=value;\n      Array.prototype.forEach.call(container.children,function(s){\n        s.textContent=parseInt(s.getAttribute('data-v'))<=value?'★':'☆';\n        s.classList.toggle('active',parseInt(s.getAttribute('data-v'))<=value);\n      });\n      calculateTotal();\n    });\n  });\n  function calculateTotal(){\n    var total=0;\n    for(var key in ratings){total+=ratings[key]*weights[key];}\n    var totalScore=document.getElementById('totalScore');\n    if(totalScore)totalScore.textContent=total.toFixed(2);\n  }\n  var check=document.getElementById('authCheck');\n  var btn=document.getElementById('gmailBtn');\n  if(check&&btn){\n    check.addEventListener('change',function(){\n      btn.disabled=!check.checked;\n      btn.style.cursor=check.checked?'pointer':'not-allowed';\n      btn.style.opacity=check.checked?'1':'0.6';\n    });\n    btn.addEventListener('click',function(){\n      var tema=document.getElementById('themeTitle')?document.getElementById('themeTitle').value:'Sin_Titulo';\n      var nivel=document.getElementById('level')?document.getElementById('level').value:'Sin_Nivel';\n      var total=document.getElementById('totalScore')?document.getElementById('totalScore').textContent:'0.00';\n      var author=document.getElementById('author')?document.getElementById('author').value:'Anonimo';\n      var email=document.getElementById('recipientEmail')?document.getElementById('recipientEmail').value:'Sin correo';\n      var subject='Calificación: '+tema;\n      var body='RESUMEN DE EVALUACIÓN\\n'+'Tema: '+tema+'\\n\\n'+'Nivel: '+nivel+'\\n\\n'+'★ 1. Activación (20%): '+ratings.q1+' estrellas\\n'+'★ 2. Contenido (35%): '+ratings.q2+' estrellas\\n'+'★ 3. Interacciones (25%): '+ratings.q3+' estrellas\\n'+'★ 4. Rendimiento (20%): '+ratings.q4+' estrellas\\n'+'\\nPUNTUACIÓN TOTAL: '+total+' / 5.0\\n'+'Autor: '+author+'\\n'+'Correo de origen: '+email+'\\n'+'Estudiante: '+(document.getElementById('recipientName')?document.getElementById('recipientName').value:'Sin nombre')+'\\n';\n      body=encodeURIComponent(body);\n      var emaildestino=email;\n      var gmailUrl='https://mail.google.com/mail/?view=cm&fs=1&to='+emaildestino+'&su='+encodeURIComponent(subject)+'&body='+body;\n      window.open(gmailUrl,'_blank');\n    });\n  }\n  // refIndex seguro\n  window.refIndex = ${safeRefIndex};\n});\n<\/script>`;
+
+      // Insert survey section and floating button after shortcuts-section, then footer below shortcuts-section
+      let shortcutsIdx = html.indexOf('<div class="section shortcuts-section"');
+      let shortcutsEnd = shortcutsIdx !== -1 ? html.indexOf('</div>', shortcutsIdx) + 6 : -1;
+      let footerIdx = html.indexOf('<footer');
+      let htmlWithSurvey = html;
+      const copyrightFooter = '\n<footer style="width:100%;text-align:center;padding:1em 0;background:#f4f4f4;font-size:0.85em;color:#888;">Archivo generado por ChargeLearn &copy; 2026</footer>\n';
+      if(shortcutsIdx!==-1 && shortcutsEnd!==-1){
+        // Insert survey after shortcuts-section, then footer, then floating button
+        htmlWithSurvey = html.slice(0,shortcutsEnd)
+          + '\n<!-- 🔓 INICIO BLOQUE NO ENCRIPTADO: ENCUESTA -->' + surveySectionHtml + '\n<!-- 🔓 FIN BLOQUE NO ENCRIPTADO: ENCUESTA -->'
+          + copyrightFooter
+          + '\n<!-- 🔓 INICIO BLOQUE NO ENCRIPTADO: BOTÓN ENCUESTA -->' + floatingBtnHtml + '\n<!-- 🔓 FIN BLOQUE NO ENCRIPTADO: BOTÓN ENCUESTA -->'
+          + html.slice(shortcutsEnd);
+        // Remove any previous footer if present
+        htmlWithSurvey = htmlWithSurvey.replace(/<footer[^>]*>.*?<\/footer>/s, '');
+      } else {
+        // Fallback: append at end
+        htmlWithSurvey = html + '\n<!-- 🔓 INICIO BLOQUE NO ENCRIPTADO: ENCUESTA -->' + surveySectionHtml + '\n<!-- 🔓 FIN BLOQUE NO ENCRIPTADO: ENCUESTA -->' + copyrightFooter + floatingBtnHtml;
+      }
+
+      // Insert surveyScript before </body>
+      const bodyCloseTag = '</body>';
+      const bodyCloseIndex = htmlWithSurvey.toLowerCase().lastIndexOf('</body>');
+      let htmlFinal = htmlWithSurvey;
+      if(bodyCloseIndex!==-1){
+        htmlFinal = htmlWithSurvey.slice(0,bodyCloseIndex) + surveyScript + bodyCloseTag + htmlWithSurvey.slice(bodyCloseIndex+bodyCloseTag.length);
+      } else {
+        htmlFinal = htmlWithSurvey + surveyScript;
+      }
+
+      // --- Encriptar solo el resto del contenido (como antes) ---
       const hasWebCrypto = window.crypto && window.crypto.subtle;
       let finalHtml;
+      // Separar la sección de práctica de escritura
+      const practiceSectionStart = htmlFinal.indexOf('<div class="section practice-section">');
+      const practiceSectionEnd = htmlFinal.indexOf('</div>', practiceSectionStart) + 6;
+      let practiceSectionHtml = '';
+      let htmlWithoutPractice = htmlFinal;
+      if (practiceSectionStart !== -1 && practiceSectionEnd !== -1) {
+        practiceSectionHtml = htmlFinal.substring(practiceSectionStart, practiceSectionEnd);
+        htmlWithoutPractice = htmlFinal.substring(0, practiceSectionStart) + htmlFinal.substring(practiceSectionEnd);
+      }
       if (hasWebCrypto) {
-        finalHtml = await buildEncryptedExportShell(html, recipientEmail);
-        console.log("✅ HTML generado. Longitud:", html.length);
-        console.log("🔐 HTML encriptado. Longitud:", finalHtml.length);
+        let encryptedHtml = await buildEncryptedExportShell(htmlWithoutPractice, recipientEmail);
+        finalHtml = practiceSectionHtml + encryptedHtml;
+        console.log("✅ HTML generado. Longitud:", htmlFinal.length);
+        console.log("🔐 HTML encriptado (excepto práctica de escritura). Longitud:", finalHtml.length);
       } else {
         console.warn("⚠️ WebCrypto no disponible. Generando HTML sin cifrar.");
-        finalHtml = html;
-        console.log("✅ HTML generado sin cifrar. Longitud:", html.length);
-        alert("⚠️ IMPORTANTE: Para usar el cifrado, abre esta aplicación desde:\nhttp://localhost:8080/index.html\n\nEl archivo se generará sin cifrar.");
+        finalHtml = htmlFinal;
+        console.log("✅ HTML generado sin cifrar. Longitud:", htmlFinal.length);
       }
-      console.log("   Verificando si contiene 'summary-en-content':", html.includes('summary-en-content') ? "SÍ" : "NO");
-      console.log("   Verificando si contiene traducción inglesa:", html.includes(content.summary_en_interactive) ? "SÍ" : "NO");
+
       // Descargar
       downloadFile(finalHtml, fileName, "text/html");
       console.log("📥 Descarga iniciada");
@@ -221,7 +563,9 @@ let translationAPI = null;
     const now = new Date();
     const ddMmYyyy = `${String(now.getDate()).padStart(2, '0')}_${String(now.getMonth() + 1).padStart(2, '0')}_${now.getFullYear()}`;
     const fileName = `contenido_${slugify(theme)}_${ddMmYyyy}.json`;
+
     const content = getContentFromIndex();
+
     const payload = {
       metadata: {
         theme,
@@ -233,10 +577,6 @@ let translationAPI = null;
         format: "json_estruturado"
       },
       color_guide: getColorGuideState(),
-      vocabulary: content.vocabulary,
-      phrasal_verbs: content.phrasal_verbs,
-      modal_verbs: content.modal_verbs,
-      verb_tenses: content.verb_tenses,
       grammar: content.grammar,
       word_family: content.word_family,
       section_titles: content.section_titles || {},
@@ -244,8 +584,23 @@ let translationAPI = null;
       conversation: content.conversation,
       summary: content.summary || ""
     };
+
     const jsonString = JSON.stringify(payload, null, 2);
     downloadFile(jsonString, fileName, "application/json");
+  }
+
+  // ============================================================
+  // 3. LIMPIAR ELEMENTOS DE EDICIÓN (BOTONES DE ELIMINAR)
+  // ============================================================
+  function cleanItemHTML(html) {
+    const tempDiv = document.createElement('div');
+    tempDiv.innerHTML = html;
+    
+    // Remover botones de eliminación
+    const deleteButtons = tempDiv.querySelectorAll('.delete-btn');
+    deleteButtons.forEach(btn => btn.remove());
+    
+    return tempDiv.innerHTML;
   }
 
   // ============================================================
@@ -278,8 +633,10 @@ let translationAPI = null;
     const extractSingleFromList = (listId) => {
       const container = document.getElementById(listId);
       if (!container) return { html: "", text: "" };
+
       const items = Array.from(container.querySelectorAll(".item"));
       if (items.length === 0) return { html: "", text: "" };
+
       const lastItem = items[items.length - 1];
       return {
         html: cleanItemHTML(lastItem.innerHTML),
@@ -288,8 +645,8 @@ let translationAPI = null;
     };
 
     return {
-      vocabulary: extractListItems("vocabList"),
-      phrasal_verbs: extractListItems("phraseList"),
+      vocabulary: extractListItems("vocabList"),      // Leer del DOM, no del array
+      phrasal_verbs: extractListItems("phraseList"),  // Leer del DOM, no del array
       modal_verbs: extractListItems("modalList"),
       verb_tenses: extractListItems("tenseList"),
       grammar: extractListItems("grammarList"),
@@ -301,10 +658,69 @@ let translationAPI = null;
       },
       paragraph: extractListItems("paragraphList"),
       conversation: extractListItems("conversationList"),
-      summary: (document.getElementById("summaryPreview")?.textContent || "").trim(),
-      summary_en: (document.getElementById("summaryEnPreview")?.textContent || "").trim(),
-      summary_en_interactive: (document.getElementById("summaryEnInteractivePreview")?.textContent || "").trim()
+      summary: (document.getElementById("summaryPreview")?.textContent || "").trim()
     };
+  }
+
+  // ============================================================
+  // 5. CREAR ÍNDICE DE REFERENCIAS CON DATA ATTRIBUTES
+  // ============================================================
+  function createRefIndex(content) {
+    const refIndex = [];
+    let refId = 0;
+
+    // Procesar Vocabulario
+    if (content.vocabulary && Array.isArray(content.vocabulary)) {
+      content.vocabulary.forEach(item => {
+        const text = (item.text || item || '').toString().trim();
+        if (text) {
+          refIndex.push({
+            id: `ref-${refId++}`,
+            term: text.split(/[\s,;]+/)[0],
+            text: text,
+            definition: item.definition || item.description || '',
+            example: item.example || item.example_sentence || '',
+            type: 'vocab'
+          });
+        }
+      });
+    }
+
+    // Procesar Phrasal Verbs
+    if (content.phrasal_verbs && Array.isArray(content.phrasal_verbs)) {
+      content.phrasal_verbs.forEach(item => {
+        const text = (item.text || item || '').toString().trim();
+        if (text) {
+          refIndex.push({
+            id: `ref-${refId++}`,
+            term: text.split(/[\s,;]+/)[0],
+            text: text,
+            definition: item.definition || item.description || '',
+            example: item.example || item.example_sentence || '',
+            type: 'phrasal'
+          });
+        }
+      });
+    }
+
+    // Procesar Gramática
+    if (content.grammar && Array.isArray(content.grammar)) {
+      content.grammar.forEach(item => {
+        const text = (item.text || item || '').toString().trim();
+        if (text) {
+          refIndex.push({
+            id: `ref-${refId++}`,
+            term: text.split(/[\s,;]+/)[0],
+            text: text,
+            definition: item.definition || item.description || '',
+            example: item.example || item.example_sentence || '',
+            type: 'grammar'
+          });
+        }
+      });
+    }
+
+    return refIndex;
   }
 
   // ============================================================
@@ -393,16 +809,42 @@ let translationAPI = null;
     // Función recursiva para procesar nodos de texto
     function processNode(node) {
       if (node.nodeType === Node.TEXT_NODE) {
-        const text = node.textContent.trim();
+        let text = node.textContent;
+        // Solo marcar para pronunciación si es inglés (sin acentos ni caracteres no-ASCII)
+        // Además, marcar la letra 'I' (yo en inglés) solo si está sola o rodeada de espacios/puntuación
         if (text && text.length > 0) {
-          // Solo procesar si contiene letras (inglés)
-          if (/[a-zA-Z]/.test(text)) {
+          // Marcar frases/palabras en inglés
+          if (/^[a-zA-Z0-9 ,.'"!?;:()\-]+$/.test(text) && text.trim().length > 1) {
             const span = document.createElement('span');
             span.className = 'pronounce-text';
-            span.setAttribute('data-speak', node.textContent);
-            span.textContent = node.textContent;
-            span.title = '🔊 Click para escuchar pronunciación';
+            span.setAttribute('data-speak', text);
+            span.textContent = text;
+            span.title = '🔊';
             node.parentNode.replaceChild(span, node);
+            return;
+          }
+          // Marcar la letra 'I' como pronuncible solo si es la palabra sola (no parte de otra palabra)
+          // Usar regex para encontrar ' I ' o al inicio/fin de frase
+          const iRegex = /(^|[\s"'\(\[\{\-])I([\s\.,!?:;\)\]\}\-]|$)/g;
+          let replaced = false;
+          if (iRegex.test(text)) {
+            // Fragmentar el texto y envolver solo la 'I' válida
+            const parts = text.split(/(\bI\b)/);
+            const frag = document.createDocumentFragment();
+            parts.forEach(part => {
+              if (part === 'I') {
+                const span = document.createElement('span');
+                span.className = 'pronounce-text';
+                span.setAttribute('data-speak', 'I');
+                span.textContent = 'I';
+                span.title = '🔊';
+                frag.appendChild(span);
+                replaced = true;
+              } else if (part) {
+                frag.appendChild(document.createTextNode(part));
+              }
+            });
+            if (replaced) node.parentNode.replaceChild(frag, node);
           }
         }
       } else if (node.nodeType === Node.ELEMENT_NODE) {
@@ -476,7 +918,7 @@ let translationAPI = null;
             span.className = 'pronounce-text';
             span.setAttribute('data-speak', text);
             span.textContent = text;
-            span.title = '🔊 Click para escuchar: ${text}';
+            span.title = '🔊';
             textNode.parentNode.replaceChild(span, textNode);
           }
         });
@@ -495,26 +937,15 @@ let translationAPI = null;
       return '';
     }
 
-    // Escapar HTML primero
-    let processedSummary = escapeHtml(summaryText);
-    
-    // Crear un mapa de vocabulario de referencia para tooltips
-    const vocabMap = {};
-    if (refIndex && refIndex.length > 0) {
-      refIndex.forEach(ref => {
-        if (ref.term) {
-          vocabMap[ref.term.toLowerCase()] = {
-            id: ref.id,
-            text: ref.text
-          };
-        }
-      });
-    }
 
-    // Patrón para detectar palabras en inglés (evitar palabras en español del resumen)
-    // Buscar palabras que típicamente aparecen en contextos de ejemplos
-    const englishWordPattern = /\b([a-zA-Z]{2,}(?:\s+[a-z]{2,}){0,2})\b/g;
-    
+
+    // Escapar HTML primero y procesar con DOM temporal para evitar marcas erróneas
+    let processedSummary = escapeHtml(summaryText).replace(/&quot;/g, '"');
+    // Usar un div temporal para procesar solo nodos de texto
+    const tempDiv = document.createElement('div');
+    tempDiv.innerHTML = processedSummary;
+
+    // Utilidades para idioma
     // Lista de palabras comunes en español para excluir
     const spanishWords = new Set([
       'el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas',
@@ -529,49 +960,22 @@ let translationAPI = null;
       'expresar', 'eventos', 'pasado', 'presente', 'futuro', 'texto'
     ]);
 
-    // Buscar y marcar solo las palabras que aparecen después de ciertos marcadores
-    // como "Por ejemplo:", "destacan:", dentro de comillas, etc.
-    const exampleMarkers = [
-      /Por ejemplo[:\s]+([^\.]+)/gi,
-      /destacan[:\s]+([^\.]+)/gi,
-      /[""]([^""]+)[""]/g,
-      /Entre ellas[:\s]+([^\.]+)/gi,
-      /\(([^)]+)\)/g
-    ];
+    const isEnglish = (text) => {
+      // No debe tener caracteres españoles
+      if (/[áéíóúñüàèìòùâêîôûãõç]/i.test(text)) return false;
+      // No debe ser palabra común en español
+      if (spanishWords.has(text.trim().toLowerCase())) return false;
+      // Solo letras y signos válidos
+      return /^[a-zA-Z0-9 ,.'"!?;:()\-]+$/.test(text);
+    };
+    const isSpanish = (text) => {
+      return /[áéíóúñüàèìòùâêîôûãõç]/i.test(text) || spanishWords.has(text.trim().toLowerCase());
+    };
 
-    exampleMarkers.forEach(marker => {
-      processedSummary = processedSummary.replace(marker, (match, capturedText) => {
-        if (!capturedText) return match;
-        
-        // Procesar las palabras capturadas
-        let processedText = capturedText;
-        processedText = processedText.replace(englishWordPattern, (word) => {
-          const lowerWord = word.toLowerCase().trim();
-          
-          // Excluir palabras en español
-          if (spanishWords.has(lowerWord) || /^[0-9]+$/.test(word)) {
-            return word;
-          }
-          
-          // Verificar si tiene caracteres válidos en inglés
-          if (!/^[a-zA-Z\s-]+$/.test(word)) {
-            return word;
-          }
-          
-          // Si está en el vocabulario, agregar referencia
-          if (vocabMap[lowerWord]) {
-            const refInfo = vocabMap[lowerWord];
-            return `<span class="ref-link pronounce-text" data-ref-id="${refInfo.id}" data-speak="${word}" title="🔊 ${word} | Click para más info">${word}</span>`;
-          }
-          
-          // Si no, solo agregar pronunciación
-          return `<span class="pronounce-text" data-speak="${word}" title="🔊 Click para escuchar: ${word}">${word}</span>`;
-        });
-        
-        return match.replace(capturedText, processedText);
-      });
+    // Marcar SOLO palabras o frases entre comillas dobles, en inglés, con span pronunciable
+    processedSummary = processedSummary.replace(/"([^"]{2,})"/g, (match, phrase) => {
+      return '<span class="pronounce-text" data-speak="' + phrase + '" title="🔊 ' + phrase + '">"' + phrase + '"</span>';
     });
-
     return processedSummary;
   }
 
@@ -594,7 +998,111 @@ let translationAPI = null;
   // ============================================================
   // 6. GENERAR HTML INTERACTIVO
   // ============================================================
-  function generateInteractiveHTML({ theme, description, author, level, content, recipientName, recipientEmail, generatedAt }) {
+  function generateInteractiveHTML({ theme, description, author, level, deliveryNumber, content, recipientName, recipientEmail, generatedAt }) {
+        // --- UTILIDAD: Descargar archivo JSON ---
+        function downloadJSON(data, filename) {
+          const blob = new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'});
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          setTimeout(() => {
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+          }, 100);
+        }
+
+        // --- Cards de práctica: sistema clásico ---
+        window.practiceCards = window.practiceCards || [];
+        function renderPracticeCards() {
+          const cardsContainer = document.getElementById('practiceCards');
+          if (!cardsContainer) return;
+          if (window.practiceCards.length === 0) {
+            cardsContainer.innerHTML = '<div class="practice-empty">No hay textos guardados.</div>';
+            return;
+          }
+          cardsContainer.innerHTML = window.practiceCards.map(function(card, idx) {
+            return (
+              '<div class="practice-card">' +
+                (card.title ? '<div class="practice-card-title">' + escapeHtmlPractice(card.title) + '</div>' : '') +
+                (card.desc ? '<div class="practice-card-body">' + escapeHtmlPractice(card.desc) + '</div>' : '') +
+                (card.imgSrc ? '<img class="practice-card-image" src="' + card.imgSrc + '" alt="Imagen asociada" />' : '') +
+                '<div class="practice-card-meta">Guardado: ' + new Date().toLocaleString() + '</div>' +
+              '</div>'
+            );
+          }).join('');
+          try {
+            localStorage.setItem('practiceCardsData', JSON.stringify(window.practiceCards));
+          } catch (e) {
+            console.warn('No se pudo guardar la card de práctica:', e);
+          }
+        }
+
+        // Listeners para exportar/importar (DOMContentLoaded para robustez)
+        document.addEventListener('DOMContentLoaded', function() {
+          // Cargar cards persistentes al iniciar
+          try {
+            const stored = localStorage.getItem('practiceCardsData');
+            if (stored) {
+              const parsed = JSON.parse(stored);
+              if (Array.isArray(parsed)) {
+                window.practiceCards = parsed;
+              }
+            }
+          } catch (e) {
+            console.warn('No se pudo cargar cards de práctica persistentes:', e);
+          }
+          renderPracticeCards();
+
+          const exportAllBtn = document.getElementById('exportAllPracticeCardsBtn');
+          if (exportAllBtn) {
+            exportAllBtn.addEventListener('click', function() {
+              try {
+                const tema = document.getElementById('practiceTitle')?.value.trim() || 'practica';
+                downloadJSON(window.practiceCards, `cards_practica_${tema}.json`);
+              } catch (err) {
+                alert('Error al exportar cards: ' + err.message);
+              }
+            });
+          }
+          const importBtn = document.getElementById('importPracticeCardsBtn');
+          const importInput = document.getElementById('importPracticeCardsInput');
+          if (importBtn && importInput) {
+            importBtn.addEventListener('click', function() {
+              try {
+                importInput.click();
+              } catch (err) {
+                alert('Error al abrir el selector de archivos: ' + err.message);
+              }
+            });
+            importInput.addEventListener('change', function(e) {
+              try {
+                const file = e.target.files[0];
+                if (!file) return;
+                const reader = new FileReader();
+                reader.onload = function(ev) {
+                  try {
+                    const imported = JSON.parse(ev.target.result);
+                    if (Array.isArray(imported)) {
+                      window.practiceCards = window.practiceCards.concat(imported);
+                      renderPracticeCards();
+                      alert('Cards importadas correctamente.');
+                    } else {
+                      alert('El archivo no contiene un arreglo de cards.');
+                    }
+                  } catch (err) {
+                    alert('Error al importar: ' + err.message);
+                  }
+                };
+                reader.readAsText(file);
+              } catch (err) {
+                alert('Error al leer el archivo: ' + err.message);
+              }
+            });
+          }
+        });
     console.log('🔧 GENERANDO HTML INTERACTIVO');
     console.log('   summary_en_interactive recibido:', content.summary_en_interactive ? `${content.summary_en_interactive.length} chars` : '(no existe)');
     console.log('   summary_en recibido:', content.summary_en ? `${content.summary_en.length} chars` : '(no existe)');
@@ -611,6 +1119,7 @@ let translationAPI = null;
     
     const colorGuide = getColorGuideState();
     const resolvedDescription = (description || document.getElementById("themeDescription")?.value || "").toString().trim();
+    const safeDeliveryNumber = String(deliveryNumber || "").trim();
     
     // Crear índice de referencias
     const refIndex = createRefIndex(content);
@@ -700,6 +1209,62 @@ let translationAPI = null;
       width: 18px;
       height: 18px;
       position: relative;
+      vertical-align: middle;
+      cursor: pointer;
+      margin-right: 8px;
+      flex: 0 0 18px;
+    }
+    .color-check input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin: 0;
+      position: absolute;
+      inset: 0;
+      cursor: pointer;
+      z-index: 2;
+      accent-color: transparent;
+      opacity: 1;
+      appearance: none;
+      -webkit-appearance: none;
+      background: #ffffff;
+      border: 1.8px solid #9aa4b2;
+      border-radius: 4px;
+    }
+    .color-check .checkmark {
+      display: none;
+      position: absolute;
+      left: 5px;
+      top: 2px;
+      width: 5px;
+      height: 10px;
+      border-style: solid;
+      border-width: 0 2px 2px 0;
+      border-color: #ffffff;
+      transform: rotate(45deg);
+      z-index: 3;
+      pointer-events: none;
+    }
+    .color-check input[type="checkbox"]:checked + .checkmark {
+      display: block;
+    }
+    .color-check.noun input[type="checkbox"]:checked { background: ${colorMap.noun.bg}; border-color: ${colorMap.noun.bg}; }
+    .color-check.noun .checkmark { border-color: ${colorMap.noun.text}; }
+    .color-check.verb input[type="checkbox"]:checked { background: ${colorMap.verb.bg}; border-color: ${colorMap.verb.bg}; }
+    .color-check.verb .checkmark { border-color: ${colorMap.verb.text}; }
+    .color-check.adjective input[type="checkbox"]:checked { background: ${colorMap.adjective.bg}; border-color: ${colorMap.adjective.bg}; }
+    .color-check.adjective .checkmark { border-color: ${colorMap.adjective.text}; }
+    .color-check.adverb input[type="checkbox"]:checked { background: ${colorMap.adverb.bg}; border-color: ${colorMap.adverb.bg}; }
+    .color-check.adverb .checkmark { border-color: ${colorMap.adverb.text}; }
+    .color-check.pronoun input[type="checkbox"]:checked { background: ${colorMap.pronoun.bg}; border-color: ${colorMap.pronoun.bg}; }
+    .color-check.pronoun .checkmark { border-color: ${colorMap.pronoun.text}; }
+    .color-check.preposition input[type="checkbox"]:checked { background: ${colorMap.preposition.bg}; border-color: ${colorMap.preposition.bg}; }
+    .color-check.preposition .checkmark { border-color: ${colorMap.preposition.text}; }
+    .color-check.phrasal input[type="checkbox"]:checked { background: ${colorMap.phrasal.bg}; border-color: ${colorMap.phrasal.bg}; }
+    .color-check.phrasal .checkmark { border-color: ${colorMap.phrasal.text}; }
+    .color-check.modal input[type="checkbox"]:checked { background: ${colorMap.modal.bg}; border-color: ${colorMap.modal.bg}; }
+    .color-check.modal .checkmark { border-color: ${colorMap.modal.text}; }
+    .color-check.interrogative input[type="checkbox"]:checked { background: ${colorMap.interrogative.bg}; border-color: ${colorMap.interrogative.bg}; }
+    .color-check.interrogative .checkmark { border-color: ${colorMap.interrogative.text}; }
     .color-check.quantifier input[type="checkbox"]:checked { background: ${colorMap.quantifier.bg}; border-color: ${colorMap.quantifier.bg}; }
     .color-check.quantifier .checkmark { border-color: ${colorMap.quantifier.text}; }
     .color-check.demonstrative input[type="checkbox"]:checked { background: ${colorMap.demonstrative.bg}; border-color: ${colorMap.demonstrative.bg}; }
@@ -724,6 +1289,357 @@ let translationAPI = null;
       background: transparent;
       border-radius: 4px;
       padding: 2px 2px 2px 0;
+      color: #111;
+      font-weight: 500;
+      box-shadow: none;
+      letter-spacing: 0.01em;
+      text-shadow: none;
+    }
+    `;
+
+    const recommendationsText = buildRecommendations(theme, level);
+
+    const html = `<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>${escapeHtml(theme)} - English Content</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      color: #333;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .theme-description {
+      background: #f0f4ff;
+      border-left: 4px solid #0b5fff;
+      padding: 15px 20px;
+      margin: 15px 0;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      color: #333;
+      line-height: 1.5;
+    }
+
+
+
+    .header {
+      background: linear-gradient(135deg, #0b5fff 0%, #0046cc 100%);
+      color: white;
+      padding: 0;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .header .meta {
+      font-size: 0.95rem;
+      opacity: 0.9;
+      padding: 0 30px 20px 30px;
+      color: #333;
+    }
+
+    body.dark-mode .header .meta {
+      color: #f0f6fc;
+      opacity: 1;
+    }
+
+    body.dark-mode .header .meta strong {
+      color: #79c0ff;
+    }
+
+    .svg-strip {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ticker-container {
+      position: relative;
+    }
+
+    #themeModeToggle {
+      position: absolute;
+      top: 3px;
+      right: 15px;
+      z-index: 100;
+      transform: translateY(calc(35% + 30px));
+    }
+
+    .ticker-wrap {
+      background: rgba(255,255,255,0.9);
+      border-top: 1px solid rgba(11, 95, 255, 0.2);
+      border-bottom: 1px solid rgba(11, 95, 255, 0.2);
+      height: 34px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .ticker-wrap::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 200px;
+      height: 100%;
+      background: radial-gradient(ellipse at center, rgba(11, 95, 255, 0.15) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .ticker-track {
+      display: inline-flex;
+      align-items: center;
+      gap: 22px;
+      white-space: nowrap;
+      will-change: transform;
+      animation: tickerMove 30s linear infinite;
+      padding-left: 100%;
+    }
+
+    .ticker-word {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #0b5fff;
+      letter-spacing: 0.01em;
+      opacity: 0.95;
+      transition: all 0.3s ease;
+      position: relative;
+      z-index: 2;
+    }
+
+    .ticker-sep {
+      color: #7fa9ff;
+      font-weight: 700;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .content {
+      padding: 40px 40px;
+      user-select: none;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+    }
+
+    .description-text {
+      text-align: left;
+      font-size: 1.05rem;
+      color: #2c3e50;
+      margin: 20px 0 25px 0;
+      padding: 16px 20px;
+      background: linear-gradient(135deg, rgba(11, 95, 255, 0.04), rgba(11, 95, 255, 0.02));
+      border-left: 4px solid #0b5fff;
+      line-height: 1.7;
+      border-radius: 4px;
+      font-weight: 400;
+    }
+
+    .description-text .desc-label {
+      font-weight: 600;
+      color: #0b5fff;
+      font-size: 1.1rem;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    body.dark-mode .description-text {
+      color: #f0f6fc;
+      background: linear-gradient(135deg, rgba(121, 192, 255, 0.08), rgba(121, 192, 255, 0.04));
+      border-left-color: #58a6ff;
+    }
+
+    body.dark-mode .description-text .desc-label {
+      color: #58a6ff;
+    }
+
+    .section {
+      margin-bottom: 50px;
+    }
+
+    .section h2 {
+      color: #0b5fff;
+      border-bottom: 3px solid #0b5fff;
+      padding-bottom: 12px;
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+    }
+
+    #colorGuideBar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 10px 20px 6px 20px;
+      margin: 0 0 10px 0;
+      overflow-x: auto;
+      border-bottom: 1.5px solid #e0e6f0;
+      position: sticky;
+      top: 0;
+      background: white;
+      z-index: 999;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      white-space: normal;
+    }
+
+    #colorGuideBar .legend-item {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-start;
+      flex-direction: row;
+      gap: 6px;
+      margin-bottom: 0;
+      padding: 0;
+      white-space: nowrap;
+      font-size: 0.95rem;
+      color: #333;
+      text-align: left;
+    }
+
+    .legend-item input[type="checkbox"] {
+      margin-left: 0;
+      margin-right: 7px;
+      width: 16px;
+      height: 16px;
+      accent-color: transparent;
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+      cursor: pointer;
+      appearance: none;
+      -webkit-appearance: none;
+      outline: none;
+      display: inline-block;
+      vertical-align: middle;
+      position: relative;
+    }
+
+    .token {
+      display: inline-block;
+      padding: 1px 5px;
+      border-radius: 2px;
+      margin: 0 1px;
+      font-weight: 500;
+      cursor: help;
+      transition: opacity 0.3s;
+    }
+
+    .token.hidden {
+      opacity: 1 !important;
+      background-color: transparent !important;
+      color: inherit !important;
+    }
+
+    ${cssTokens}
+    ${colorGuideCss}
+
+    .item {
+      background: #f5f5f5;
+      border-left: 4px solid #0b5fff;
+      padding: 15px;
+      margin: 12px 0;
+      border-radius: 4px;
+      word-break: break-word;
+      position: relative;
+      transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+      cursor: pointer;
+    }
+
+    .item:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 14px 28px rgba(0,0,0,0.15), 0 10px 10px rgba(0,0,0,0.12);
+      z-index: 10;
+    }
+
+    .item.item-active {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 14px 28px rgba(0,0,0,0.15), 0 10px 10px rgba(0,0,0,0.12);
+      z-index: 10;
+    }
+
+    .item-close-btn {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      width: 28px;
+      height: 28px;
+      background: #ff4444;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 20;
+    }
+
+    .item:hover .item-close-btn,
+    .item.item-active .item-close-btn {
+      opacity: 1;
+    }
+
+    .item-close-btn:hover {
+      transform: scale(1.1);
+      background: #cc0000;
+    }
+
+    @media (max-width: 768px) {
+      .item-close-btn {
+        width: 24px;
+        height: 24px;
+        font-size: 14px;
+        top: 6px;
+        right: 6px;
+      }
+
+      /* Mostrar botón X siempre en móviles (touch devices) */
+      .item .item-close-btn {
+        opacity: 0.7;
+      }
+
+      .item.item-active .item-close-btn {
+        opacity: 1;
+      }
+    }
+
     .wf-item {
       display: grid;
       grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
@@ -838,67 +1754,99 @@ let translationAPI = null;
 
     /* Estilos para Práctica de Escritura */
     .practice-section {
-      background: linear-gradient(135deg, #e3f2fd, #bbdefb);
-      border: 2px solid #2196f3;
+      background: linear-gradient(140deg, #eef7ff 0%, #d9ecff 100%);
+      border: 1px solid #a7d0fb;
       padding: 24px;
-      border-radius: 8px;
+      border-radius: 14px;
       margin: 30px 0;
     }
 
     .practice-title {
-      color: #1976d2;
-      margin-bottom: 12px;
+      color: #0d47a1;
+      margin-bottom: 14px;
       font-size: 1.4rem;
     }
 
+    .practice-layout {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .practice-panel {
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid #cbe5ff;
+      border-radius: 12px;
+      padding: 14px;
+    }
+
     .practice-subtitle {
-      color: #4a5568;
-      margin-bottom: 12px;
+      color: #2f4b66;
+      margin-bottom: 10px;
       font-weight: 500;
       padding: 8px 10px;
-      border-radius: 6px;
-      background: rgba(255, 255, 255, 0.55);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.8);
       border-left: 3px solid #64b5f6;
     }
 
-    .practice-textarea {
+    .practice-input,
+    .practice-textarea,
+    .practice-file {
       width: 100%;
-      height: 120px;
-      padding: 12px;
+      padding: 11px 12px;
       border: 1px solid #90caf9;
       border-radius: 8px;
       font-family: inherit;
       font-size: 0.95rem;
-      resize: vertical;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       background: #ffffff;
-      color: #333;
+      color: #1f2937;
       transition: border-color 0.2s, box-shadow 0.2s;
+      box-sizing: border-box;
     }
 
-    .practice-textarea:focus {
+    .practice-textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    .practice-input:focus,
+    .practice-textarea:focus,
+    .practice-file:focus {
       outline: none;
       border-color: #1976d2;
-      box-shadow: 0 0 8px rgba(25, 118, 210, 0.2);
+      box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.15);
+    }
+
+    .practice-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 2px;
     }
 
     .practice-btn {
       background: linear-gradient(135deg, #1976d2, #1565c0);
       color: white;
       border: none;
-      padding: 12px 24px;
-      border-radius: 6px;
-      font-size: 0.95rem;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 0.92rem;
       font-weight: 600;
       cursor: pointer;
       transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
       display: inline-block;
     }
 
+    .practice-btn.secondary {
+      background: linear-gradient(135deg, #0f766e, #115e59);
+    }
+
     .practice-btn:hover {
-      background: linear-gradient(135deg, #1565c0, #1565c0);
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(25, 118, 210, 0.3);
+      transform: translateY(-1px);
+      box-shadow: 0 3px 10px rgba(25, 118, 210, 0.25);
     }
 
     .practice-btn:active {
@@ -911,16 +1859,116 @@ let translationAPI = null;
       transform: none;
     }
 
+    .practice-image-preview {
+      width: 100%;
+      min-height: 180px;
+      border: 1px dashed #90caf9;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #f6fbff;
+      color: #5f7a94;
+      font-size: 0.9rem;
+      text-align: center;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+
+    .practice-image-preview img {
+      width: 100%;
+      max-height: 260px;
+      object-fit: contain;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .practice-image-tips {
+      margin-top: 8px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #d6e7fb;
+      background: #f8fbff;
+      color: #365778;
+      font-size: 0.86rem;
+      line-height: 1.35;
+    }
+
     .practice-results {
-      margin-top: 16px;
-      padding: 16px;
-      border-radius: 6px;
+      margin-top: 12px;
+      padding: 14px;
+      border-radius: 8px;
       display: none;
-      animation: slideIn 0.3s ease;
+      animation: slideIn 0.25s ease;
+      font-size: 0.94rem;
     }
 
     .practice-results.show {
       display: block;
+    }
+
+    .practice-cards-wrap {
+      margin-top: 18px;
+    }
+
+    .practice-cards-title {
+      font-size: 1.05rem;
+      color: #0f3e74;
+      margin: 0 0 10px 0;
+    }
+
+    .practice-cards {
+      display: grid;
+      gap: 12px;
+    }
+
+    .practice-empty {
+      border: 1px dashed #9ec8f4;
+      border-radius: 10px;
+      padding: 14px;
+      color: #4d6b86;
+      background: #f6fbff;
+      font-size: 0.93rem;
+    }
+
+    .practice-card {
+      background: #ffffff;
+      border: 1px solid #d8e6f4;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(16, 42, 67, 0.08);
+      padding: 14px;
+    }
+
+    .practice-card-title {
+      margin: 0 0 6px 0;
+      font-size: 1rem;
+      color: #143b63;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .practice-card-body {
+      margin: 0;
+      color: #1f2937;
+      white-space: pre-wrap;
+      line-height: 1.5;
+    }
+
+    .practice-card-image {
+      margin-top: 10px;
+      width: 100%;
+      max-height: 280px;
+      object-fit: contain;
+      background: #ffffff;
+      border-radius: 10px;
+      border: 1px solid #dbe9f7;
+    }
+
+    .practice-card-meta {
+      margin-top: 8px;
+      font-size: 0.8rem;
+      color: #6b7280;
     }
 
     .practice-results.success {
@@ -966,39 +2014,90 @@ let translationAPI = null;
     }
 
     body.dark-mode .practice-section {
-      background: linear-gradient(135deg, #0d47a1, #0a3d91);
-      border-color: #42a5f5;
+      background: linear-gradient(140deg, #0b2d4d 0%, #0b2a44 100%);
+      border-color: #2f5f8a;
     }
 
     body.dark-mode .practice-title {
-      color: #64b5f6;
+      color: #bfe1ff;
+    }
+
+    body.dark-mode .practice-panel {
+      background: rgba(11, 25, 42, 0.86);
+      border-color: #2e4f72;
     }
 
     body.dark-mode .practice-subtitle {
-      color: #eaf4ff;
-      font-weight: 600;
-      background: rgba(7, 20, 45, 0.72);
-      border-left-color: #9dd4ff;
-      box-shadow: 0 0 0 1px rgba(157, 212, 255, 0.22);
+      color: #d6ebff;
+      background: rgba(19, 45, 74, 0.7);
+      border-left-color: #7dc3ff;
     }
 
-    body.dark-mode .practice-textarea {
-      background: #1e1e1e;
-      color: #e0e0e0;
-      border-color: #42a5f5;
+    body.dark-mode .practice-input,
+    body.dark-mode .practice-textarea,
+    body.dark-mode .practice-file {
+      background: #0c1726;
+      color: #e6f2ff;
+      border-color: #336792;
     }
 
-    body.dark-mode .practice-textarea:focus {
-      border-color: #64b5f6;
-      box-shadow: 0 0 8px rgba(100, 181, 246, 0.3);
+    body.dark-mode .practice-image-tips {
+      border-color: #31577d;
+      background: #12243a;
+      color: #c7e3ff;
+    }
+
+    body.dark-mode .practice-input:focus,
+    body.dark-mode .practice-textarea:focus,
+    body.dark-mode .practice-file:focus {
+      border-color: #66b3ff;
+      box-shadow: 0 0 0 3px rgba(102, 179, 255, 0.22);
     }
 
     body.dark-mode .practice-btn {
-      background: linear-gradient(135deg, #42a5f5, #2196f3);
+      background: linear-gradient(135deg, #2b7fcc, #266eb0);
     }
 
-    body.dark-mode .practice-btn:hover {
-      background: linear-gradient(135deg, #2196f3, #1976d2);
+    body.dark-mode .practice-btn.secondary {
+      background: linear-gradient(135deg, #0f766e, #0b5d57);
+    }
+
+    body.dark-mode .practice-image-preview {
+      background: #0f1f34;
+      border-color: #32638f;
+      color: #b7d9fa;
+    }
+
+    body.dark-mode .practice-cards-title {
+      color: #cde8ff;
+    }
+
+    body.dark-mode .practice-empty {
+      background: #11253c;
+      border-color: #32638f;
+      color: #b7d9fa;
+    }
+
+    body.dark-mode .practice-card {
+      background: #0f1f34;
+      border-color: #315a82;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.34);
+    }
+
+    body.dark-mode .practice-card-title {
+      color: #d8ebff;
+    }
+
+    body.dark-mode .practice-card-body {
+      color: #d3e8ff;
+    }
+
+    body.dark-mode .practice-card-image {
+      border-color: #315a82;
+    }
+
+    body.dark-mode .practice-card-meta {
+      color: #9ec3e6;
     }
 
     body.dark-mode .practice-results.success {
@@ -1015,6 +2114,12 @@ let translationAPI = null;
 
     body.dark-mode .practice-error-item {
       background: rgba(0, 0, 0, 0.3);
+    }
+
+    @media (max-width: 920px) {
+      .practice-layout {
+        grid-template-columns: 1fr;
+      }
     }
 
     .recommendations {
@@ -1306,10 +2411,7 @@ let translationAPI = null;
 
     .pronunciation-speed-control-inline {
       background: rgba(255, 255, 255, 0.95);
-      border: 1px solid #d7deeb;
-      border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-      padding: 8px 12px;
+      border: 1px solid #d
       min-width: 220px;
       display: flex;
       flex-direction: column;
@@ -1486,7 +2588,7 @@ let translationAPI = null;
     body.dark-mode .summary-content {
       background: rgba(22, 27, 34, 0.9);
       color: #c9d1d9;
-      border-left-color: #58a6ff
+      border-left-color: #58a6ff;
     }
 
     body.dark-mode .summary-tip {
@@ -1827,6 +2929,7 @@ let translationAPI = null;
         <span>Tema: <strong>${escapeHtml(theme)}</strong></span> |
         ${author ? `<span>Autor: <strong>${escapeHtml(author)}</strong></span> |` : ''}
         <span>Nivel: <strong>${escapeHtml(level)}</strong></span> | 
+        ${safeDeliveryNumber ? `<span>Entrega: <strong>${escapeHtml(safeDeliveryNumber)}</strong></span> |` : ''}
         <span>Generado: <strong>${generatedDateHeader}</strong></span>
       </div>
     </div>
@@ -1863,8 +2966,8 @@ let translationAPI = null;
           <div class="pronunciation-speed-control-inline" title="Ajusta la velocidad de pronunciación en inglés">
             <label for="pronunciationRate">Velocidad audio inglés</label>
             <div class="speed-row">
-              <input id="pronunciationRate" type="range" min="0.6" max="1.1" step="0.05" value="0.75" />
-              <span id="pronunciationRateValue" class="pronunciation-speed-value">0.75x</span>
+              <input id="pronunciationRate" type="range" min="0.6" max="1.1" step="0.05" value="0.85" />
+              <span id="pronunciationRateValue" class="pronunciation-speed-value">0.85x</span>
             </div>
           </div>
         </div>
@@ -1920,12 +3023,11 @@ let translationAPI = null;
       <!-- GRAMÁTICA -->
       <div class="section">
         <h2>✍️ Gramática</h2>
-        ${content.section_titles?.grammar ? `<h3 style="margin:6px 0 12px 0;color:#333;font-size:1.08rem;">${escapeHtml(content.section_titles.grammar)}</h3>` : ''}
         ${content.grammar && content.grammar.length > 0 ? `
           ${content.grammar.map((item, idx) => `
             <div class="item" data-section="grammar" data-index="${idx}">
               <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
-              ${item.html || escapeHtml(item.text || item)}
+              ${item.html.replace('<h3 class=\"item-title item-title-blue\">', '<h3 class=\"item-title item-title-blue\" style=\"color:#0b5fff;\">') || escapeHtml(item.text || item)}
             </div>
           `).join('')}
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
@@ -1955,7 +3057,7 @@ let translationAPI = null;
       <div class="section">
         <h2>${escapeHtml(content.section_titles?.paragraph || '📖 Párrafo')}</h2>
         ${processedContent.paragraph && processedContent.paragraph.html && processedContent.paragraph.html.trim() ? `
-          <div class="item">${processedContent.paragraph.html}</div>
+          <div class="item">${processedContent.paragraph.html.replace('<h3 class=\"item-title item-title-blue\">', '<h3 class=\"item-title item-title-blue\" style=\"color:#0b5fff;\">')}</div>
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
 
@@ -1963,7 +3065,7 @@ let translationAPI = null;
       <div class="section">
         <h2>${escapeHtml(content.section_titles?.conversation || '💬 Conversación')}</h2>
         ${processedContent.conversation && processedContent.conversation.html && processedContent.conversation.html.trim() ? `
-          <div class="item">${processedContent.conversation.html}</div>
+          <div class="item">${processedContent.conversation.html.replace('<h3 class=\"item-title item-title-blue\">', '<h3 class=\"item-title item-title-blue\" style=\"color:#0b5fff;\">')}</div>
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
 
@@ -1994,11 +3096,9 @@ let translationAPI = null;
         </div>
         <div class="item summary-content summary-card" data-section="summary" data-lang="es">
           <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
-          <button class="summary-lang-toggle" onclick="toggleSummaryLanguage(this)" title="Cambiar idioma">
-            🌐 Ver en Inglés
-          </button>
+          <!-- Botón de traducir en inglés eliminado -->
           <div class="summary-text" data-es="${encodeURIComponent(processedContent.interactiveSummary)}" data-en="${encodeURIComponent(englishSummary)}">
-            ${processedContent.interactiveSummary}
+            ${wrapContentWithPronunciation(processedContent.interactiveSummary)}
           </div>
         </div>
         <p class="summary-tip">
@@ -2012,17 +3112,48 @@ let translationAPI = null;
       <!-- PRÁCTICA DE ESCRITURA -->
       <div class="section practice-section">
         <h2 class="practice-title">✍️ Practica tu Escritura</h2>
-        <p class="practice-subtitle">Escribe una frase en inglés y verifica su gramática y ortografía:</p>
-        <textarea id="practiceInput" class="practice-textarea" placeholder="Escribe tu frase en inglés aquí..." maxlength="500"></textarea>
-        <button id="practiceBtn" class="practice-btn">🔍 Verificar Gramática</button>
-        <div id="practiceResults" class="practice-results"></div>
+        <div class="practice-layout">
+          <div class="practice-panel practice-panel-left">
+            <p class="practice-subtitle">Redacta una descripción aplicando la gramática aprendida y guarda tus notas.</p>
+            <input id="practiceTitle" class="practice-input" type="text" maxlength="120" placeholder="Título de tu descripción" />
+            <textarea id="practiceInput" class="practice-textarea" placeholder="Escribe tu descripción en inglés o español aquí..." maxlength="1200"></textarea>
+            <div class="practice-btn-row">
+              <button id="practiceBtn" class="practice-btn">🔍 Verificar Gramática</button>
+              <button id="practiceSaveBtn" class="practice-btn secondary">💾 Guardar</button>
+            </div>
+            <div id="practiceResults" class="practice-results"></div>
+          </div>
+          <div class="practice-panel practice-panel-right">
+            <p class="practice-subtitle">Seleccione la Imagen que quiera describir</p>
+            <input id="simpleImageInput" class="practice-file" type="file" accept="image/*" onchange="cargarImagenSimple(event)" />
+            <img id="simpleImagePreview" style="max-width:100%;margin-top:10px;border-radius:8px;display:none;" alt="Vista previa simple" />
+            <div id="practiceImagePreview" class="practice-image-preview" style="cursor:pointer;">Selecciona o arrastra una imagen para previsualizarla</div>
+            <div class="practice-image-tips">
+              Recomendaciones: usa imagen nítida, con buena luz y texto grande. El sistema la ajusta automáticamente para mantenerla legible (encuadre completo, fondo neutro y mejora suave de contraste).
+            </div>
+          </div>
+        </div>
+        <!-- Gestión de cards de práctica -->
+        <div class="section" id="practiceCardsExportSection" style="margin-top:18px;">
+          <h3 style="color:#0b5fff;">📝 Gestión de Cards de Práctica</h3>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px;">
+            <button type="button" id="exportAllPracticeCardsBtn" style="background:#0b5fff;color:#fff;">💾 Guardar todas las cards</button>
+            <button type="button" id="importPracticeCardsBtn" style="background:#059669;color:#fff;">📂 Importar cards</button>
+            <input type="file" id="importPracticeCardsInput" accept="application/json,.json" style="display:none;" />
+          </div>
+          <div class="mini" style="color:#444;">Puedes guardar todas tus cards, exportar solo las seleccionadas o importar cards desde otro archivo JSON.</div>
+        </div>
+        <div class="practice-cards-wrap">
+          <h3 class="practice-cards-title">🗂️ Descripciones guardadas</h3>
+          <div id="practiceCards" class="practice-cards"></div>
+        </div>
       </div>
 
       <!-- RECOMENDACIONES -->
       <div class="recommendations">
-        <h3>💡 Cómo aprovechar este contenido</h2>
+        <h3>💡 Cómo aprovechar este contenido</h3>
         <ul>
-          ${(typeof recommendationsText !== 'undefined' ? recommendationsText : buildRecommendations(theme, level)).split('\n').map(line => line.trim()).filter(Boolean).map(line => `<li>${line}</li>`).join('')}
+          ${recommendationsText.split('\n').map(line => line.trim()).filter(Boolean).map(line => `<li>${line}</li>`).join('')}
         </ul>
       </div>
     </div>
@@ -2033,15 +3164,7 @@ let translationAPI = null;
     </button>
 
     <!-- FOOTER -->
-    <div class="footer">
-      <div class="footer-left">
-        <strong>Level:</strong> ${escapeHtml(level)}
-      </div>
-      <div class="footer-right">
-        ${author ? `<small>Autor: ${escapeHtml(author)}</small>` : ''}
-        <small>${new Date(generatedAt).toLocaleDateString('es-ES')}</small>
-      </div>
-    </div>
+    <footer style="width:100%;text-align:center;padding:1em 0;background:#f4f4f4;font-size:0.85em;color:#888;">Archivo generado por ChargeLearn &copy; 2026</footer>
 
     <div class="section shortcuts-section">
       <h2>Atajos y Controles</h2>
@@ -2058,6 +3181,15 @@ let translationAPI = null;
   </div>
 
   <script>
+    // ================= CARGA SIMPLE DE IMAGEN (file:// compatible) =================
+    window.cargarImagenSimple = function(e) {
+      const archivo = e.target.files && e.target.files[0];
+      if (!archivo) return;
+      const url = URL.createObjectURL(archivo);
+      const preview = document.getElementById('simpleImagePreview');
+      preview.src = url;
+      preview.style.display = 'block';
+    };
     // ============================================================
     // SISTEMA DE PROTECCIÓN CON DEVICE ID
     // ============================================================
@@ -2066,8 +3198,9 @@ let translationAPI = null;
 
       // Politica comercial activa: licencia permanente sin vencimiento por tiempo.
       const LICENSE_POLICY = 'no-expiration';
-      const STORAGE_KEY = 'contentActivation_' + btoa((document.body.dataset.recipientEmail || 'default') + '_' + contentHash);
-      const recipientEmail = document.body.dataset.recipientEmail || '';
+      // Obtener el correo del destinatario desde el atributo data-recipient-email en <body>
+      const recipientEmail = document.body.dataset.recipientEmail ? document.body.dataset.recipientEmail.trim().toLowerCase() : '';
+      const STORAGE_KEY = 'contentActivation_' + btoa(recipientEmail || 'default');
 
       // Generar Device ID único (fingerprint simplificado)
       function generateDeviceID() {
@@ -2127,7 +3260,7 @@ let translationAPI = null;
           licensePolicy: LICENSE_POLICY,
           expiresAt: null,
           activatedAt: new Date().toISOString(),
-          activatedDate: new Date().toLocaleDateString('es-ES') 
+          activatedDate: new Date().toLocaleDateString('es-ES')
         };
         localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
       }
@@ -2157,13 +3290,13 @@ let translationAPI = null;
           // Validar email
           if (!inputEmail) {
             errorDiv.textContent = '[!] Por favor ingresa tu correo electronico';
-            errorDiv.style.display = 'block';
+            errorDiv.classList.add('show');
             return;
           }
 
           if (inputEmail !== expectedEmail) {
             errorDiv.textContent = '[X] El correo ingresado no coincide con el destinatario de este contenido';
-            errorDiv.style.display = 'block';
+            errorDiv.classList.add('show');
             return;
           }
 
@@ -2176,11 +3309,7 @@ let translationAPI = null;
           overlay.style.display = 'none';
           mainContent.classList.remove('content-protected');
 
-          // Marca de agua personalizada
-          const watermark = document.querySelector('.watermark');
-          if (watermark) {
-            watermark.textContent = inputEmail.split('@')[0].toUpperCase();
-          }
+
         });
 
         // Enter para activar
@@ -2205,13 +3334,13 @@ let translationAPI = null;
         errorDiv.style.display = 'none';
 
         const blockHtml = '<h3>[BLOQUEADO] Contenido Bloqueado</h3>' +
-          '<p><strong>Razon:</strong> '+reason+'</p>' +
+          '<p><strong>Razon:</strong> ' + reason + '</p>' +
           '<p>Este contenido fue activado en otro dispositivo y solo puede usarse en ese equipo.</p>' +
           '<p>Si deseas acceder desde este dispositivo, contacta al proveedor del contenido para obtener una licencia adicional.</p>' +
           '<hr style="margin: 15px 0; border: none; border-top: 1px solid #ddd;">' +
           '<p style="font-size: 0.9rem; margin-top: 15px;">' +
-          '<strong>Contacto:</strong> '+recipientEmail+'
-        </p>';
+          '<strong>Contacto:</strong> ' + recipientEmail +
+          '</p>';
         blockedMsg.innerHTML = blockHtml;
         blockedMsg.style.display = 'block';
       }
@@ -2224,7 +3353,7 @@ let translationAPI = null;
         const mainContent = document.getElementById('mainContent');
 
         if (!activation) {
-          // Permitir activación la primera vez en cualquier dispositivo
+          // Primera vez - mostrar formulario de activación
           mainContent.classList.add('content-protected');
           handleActivation();
         } else {
@@ -2234,15 +3363,12 @@ let translationAPI = null;
             overlay.style.display = 'none';
             mainContent.classList.remove('content-protected');
             setActiveUserContext(activation.email);
-            // Actualizar marca de agua
-            const watermark = document.querySelector('.watermark');
-            if (watermark) {
-              watermark.textContent = activation.email.split('@')[0].toUpperCase();
-            }
+            
+
           } else {
             // Dispositivo diferente - bloquear
             mainContent.classList.add('content-protected');
-            showBlockedMessage('Este contenido ya fue activado en otro equipo. Solo puede usarse en el primer dispositivo donde se activó. Si necesitas acceso en otro equipo, solicita una nueva licencia al proveedor.');
+            showBlockedMessage('Este contenido está vinculado a otro dispositivo');
           }
         }
       });
@@ -2293,11 +3419,174 @@ let translationAPI = null;
     }
 
     // ============================================================
-    // FUNCIONES INTERACTIVAS DE CARDS
+    // FUNCIONES INTERACTIVAS DE CARDS Y PRÁCTICA DE ESCRITURA
     // ============================================================
-    
-    // Variable para trackear la card actualmente activa
     let currentActiveCard = null;
+    const PRACTICE_STORAGE_KEY = 'practiceCardsData';
+    let practiceCards = [];
+
+    // Cargar cards persistentes al iniciar
+    try {
+      const stored = localStorage.getItem(PRACTICE_STORAGE_KEY);
+      if (stored) {
+        const parsed = JSON.parse(stored);
+        if (Array.isArray(parsed)) {
+          practiceCards = parsed;
+        }
+      }
+    } catch (e) {
+      console.warn('No se pudo cargar cards de práctica persistentes:', e);
+    }
+
+    // Guardar card de práctica
+    const practiceSaveBtn = document.getElementById('practiceSaveBtn');
+    if (practiceSaveBtn) {
+      practiceSaveBtn.addEventListener('click', function() {
+        const title = document.getElementById('practiceTitle')?.value.trim();
+        const desc = document.getElementById('practiceInput')?.value.trim();
+        const imgInput = document.getElementById('simpleImageInput');
+        const imgPreview = document.getElementById('simpleImagePreview');
+        // Función para guardar la card después de obtener el dataURL
+        function saveCardWithImg(imgSrc) {
+          if (!title && !desc) {
+            alert('Por favor ingresa título o descripción para guardar.');
+            return;
+          }
+          const card = {
+            title,
+            desc,
+            imgSrc
+          };
+          practiceCards.push(card);
+          // Guardar en localStorage
+          try {
+            localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(practiceCards));
+          } catch (e) {
+            console.warn('No se pudo guardar la card de práctica:', e);
+          }
+          renderPracticeCards();
+          // Limpiar panel de imagen
+          if (imgPreview) {
+            imgPreview.src = '';
+            imgPreview.style.display = 'none';
+          }
+          if (imgInput) {
+            imgInput.value = '';
+          }
+          document.getElementById('practiceImagePreview').textContent = 'Selecciona o arrastra una imagen para previsualizarla';
+        }
+
+        // Si hay imagen seleccionada, convertir a base64
+        if (imgInput && imgInput.files && imgInput.files[0]) {
+          const file = imgInput.files[0];
+          const reader = new FileReader();
+          reader.onload = function(e) {
+            saveCardWithImg(e.target.result); // e.target.result es el dataURL
+          };
+          reader.readAsDataURL(file);
+        } else {
+          // No hay imagen seleccionada
+          saveCardWithImg(null);
+        }
+      });
+    }
+
+    // Función exclusiva para sanitizar HTML en las cards de práctica
+    function escapeHtmlPractice(value) {
+      return String(value || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function renderPracticeCards() {
+      // Guardar siempre el estado actualizado al renderizar
+      try {
+        localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(practiceCards));
+      } catch (e) {
+        console.warn('No se pudo guardar la card de práctica:', e);
+      }
+      const cardsContainer = document.getElementById('practiceCards');
+      if (!cardsContainer) return;
+      if (practiceCards.length === 0) {
+        cardsContainer.innerHTML = '<div class="practice-empty">No hay textos guardados.</div>';
+        return;
+      }
+      cardsContainer.innerHTML = practiceCards.map(function(card) {
+        return (
+          '<div class="practice-card">' +
+            (card.title ? '<div class="practice-card-title">' + escapeHtmlPractice(card.title) + '</div>' : '') +
+            (card.desc ? '<div class="practice-card-body">' + escapeHtmlPractice(card.desc) + '</div>' : '') +
+            (card.imgSrc ? '<img class="practice-card-image" src="' + card.imgSrc + '" alt="Imagen asociada" />' : '') +
+            '<div class="practice-card-meta">Guardado: ' + new Date().toLocaleString() + '</div>' +
+          '</div>'
+        );
+      }).join('');
+    }
+
+    // Mejorar validación gramatical: mostrar sugerencias reales
+    window.initGrammarChecker = function() {
+      const practiceInput = document.getElementById('practiceInput');
+      const practiceBtn = document.getElementById('practiceBtn');
+      const practiceResults = document.getElementById('practiceResults');
+      if (!practiceBtn || !practiceInput || !practiceResults) {
+        console.warn('⚠️ Grammar checker: elementos no encontrados en el DOM');
+        return;
+      }
+      practiceBtn.addEventListener('click', async function() {
+        const text = practiceInput.value.trim();
+        // Obtener el correo del usuario desde el campo de item 1
+        const userEmailInput = document.getElementById('recipientEmail');
+        const userEmail = userEmailInput ? userEmailInput.value.trim().toLowerCase() : '';
+        if (!text) {
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Por favor escribe una frase primero</strong></div>';
+          practiceResults.classList.add('show');
+          return;
+        }
+        if (!userEmail) {
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Debes ingresar el correo del destinatario en el item 1 para usar la revisión de escritura.</strong></div>';
+          practiceResults.classList.add('show');
+          return;
+        }
+        practiceBtn.disabled = true;
+        practiceBtn.textContent = '⏳ Validando...';
+        practiceResults.classList.remove('show');
+        try {
+          // Validación local rápida
+          const localErrors = performLocalGrammarCheck(text);
+          // Solicitar LanguageTool API usando el correo del usuario
+          const apiErrors = await checkGrammarWithLanguageTool(text, userEmail);
+          // Combinar y mostrar resultados
+          const allErrors = [...localErrors, ...apiErrors];
+          if (allErrors.length === 0) {
+            practiceResults.innerHTML = '<div class="practice-results success show">✅ <strong>¡Excelente!</strong> No se encontraron errores de gramática u ortografía.</div>';
+          } else {
+            let errorHTML = '<div class="practice-results error show"><strong>🔴 Se encontraron ' + allErrors.length + ' error(es):</strong><br>';
+            allErrors.forEach((err, idx) => {
+              errorHTML += '<div class="practice-error-item">';
+              errorHTML += '<div class="practice-error-text">' + (idx + 1) + '. ' + (err.message || err.rule) + '</div>';
+              if (err.suggestions && err.suggestions.length > 0) {
+                errorHTML += '<div class="practice-suggestion">💡 Sugerencias: ' + err.suggestions.join(', ') + '</div>';
+              }
+              errorHTML += '</div>';
+            });
+            errorHTML += '</div>';
+            practiceResults.innerHTML = errorHTML;
+          }
+          practiceResults.classList.add('show');
+        } catch (error) {
+          console.error('Error en validación:', error);
+          practiceResults.innerHTML = '<div class="practice-results error show">❌ Error al validar: ' + error.message + '</div>';
+          practiceResults.classList.add('show');
+        } finally {
+          practiceBtn.disabled = false;
+          practiceBtn.textContent = '🔍 Verificar Gramática';
+        }
+      });
+      console.log('✅ Grammar checker inicializado');
+    };
     
     // Activar card al hacer hover o touch (solo una activa a la vez)
     document.querySelectorAll('.item').forEach(item => {
@@ -2380,6 +3669,8 @@ let translationAPI = null;
         button.innerHTML = '🌐 Ver en Inglés';
         button.title = 'Cambiar a inglés';
       }
+      // Asegurar declaración de variables de bucle
+      var i = 0;
     };
 
     // ============================================================
@@ -2445,11 +3736,7 @@ let translationAPI = null;
 
     // 6. Nota: evitamos bloquear mouse global para no romper toggles/botones
 
-    // 7. Marca de agua dinámica con información del archivo
-    const watermark = document.createElement('div');
-    watermark.className = 'watermark';
-    watermark.textContent = '${escapeHtml(author || 'ChargeLearn')} - ${escapeHtml(theme)}';
-    document.body.appendChild(watermark);
+
 
     // 8. Advertencia al imprimir
     window.addEventListener('beforeprint', function() {
@@ -2537,7 +3824,7 @@ let translationAPI = null;
 
     const clampRate = (rate) => Math.min(1.1, Math.max(0.6, rate));
     const savedRate = Number(localStorage.getItem('chargelearn_pronunciation_rate'));
-    let pronunciationRate = clampRate(Number.isFinite(savedRate) ? savedRate : 0.75);
+    let pronunciationRate = clampRate(Number.isFinite(savedRate) ? savedRate : 0.85);
 
     const renderPronunciationRate = () => {
       if (pronunciationRateInput) pronunciationRateInput.value = String(pronunciationRate);
@@ -2692,13 +3979,235 @@ let translationAPI = null;
     // Versión estable para HTML exportado
     // ============================================================
     window.initGrammarChecker = function() {
+      const PRACTICE_STORAGE_KEY = 'writingPracticeCards_v1_' + (document.body.dataset.recipientEmail || 'default') + '_' + (document.body.dataset.recipientName || 'reader');
       const practiceInput = document.getElementById('practiceInput');
+      const practiceTitle = document.getElementById('practiceTitle');
+      const practiceImage = document.getElementById('practiceImage');
+      const practiceImagePreview = document.getElementById('practiceImagePreview');
       const practiceBtn = document.getElementById('practiceBtn');
+      const practiceSaveBtn = document.getElementById('practiceSaveBtn');
       const practiceResults = document.getElementById('practiceResults');
+      const practiceCards = document.getElementById('practiceCards');
+      let selectedImageData = '';
+      let selectedImageSource = '';
 
-      if (!practiceBtn || !practiceInput || !practiceResults) {
+        // DEBUG: Estado 1 - click al seleccionar foto
+        practiceImage?.addEventListener('click', () => {
+          console.log('[DEBUG 18-03-2026] Estado 1: click al seleccionar foto');
+        });
+
+        // DEBUG: Estado 2 - cargue de la foto
+        practiceImage?.addEventListener('change', (e) => {
+          console.log('[DEBUG 18-03-2026] Estado 2: cargue de la foto');
+          // Estado 3 se activa cuando la imagen se visualiza
+          const file = e.target.files && e.target.files[0];
+          if (file) {
+            const reader = new FileReader();
+            reader.onload = function(evt) {
+              console.log('[DEBUG 18-03-2026] Estado 3: visualización de la foto');
+            };
+            reader.readAsDataURL(file);
+          }
+        });
+      if (!practiceBtn || !practiceInput || !practiceResults || !practiceCards) {
         console.warn('⚠️ Grammar checker: elementos no encontrados en el DOM');
         return;
+      }
+
+      function escapeHtml(value) {
+        return String(value || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function loadSavedCards() {
+        try {
+          const raw = localStorage.getItem(PRACTICE_STORAGE_KEY);
+          const parsed = raw ? JSON.parse(raw) : [];
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (error) {
+          console.warn('No se pudieron recuperar tarjetas de escritura:', error);
+          return [];
+        }
+      }
+
+      function saveCards(cards) {
+        localStorage.setItem(PRACTICE_STORAGE_KEY, JSON.stringify(cards));
+      }
+
+      function normalizeImageDataUrl(dataUrl, targetWidth = 1280, targetHeight = 720) {
+        return new Promise((resolve) => {
+          const img = new Image();
+          img.onload = function() {
+            const isPortrait = img.height > (img.width * 1.12);
+            const canvasWidth = isPortrait ? 1080 : targetWidth;
+            const canvasHeight = isPortrait ? 1350 : targetHeight;
+
+            const canvas = document.createElement('canvas');
+            canvas.width = canvasWidth;
+            canvas.height = canvasHeight;
+            const ctx = canvas.getContext('2d');
+            if (!ctx) {
+              resolve(dataUrl);
+              return;
+            }
+
+            ctx.imageSmoothingEnabled = true;
+            ctx.imageSmoothingQuality = 'high';
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(0, 0, canvasWidth, canvasHeight);
+
+            let scale = Math.min(canvasWidth / img.width, canvasHeight / img.height);
+            let drawWidth = Math.max(1, Math.round(img.width * scale));
+            let drawHeight = Math.max(1, Math.round(img.height * scale));
+            let offsetX = Math.round((canvasWidth - drawWidth) / 2);
+            let offsetY = Math.round((canvasHeight - drawHeight) / 2);
+
+            // Mejora suave para legibilidad sin alterar demasiado la foto.
+            ctx.filter = 'contrast(1.06) saturate(1.03)';
+            ctx.drawImage(img, offsetX, offsetY, drawWidth, drawHeight);
+            ctx.filter = 'none';
+
+            resolve(canvas.toDataURL('image/jpeg', 0.9));
+          };
+          img.onerror = function() {
+            resolve(dataUrl);
+          };
+          img.src = dataUrl;
+        });
+      }
+
+      function renderCards(cards) {
+        if (!cards.length) {
+          practiceCards.innerHTML = '<div class="practice-empty">Aun no hay textos guardados. Escribe tu primera descripcion y pulsa Guardar.</div>';
+          return;
+        }
+
+        practiceCards.innerHTML = cards.slice().reverse().map(function(card) {
+          const imageMarkup = card.imageData ? '<img class="practice-card-image" src="' + card.imageData + '" alt="Imagen de apoyo" />' : '';
+          const dateLabel = card.createdAt ? new Date(card.createdAt).toLocaleString('es-ES') : '';
+          const sourceLabel = card.imageSource ? '<div class="practice-card-meta">Fuente foto: ' + escapeHtml(card.imageSource) + '</div>' : '';
+          return '<article class="practice-card">' +
+            '<h4 class="practice-card-title">' + escapeHtml(card.title || 'Sin titulo') + '</h4>' +
+            '<p class="practice-card-body">' + escapeHtml(card.body || '') + '</p>' +
+            imageMarkup +
+            sourceLabel +
+            '<div class="practice-card-meta">Guardado: ' + escapeHtml(dateLabel) + '</div>' +
+          '</article>';
+        }).join('');
+      // ================= SECURE IMAGE UPLOAD RECOMMENDATIONS =====================
+      //
+      // 1. Always use <input type="file" accept="image/*"> for user uploads (already implemented).
+      // 2. Never upload images to a remote server unless strictly necessary; keep images local (as DataURL) for privacy.
+      // 3. Use FileReader and display previews in-memory, never expose file paths.
+      // 4. Normalize/resize images in-browser before saving or displaying (already implemented).
+      // 5. For extra privacy, do not store images in cloud/localStorage unless user consents.
+      // 6. If server upload is needed, use HTTPS and validate file type/size on server.
+      // 7. Always inform users how their images are used and stored.
+      // ===========================================================================
+      }
+
+      function setPreview(dataUrl) {
+        if (!practiceImagePreview) return;
+        if (dataUrl) {
+          practiceImagePreview.innerHTML = '<img src="' + dataUrl + '" alt="Vista previa de imagen" />';
+          selectedImageData = dataUrl;
+        } else {
+          practiceImagePreview.textContent = 'Selecciona una imagen para previsualizarla';
+          selectedImageData = '';
+          selectedImageSource = '';
+        }
+      }
+
+      // Soporte input clásico y drag & drop
+      function handleImageFile(file) {
+        if (!file) {
+          setPreview('');
+          return;
+        }
+        if (!/^image\//i.test(file.type || '')) {
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ El archivo seleccionado no es una imagen válida.</strong></div>';
+          practiceResults.classList.add('show');
+          setPreview('');
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = async function(loadEvent) {
+          const loadedData = loadEvent.target && loadEvent.target.result ? String(loadEvent.target.result) : '';
+          const normalizedData = loadedData ? await normalizeImageDataUrl(loadedData) : '';
+          setPreview(normalizedData);
+          selectedImageSource = file.name || 'Imagen subida por usuario';
+          practiceResults.innerHTML = '<div class="practice-results success show">🖼️ Imagen optimizada para legibilidad y lista para usar en tu descripción.</div>';
+          practiceResults.classList.add('show');
+        };
+        reader.readAsDataURL(file);
+      }
+
+      if (practiceImage) {
+        practiceImage.addEventListener('change', function(event) {
+          const file = event.target.files && event.target.files[0];
+          handleImageFile(file);
+        });
+      }
+
+      if (practiceImagePreview) {
+        // Drag & drop
+        practiceImagePreview.addEventListener('dragover', function(e) {
+          e.preventDefault();
+          practiceImagePreview.style.background = '#e3f2fd';
+        });
+        practiceImagePreview.addEventListener('dragleave', function(e) {
+          e.preventDefault();
+          practiceImagePreview.style.background = '';
+        });
+        practiceImagePreview.addEventListener('drop', function(e) {
+          e.preventDefault();
+          practiceImagePreview.style.background = '';
+          const file = e.dataTransfer.files && e.dataTransfer.files[0];
+          handleImageFile(file);
+        });
+        // Click en preview abre input file
+        practiceImagePreview.addEventListener('click', function() {
+          practiceImage && practiceImage.click();
+        });
+      }
+
+      renderCards(loadSavedCards());
+
+      if (practiceSaveBtn) {
+        practiceSaveBtn.addEventListener('click', function() {
+          const body = practiceInput.value.trim();
+          const title = practiceTitle && practiceTitle.value.trim() ? practiceTitle.value.trim() : 'Descripcion sin titulo';
+
+          if (!body) {
+            practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Escribe tu descripcion antes de guardar.</strong></div>';
+            practiceResults.classList.add('show');
+            return;
+          }
+
+          const cards = loadSavedCards();
+          cards.push({
+            title,
+            body,
+            imageData: selectedImageData || '',
+            imageSource: selectedImageSource || '',
+            createdAt: new Date().toISOString()
+          });
+
+          saveCards(cards);
+          renderCards(cards);
+
+          if (practiceTitle) practiceTitle.value = '';
+          practiceInput.value = '';
+          if (practiceImage) practiceImage.value = '';
+          setPreview('');
+
+          practiceResults.innerHTML = '<div class="practice-results success show">✅ Texto guardado correctamente. La tarjeta queda almacenada en este archivo.</div>';
+          practiceResults.classList.add('show');
+        });
       }
 
       practiceBtn.addEventListener('click', async function() {
@@ -2712,7 +4221,13 @@ let translationAPI = null;
         }
 
         if (!activeUserEmail) {
-          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Debes activar el archivo para usar la revision de escritura.</strong></div>';
+          practiceResults.innerHTML = '<div class="practice-results error show"><strong>⚠️ Debes ingresar el correo del destinatario en el item 1 para usar la revision de escritura.</strong></div>';
+          practiceResults.classList.add('show');
+          return;
+        }
+
+        if (isLikelySpanishText(text)) {
+          practiceResults.innerHTML = '<div class="practice-results success show">✅ Se detectó texto en español. En esta sección se permite español, por lo que no se marcarán errores gramaticales.</div>';
           practiceResults.classList.add('show');
           return;
         }
@@ -2813,6 +4328,22 @@ let translationAPI = null;
       return errors;
     }
 
+    function isLikelySpanishText(text) {
+      const normalized = String(text || '').toLowerCase();
+      if (!normalized.trim()) return false;
+
+      if (/[áéíóúñü¿¡]/.test(normalized)) return true;
+
+      const spanishMarkers = [
+        ' el ', ' la ', ' los ', ' las ', ' de ', ' que ', ' y ', ' por ', ' para ',
+        ' una ', ' un ', ' en ', ' con ', ' se ', ' del ', ' al ', ' como ', ' pero '
+      ];
+
+      const padded = ' ' + normalized + ' ';
+      const markerHits = spanishMarkers.reduce((acc, marker) => acc + (padded.includes(marker) ? 1 : 0), 0);
+      return markerHits >= 3;
+    }
+
     // Traducir categorías de errores al español
     function translateGrammarErrorCategory(ruleId) {
       const categories = {
@@ -2900,11 +4431,7 @@ let translationAPI = null;
   </script>
 </body>
 </html>`;
-    // Asegura que html esté definido correctamente
-    if (typeof html === 'undefined') {
-      const html = '';
-      return html;
-    }
+
     return html;
   }
 
@@ -3015,13 +4542,192 @@ let translationAPI = null;
     return svgHTML;
   }
 
-  function buildEncryptedExportShell(rawHtml, recipientEmail) {
-    // Usar encripta.js para cifrar el contenido
-    if (!window.encripta || typeof window.encripta.encriptar !== 'function') {
-      throw new Error('⚠️ Para usar el cifrado, asegúrate de incluir encripta.js en tu proyecto');
+  async function buildEncryptedExportShell(rawHtml, recipientEmail) {
+    const safeRecipient = String(recipientEmail || "").replace(/'/g, "\\'");
+    const subtle = window.crypto && window.crypto.subtle;
+    if (!subtle) {
+      throw new Error("WebCrypto no disponible en este navegador");
     }
-    const encrypted = window.encripta.encriptar(rawHtml, recipientEmail);
-    return encrypted;
+
+    const encoder = new TextEncoder();
+    const randomSecret = "chl_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 14);
+    const salt = window.crypto.getRandomValues(new Uint8Array(16));
+    const iv = window.crypto.getRandomValues(new Uint8Array(12));
+
+    const keyMaterial = await subtle.importKey(
+      "raw",
+      encoder.encode(randomSecret),
+      "PBKDF2",
+      false,
+      ["deriveKey"]
+    );
+
+    const aesKey = await subtle.deriveKey(
+      {
+        name: "PBKDF2",
+        salt,
+        iterations: 150000,
+        hash: "SHA-256"
+      },
+      keyMaterial,
+      {
+        name: "AES-GCM",
+        length: 256
+      },
+      false,
+      ["encrypt"]
+    );
+
+    const encryptedBuffer = await subtle.encrypt(
+      { name: "AES-GCM", iv },
+      aesKey,
+      encoder.encode(String(rawHtml || ""))
+    );
+
+    const bytesToBase64 = (bytes) => {
+      const view = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes);
+      let binary = "";
+      for (let i = 0; i < view.length; i++) {
+        binary += String.fromCharCode(view[i]);
+      }
+      return btoa(binary);
+    };
+
+    const payload = bytesToBase64(new Uint8Array(encryptedBuffer));
+    const saltB64 = bytesToBase64(salt);
+    const ivB64 = bytesToBase64(iv);
+    const reverseString = (s) => String(s || "").split("").reverse().join("");
+    const payloadToken = reverseString(payload);
+    const saltToken = reverseString(saltB64);
+    const ivToken = reverseString(ivB64);
+    const secretToken = reverseString(btoa(randomSecret));
+
+    return `<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contenido Protegido</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f172a;
+      color: #e2e8f0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .loading {
+      text-align: center;
+      max-width: 520px;
+      padding: 28px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+    }
+    .spinner {
+      width: 34px;
+      height: 34px;
+      border: 4px solid rgba(226, 232, 240, 0.25);
+      border-top-color: #38bdf8;
+      border-radius: 50%;
+      margin: 0 auto 14px auto;
+      animation: spin 1s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    code {
+      color: #38bdf8;
+      word-break: break-all;
+    }
+  </style>
+</head>
+<body>
+  <div class="loading">
+    <div class="spinner"></div>
+    <h2>Preparando contenido seguro...</h2>
+    <p>El archivo se encuentra encriptado en reposo y se está desencriptando de forma local.</p>
+    <p style="opacity:0.85;">Destinatario: <code>${safeRecipient}</code></p>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const decodeToken = function(token) {
+        return String(token || '').split('').reverse().join('');
+      };
+
+      const encryptedPayload = decodeToken('${payloadToken}');
+      const secret = atob(decodeToken('${secretToken}'));
+      const saltB64 = decodeToken('${saltToken}');
+      const ivB64 = decodeToken('${ivToken}');
+      const subtle = window.crypto && window.crypto.subtle;
+
+      function b64ToU8(b64) {
+        const binary = atob(b64);
+        const out = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) {
+          out[i] = binary.charCodeAt(i);
+        }
+        return out;
+      }
+
+      async function decryptPayload() {
+        if (!subtle) {
+          throw new Error('WebCrypto no disponible');
+        }
+
+        const encoder = new TextEncoder();
+        const keyMaterial = await subtle.importKey(
+          'raw',
+          encoder.encode(secret),
+          'PBKDF2',
+          false,
+          ['deriveKey']
+        );
+
+        const aesKey = await subtle.deriveKey(
+          {
+            name: 'PBKDF2',
+            salt: b64ToU8(saltB64),
+            iterations: 150000,
+            hash: 'SHA-256'
+          },
+          keyMaterial,
+          {
+            name: 'AES-GCM',
+            length: 256
+          },
+          false,
+          ['decrypt']
+        );
+
+        const decrypted = await subtle.decrypt(
+          { name: 'AES-GCM', iv: b64ToU8(ivB64) },
+          aesKey,
+          b64ToU8(encryptedPayload)
+        );
+
+        return new TextDecoder().decode(new Uint8Array(decrypted));
+      }
+
+      decryptPayload()
+        .then((html) => {
+          document.open();
+          document.write(html);
+          document.close();
+        })
+        .catch((error) => {
+          document.body.innerHTML = '<div class="loading"><h2>Error al cargar el contenido</h2><p>No se pudo desencriptar el archivo. Solicita una nueva copia del material.</p><p><code>' + String(error && error.message ? error.message : error) + '</code></p></div>';
+        });
+    })();
+  </script>
+</body>
+</html>`;
   }
 
   function slugify(text) {
@@ -3034,10 +4740,13 @@ let translationAPI = null;
       .slice(0, 40) || "contenido";
   }
 
-  function escapeHtml(text) {
-    const div = document.createElement("div");
-    div.textContent = text || "";
-    return div.innerHTML;
+  function escapeHtml(value) {
+    return String(value || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
   }
 
   function capitalizeType(type) {

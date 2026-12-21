@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Instrucciones de Uso - ChargeLearn</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f8f8f8; color: #222; }
+    .container { max-width: 900px; margin: 32px auto; background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0,0,0,0.08); padding: 32px 40px; }
+    h1, h2, h3 { color: #1a237e; }
+    h1 { border-bottom: 2px solid #e0e0e0; padding-bottom: 12px; }
+    pre, code { background: #f0f0f0; border-radius: 6px; padding: 2px 6px; }
+    ul, ol { margin-bottom: 18px; }
+    .section { margin-bottom: 40px; }
+    .important { background: #fff3cd; border-left: 6px solid #ffc107; padding: 12px 18px; border-radius: 8px; margin: 18px 0; }
+    .note { background: #e3f2fd; border-left: 6px solid #2196f3; padding: 12px 18px; border-radius: 8px; margin: 18px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Instrucciones para abrir tu archivo de contenido ChargeLearn</h1>
+    <div class="section">
+      <p>¡Hola! Recibiste un archivo personalizado generado con ChargeLearn. Sigue estos pasos para visualizarlo:</p>
+      <ol>
+        <li>Descarga el archivo adjunto (por ejemplo: <code>contenido_A1.html</code>, <code>contenido_B2.html</code>, etc.).</li>
+        <li><b>Antes de abrir el archivo, colócalo en la carpeta definitiva donde deseas trabajar</b> (por ejemplo, una carpeta personal en tu equipo).
+          <ul><li>La autenticación quedará ligada a esa carpeta y a tu equipo. Si mueves el archivo después de autenticar, no podrás volver a abrirlo.</li></ul>
+        </li>
+        <li>Haz doble clic sobre el archivo descargado para abrirlo.</li>
+        <li>Ingresa tu correo cuando se solicite. Si coincide con el registrado, el acceso quedará habilitado solo en esa carpeta y equipo.</li>
+        <li>El archivo se abrirá directamente en tu navegador web (recomendado: Chrome, Edge, Brave, Opera).</li>
+        <li>No necesitas instalar ningún programa ni librería adicional.</li>
+        <li>Si tienes dudas o el archivo no se visualiza correctamente, responde a este correo para recibir ayuda.</li>
+      </ol>
+    </div>
+
+    <div class="section">
+      <h2>Opciones avanzadas</h2>
+      <h3>1. Control de velocidad de voz en inglés</h3>
+      <ul>
+        <li>Busca el ícono o botón de altavoz junto a la palabra o frase.</li>
+        <li>Haz clic para escuchar la pronunciación en inglés.</li>
+        <li>Para ajustar la velocidad de la voz, utiliza el control deslizante o menú de velocidad (normalmente identificado como "Velocidad" o "Speed").</li>
+        <li>Puedes seleccionar entre velocidad lenta, normal o rápida según tu preferencia.</li>
+      </ul>
+      <h3>2. Cargar y guardar cards en "Practica tu escritura"</h3>
+      <ul>
+        <li>Para <b>cargar</b> cards existentes, haz clic en el botón "Cargar cards" o "Importar" y selecciona el archivo correspondiente (<code>.json</code> o <code>.csv</code>).</li>
+        <li>Para <b>guardar</b> tus cards, utiliza el botón "Guardar cards" o "Exportar". El sistema descargará un archivo con tus tarjetas para que puedas reutilizarlas.</li>
+        <li>Asegúrate de guardar tus avances antes de cerrar la página para no perder tu trabajo.</li>
+      </ul>
+      <div class="note">Si tienes dudas sobre estas funciones, envía tus comentarios desde la encuesta disponible.</div>
+      <div class="note"><b>Nota:</b> Si tu archivo es <code>.json</code> o <code>.xml</code>, puedes abrirlo con cualquier editor de texto o importarlo en la plataforma ChargeLearn si tienes acceso.</div>
+    </div>
+
+    <div class="section">
+      <h2>Función de resumen</h2>
+      <ul>
+        <li>La función de resumen te permite obtener una visión general rápida del contenido trabajado.</li>
+        <li>Facilita repasar los puntos clave y conceptos principales.</li>
+        <li>Es útil para estudiar antes de una evaluación o repasar lo aprendido en cada sesión.</li>
+        <li>Puedes usar el resumen como guía para enfocar tu práctica o identificar temas que necesitas reforzar.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Encuesta de retroalimentación</h2>
+      <ul>
+        <li>Al final de tu experiencia, encontrarás una encuesta opcional. Te invitamos a completarla porque:</li>
+        <li>Nos ayuda a mejorar la calidad y utilidad de los contenidos.</li>
+        <li>Permite adaptar futuras entregas a tus necesidades y preferencias.</li>
+        <li>Tus comentarios pueden influir en nuevas funciones o secciones.</li>
+      </ul>
+      <div class="important">¡Tu opinión es muy valiosa para nosotros!</div>
+    </div>
+
+    <div class="section">
+      <h2>Exportar y proteger tu archivo interactivo (avanzado)</h2>
+      <h3>Requisitos</h3>
+      <ul>
+        <li>Tener Node.js instalado (<a href="https://nodejs.org" target="_blank">descargar aquí</a>).</li>
+      </ul>
+      <h3>Pasos</h3>
+      <ol>
+        <li><b>Recibe los archivos:</b>
+          <ul>
+            <li>El archivo de cards (ejemplo: <code>greetings_and_introductions.json</code>)</li>
+            <li>El script <code>exporter-node.js</code></li>
+          </ul>
+        </li>
+        <li><b>Coloca ambos archivos en la misma carpeta.</b></li>
+        <li><b>Abre una terminal en esa carpeta:</b>
+          <ul>
+            <li>Windows: Shift + clic derecho &gt; "Abrir ventana de PowerShell aquí" o "Abrir terminal aquí".</li>
+            <li>Mac/Linux: Click derecho &gt; "Abrir en Terminal".</li>
+          </ul>
+        </li>
+        <li><b>Ejecuta el script:</b>
+          <ul>
+            <li>Escribe: <code>node exporter-node.js</code></li>
+            <li>Si es la primera vez, el script instalará automáticamente la librería necesaria.</li>
+          </ul>
+        </li>
+        <li><b>Sigue las instrucciones en pantalla:</b>
+          <ul>
+            <li>Indica el nombre del archivo de cards (ejemplo: <code>greetings_and_introductions.json</code>).</li>
+            <li>Ingresa tu correo electrónico cuando lo pida.</li>
+            <li>El archivo exportado tendrá el mismo nombre que el archivo de cards original, con la extensión <code>.json</code>. No cambies el nombre a menos que soporte lo indique.</li>
+          </ul>
+        </li>
+        <li><b>Listo:</b>
+          <ul>
+            <li>Se generará un archivo protegido (ejemplo: <code>greetings_and_introductions.json</code>) que solo podrá abrirse en tu máquina y carpeta.</li>
+          </ul>
+        </li>
+      </ol>
+      <h3>Notas importantes</h3>
+      <ul>
+        <li>Si cambias el archivo protegido de carpeta o de computadora, no podrás abrirlo.</li>
+        <li>Si tienes dudas, consulta con soporte o revisa los mensajes en la terminal.</li>
+        <li>El script <code>exporter-node.js</code> es seguro y no realiza cambios en tu sistema, solo protege tus archivos.</li>
+      </ul>
+    </div>
+
+    <div class="section" style="text-align:center; color:#1a237e; font-weight:bold; font-size:1.2em; margin-top:40px;">
+      ¡Disfruta tu contenido!
+    </div>
+  </div>
+</body>
+</html>

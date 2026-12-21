@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contenido Protegido</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #181f2a; color: #e0e6f0; margin: 0; padding: 0; }
+    .container { max-width: 400px; margin: 60px auto; background: #232c3b; border-radius: 12px; box-shadow: 0 4px 24px #0008; padding: 32px; }
+    h2 { color: #0b5fff; }
+    label { display: block; margin-top: 18px; }
+    input[type="email"] { width: 100%; padding: 8px; border-radius: 6px; border: 1px solid #444; margin-top: 6px; }
+    button { margin-top: 24px; padding: 10px 24px; background: #0b5fff; color: #fff; border: none; border-radius: 8px; font-size: 1.1em; cursor: pointer; }
+    .error { color: #ff4b4b; margin-top: 12px; }
+    .success { color: #16a085; margin-top: 12px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container" id="authContainer">
+    <h2>Acceso Protegido</h2>
+    <form id="authForm">
+      <label for="email">Correo electrónico registrado:</label>
+      <input type="email" id="email" required autocomplete="off" />
+      <button type="submit">Acceder</button>
+      <div class="error hidden" id="errorMsg"></div>
+    </form>
+  </div>
+  <div class="container hidden" id="contentContainer">
+    <h2>¡Bienvenido!</h2>
+    <p>Este es el contenido interactivo protegido. Solo puedes verlo en esta máquina y con el correo registrado.</p>
+    <!-- Aquí va el contenido real -->
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>

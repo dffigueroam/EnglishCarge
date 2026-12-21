@@ -85,13 +85,17 @@ const SummaryGenerator = {
     let text = `Comenzamos con las palabras fundamentales que necesitas conocer. `;
     
     if (counts.vocab > 0 && keywords.vocab.length > 0) {
-      text += `Términos como "${keywords.vocab.slice(0, 3).join('", "')}" `;
-      if (keywords.vocab.length > 3) text += `y "${keywords.vocab[keywords.vocab.length - 1]}" `;
-      text += `no son solo vocabulario aislado: son las piezas con las que construirás tus ideas en inglés. `;
+      // Marcar explícitamente las palabras en inglés con comillas dobles
+      const vocabMarked = keywords.vocab.slice(0, 3).map(w => `"${w}"`).join(', ');
+      text += `Términos como ${vocabMarked}`;
+      if (keywords.vocab.length > 3) text += ` y "${keywords.vocab[keywords.vocab.length - 1]}"`;
+      text += ` no son solo vocabulario aislado: son las piezas con las que construirás tus ideas en inglés.`;
     }
     
     if (counts.phrase > 0 && keywords.phrase.length > 0) {
-      text += `Estas palabras se combinan en expresiones idiomáticas como "${keywords.phrase.slice(0, 2).join('", "')}"${keywords.phrase.length > 2 ? ` o "${keywords.phrase[2]}"` : ''}, que te permiten comunicarte de forma natural y fluida, tal como lo hacen los hablantes nativos. `;
+      // Marcar explícitamente las frases en inglés con comillas dobles
+      const phraseMarked = keywords.phrase.slice(0, 2).map(w => `"${w}"`).join(', ');
+      text += ` Estas palabras se combinan en expresiones idiomáticas como ${phraseMarked}${keywords.phrase.length > 2 ? ` o "${keywords.phrase[2]}"` : ''}, que te permiten comunicarte de forma natural y fluida, tal como lo hacen los hablantes nativos.`;
     }
     
     return text + `\n\n`;
@@ -116,7 +120,9 @@ const SummaryGenerator = {
     }
     
     if (counts.modal > 0 && keywords.modal.length > 0) {
-      text += `Y los verbos modales como "${keywords.modal.join('", "')}" añaden matices esenciales: posibilidad, necesidad, permiso u obligación. `;
+      // Marcar explícitamente los modales en inglés con comillas dobles
+      const modalMarked = keywords.modal.map(w => `"${w}"`).join(', ');
+      text += `Y los verbos modales como ${modalMarked} añaden matices esenciales: posibilidad, necesidad, permiso u obligación. `;
     }
     
     text += `Cada estructura gramatical cobra vida cuando la usas con el vocabulario que ya conoces, creando un sistema integrado de comunicación.\n\n`;
@@ -132,6 +138,7 @@ const SummaryGenerator = {
     
     let text = `Aquí viene una técnica poderosa: las familias de palabras. `;
     text += `En lugar de aprender palabras aisladas, este material te muestra cómo una sola raíz se transforma en sustantivo, verbo, adjetivo y adverbio. `;
+    // Marcar explícitamente las palabras de la familia en inglés con comillas dobles
     text += `Por ejemplo, si aprendes "create" (verbo), automáticamente puedes entender "creation" (sustantivo), "creative" (adjetivo) y "creatively" (adverbio). `;
     text += `Con ${data.counts.wf} familias completas, estás multiplicando tu vocabulario por cuatro sin esfuerzo adicional.\n\n`;
     

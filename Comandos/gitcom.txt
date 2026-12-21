@@ -1,0 +1,10 @@
+conecta con la rama y repositorio
+
+git fetch origin
+git checkout -b fase_pruebas2 origin/fase_pruebas2
+
+
+git checkout fase_pruebas2
+git add exporter.js
+git commit -m "Actualiza exporter.js con la última versión"
+git push origin fase_pruebas2

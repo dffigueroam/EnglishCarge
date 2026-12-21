@@ -3,34 +3,35 @@ let vocabWordEntriesMap = new Map();
 let currentLevel = 'A1'; // Nivel actual por defecto
 
 async function loadVocabularyData(level = 'A1') {
+  const statusDiv = document.getElementById('vocabStatus');
   try {
     currentLevel = level;
     const filePath = `./data/vocabulary-data-${level}.json`;
-    console.log(`Cargando vocabulario para nivel: ${level} desde ${filePath}`);
-    
+    if (statusDiv) statusDiv.textContent = `⏳ Cargando vocabulario para nivel: ${level}...`;
     const response = await fetch(filePath);
     if (!response.ok) {
       throw new Error(`HTTP error! status: ${response.status}`);
     }
-    
     const data = await response.json();
     vocabWordEntriesMap.clear(); // Limpiar mapa anterior
-    
     if (data && data.vocabulary) {
       data.vocabulary.forEach(entry => {
         vocabWordEntriesMap.set((entry.word || '').toLowerCase(), entry);
       });
       window.vocabularyMap = vocabWordEntriesMap;
       window.vocabularyBase = data;
+      if (statusDiv) statusDiv.textContent = `✔ Vocabulario cargado (${vocabWordEntriesMap.size} palabras)`;
       console.log(`Vocabulario cargado para ${level}:`, vocabWordEntriesMap.size, 'palabras');
       enableVocabInputs();
     } else {
+      if (statusDiv) statusDiv.textContent = '⚠️ Vocabulario cargado pero sin estructura de vocabulary.';
       console.warn('Vocabulario cargado pero sin estructura de vocabulary.');
       enableVocabInputs();
     }
   } catch (error) {
     console.error(`Error cargando vocabulary-data-${level}.json:`, error);
     vocabWordEntriesMap.clear();
+    if (statusDiv) statusDiv.textContent = `✖ Error cargando vocabulario: ${error.message}`;
     enableVocabInputs();
   }
 }
