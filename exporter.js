@@ -1248,6 +1248,338 @@ if (typeof require !== 'undefined') {
   }
 
   // ============================================================
+  // 5b. 🎨 PINTA LA ORACIÓN (juego del archivo exportado)
+  // ============================================================
+  // Categorías que el estudiante puede pintar, en el orden de la guía de
+  // colores del index. "other", "contraction" y "unknown" no se pintan.
+  const PINTA_CATEGORIES = [
+    { type: 'interrogative', label: 'Interrogativo', bg: '#7B68EE', text: '#ffffff' },
+    { type: 'modal', label: 'Modal', bg: '#b34e0b', text: '#ffffff' },
+    { type: 'pronoun', label: 'Pronombre', bg: '#34495E', text: '#ffffff' },
+    { type: 'noun', label: 'Nombre', bg: '#2E86DE', text: '#ffffff' },
+    { type: 'verb', label: 'Verbo', bg: '#e03e2c', text: '#ffffff' },
+    { type: 'phrasal', label: 'Phrasal', bg: '#39FF14', text: '#000000' },
+    { type: 'adjective', label: 'Adjetivo', bg: '#a35768', text: '#ffffff' },
+    { type: 'adverb', label: 'Adverbio', bg: '#16A085', text: '#ffffff' },
+    { type: 'quantifier', label: 'Cuantificador', bg: '#FF6B9D', text: '#ffffff' },
+    { type: 'demonstrative', label: 'Demostrativo', bg: '#00CED1', text: '#000000' },
+    { type: 'article', label: 'Artículo', bg: '#DA70D6', text: '#ffffff' },
+    { type: 'interjection', label: 'Interjección', bg: '#FFD700', text: '#000000' },
+    { type: 'conjunction', label: 'Conjunción', bg: '#8E44AD', text: '#ffffff' },
+    { type: 'preposition', label: 'Preposición', bg: '#6fa8dc', text: '#0b1f33' }
+  ];
+  const PINTA_MAX_SENTENCES = 12;
+
+  // Saca oraciones tokenizadas de gramática, fragmento y conversación.
+  // Cada oración es una lista de piezas: { t: texto, y: tipo } para las
+  // palabras pintables y { t: texto } para el resto (espacios, signos,
+  // palabras sin token).
+  function buildPaintSentences(content) {
+    const paintable = new Set(PINTA_CATEGORIES.map(c => c.type));
+    const sentences = [];
+    const seen = new Set();
+    const sources = [].concat(content.grammar || [], content.paragraph || [], content.conversation || []);
+
+    sources.forEach(item => {
+      const html = item && item.html ? item.html : '';
+      if (!html || html.indexOf('token') === -1) return;
+      const doc = new DOMParser().parseFromString('<div id="r">' + html + '</div>', 'text/html');
+      let current = [];
+
+      const close = () => {
+        // Quitar espacios sueltos al inicio y al final
+        while (current.length && !current[0].y && !current[0].t.trim()) current.shift();
+        while (current.length && !current[current.length - 1].y && !current[current.length - 1].t.trim()) current.pop();
+        const words = current.filter(p => p.y);
+        const text = current.map(p => p.t).join('').replace(/\s+/g, ' ').trim();
+        if (words.length >= 3 && words.length <= 14 && !seen.has(text.toLowerCase())) {
+          seen.add(text.toLowerCase());
+          sentences.push(current);
+        }
+        current = [];
+      };
+
+      const walk = (node) => {
+        node.childNodes.forEach(child => {
+          if (child.nodeType === 3) {
+            let txt = child.textContent;
+            // " | " separa la frase de la explicación en español
+            const bar = txt.indexOf('|');
+            if (bar !== -1) {
+              const before = txt.slice(0, bar);
+              if (before) current.push({ t: before });
+              close();
+              return;
+            }
+            // Partir en los signos de fin de oración
+            const parts = txt.split(/([.!?]+)/);
+            parts.forEach(part => {
+              if (!part) return;
+              current.push({ t: part });
+              if (/^[.!?]+$/.test(part)) close();
+            });
+            return;
+          }
+          if (child.nodeType !== 1) return;
+          const el = child;
+          const tag = el.tagName.toLowerCase();
+          if (tag === 'button' || /^h[1-6]$/.test(tag) || tag === 'i') { close(); return; }
+          if (tag === 'br') { close(); return; }
+          if (el.classList.contains('token')) {
+            const type = Array.from(el.classList).find(c => c !== 'token' && c !== 'hidden');
+            // compromise deja la puntuación pegada ("Colombia.", "name,"):
+            // se separa para que no quede dentro del botón y para cortar la oración.
+            const m = el.textContent.match(/^([\s\S]*?)([.,;:!?"”)]*)$/);
+            const word = m ? m[1] : el.textContent;
+            const tail = m ? m[2] : '';
+            if (word) {
+              if (type && paintable.has(type)) current.push({ t: word, y: type });
+              else current.push({ t: word });
+            }
+            if (tail) {
+              current.push({ t: tail });
+              if (/[.!?]/.test(tail)) close();
+            }
+            return;
+          }
+          if (tag === 'div' || tag === 'p') { close(); walk(el); close(); return; }
+          walk(el);
+        });
+      };
+      walk(doc.getElementById('r'));
+      close();
+    });
+
+    return sentences.slice(0, PINTA_MAX_SENTENCES);
+  }
+
+  // Script del juego. Corre dentro del archivo exportado; se inyecta con
+  // toString(), así que no puede usar nada de exporter.js.
+  function pintaRuntime(DATA) {
+    var root = document.getElementById('pintaSection');
+    if (!root || !DATA || !DATA.sentences || !DATA.sentences.length) return;
+    var cats = {};
+    DATA.categories.forEach(function (c) { cats[c.type] = c; });
+    var DISTRACTORS = ['noun', 'verb', 'adjective', 'adverb', 'pronoun', 'preposition'];
+    var storeKey = 'chargelearn_pinta_' + DATA.key;
+    var best = {};
+    try { best = JSON.parse(localStorage.getItem(storeKey) || '{}') || {}; } catch (e) { best = {}; }
+
+    var idx = 0, selected = null, checked = false, finished = false;
+    var el = function (id) { return document.getElementById(id); };
+
+    function saveBest(i, score, total) {
+      var prev = best[i];
+      if (!prev || score > prev.score) best[i] = { score: score, total: total };
+      try { localStorage.setItem(storeKey, JSON.stringify(best)); } catch (e) {}
+    }
+
+    function paletteFor(sentence) {
+      var present = [];
+      sentence.forEach(function (p) { if (p.y && present.indexOf(p.y) === -1) present.push(p.y); });
+      var list = present.slice();
+      DISTRACTORS.forEach(function (t) { if (list.length < Math.max(4, present.length + 1) && list.indexOf(t) === -1) list.push(t); });
+      return DATA.categories.filter(function (c) { return list.indexOf(c.type) !== -1; });
+    }
+
+    function paint(btn, type) {
+      if (type) {
+        var c = cats[type];
+        btn.dataset.guess = type;
+        btn.style.background = c.bg;
+        btn.style.color = c.text;
+        btn.title = c.label;
+      } else {
+        delete btn.dataset.guess;
+        btn.style.background = '';
+        btn.style.color = '';
+        btn.title = 'Sin pintar';
+      }
+    }
+
+    function render() {
+      var s = DATA.sentences[idx];
+      checked = false;
+      selected = null;
+      el('pintaCounter').textContent = 'Oración ' + (idx + 1) + ' de ' + DATA.sentences.length;
+      var sentenceBox = el('pintaSentence');
+      sentenceBox.innerHTML = '';
+      s.forEach(function (p, i) {
+        if (p.y) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'pinta-word';
+          b.textContent = p.t;
+          b.dataset.i = i;
+          b.title = 'Sin pintar';
+          b.addEventListener('click', function () {
+            if (checked) return;
+            if (!selected) { flash('Primero elige un color de la paleta.'); return; }
+            paint(b, b.dataset.guess === selected ? null : selected);
+          });
+          sentenceBox.appendChild(b);
+        } else {
+          sentenceBox.appendChild(document.createTextNode(p.t));
+        }
+      });
+      var pal = el('pintaPalette');
+      pal.innerHTML = '';
+      paletteFor(s).forEach(function (c) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'pinta-color';
+        b.dataset.type = c.type;
+        b.textContent = c.label;
+        b.style.background = c.bg;
+        b.style.color = c.text;
+        b.addEventListener('click', function () {
+          selected = c.type;
+          Array.prototype.forEach.call(pal.children, function (x) { x.classList.toggle('active', x === b); });
+        });
+        pal.appendChild(b);
+      });
+      el('pintaResult').textContent = '';
+      el('pintaResult').className = 'pinta-result';
+      el('pintaCheck').disabled = false;
+      el('pintaSolution').disabled = false;
+      el('pintaNext').textContent = idx < DATA.sentences.length - 1 ? 'Siguiente oración →' : 'Ver resultado final';
+      renderBest();
+    }
+
+    function flash(msg) {
+      var r = el('pintaResult');
+      r.textContent = msg;
+      r.className = 'pinta-result pinta-info';
+    }
+
+    function words() { return Array.prototype.slice.call(el('pintaSentence').querySelectorAll('.pinta-word')); }
+
+    function check(showSolution) {
+      var s = DATA.sentences[idx];
+      var ok = 0, all = words();
+      all.forEach(function (b) {
+        var answer = s[Number(b.dataset.i)].y;
+        b.classList.remove('pinta-right', 'pinta-wrong');
+        if (showSolution) paint(b, answer);
+        if (b.dataset.guess === answer) { ok++; b.classList.add('pinta-right'); }
+        else {
+          b.classList.add('pinta-wrong');
+          b.title = (b.dataset.guess ? 'Pintaste ' + cats[b.dataset.guess].label + '. ' : 'Sin pintar. ') + 'Es ' + cats[answer].label + '.';
+        }
+      });
+      checked = true;
+      if (!showSolution) saveBest(idx, ok, all.length);
+      var r = el('pintaResult');
+      if (showSolution) {
+        r.textContent = '👀 Esta es la solución. Pasa a la siguiente oración.';
+        r.className = 'pinta-result pinta-info';
+      } else if (ok === all.length) {
+        r.textContent = '🎉 ¡Perfecto! ' + ok + ' de ' + all.length + ' palabras.';
+        r.className = 'pinta-result pinta-good';
+      } else {
+        r.textContent = '✏️ ' + ok + ' de ' + all.length + ' correctas. Las marcadas en rojo están mal: pasa el mouse sobre ellas para ver la respuesta.';
+        r.className = 'pinta-result pinta-bad';
+      }
+      el('pintaCheck').disabled = true;
+      el('pintaSolution').disabled = true;
+      renderBest();
+    }
+
+    function renderBest() {
+      var done = 0, score = 0, total = 0;
+      Object.keys(best).forEach(function (k) { done++; score += best[k].score; total += best[k].total; });
+      el('pintaBest').textContent = done
+        ? 'Tu mejor puntaje: ' + score + ' de ' + total + ' palabras en ' + done + ' de ' + DATA.sentences.length + ' oraciones.'
+        : '';
+    }
+
+    el('pintaCheck').addEventListener('click', function () { check(false); });
+    el('pintaSolution').addEventListener('click', function () { check(true); });
+    el('pintaRetry').addEventListener('click', render);
+    el('pintaNext').addEventListener('click', function () {
+      if (finished) { finished = false; idx = 0; render(); return; }
+      if (idx < DATA.sentences.length - 1) { idx++; render(); return; }
+      var score = 0, total = 0, done = 0;
+      Object.keys(best).forEach(function (k) { done++; score += best[k].score; total += best[k].total; });
+      var pct = total ? Math.round(score / total * 100) : 0;
+      var n = DATA.sentences.length;
+      el('pintaResult').textContent = done < n
+        ? '🏁 Llegaste al final. Revisaste ' + done + ' de ' + n + ' oraciones (' + score + ' de ' + total + ' palabras bien). Vuelve a empezar para completar las que faltan.'
+        : '🏁 ¡Completaste las ' + n + ' oraciones! Puntaje: ' + score + ' de ' + total + ' palabras (' + pct + '%). Puedes repetir para mejorarlo.';
+      el('pintaResult').className = 'pinta-result ' + (done === n && pct >= 80 ? 'pinta-good' : 'pinta-info');
+      finished = true;
+      el('pintaNext').textContent = 'Empezar de nuevo';
+    });
+    render();
+  }
+
+  function buildPaintSectionHtml(content, theme) {
+    let sentences = [];
+    try {
+      sentences = buildPaintSentences(content);
+    } catch (e) {
+      console.warn('Pinta la oración: no se pudieron extraer oraciones', e);
+    }
+    if (!sentences.length) {
+      console.log('🎨 Pinta la oración: no hay oraciones tokenizadas; la sección no se incluye.');
+      return '';
+    }
+    console.log('🎨 Pinta la oración:', sentences.length, 'oraciones');
+    const key = slugify(theme || 'contenido');
+    const data = JSON.stringify({ key: key, categories: PINTA_CATEGORIES, sentences: sentences })
+      .replace(/</g, '\\u003c');
+    return `
+      <!-- 🎨 PINTA LA ORACIÓN -->
+      <div class="section pinta-section" id="pintaSection">
+        <h2 class="pinta-title">🎨 Pinta la oración</h2>
+        <p class="pinta-help">Elige un color de la paleta y toca las palabras de esa categoría. Cuando termines, dale <b>Revisar</b>.</p>
+        <div class="pinta-top"><span id="pintaCounter"></span><span id="pintaBest" class="pinta-best"></span></div>
+        <div id="pintaSentence" class="pinta-sentence"></div>
+        <div id="pintaPalette" class="pinta-palette"></div>
+        <div class="pinta-actions">
+          <button type="button" id="pintaCheck" class="pinta-btn">✔ Revisar</button>
+          <button type="button" id="pintaRetry" class="pinta-btn secondary">↺ Reintentar</button>
+          <button type="button" id="pintaSolution" class="pinta-btn secondary">👀 Ver solución</button>
+          <button type="button" id="pintaNext" class="pinta-btn">Siguiente oración →</button>
+        </div>
+        <div id="pintaResult" class="pinta-result" aria-live="polite"></div>
+      </div>
+      <style>
+        .pinta-section { border: 2px solid #7B68EE; }
+        .pinta-title { margin-top: 0; }
+        .pinta-help { color: #555; margin: 4px 0 10px; }
+        .pinta-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-weight: 600; color: #444; margin-bottom: 8px; }
+        .pinta-best { font-weight: 500; color: #6b5bd6; }
+        .pinta-sentence { font-size: 1.35rem; line-height: 2.4; padding: 12px 14px; border-radius: 10px; background: #f6f6fb; margin-bottom: 12px; }
+        .pinta-word { font: inherit; font-size: 1.15rem; border: 2px dashed #b9b9c9; background: #e9e9ef; color: #333; border-radius: 6px; padding: 0 8px; margin: 0 2px; cursor: pointer; }
+        .pinta-word:hover { border-color: #7B68EE; }
+        .pinta-word.pinta-right { border: 2px solid #1a7f37; }
+        .pinta-word.pinta-wrong { border: 2px solid #d1242f; box-shadow: 0 0 0 2px rgba(209,36,47,.25); }
+        .pinta-palette { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+        .pinta-color { border: 3px solid transparent; border-radius: 20px; padding: 6px 14px; font-weight: 600; cursor: pointer; }
+        .pinta-color.active { border-color: #111; box-shadow: 0 0 0 2px #fff inset; transform: scale(1.06); }
+        .pinta-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+        .pinta-btn { background: #7B68EE; color: #fff; border: none; border-radius: 8px; padding: 8px 14px; font-weight: 600; cursor: pointer; }
+        .pinta-btn.secondary { background: #fff; color: #6b5bd6; border: 1px solid #7B68EE; }
+        .pinta-btn:disabled { opacity: .5; cursor: not-allowed; }
+        .pinta-result { margin-top: 10px; font-weight: 600; min-height: 1.4em; }
+        .pinta-good { color: #1a7f37; }
+        .pinta-bad { color: #b30000; }
+        .pinta-info { color: #6b5bd6; }
+        body.dark-mode .pinta-sentence { background: #1d2230; }
+        body.dark-mode .pinta-word { background: #2a3142; color: #e6e6ef; border-color: #4a5370; }
+        body.dark-mode .pinta-help, body.dark-mode .pinta-top { color: #c9cfdd; }
+        body.dark-mode .pinta-btn.secondary { background: transparent; color: #b3a8ff; }
+      </style>
+      <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          (${pintaRuntime.toString()})(${data});
+        });
+      </script>
+`;
+  }
+
+  // ============================================================
   // 6. GENERAR HTML INTERACTIVO
   // ============================================================
   function generateInteractiveHTML({ theme, description, author, level, deliveryNumber, content, recipientName, recipientEmail, generatedAt }) {
@@ -3465,6 +3797,8 @@ if (typeof require !== 'undefined') {
       ` : '';
       })()}
 
+
+      ${buildPaintSectionHtml(content, theme)}
 
       <!-- PRÁCTICA DE ESCRITURA -->
       <div class="section practice-section">
