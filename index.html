@@ -25,6 +25,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <script src="encripta.js"></script>
 <link rel="stylesheet" href="styles.css?v=9">
 <link rel="stylesheet" href="item-title.css">
+<link rel="stylesheet" href="functions/content-assistant.css">
 
 
 <!-- IMPORTANTE: Este script debe estar fuera de cualquier zona encriptada/protegida para que los botones de cards funcionen siempre -->
@@ -95,6 +96,8 @@ document.addEventListener('DOMContentLoaded', function() {
           </ol>
         </div>
       </div>
+      <!-- 🧭 Asistente de contenido (functions/content-assistant.js) -->
+      <div id="contentAssistant"></div>
       <!-- Botón para generar archivo encriptado -->
       <div class="section">
         <h2>1️⃣ Información General</h2>
@@ -427,6 +430,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <!-- Correo de encuestas (archivo local, ver settings/survey-config.example.js) -->
 <script src="settings/survey-config.js" onerror="void 0"></script>
 <script src="exporter.js"></script>
+<script src="functions/content-assistant.js"></script>
 
 <script>
 
@@ -917,6 +921,42 @@ document.addEventListener('DOMContentLoaded', function() {
         autocompleteWordFamily(this.value);
       }
     });
+  }
+
+  // Funciones de apoyo de Word Family (restauradas de Ejemplos/index copia.html:
+  // el botón Agregar las usaba pero ya no estaban definidas).
+  function normalizeOrNull(value) {
+    return (value || "").trim() || "null";
+  }
+
+  function findVerbByAnyForm(word, level) {
+    if (!verbTenseBase || !Array.isArray(verbTenseBase.verbs)) return null;
+    const search = (word || '').toLowerCase().trim();
+    const selectedLevel = level || 'A1';
+
+    return verbTenseBase.verbs.find(entry => {
+      const present = (entry.present || '').toLowerCase();
+      const past = (entry.past || '').toLowerCase();
+      const participle = (entry.participle || '').toLowerCase();
+      const levelMatch = !Array.isArray(entry.levels) || entry.levels.includes(selectedLevel);
+      return levelMatch && (present === search || past === search || participle === search);
+    }) || null;
+  }
+
+  function completeWordFamilySchemaWithNulls() {
+    if (wfNoun) wfNoun.value = normalizeOrNull(wfNoun.value);
+    if (wfVerb) wfVerb.value = normalizeOrNull(wfVerb.value);
+    if (wfAdj) wfAdj.value = normalizeOrNull(wfAdj.value);
+    if (wfAdv) wfAdv.value = normalizeOrNull(wfAdv.value);
+
+    if (wfNounCtx) wfNounCtx.value = normalizeOrNull(wfNounCtx.value);
+    if (wfNounMean) wfNounMean.value = normalizeOrNull(wfNounMean.value);
+    if (wfVerbCtx) wfVerbCtx.value = normalizeOrNull(wfVerbCtx.value);
+    if (wfVerbMean) wfVerbMean.value = normalizeOrNull(wfVerbMean.value);
+    if (wfAdjCtx) wfAdjCtx.value = normalizeOrNull(wfAdjCtx.value);
+    if (wfAdjMean) wfAdjMean.value = normalizeOrNull(wfAdjMean.value);
+    if (wfAdvCtx) wfAdvCtx.value = normalizeOrNull(wfAdvCtx.value);
+    if (wfAdvMean) wfAdvMean.value = normalizeOrNull(wfAdvMean.value);
   }
 
   // Agregar Word Family en una sola línea y completar faltantes con "null"
