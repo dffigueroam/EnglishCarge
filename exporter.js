@@ -2200,6 +2200,33 @@ if (typeof require !== 'undefined') {
   }
 
   // ============================================================
+  // 5e. 🇨🇴 DETECTOR DE ERRORES DE HISPANOHABLANTES (práctica de escritura)
+  // ============================================================
+  // El detector vive en functions/spanish-speaker-check.js (cargado en
+  // index.html) y se copia al archivo exportado para que funcione sin internet.
+  function buildSpanishCheckScript() {
+    if (typeof spanishSpeakerCheckRuntime !== 'function') {
+      console.warn('🇨🇴 Detector de hispanohablantes no cargado: falta functions/spanish-speaker-check.js en index.html');
+      return '';
+    }
+    return `
+      <style>
+        .practice-es-block { margin-bottom: 10px; }
+        .practice-es-title { font-weight: 700; margin-bottom: 6px; }
+        .practice-es-text { background: #fff; color: #222; border: 1px solid #f0c36d; border-radius: 8px; padding: 8px 10px; margin-bottom: 8px; line-height: 1.7; }
+        .es-mark { background: #ffe1e1; border-bottom: 2px solid #d1242f; padding: 0 2px; border-radius: 3px; }
+        .es-mark.es-hint { background: #fff3c4; border-bottom-color: #b8860b; }
+        .es-mark sup { font-size: .7em; color: #d1242f; margin-left: 1px; }
+        .practice-es-item { margin: 6px 0; }
+        .practice-es-fix { color: #1a7f37; font-weight: 700; }
+        .practice-es-why { font-size: .92em; opacity: .9; }
+        body.dark-mode .practice-es-text { background: #1d2230; color: #e6e6ef; }
+      </style>
+      <script>(${spanishSpeakerCheckRuntime.toString()})(window);</script>
+`;
+  }
+
+  // ============================================================
   // 6. GENERAR HTML INTERACTIVO
   // ============================================================
   function generateInteractiveHTML({ theme, description, author, level, deliveryNumber, content, recipientName, recipientEmail, generatedAt }) {
@@ -4418,6 +4445,8 @@ if (typeof require !== 'undefined') {
       })()}
 
 
+      ${buildSpanishCheckScript()}
+
       ${buildPassportSectionHtml(content, { theme, level, deliveryNumber, recipientName, recipientEmail })}
 
       ${buildSceneSectionHtml(content)}
@@ -5597,17 +5626,27 @@ if (typeof require !== 'undefined') {
         practiceResults.classList.remove('show');
 
         try {
+          // Errores típicos de hispanohablantes (sin internet)
+          const esCheck = window.ChargeLearnSpanishCheck;
+          const esFound = esCheck ? esCheck.check(text) : [];
+          const esHtml = esFound.length ? esCheck.render(text, esFound) : '';
+
           // Validación local rápida
           const localErrors = performLocalGrammarCheck(text);
 
-          // Solicitar LanguageTool API
-          const apiErrors = await checkGrammarWithLanguageTool(text, activeUserEmail);
+          // Solicitar LanguageTool API (sin datos del estudiante)
+          const apiErrorsRaw = await checkGrammarWithLanguageTool(text, activeUserEmail);
+          // No repetir lo que ya explicó el detector de hispanohablantes
+          const apiErrors = apiErrorsRaw.filter(err => typeof err.offset !== 'number' ||
+            !esFound.some(f => err.offset < f.end && err.offset + (err.length || 0) > f.start));
 
           // Combinar y mostrar resultados
           const allErrors = [...localErrors, ...apiErrors];
 
-          if (allErrors.length === 0) {
+          if (allErrors.length === 0 && esFound.length === 0) {
             practiceResults.innerHTML = '<div class="practice-results success show">✅ <strong>¡Excelente!</strong> No se encontraron errores de gramática u ortografía.</div>';
+          } else if (allErrors.length === 0) {
+            practiceResults.innerHTML = '<div class="practice-results error show">' + esHtml + '</div>';
           } else {
             let errorHTML = '<div class="practice-results error show"><strong>🔴 Se encontraron ' + allErrors.length + ' error(es):</strong><br>';
             allErrors.forEach((err, idx) => {
@@ -5619,7 +5658,7 @@ if (typeof require !== 'undefined') {
               errorHTML += '</div>';
             });
             errorHTML += '</div>';
-            practiceResults.innerHTML = errorHTML;
+            practiceResults.innerHTML = (esHtml ? '<div class="practice-results error show">' + esHtml + '</div>' : '') + errorHTML;
           }
 
           practiceResults.classList.add('show');
@@ -5739,16 +5778,10 @@ if (typeof require !== 'undefined') {
           language: 'en-US'
         });
 
-        // Si la API/Proxy lo soporta, enviamos el email para trazabilidad de consumo.
-        if (activeUserEmail) {
-          params.append('username', activeUserEmail);
-        }
-
+        // No se envía el correo del estudiante: LanguageTool es un servicio
+        // externo y la API pública no lo necesita.
         const response = await fetch('https://api.languagetool.org/v2/check', {
           method: 'POST',
-          headers: activeUserEmail ? {
-            'X-User-Email': activeUserEmail
-          } : undefined,
           body: params
         });
 
@@ -5764,7 +5797,9 @@ if (typeof require !== 'undefined') {
           return {
             message: category + ': ' + match.message,
             rule: match.rule.description || match.rule.id,
-            suggestions: match.replacements.slice(0, 3).map(r => r.value)
+            suggestions: match.replacements.slice(0, 3).map(r => r.value),
+            offset: match.offset,
+            length: match.length
           };
         });
       } catch (error) {
