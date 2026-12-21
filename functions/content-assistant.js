@@ -580,6 +580,8 @@
       }
       updateEntry(d.delivery_id, { status: 'revisado', approvedAt: new Date().toISOString() });
       refreshAll();
+      // Revalidar el botón "Generar y Guardar" (depende del campo Tema)
+      if ($('themeTitle')) $('themeTitle').dispatchEvent(new Event('input'));
     });
     $('caReset').addEventListener('click', () => {
       const d = currentDelivery();
@@ -622,14 +624,15 @@
       const assistantInUse = active && active.status !== 'pendiente';
       if (assistantInUse && !['revisado', 'exportado'].includes(active.status)) {
         alert('⚠ El delivery #' + d.delivery_id + ' todavía no está marcado como revisado.\n\nRevísalo en el formulario y márcalo en el paso 4 del Asistente de contenido antes de exportar.');
-        return;
+        return false;
       }
-      await original.call(this, options);
+      const result = await original.call(this, options);
       const ready = theme && $('recipientName') && $('recipientName').value.trim() && $('recipientEmail') && $('recipientEmail').value.trim();
-      if (assistantInUse && ready) {
+      if (assistantInUse && ready && result !== false) {
         updateEntry(d.delivery_id, { status: 'exportado', exportedAt: new Date().toISOString() });
         refreshAll();
       }
+      return result;
     };
     wrapped.__caWrapped = true;
     window.exportContent = wrapped;

@@ -2072,7 +2072,7 @@ document.addEventListener('DOMContentLoaded', function() {
     btnExportJSON.disabled = true;
     function enableExportButtonIfReady() {
       if (window.exportContent && typeof window.exportContent === 'function') {
-        btnExportJSON.disabled = false;
+        updateExportAvailability();
       } else {
         btnExportJSON.disabled = true;
       }
@@ -2095,7 +2095,14 @@ document.addEventListener('DOMContentLoaded', function() {
         btnExportJSON.textContent = '⏳ Generando...';
         // Ejecutar la exportación
         const formatType = document.getElementById("exportFormat")?.value || "html";
-        await window.exportContent({ formatType });
+        const exported = await window.exportContent({ formatType });
+        // Si no se generó el archivo (faltan datos, delivery sin revisar o
+        // error), el botón vuelve de inmediato a su estado normal.
+        if (exported === false) {
+          btnExportJSON.textContent = originalText;
+          updateExportAvailability();
+          return;
+        }
         // Mostrar confirmación y restaurar el botón después de un tiempo
         setTimeout(() => {
           btnExportJSON.textContent = '✅ ¡Descargado!';
@@ -2103,9 +2110,10 @@ document.addEventListener('DOMContentLoaded', function() {
           btnExportJSON.style.color = 'white';
           setTimeout(() => {
             btnExportJSON.textContent = originalText;
-            btnExportJSON.disabled = originalDisabled;
             btnExportJSON.style.backgroundColor = '';
             btnExportJSON.style.color = '';
+            // Se habilita según el campo Tema, no según el estado al cargar la página
+            updateExportAvailability();
           }, 2000);
         }, 300);
       } catch (e) {
@@ -2116,7 +2124,7 @@ document.addEventListener('DOMContentLoaded', function() {
         alert('❌ Error durante la exportación: ' + (e?.message || 'desconocido'));
         setTimeout(() => {
           btnExportJSON.textContent = 'Generar y Guardar';
-          btnExportJSON.disabled = false;
+          updateExportAvailability();
           btnExportJSON.style.backgroundColor = '';
           btnExportJSON.style.color = '';
         }, 2000);
