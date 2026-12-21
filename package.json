@@ -3,7 +3,8 @@
     "xlsx": "^0.18.5"
   },
   "scripts": {
-    "dev": "http-server . -p 8081"
+    "dev": "http-server . -p 8081",
+    "validar-roadmap": "node Contents/Planning/validate-roadmap.js"
   },
   "devDependencies": {
     "http-server": "^14.1.1"

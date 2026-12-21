@@ -1,1732 +1,4109 @@
 {
   "program_name": "ChargeLearn English Mastery Roadmap",
+  "version": 5,
   "currency": "COP",
   "bundle_discount_percentage": 20,
-  "total_deliveries": 212,
-  "deliveries": [
-    {
-      "_comment": "================= A1 (1–36) – 12,000 COP =================",
-      "_type": "section_marker"
+  "total_deliveries": 221,
+  "levels": {
+    "A1": {
+      "label": "A1 – Principiante",
+      "first_id": 1,
+      "last_id": 36,
+      "deliveries": 36,
+      "price_cop": 12000,
+      "track": "general"
     },
+    "A2": {
+      "label": "A2 – Básico",
+      "first_id": 37,
+      "last_id": 76,
+      "deliveries": 40,
+      "price_cop": 15000,
+      "track": "general"
+    },
+    "B1": {
+      "label": "B1 – Intermedio",
+      "first_id": 77,
+      "last_id": 122,
+      "deliveries": 46,
+      "price_cop": 20000,
+      "track": "general"
+    },
+    "B2": {
+      "label": "B2 – Intermedio alto",
+      "first_id": 123,
+      "last_id": 158,
+      "deliveries": 36,
+      "price_cop": 28000,
+      "track": "general"
+    },
+    "C1": {
+      "label": "C1 – Avanzado",
+      "first_id": 159,
+      "last_id": 188,
+      "deliveries": 30,
+      "price_cop": 38000,
+      "track": "general"
+    },
+    "C2": {
+      "label": "C2 – Maestría",
+      "first_id": 189,
+      "last_id": 208,
+      "deliveries": 20,
+      "price_cop": 50000,
+      "track": "general"
+    },
+    "C3": {
+      "label": "Ruta profesional (especialización, requiere C1+)",
+      "first_id": 209,
+      "last_id": 221,
+      "deliveries": 13,
+      "price_cop": 75000,
+      "track": "specialization"
+    }
+  },
+  "count_rules": {
+    "_comment": "vocab_count y phrasal_count = base del nivel x multiplicador del tipo. Los deliveries con phrasal_focus usan x2.5 en phrasal. El delivery 1 conserva 21/4 por su borrador existente.",
+    "base_by_level": {
+      "A1": {
+        "vocab": 18,
+        "phrasal": 3
+      },
+      "A2": {
+        "vocab": 20,
+        "phrasal": 4
+      },
+      "B1": {
+        "vocab": 24,
+        "phrasal": 5
+      },
+      "B2": {
+        "vocab": 28,
+        "phrasal": 6
+      },
+      "C1": {
+        "vocab": 30,
+        "phrasal": 7
+      },
+      "C2": {
+        "vocab": 32,
+        "phrasal": 8
+      },
+      "C3": {
+        "vocab": 35,
+        "phrasal": 8
+      }
+    },
+    "multiplier_by_type": {
+      "standard": {
+        "vocab": 1.0,
+        "phrasal": 1.0
+      },
+      "grammar": {
+        "vocab": 0.7,
+        "phrasal": 0.6
+      },
+      "vocabulary": {
+        "vocab": 1.3,
+        "phrasal": 1.0
+      },
+      "expressions": {
+        "vocab": 1.0,
+        "phrasal": 1.6
+      },
+      "integration": {
+        "vocab": 0.6,
+        "phrasal": 0.8
+      },
+      "project": {
+        "vocab": 0.6,
+        "phrasal": 0.8
+      },
+      "pronunciation": {
+        "vocab": 0.6,
+        "phrasal": 0.5
+      }
+    },
+    "phrasal_focus_multiplier": 2.5
+  },
+  "deliveries": [
     {
       "delivery_id": 1,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
       "thematic_scope": "Greetings and introductions",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
       "vocab_count": 21,
-      "phrasal_count": 4
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Paddington",
+        "year": 2014,
+        "author_or_director": "Paul King",
+        "justification": "Polite, clear greetings and introductions in everyday London life."
+      }
     },
     {
       "delivery_id": 2,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Personal pronouns and verb to be (affirmative)",
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "thematic_scope": "The alphabet and spelling names",
+      "delivery_type": "pronunciation",
+      "phrasal_focus": false,
+      "vocab_count": 11,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Chicka Chicka Boom Boom",
+        "year": 1989,
+        "author_or_director": "Bill Martin Jr. and John Archambault",
+        "justification": "Built entirely around the letters of the alphabet."
+      }
     },
     {
       "delivery_id": 3,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Verb to be (negative and questions)",
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "thematic_scope": "Personal pronouns and verb to be: affirmative",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Brown Bear, Brown Bear, What Do You See?",
+        "year": 1967,
+        "author_or_director": "Bill Martin Jr.",
+        "justification": "Repetitive I am / you are / it is patterns."
+      }
     },
     {
-      "level": "A1",
-      "price_cop": 12000,
-      "thematic_scope": "Do / Does vs. Verb to Be (contrast)",
       "delivery_id": 4,
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "level": "A1",
+      "track": "general",
+      "price_cop": 12000,
+      "thematic_scope": "Verb to be: negatives and questions",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Are You My Mother?",
+        "year": 1960,
+        "author_or_director": "P. D. Eastman",
+        "justification": "The whole story is a chain of 'Are you…?' questions and 'No, I am not' answers."
+      }
     },
     {
       "delivery_id": 5,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Numbers and ages",
-      "vocab_count": 29,
-      "phrasal_count": 2
+      "thematic_scope": "Numbers 0–100 and ages",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 23,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "The Very Hungry Caterpillar",
+        "year": 1969,
+        "author_or_director": "Eric Carle",
+        "justification": "Counting through a simple, memorable sequence."
+      }
     },
     {
       "delivery_id": 6,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
       "thematic_scope": "Countries and nationalities",
-      "vocab_count": 29,
-      "phrasal_count": 4
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 23,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Around the World in 80 Days",
+        "year": 2004,
+        "author_or_director": "Frank Coraci",
+        "justification": "A journey through many countries and nationalities."
+      }
     },
     {
       "delivery_id": 7,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Articles (a, an, the)",
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "thematic_scope": "Articles: a, an, the",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Goodnight Moon",
+        "year": 1947,
+        "author_or_director": "Margaret Wise Brown",
+        "justification": "Lists everyday objects with a and the."
+      }
     },
     {
       "delivery_id": 8,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Plural nouns",
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "thematic_scope": "Plural nouns and this, that, these, those",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Green Eggs and Ham",
+        "year": 1960,
+        "author_or_director": "Dr. Seuss",
+        "justification": "Short, repetitive sentences that point at things."
+      }
     },
     {
       "delivery_id": 9,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Basic adjectives",
-      "vocab_count": 29,
-      "phrasal_count": 2
+      "thematic_scope": "Possessive adjectives and possessive 's",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Corduroy",
+        "year": 1968,
+        "author_or_director": "Don Freeman",
+        "justification": "A toy bear looking for his button and his home."
+      }
     },
     {
       "delivery_id": 10,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "There is / There are",
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "thematic_scope": "Family members",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 23,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Finding Nemo",
+        "year": 2003,
+        "author_or_director": "Andrew Stanton",
+        "justification": "A father and son story with simple family roles."
+      }
     },
     {
       "delivery_id": 11,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Present simple structure",
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "thematic_scope": "Colors and basic adjectives",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 23,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "The Wizard of Oz",
+        "year": 1939,
+        "author_or_director": "Victor Fleming",
+        "justification": "Vivid colors and clearly described characters."
+      }
     },
     {
       "delivery_id": 12,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Daily routines",
-      "vocab_count": 21,
-      "phrasal_count": 7
+      "thematic_scope": "Have / has for possessions and features",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "Toy Story",
+        "year": 1995,
+        "author_or_director": "John Lasseter",
+        "justification": "Toys describe what they have and what they can do."
+      }
     },
     {
       "delivery_id": 13,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Adverbs of frequency",
-      "vocab_count": 21,
-      "phrasal_count": 2
+      "thematic_scope": "Physical description",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 23,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Shrek",
+        "year": 2001,
+        "author_or_director": "Andrew Adamson and Vicky Jenson",
+        "justification": "Characters defined by their looks and appearances."
+      }
     },
     {
       "delivery_id": 14,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Regular verbs introduction",
-      "vocab_count": 15,
-      "phrasal_count": 4
+      "thematic_scope": "There is / there are",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "The Cat in the Hat",
+        "year": 1957,
+        "author_or_director": "Dr. Seuss",
+        "justification": "A house full of things and surprises to describe."
+      }
     },
     {
       "delivery_id": 15,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Common irregular verbs",
-      "vocab_count": 15,
-      "phrasal_count": 4
+      "thematic_scope": "Prepositions of place",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Rosie's Walk",
+        "year": 1968,
+        "author_or_director": "Pat Hutchins",
+        "justification": "A walk told almost only with across, around, over, under and through."
+      }
     },
     {
       "delivery_id": 16,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Family vocabulary",
-      "vocab_count": 29,
-      "phrasal_count": 5
+      "thematic_scope": "Everyday objects and the classroom",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 23,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Matilda",
+        "year": 1996,
+        "author_or_director": "Danny DeVito",
+        "justification": "School, books and classroom scenes."
+      }
     },
     {
       "delivery_id": 17,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Jobs and professions",
-      "vocab_count": 29,
-      "phrasal_count": 5
+      "thematic_scope": "Present simple: affirmative",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Frog and Toad Are Friends",
+        "year": 1970,
+        "author_or_director": "Arnold Lobel",
+        "justification": "Gentle stories about what two friends do."
+      }
     },
     {
       "delivery_id": 18,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "WH questions",
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "thematic_scope": "Present simple: negatives and questions with do / does",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "Monsters, Inc.",
+        "year": 2001,
+        "author_or_director": "Pete Docter",
+        "justification": "Work routines with simple questions and answers."
+      }
     },
     {
       "delivery_id": 19,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Prepositions of place",
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "thematic_scope": "Do / does vs. verb to be",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "Despicable Me",
+        "year": 2010,
+        "author_or_director": "Pierre Coffin and Chris Renaud",
+        "justification": "Contrasting who the characters are and what they do."
+      }
     },
     {
       "delivery_id": 20,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Days, months and dates",
-      "vocab_count": 21,
-      "phrasal_count": 4
+      "thematic_scope": "Telling the time",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 23,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Back to the Future",
+        "year": 1985,
+        "author_or_director": "Robert Zemeckis",
+        "justification": "A plot that depends on clocks and exact times."
+      }
     },
     {
       "delivery_id": 21,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Weather vocabulary",
-      "vocab_count": 29,
-      "phrasal_count": 4
+      "thematic_scope": "Daily routines",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 18,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Groundhog Day",
+        "year": 1993,
+        "author_or_director": "Harold Ramis",
+        "justification": "The same day and routine repeated again and again."
+      }
     },
     {
       "delivery_id": 22,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Modal can / can't",
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "thematic_scope": "Adverbs of frequency",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Curious George",
+        "year": 1941,
+        "author_or_director": "H. A. Rey and Margret Rey",
+        "justification": "A monkey who always, often and sometimes gets into trouble."
+      }
     },
     {
       "delivery_id": 23,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Imperatives",
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "thematic_scope": "Days, months and dates",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 23,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "Chicken Soup with Rice",
+        "year": 1962,
+        "author_or_director": "Maurice Sendak",
+        "justification": "One short rhyme for each month of the year."
+      }
     },
     {
       "delivery_id": 24,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Food vocabulary",
-      "vocab_count": 29,
-      "phrasal_count": 5
+      "thematic_scope": "Jobs and professions",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 23,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Zootopia",
+        "year": 2016,
+        "author_or_director": "Byron Howard and Rich Moore",
+        "justification": "A city full of characters defined by their jobs."
+      }
     },
     {
       "delivery_id": 25,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Like + ing",
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "thematic_scope": "WH questions",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "The Gruffalo",
+        "year": 1999,
+        "author_or_director": "Julia Donaldson",
+        "justification": "Who, where and what questions drive the story."
+      }
     },
     {
       "delivery_id": 26,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Basic connectors",
-      "vocab_count": 15,
-      "phrasal_count": 4
+      "thematic_scope": "Food and drinks",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 23,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Ratatouille",
+        "year": 2007,
+        "author_or_director": "Brad Bird",
+        "justification": "Cooking, ingredients and restaurant food."
+      }
     },
     {
       "delivery_id": 27,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Possessive adjectives",
-      "vocab_count": 29,
-      "phrasal_count": 2
+      "thematic_scope": "Like, love and hate + -ing",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Charlie and the Chocolate Factory",
+        "year": 1964,
+        "author_or_director": "Roald Dahl",
+        "justification": "Children with strong likes and dislikes."
+      }
     },
     {
       "delivery_id": 28,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Have / Has",
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "thematic_scope": "Weather and seasons",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 23,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Frozen",
+        "year": 2013,
+        "author_or_director": "Chris Buck and Jennifer Lee",
+        "justification": "Snow, cold and the change of seasons."
+      }
     },
     {
       "delivery_id": 29,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Physical description",
-      "vocab_count": 29,
-      "phrasal_count": 4
+      "thematic_scope": "Can / can't for ability",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "Kung Fu Panda",
+        "year": 2008,
+        "author_or_director": "Mark Osborne and John Stevenson",
+        "justification": "A hero discovering what he can and can't do."
+      }
     },
     {
       "delivery_id": 30,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Colors",
-      "vocab_count": 29,
-      "phrasal_count": 2
+      "thematic_scope": "Imperatives and instructions",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "Mary Poppins",
+        "year": 1964,
+        "author_or_director": "Robert Stevenson",
+        "justification": "A nanny giving clear, friendly instructions."
+      }
     },
     {
       "delivery_id": 31,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Telling the time",
-      "vocab_count": 15,
-      "phrasal_count": 2
+      "thematic_scope": "Basic connectors: and, but, or, because",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Winnie-the-Pooh",
+        "year": 1926,
+        "author_or_director": "A. A. Milne",
+        "justification": "Simple linked sentences between friends."
+      }
     },
     {
       "delivery_id": 32,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Mini story integration",
-      "vocab_count": 10,
-      "phrasal_count": 3
+      "thematic_scope": "Present continuous: what is happening now",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 13,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "Up",
+        "year": 2009,
+        "author_or_director": "Pete Docter",
+        "justification": "Live action: describing what is happening in each scene."
+      }
     },
     {
       "delivery_id": 33,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Listening integration",
-      "vocab_count": 10,
-      "phrasal_count": 3
+      "thematic_scope": "Sounds of English: -s endings and vowel sounds",
+      "delivery_type": "pronunciation",
+      "phrasal_focus": false,
+      "vocab_count": 11,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Fox in Socks",
+        "year": 1965,
+        "author_or_director": "Dr. Seuss",
+        "justification": "Tongue twisters that train vowel and -s sounds."
+      }
     },
     {
       "delivery_id": 34,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Reading integration",
-      "vocab_count": 10,
-      "phrasal_count": 3
+      "thematic_scope": "Reading and listening integration",
+      "delivery_type": "integration",
+      "phrasal_focus": false,
+      "vocab_count": 11,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Where the Wild Things Are",
+        "year": 1963,
+        "author_or_director": "Maurice Sendak",
+        "justification": "A short story to read and retell aloud."
+      }
     },
     {
       "delivery_id": 35,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Dialogue practice",
-      "vocab_count": 10,
-      "phrasal_count": 7
+      "thematic_scope": "Dialogue practice: meeting people and daily life",
+      "delivery_type": "integration",
+      "phrasal_focus": false,
+      "vocab_count": 11,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "The Lion King",
+        "year": 1994,
+        "author_or_director": "Roger Allers and Rob Minkoff",
+        "justification": "Clear, emotional dialogues between characters."
+      }
     },
     {
       "delivery_id": 36,
       "level": "A1",
+      "track": "general",
       "price_cop": 12000,
       "thematic_scope": "A1 final project",
-      "vocab_count": 10,
-      "phrasal_count": 3
-    },
-    {
-      "_comment": "================= A2 (37–73) – 15,000 COP =================",
-      "_type": "section_marker"
+      "delivery_type": "project",
+      "phrasal_focus": false,
+      "vocab_count": 11,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "Paddington 2",
+        "year": 2017,
+        "author_or_director": "Paul King",
+        "justification": "Brings together greetings, routines, family and descriptions."
+      }
     },
     {
       "delivery_id": 37,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Past simple regular verbs",
-      "vocab_count": 13,
-      "phrasal_count": 2
+      "thematic_scope": "Was / were: the past of verb to be",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "The Tale of Peter Rabbit",
+        "year": 1902,
+        "author_or_director": "Beatrix Potter",
+        "justification": "A short past-tense story with was and were."
+      }
     },
     {
       "delivery_id": 38,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Past simple irregular verbs",
-      "vocab_count": 13,
-      "phrasal_count": 2
+      "thematic_scope": "Past simple: regular verbs",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Charlotte's Web",
+        "year": 1952,
+        "author_or_director": "E. B. White",
+        "justification": "Clear narrative with many regular past forms."
+      }
     },
     {
       "delivery_id": 39,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Past simple questions",
-      "vocab_count": 13,
-      "phrasal_count": 2
+      "thematic_scope": "Past simple: irregular verbs",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Harry Potter and the Philosopher's Stone",
+        "year": 1997,
+        "author_or_director": "J. K. Rowling",
+        "justification": "A narrative full of common irregular verbs."
+      }
     },
     {
       "delivery_id": 40,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Future with will",
-      "vocab_count": 18,
-      "phrasal_count": 4
+      "thematic_scope": "Past simple: negatives and questions",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "E.T. the Extra-Terrestrial",
+        "year": 1982,
+        "author_or_director": "Steven Spielberg",
+        "justification": "Characters ask what happened and who did it."
+      }
     },
     {
       "delivery_id": 41,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Future with going to",
-      "vocab_count": 18,
-      "phrasal_count": 4
+      "thematic_scope": "Pronouncing -ed endings: /t/, /d/, /ɪd/",
+      "delivery_type": "pronunciation",
+      "phrasal_focus": false,
+      "vocab_count": 12,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Fantastic Mr Fox",
+        "year": 1970,
+        "author_or_director": "Roald Dahl",
+        "justification": "Lively past-tense narration to read aloud."
+      }
     },
     {
-      "level": "A2",
-      "price_cop": 15000,
-      "thematic_scope": "Was / Were going to: unfulfilled past intentions",
       "delivery_id": 42,
-      "vocab_count": 18,
-      "phrasal_count": 4
+      "level": "A2",
+      "track": "general",
+      "price_cop": 15000,
+      "thematic_scope": "Present simple vs. present continuous",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "The Truman Show",
+        "year": 1998,
+        "author_or_director": "Peter Weir",
+        "justification": "Contrasts Truman's routine with what is happening right now."
+      }
     },
     {
       "delivery_id": 43,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Present continuous structure",
-      "vocab_count": 13,
-      "phrasal_count": 2
+      "thematic_scope": "Object pronouns",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "Babe",
+        "year": 1995,
+        "author_or_director": "Chris Noonan",
+        "justification": "Simple farm dialogues with me, him, her, them."
+      }
     },
     {
       "delivery_id": 44,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Present simple vs present continuous",
-      "vocab_count": 13,
-      "phrasal_count": 2
+      "thematic_scope": "Possessive pronouns: mine, yours, whose",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "The Borrowers",
+        "year": 1952,
+        "author_or_director": "Mary Norton",
+        "justification": "Tiny people who 'borrow' things: whose is it?"
+      }
     },
     {
       "delivery_id": 45,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Past continuous introduction",
-      "vocab_count": 13,
-      "phrasal_count": 2
+      "thematic_scope": "Prepositions of time: at, in, on",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "The Terminal",
+        "year": 2004,
+        "author_or_director": "Steven Spielberg",
+        "justification": "Schedules, days and times in an airport."
+      }
     },
     {
       "delivery_id": 46,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "When/While with past actions",
-      "vocab_count": 18,
-      "phrasal_count": 4
+      "thematic_scope": "Countable and uncountable nouns: some, any, much, many",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "Cloudy with a Chance of Meatballs",
+        "year": 2009,
+        "author_or_director": "Phil Lord and Christopher Miller",
+        "justification": "Food falling from the sky: how much, how many."
+      }
     },
     {
       "delivery_id": 47,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Comparative adjectives",
-      "vocab_count": 25,
-      "phrasal_count": 2
+      "thematic_scope": "Quantifiers: a few, a little, a lot of, too much",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "James and the Giant Peach",
+        "year": 1961,
+        "author_or_director": "Roald Dahl",
+        "justification": "Amounts and sizes on an unusual journey."
+      }
     },
     {
       "delivery_id": 48,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Superlative adjectives",
-      "vocab_count": 25,
-      "phrasal_count": 2
+      "thematic_scope": "Determiners: each, every, both, either, neither",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "The Jungle Book",
+        "year": 1894,
+        "author_or_director": "Rudyard Kipling",
+        "justification": "Choices and comparisons between characters."
+      }
     },
     {
       "delivery_id": 49,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Modal verbs: should, must, have to",
-      "vocab_count": 13,
-      "phrasal_count": 2
+      "thematic_scope": "Some-, any-, no- compounds",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "Home Alone",
+        "year": 1990,
+        "author_or_director": "Chris Columbus",
+        "justification": "Somebody, nobody, anything: a boy alone at home."
+      }
     },
     {
       "delivery_id": 50,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Quantifiers: much, many, few, little",
-      "vocab_count": 18,
-      "phrasal_count": 2
+      "thematic_scope": "Shopping and money",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 26,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Confessions of a Shopaholic",
+        "year": 2009,
+        "author_or_director": "P. J. Hogan",
+        "justification": "Shops, prices, cards and spending."
+      }
     },
     {
       "delivery_id": 51,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Some, any, no compounds",
-      "vocab_count": 18,
-      "phrasal_count": 4
+      "thematic_scope": "Clothes and fashion",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 26,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "The Devil Wears Prada",
+        "year": 2006,
+        "author_or_director": "David Frankel",
+        "justification": "Clothes, styles and the fashion world."
+      }
     },
     {
       "delivery_id": 52,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Prepositions of time (at, in, on)",
-      "vocab_count": 13,
-      "phrasal_count": 2
+      "thematic_scope": "Comparative adjectives",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Stuart Little",
+        "year": 1945,
+        "author_or_director": "E. B. White",
+        "justification": "A tiny mouse compared with a big world."
+      }
     },
     {
       "delivery_id": 53,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Conjunctions: and, but, or, because, so",
-      "vocab_count": 18,
-      "phrasal_count": 2
+      "thematic_scope": "Superlative adjectives",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "The Greatest Showman",
+        "year": 2017,
+        "author_or_director": "Michael Gracey",
+        "justification": "The biggest, the best and the most amazing show."
+      }
     },
     {
-      "level": "A2",
-      "price_cop": 15000,
-      "thematic_scope": "But for negation and contrast: not X but Y, anything but",
       "delivery_id": 54,
-      "vocab_count": 18,
-      "phrasal_count": 4
+      "level": "A2",
+      "track": "general",
+      "price_cop": 15000,
+      "thematic_scope": "House and furniture",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 26,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Mrs. Doubtfire",
+        "year": 1993,
+        "author_or_director": "Chris Columbus",
+        "justification": "Family life in every room of a house."
+      }
     },
     {
       "delivery_id": 55,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Object pronouns",
-      "vocab_count": 13,
-      "phrasal_count": 2
+      "thematic_scope": "Future with going to: plans and intentions",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "The Secret Life of Walter Mitty",
+        "year": 2013,
+        "author_or_director": "Ben Stiller",
+        "justification": "Plans, intentions and a trip about to happen."
+      }
     },
     {
       "delivery_id": 56,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Possessive pronouns",
-      "vocab_count": 13,
-      "phrasal_count": 2
+      "thematic_scope": "Future with will: predictions, offers and promises",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Wonder",
+        "year": 2012,
+        "author_or_director": "R. J. Palacio",
+        "justification": "Hopes, promises and predictions about a new school year."
+      }
     },
     {
       "delivery_id": 57,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Question tags basics",
-      "vocab_count": 13,
-      "phrasal_count": 4
+      "thematic_scope": "Travel and transportation",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 26,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Planes, Trains and Automobiles",
+        "year": 1987,
+        "author_or_director": "John Hughes",
+        "justification": "A trip using every kind of transport."
+      }
     },
     {
       "delivery_id": 58,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Shopping and money vocabulary",
-      "vocab_count": 25,
-      "phrasal_count": 7
+      "thematic_scope": "Asking for and giving directions",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 6,
+      "source": {
+        "type": "book",
+        "title": "Alice's Adventures in Wonderland",
+        "year": 1865,
+        "author_or_director": "Lewis Carroll",
+        "justification": "Alice keeps asking which way to go."
+      }
     },
     {
       "delivery_id": 59,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Travel and transportation",
-      "vocab_count": 25,
-      "phrasal_count": 7
+      "thematic_scope": "Health and the body",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 26,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Patch Adams",
+        "year": 1998,
+        "author_or_director": "Tom Shadyac",
+        "justification": "Doctors, patients and parts of the body."
+      }
     },
     {
       "delivery_id": 60,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Health and body parts",
-      "vocab_count": 25,
-      "phrasal_count": 5
+      "thematic_scope": "Should, must and have to",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "Holes",
+        "year": 1998,
+        "author_or_director": "Louis Sachar",
+        "justification": "Camp rules, obligations and advice."
+      }
     },
     {
       "delivery_id": 61,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Technology and devices basics",
-      "vocab_count": 25,
-      "phrasal_count": 5
+      "thematic_scope": "Making suggestions: let's, how about, why don't we",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 6,
+      "source": {
+        "type": "movie",
+        "title": "Night at the Museum",
+        "year": 2006,
+        "author_or_director": "Shawn Levy",
+        "justification": "Characters constantly proposing what to do next."
+      }
     },
     {
       "delivery_id": 62,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "House and furniture vocabulary",
-      "vocab_count": 25,
-      "phrasal_count": 5
+      "thematic_scope": "At the restaurant: ordering food",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 6,
+      "source": {
+        "type": "movie",
+        "title": "Chef",
+        "year": 2014,
+        "author_or_director": "Jon Favreau",
+        "justification": "Restaurants, menus and food trucks."
+      }
     },
     {
       "delivery_id": 63,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Clothes and fashion",
-      "vocab_count": 25,
-      "phrasal_count": 5
+      "thematic_scope": "Conjunctions and contrast: and, but, or, so, not X but Y",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "The Secret Garden",
+        "year": 1911,
+        "author_or_director": "Frances Hodgson Burnett",
+        "justification": "Linked ideas and contrasts in a classic story."
+      }
     },
     {
       "delivery_id": 64,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Sports and hobbies",
-      "vocab_count": 25,
-      "phrasal_count": 7
+      "thematic_scope": "Collocations: make, do, have, take, get",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 26,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "School of Rock",
+        "year": 2003,
+        "author_or_director": "Richard Linklater",
+        "justification": "Everyday classroom and band expressions."
+      }
     },
     {
       "delivery_id": 65,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Present perfect introduction",
-      "vocab_count": 13,
-      "phrasal_count": 2
+      "thematic_scope": "Past continuous",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "Jumanji",
+        "year": 1995,
+        "author_or_director": "Joe Johnston",
+        "justification": "What everyone was doing when the game started."
+      }
     },
     {
       "delivery_id": 66,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Ever/Never experiences",
-      "vocab_count": 18,
-      "phrasal_count": 4
+      "thematic_scope": "When and while with past actions",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "book",
+        "title": "The Adventures of Tom Sawyer",
+        "year": 1876,
+        "author_or_director": "Mark Twain",
+        "justification": "Adventures interrupted by unexpected events."
+      }
     },
     {
       "delivery_id": 67,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Storytelling in past tenses",
-      "vocab_count": 13,
-      "phrasal_count": 7
+      "thematic_scope": "Present perfect: introduction",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "Coco",
+        "year": 2017,
+        "author_or_director": "Lee Unkrich",
+        "justification": "Family memories and what has changed."
+      }
     },
     {
       "delivery_id": 68,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Making suggestions: Let's, How about, Why don't",
-      "vocab_count": 18,
-      "phrasal_count": 4
+      "thematic_scope": "Ever and never: life experiences",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "The Bucket List",
+        "year": 2007,
+        "author_or_director": "Rob Reiner",
+        "justification": "Two men list what they have never done."
+      }
     },
     {
       "delivery_id": 69,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Directions and locations",
-      "vocab_count": 18,
-      "phrasal_count": 5
+      "thematic_scope": "Was / were going to: plans that did not happen",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "La La Land",
+        "year": 2016,
+        "author_or_director": "Damien Chazelle",
+        "justification": "Dreams and plans that changed."
+      }
     },
     {
       "delivery_id": 70,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Restaurant and ordering food",
-      "vocab_count": 25,
-      "phrasal_count": 5
+      "thematic_scope": "Sports and hobbies",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 26,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Remember the Titans",
+        "year": 2000,
+        "author_or_director": "Boaz Yakin",
+        "justification": "Team sports, training and free time."
+      }
     },
     {
       "delivery_id": 71,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Mini dialogue creation",
-      "vocab_count": 18,
-      "phrasal_count": 7
+      "thematic_scope": "Technology and devices",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 26,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Big Hero 6",
+        "year": 2014,
+        "author_or_director": "Don Hall and Chris Williams",
+        "justification": "Robots, gadgets and inventions."
+      }
     },
     {
       "delivery_id": 72,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "A2 review and consolidation",
-      "vocab_count": 9,
-      "phrasal_count": 3
+      "thematic_scope": "Question tags: basics",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "Notting Hill",
+        "year": 1999,
+        "author_or_director": "Roger Michell",
+        "justification": "Natural British conversation full of question tags."
+      }
     },
     {
       "delivery_id": 73,
       "level": "A2",
+      "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "A2 final project",
-      "vocab_count": 9,
-      "phrasal_count": 3
-    },
-    {
-      "_comment": "================= B1 (74–116) – 20,000 COP =================",
-      "_type": "section_marker"
+      "thematic_scope": "Word stress and sentence rhythm",
+      "delivery_type": "pronunciation",
+      "phrasal_focus": false,
+      "vocab_count": 12,
+      "phrasal_count": 2,
+      "source": {
+        "type": "movie",
+        "title": "My Fair Lady",
+        "year": 1964,
+        "author_or_director": "George Cukor",
+        "justification": "A story about learning to pronounce English well."
+      }
     },
     {
       "delivery_id": 74,
-      "level": "B1",
-      "price_cop": 20000,
-      "thematic_scope": "Present perfect vs past simple",
-      "vocab_count": 27,
-      "phrasal_count": 2
+      "level": "A2",
+      "track": "general",
+      "price_cop": 15000,
+      "thematic_scope": "Common mistakes for Spanish speakers",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Spanglish",
+        "year": 2004,
+        "author_or_director": "James L. Brooks",
+        "justification": "A Spanish-speaking family adapting to English."
+      }
     },
     {
       "delivery_id": 75,
-      "level": "B1",
-      "price_cop": 20000,
-      "thematic_scope": "Present perfect with for/since",
-      "vocab_count": 27,
-      "phrasal_count": 2
+      "level": "A2",
+      "track": "general",
+      "price_cop": 15000,
+      "thematic_scope": "Storytelling in the past",
+      "delivery_type": "integration",
+      "phrasal_focus": false,
+      "vocab_count": 12,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Big Fish",
+        "year": 2003,
+        "author_or_director": "Tim Burton",
+        "justification": "A father who tells amazing stories about his past."
+      }
     },
     {
       "delivery_id": 76,
-      "level": "B1",
-      "price_cop": 20000,
-      "thematic_scope": "Present perfect continuous",
-      "vocab_count": 27,
-      "phrasal_count": 2
+      "level": "A2",
+      "track": "general",
+      "price_cop": 15000,
+      "thematic_scope": "A2 final project",
+      "delivery_type": "project",
+      "phrasal_focus": false,
+      "vocab_count": 12,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "The Pursuit of Happyness",
+        "year": 2006,
+        "author_or_director": "Gabriele Muccino",
+        "justification": "Past experiences, plans and everyday city life."
+      }
     },
     {
       "delivery_id": 77,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Past perfect introduction",
-      "vocab_count": 27,
-      "phrasal_count": 2
+      "thematic_scope": "Present perfect vs. past simple",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "Of Mice and Men",
+        "year": 1937,
+        "author_or_director": "John Steinbeck",
+        "justification": "Dialogue-heavy story mixing finished and ongoing time."
+      }
     },
     {
       "delivery_id": 78,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Reported speech: statements",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Present perfect with for and since",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "The Shawshank Redemption",
+        "year": 1994,
+        "author_or_director": "Frank Darabont",
+        "justification": "Years in prison measured with for and since."
+      }
     },
     {
       "delivery_id": 79,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Reported speech: questions",
-      "vocab_count": 27,
-      "phrasal_count": 6
+      "thematic_scope": "Present perfect continuous",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "The Martian",
+        "year": 2011,
+        "author_or_director": "Andy Weir",
+        "justification": "Log entries about what he has been doing to survive."
+      }
     },
     {
       "delivery_id": 80,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Zero and first conditional",
-      "vocab_count": 27,
-      "phrasal_count": 2
+      "thematic_scope": "Used to and would for past habits",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Stand by Me",
+        "year": 1986,
+        "author_or_director": "Rob Reiner",
+        "justification": "An adult remembering childhood habits."
+      }
     },
     {
       "delivery_id": 81,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Second conditional",
-      "vocab_count": 27,
-      "phrasal_count": 2
+      "thematic_scope": "Past perfect",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "The Sixth Sense",
+        "year": 1999,
+        "author_or_director": "M. Night Shyamalan",
+        "justification": "A plot that depends on what had happened before."
+      }
     },
     {
       "delivery_id": 82,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Passive voice: present and past",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Phrasal verbs: separable and inseparable",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 24,
+      "phrasal_count": 13,
+      "source": {
+        "type": "movie",
+        "title": "Hidden Figures",
+        "year": 2016,
+        "author_or_director": "Theodore Melfi",
+        "justification": "Workplace dialogue full of everyday phrasal verbs."
+      }
     },
     {
       "delivery_id": 83,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Used to and would for past habits",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Zero and first conditional",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "The Hunger Games",
+        "year": 2008,
+        "author_or_director": "Suzanne Collins",
+        "justification": "Rules and consequences: if you do this, that will happen."
+      }
     },
     {
       "delivery_id": 84,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Modal verbs: might, could, may for possibility",
-      "vocab_count": 27,
-      "phrasal_count": 2
+      "thematic_scope": "Second conditional",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Big",
+        "year": 1988,
+        "author_or_director": "Penny Marshall",
+        "justification": "A boy imagines what he would do if he were big."
+      }
     },
     {
       "delivery_id": 85,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Modal verbs: must, might, can't for deduction",
-      "vocab_count": 27,
-      "phrasal_count": 2
+      "thematic_scope": "Feelings and emotions",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 31,
+      "phrasal_count": 5,
+      "source": {
+        "type": "movie",
+        "title": "Inside Out",
+        "year": 2015,
+        "author_or_director": "Pete Docter",
+        "justification": "Emotions are the main characters."
+      }
     },
     {
-      "level": "B1",
-      "price_cop": 20000,
-      "thematic_scope": "The verb OWE: debt, gratitude and moral obligation",
       "delivery_id": 86,
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "Environment and nature",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 31,
+      "phrasal_count": 5,
+      "source": {
+        "type": "book",
+        "title": "Silent Spring",
+        "year": 1962,
+        "author_or_director": "Rachel Carson",
+        "justification": "A landmark book on nature and pollution."
+      }
     },
     {
       "delivery_id": 87,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Relative pronouns: who, which, that, where",
-      "vocab_count": 27,
-      "phrasal_count": 2
+      "thematic_scope": "Phrasal verbs with UP: give up, pick up, set up",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 24,
+      "phrasal_count": 13,
+      "source": {
+        "type": "movie",
+        "title": "Rocky",
+        "year": 1976,
+        "author_or_director": "John G. Avildsen",
+        "justification": "Getting up, giving up and never giving up."
+      }
     },
     {
       "delivery_id": 88,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Defining vs non-defining relative clauses",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Modals of possibility: might, could, may",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Jurassic Park",
+        "year": 1993,
+        "author_or_director": "Steven Spielberg",
+        "justification": "Scientists guessing what might happen next."
+      }
     },
     {
       "delivery_id": 89,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Common phrasal verbs (separable/inseparable)",
-      "vocab_count": 43,
-      "phrasal_count": 11
+      "thematic_scope": "Modals of deduction: must, might, can't",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "The Adventures of Sherlock Holmes",
+        "year": 1892,
+        "author_or_director": "Arthur Conan Doyle",
+        "justification": "Holmes deduces what must have happened."
+      }
     },
     {
       "delivery_id": 90,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Phrasal verbs in context",
-      "vocab_count": 43,
-      "phrasal_count": 11
+      "thematic_scope": "Education and learning",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 31,
+      "phrasal_count": 5,
+      "source": {
+        "type": "movie",
+        "title": "Dead Poets Society",
+        "year": 1989,
+        "author_or_director": "Peter Weir",
+        "justification": "School life, teachers and ways of learning."
+      }
     },
     {
-      "level": "B1",
-      "price_cop": 20000,
-      "thematic_scope": "Phrasal verbs with OFF: cut off, turn off, take off, give off",
       "delivery_id": 91,
-      "vocab_count": 43,
-      "phrasal_count": 11
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "Passive voice: present and past",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Apollo 13",
+        "year": 1995,
+        "author_or_director": "Ron Howard",
+        "justification": "Technical processes described in the passive."
+      }
     },
     {
-      "level": "B1",
-      "price_cop": 20000,
-      "thematic_scope": "Phrasal verbs with OUT: find out, run out, carry out, point out",
       "delivery_id": 92,
-      "vocab_count": 43,
-      "phrasal_count": 11
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "Phrasal verbs with OUT: find out, run out, point out",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 24,
+      "phrasal_count": 13,
+      "source": {
+        "type": "movie",
+        "title": "Knives Out",
+        "year": 2019,
+        "author_or_director": "Rian Johnson",
+        "justification": "A mystery about finding out the truth."
+      }
     },
     {
-      "level": "B1",
-      "price_cop": 20000,
-      "thematic_scope": "Phrasal verbs with UP: give up, pick up, bring up, set up",
       "delivery_id": 93,
-      "vocab_count": 43,
-      "phrasal_count": 11
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "Relative pronouns: who, which, that, where",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "The Giver",
+        "year": 1993,
+        "author_or_director": "Lois Lowry",
+        "justification": "Describing people, places and rules in a strange community."
+      }
     },
     {
-      "level": "B1",
-      "price_cop": 20000,
-      "thematic_scope": "Phrasal verbs with ON: carry on, hold on, move on, take on",
       "delivery_id": 94,
-      "vocab_count": 43,
-      "phrasal_count": 11
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "Defining vs. non-defining relative clauses",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "To Kill a Mockingbird",
+        "year": 1960,
+        "author_or_director": "Harper Lee",
+        "justification": "Rich descriptions of a town and its people."
+      }
     },
     {
-      "level": "B1",
-      "price_cop": 20000,
-      "thematic_scope": "Phrasal verbs with WITH: put up with, come up with, go along with",
       "delivery_id": 95,
-      "vocab_count": 43,
-      "phrasal_count": 11
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "Media and entertainment",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 31,
+      "phrasal_count": 5,
+      "source": {
+        "type": "movie",
+        "title": "Singin' in the Rain",
+        "year": 1952,
+        "author_or_director": "Stanley Donen and Gene Kelly",
+        "justification": "The film industry and the arrival of sound."
+      }
     },
     {
-      "level": "B1",
-      "price_cop": 20000,
-      "thematic_scope": "Emphatic do / does / did for affirmation and insistence",
       "delivery_id": 96,
-      "vocab_count": 27,
-      "phrasal_count": 2
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "Reported speech: statements",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Mean Girls",
+        "year": 2004,
+        "author_or_director": "Mark Waters",
+        "justification": "High-school gossip about what people said."
+      }
     },
     {
       "delivery_id": 97,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Connecting words: although, however, despite",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Reported speech: questions and requests",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "12 Angry Men",
+        "year": 1957,
+        "author_or_director": "Sidney Lumet",
+        "justification": "Jurors repeating and questioning testimonies."
+      }
     },
     {
       "delivery_id": 98,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Purpose clauses: to, in order to, so that",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Phrasal verbs with ON and OFF: carry on, take off",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 24,
+      "phrasal_count": 13,
+      "source": {
+        "type": "movie",
+        "title": "Cast Away",
+        "year": 2000,
+        "author_or_director": "Robert Zemeckis",
+        "justification": "Holding on, carrying on and setting off."
+      }
     },
     {
       "delivery_id": 99,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Adjectives with -ed and -ing",
-      "vocab_count": 55,
-      "phrasal_count": 2
+      "thematic_scope": "Gerunds and infinitives: verb patterns",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "The Curious Incident of the Dog in the Night-Time",
+        "year": 2003,
+        "author_or_director": "Mark Haddon",
+        "justification": "A narrator who likes, hates and tries doing things."
+      }
     },
     {
-      "level": "B1",
-      "price_cop": 20000,
-      "thematic_scope": "Gerund (-ing) after prepositions: in, on, about, without, before, after",
       "delivery_id": 100,
-      "vocab_count": 27,
-      "phrasal_count": 2
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "Gerunds after prepositions: in, about, without, before",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Julie & Julia",
+        "year": 2009,
+        "author_or_director": "Nora Ephron",
+        "justification": "Talking about cooking, writing and learning."
+      }
     },
     {
       "delivery_id": 101,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "So, such, too, enough",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Adjectives ending in -ed and -ing",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "Bridget Jones's Diary",
+        "year": 1996,
+        "author_or_director": "Helen Fielding",
+        "justification": "A diary of bored, boring, excited and exciting moments."
+      }
     },
     {
       "delivery_id": 102,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Environment and nature vocabulary",
-      "vocab_count": 55,
-      "phrasal_count": 6
+      "thematic_scope": "So, such, too and enough",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "Little Women",
+        "year": 1868,
+        "author_or_director": "Louisa May Alcott",
+        "justification": "Sisters who are never quite rich or patient enough."
+      }
     },
     {
       "delivery_id": 103,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Social issues and current events",
-      "vocab_count": 39,
-      "phrasal_count": 11
+      "thematic_scope": "Work and the workplace",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 31,
+      "phrasal_count": 5,
+      "source": {
+        "type": "movie",
+        "title": "The Intern",
+        "year": 2015,
+        "author_or_director": "Nancy Meyers",
+        "justification": "Office life, roles and colleagues."
+      }
     },
     {
       "delivery_id": 104,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Education system vocabulary",
-      "vocab_count": 55,
-      "phrasal_count": 6
+      "thematic_scope": "Connecting ideas: although, however, despite",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "Pride and Prejudice",
+        "year": 1813,
+        "author_or_director": "Jane Austen",
+        "justification": "Contrasts between first impressions and reality."
+      }
     },
     {
       "delivery_id": 105,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Media and entertainment",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Advanced linkers: therefore, moreover, whereas",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "Animal Farm",
+        "year": 1945,
+        "author_or_director": "George Orwell",
+        "justification": "Arguments, rules and their consequences."
+      }
     },
     {
       "delivery_id": 106,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Formal vs informal language",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Purpose clauses: to, in order to, so that",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Ocean's Eleven",
+        "year": 2001,
+        "author_or_director": "Steven Soderbergh",
+        "justification": "Every step of the plan has a purpose."
+      }
     },
     {
       "delivery_id": 107,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Expressing opinions and arguments",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Three-word phrasal verbs: put up with, come up with",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 24,
+      "phrasal_count": 13,
+      "source": {
+        "type": "movie",
+        "title": "The Breakfast Club",
+        "year": 1985,
+        "author_or_director": "John Hughes",
+        "justification": "Students putting up with each other."
+      }
     },
     {
       "delivery_id": 108,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Describing processes and procedures",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Emphatic do, does, did",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "A Few Good Men",
+        "year": 1992,
+        "author_or_director": "Rob Reiner",
+        "justification": "Courtroom insistence: I did tell you."
+      }
     },
     {
       "delivery_id": 109,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Email and letter writing basics",
-      "vocab_count": 39,
-      "phrasal_count": 5
+      "thematic_scope": "Obligation and debt: owe, be supposed to, have to",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 24,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "A Christmas Carol",
+        "year": 1843,
+        "author_or_director": "Charles Dickens",
+        "justification": "Debts, gratitude and moral obligation."
+      }
     },
     {
       "delivery_id": 110,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Storytelling with complex narratives",
-      "vocab_count": 39,
-      "phrasal_count": 11
+      "thematic_scope": "Social issues and current events",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 31,
+      "phrasal_count": 5,
+      "source": {
+        "type": "book",
+        "title": "The Help",
+        "year": 2009,
+        "author_or_director": "Kathryn Stockett",
+        "justification": "Social injustice told through personal stories."
+      }
     },
     {
       "delivery_id": 111,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Describing graphs and data",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Formal vs. informal language",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 24,
+      "phrasal_count": 8,
+      "source": {
+        "type": "movie",
+        "title": "Educating Rita",
+        "year": 1983,
+        "author_or_director": "Lewis Gilbert",
+        "justification": "A student moving between everyday and academic English."
+      }
     },
     {
       "delivery_id": 112,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Making predictions and speculations",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Thinking in English: paraphrasing and circumlocution",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 24,
+      "phrasal_count": 5,
+      "source": {
+        "type": "movie",
+        "title": "The Hundred-Foot Journey",
+        "year": 2014,
+        "author_or_director": "Lasse Hallström",
+        "justification": "A family finding words in a new language and country."
+      }
     },
     {
       "delivery_id": 113,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Agreeing and disagreeing politely",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Expressing opinions and arguments",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 24,
+      "phrasal_count": 8,
+      "source": {
+        "type": "movie",
+        "title": "Thank You for Smoking",
+        "year": 2005,
+        "author_or_director": "Jason Reitman",
+        "justification": "A professional arguer defending his opinions."
+      }
     },
     {
       "delivery_id": 114,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Integrated skills practice",
-      "vocab_count": 39,
-      "phrasal_count": 6
+      "thematic_scope": "Agreeing and disagreeing politely",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 24,
+      "phrasal_count": 8,
+      "source": {
+        "type": "movie",
+        "title": "Sense and Sensibility",
+        "year": 1995,
+        "author_or_director": "Ang Lee",
+        "justification": "Polite disagreement in elegant conversation."
+      }
     },
     {
       "delivery_id": 115,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "B1 review and consolidation",
-      "vocab_count": 20,
-      "phrasal_count": 5
+      "thematic_scope": "Making predictions and speculating",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 24,
+      "phrasal_count": 8,
+      "source": {
+        "type": "movie",
+        "title": "Arrival",
+        "year": 2016,
+        "author_or_director": "Denis Villeneuve",
+        "justification": "Experts speculating about what will happen."
+      }
     },
     {
       "delivery_id": 116,
       "level": "B1",
+      "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "B1 final project",
-      "vocab_count": 20,
-      "phrasal_count": 5
-    },
-    {
-      "_comment": "================= B2 (117–152) – 28,000 COP =================",
-      "_type": "section_marker"
+      "thematic_scope": "Describing processes and procedures",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 24,
+      "phrasal_count": 5,
+      "source": {
+        "type": "book",
+        "title": "Kitchen Confidential",
+        "year": 2000,
+        "author_or_director": "Anthony Bourdain",
+        "justification": "How a professional kitchen really works."
+      }
     },
     {
       "delivery_id": 117,
-      "level": "B2",
-      "price_cop": 28000,
-      "thematic_scope": "Passive voice: all tenses",
-      "vocab_count": 46,
-      "phrasal_count": 2
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "Describing graphs and data",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 24,
+      "phrasal_count": 5,
+      "source": {
+        "type": "movie",
+        "title": "Moneyball",
+        "year": 2011,
+        "author_or_director": "Bennett Miller",
+        "justification": "Using statistics to make decisions."
+      }
     },
     {
       "delivery_id": 118,
-      "level": "B2",
-      "price_cop": 28000,
-      "thematic_scope": "Passive voice with modals",
-      "vocab_count": 46,
-      "phrasal_count": 2
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "Emails and informal letters",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 24,
+      "phrasal_count": 5,
+      "source": {
+        "type": "movie",
+        "title": "You've Got Mail",
+        "year": 1998,
+        "author_or_director": "Nora Ephron",
+        "justification": "A relationship built through emails."
+      }
     },
     {
       "delivery_id": 119,
-      "level": "B2",
-      "price_cop": 28000,
-      "thematic_scope": "Third conditional",
-      "vocab_count": 46,
-      "phrasal_count": 2
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "Connected speech: linking and weak forms",
+      "delivery_type": "pronunciation",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Mamma Mia!",
+        "year": 2008,
+        "author_or_director": "Phyllida Lloyd",
+        "justification": "Natural, fast speech and sung English."
+      }
     },
     {
       "delivery_id": 120,
-      "level": "B2",
-      "price_cop": 28000,
-      "thematic_scope": "Mixed conditionals",
-      "vocab_count": 46,
-      "phrasal_count": 2
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "Telling stories with complex narratives",
+      "delivery_type": "integration",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "Life of Pi",
+        "year": 2001,
+        "author_or_director": "Yann Martel",
+        "justification": "A story within a story with several timelines."
+      }
     },
     {
       "delivery_id": 121,
-      "level": "B2",
-      "price_cop": 28000,
-      "thematic_scope": "Wish and If only structures",
-      "vocab_count": 46,
-      "phrasal_count": 2
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "Integrated skills practice",
+      "delivery_type": "integration",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "The Hobbit",
+        "year": 1937,
+        "author_or_director": "J. R. R. Tolkien",
+        "justification": "A journey that combines narration, dialogue and description."
+      }
     },
     {
-      "level": "B2",
-      "price_cop": 28000,
-      "thematic_scope": "Subjunctive were: If I were, Were I to, as if / as though",
       "delivery_id": 122,
-      "vocab_count": 46,
-      "phrasal_count": 2
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
+      "thematic_scope": "B1 final project",
+      "delivery_type": "project",
+      "phrasal_focus": false,
+      "vocab_count": 14,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Catch Me If You Can",
+        "year": 2002,
+        "author_or_director": "Steven Spielberg",
+        "justification": "Past narratives, conditionals and reported speech together."
+      }
     },
     {
       "delivery_id": 123,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Causative: have/get something done",
-      "vocab_count": 66,
-      "phrasal_count": 9
+      "thematic_scope": "Passive voice: all tenses",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Spotlight",
+        "year": 2015,
+        "author_or_director": "Tom McCarthy",
+        "justification": "Investigative journalism: what was done and by whom."
+      }
     },
     {
       "delivery_id": 124,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Reported speech: advanced structures",
-      "vocab_count": 46,
-      "phrasal_count": 2
+      "thematic_scope": "Passive with modals and reporting structures (it is said that)",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "All the President's Men",
+        "year": 1976,
+        "author_or_director": "Alan J. Pakula",
+        "justification": "Reporters dealing with claims and allegations."
+      }
     },
     {
       "delivery_id": 125,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Reported speech: reporting verbs",
-      "vocab_count": 66,
-      "phrasal_count": 9
+      "thematic_scope": "Causative: have / get something done",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Legally Blonde",
+        "year": 2001,
+        "author_or_director": "Robert Luketic",
+        "justification": "Getting things done, from hair to legal cases."
+      }
     },
     {
       "delivery_id": 126,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Future perfect and future continuous",
-      "vocab_count": 46,
-      "phrasal_count": 2
+      "thematic_scope": "Third conditional",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Sliding Doors",
+        "year": 1998,
+        "author_or_director": "Peter Howitt",
+        "justification": "One missed train and two possible lives."
+      }
     },
     {
       "delivery_id": 127,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Past perfect continuous",
-      "vocab_count": 46,
-      "phrasal_count": 2
+      "thematic_scope": "Mixed conditionals",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "It's a Wonderful Life",
+        "year": 1946,
+        "author_or_director": "Frank Capra",
+        "justification": "How the present would be if the past had been different."
+      }
     },
     {
       "delivery_id": 128,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Modal verbs: advanced meanings",
-      "vocab_count": 46,
-      "phrasal_count": 2
+      "thematic_scope": "Wish and if only",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "The Great Gatsby",
+        "year": 1925,
+        "author_or_director": "F. Scott Fitzgerald",
+        "justification": "Regret and longing for the past."
+      }
     },
     {
       "delivery_id": 129,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Modal perfects: must have, might have, should have",
-      "vocab_count": 46,
-      "phrasal_count": 2
+      "thematic_scope": "Subjunctive were: if I were, were I to, as if",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Fiddler on the Roof",
+        "year": 1971,
+        "author_or_director": "Norman Jewison",
+        "justification": "Imagining a different life: if I were rich."
+      }
     },
     {
       "delivery_id": 130,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Cleft sentences: What, It, All",
-      "vocab_count": 66,
-      "phrasal_count": 9
+      "thematic_scope": "Future continuous and future perfect",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Interstellar",
+        "year": 2014,
+        "author_or_director": "Christopher Nolan",
+        "justification": "Time, missions and what will have happened."
+      }
     },
     {
       "delivery_id": 131,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Emphasis with inversion basics",
-      "vocab_count": 46,
-      "phrasal_count": 2
+      "thematic_scope": "Past perfect continuous",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "Rebecca",
+        "year": 1938,
+        "author_or_director": "Daphne du Maurier",
+        "justification": "A house haunted by what had been happening before."
+      }
     },
     {
       "delivery_id": 132,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Participle clauses: present and past",
-      "vocab_count": 46,
-      "phrasal_count": 2
+      "thematic_scope": "Modal perfects: must have, might have, should have",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "Atonement",
+        "year": 2001,
+        "author_or_director": "Ian McEwan",
+        "justification": "Guilt about what should have happened."
+      }
     },
     {
       "delivery_id": 133,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Advanced relative clauses",
-      "vocab_count": 66,
-      "phrasal_count": 9
+      "thematic_scope": "Advanced meanings of modals",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "The Remains of the Day",
+        "year": 1989,
+        "author_or_director": "Kazuo Ishiguro",
+        "justification": "A butler's restrained, highly modal English."
+      }
     },
     {
       "delivery_id": 134,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Advanced phrasal verbs and idioms",
-      "vocab_count": 73,
-      "phrasal_count": 16
+      "thematic_scope": "Reported speech: reporting verbs",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Frost/Nixon",
+        "year": 2008,
+        "author_or_director": "Ron Howard",
+        "justification": "Interviews where every word is reported and analysed."
+      }
     },
     {
       "delivery_id": 135,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Collocation and fixed expressions",
-      "vocab_count": 73,
-      "phrasal_count": 16
+      "thematic_scope": "Reported speech: advanced structures",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Doubt",
+        "year": 2008,
+        "author_or_director": "John Patrick Shanley",
+        "justification": "Accusations, denials and suspicions."
+      }
     },
     {
       "delivery_id": 136,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Discourse markers: sequencing and contrast",
-      "vocab_count": 66,
-      "phrasal_count": 9
+      "thematic_scope": "Participle clauses: present and past",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "The Road",
+        "year": 2006,
+        "author_or_director": "Cormac McCarthy",
+        "justification": "Compressed, descriptive prose."
+      }
     },
     {
       "delivery_id": 137,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Formal and academic vocabulary",
-      "vocab_count": 92,
-      "phrasal_count": 9
+      "thematic_scope": "Advanced relative clauses",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "Jane Eyre",
+        "year": 1847,
+        "author_or_director": "Charlotte Brontë",
+        "justification": "Long, layered descriptive sentences."
+      }
     },
     {
       "delivery_id": 138,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Business English essentials",
-      "vocab_count": 66,
-      "phrasal_count": 16
+      "thematic_scope": "Cleft sentences: what, it, all",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Good Will Hunting",
+        "year": 1997,
+        "author_or_director": "Gus Van Sant",
+        "justification": "Emotional dialogue that stresses what really matters."
+      }
     },
     {
       "delivery_id": 139,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Meeting and presentation language",
-      "vocab_count": 66,
-      "phrasal_count": 9
+      "thematic_scope": "Inversion for emphasis: basics",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 20,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "The Lord of the Rings: The Fellowship of the Ring",
+        "year": 2001,
+        "author_or_director": "Peter Jackson",
+        "justification": "Formal, epic speech with inversion."
+      }
     },
     {
       "delivery_id": 140,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Negotiation and persuasion",
-      "vocab_count": 66,
-      "phrasal_count": 9
+      "thematic_scope": "Collocations and fixed expressions",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 28,
+      "phrasal_count": 10,
+      "source": {
+        "type": "movie",
+        "title": "Four Weddings and a Funeral",
+        "year": 1994,
+        "author_or_director": "Mike Newell",
+        "justification": "Natural British speech full of fixed expressions."
+      }
     },
     {
       "delivery_id": 141,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Essay writing structure",
-      "vocab_count": 46,
-      "phrasal_count": 7
+      "thematic_scope": "Idioms and advanced phrasal verbs",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 28,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "Ferris Bueller's Day Off",
+        "year": 1986,
+        "author_or_director": "John Hughes",
+        "justification": "Fast, idiomatic, informal American English."
+      }
     },
     {
       "delivery_id": 142,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Argumentation and thesis development",
-      "vocab_count": 66,
-      "phrasal_count": 9
+      "thematic_scope": "Discourse markers: sequencing and contrast",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 28,
+      "phrasal_count": 10,
+      "source": {
+        "type": "book",
+        "title": "Freakonomics",
+        "year": 2005,
+        "author_or_director": "Steven D. Levitt and Stephen J. Dubner",
+        "justification": "Step-by-step arguments with surprising contrasts."
+      }
     },
     {
       "delivery_id": 143,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Critical thinking expressions",
-      "vocab_count": 73,
-      "phrasal_count": 16
+      "thematic_scope": "Business English essentials",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 36,
+      "phrasal_count": 6,
+      "source": {
+        "type": "movie",
+        "title": "The Social Network",
+        "year": 2010,
+        "author_or_director": "David Fincher",
+        "justification": "Start-ups, deals and company growth."
+      }
     },
     {
       "delivery_id": 144,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Review and article writing",
-      "vocab_count": 33,
-      "phrasal_count": 7
+      "thematic_scope": "Meetings and presentations",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 28,
+      "phrasal_count": 10,
+      "source": {
+        "type": "movie",
+        "title": "Steve Jobs",
+        "year": 2015,
+        "author_or_director": "Danny Boyle",
+        "justification": "Product launches and tense meetings."
+      }
     },
     {
       "delivery_id": 145,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Report writing techniques",
-      "vocab_count": 66,
-      "phrasal_count": 7
+      "thematic_scope": "Negotiation and persuasion",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 28,
+      "phrasal_count": 10,
+      "source": {
+        "type": "book",
+        "title": "Getting to Yes",
+        "year": 1981,
+        "author_or_director": "Roger Fisher and William Ury",
+        "justification": "The classic guide to negotiating."
+      }
     },
     {
       "delivery_id": 146,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Abstract and complex concepts",
-      "vocab_count": 66,
-      "phrasal_count": 9
+      "thematic_scope": "Formal and academic vocabulary",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 36,
+      "phrasal_count": 6,
+      "source": {
+        "type": "book",
+        "title": "A Brief History of Time",
+        "year": 1988,
+        "author_or_director": "Stephen Hawking",
+        "justification": "Complex ideas explained in precise English."
+      }
     },
     {
       "delivery_id": 147,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Debate language and counter-arguments",
-      "vocab_count": 66,
-      "phrasal_count": 9
+      "thematic_scope": "Essay structure",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 28,
+      "phrasal_count": 6,
+      "source": {
+        "type": "book",
+        "title": "On Writing Well",
+        "year": 1976,
+        "author_or_director": "William Zinsser",
+        "justification": "Clear, practical advice on structuring non-fiction."
+      }
     },
     {
       "delivery_id": 148,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Advanced listening: lectures and talks",
-      "vocab_count": 33,
-      "phrasal_count": 7
+      "thematic_scope": "Thesis and argument development",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 28,
+      "phrasal_count": 6,
+      "source": {
+        "type": "book",
+        "title": "Thinking, Fast and Slow",
+        "year": 2011,
+        "author_or_director": "Daniel Kahneman",
+        "justification": "Well-built arguments supported by evidence."
+      }
     },
     {
       "delivery_id": 149,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Nuanced meaning and connotation",
-      "vocab_count": 66,
-      "phrasal_count": 9
+      "thematic_scope": "Reviews and articles",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 28,
+      "phrasal_count": 6,
+      "source": {
+        "type": "movie",
+        "title": "Almost Famous",
+        "year": 2000,
+        "author_or_director": "Cameron Crowe",
+        "justification": "A young journalist writing about music."
+      }
     },
     {
       "delivery_id": 150,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Integrated project work",
-      "vocab_count": 66,
-      "phrasal_count": 16
+      "thematic_scope": "Report writing",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 28,
+      "phrasal_count": 6,
+      "source": {
+        "type": "movie",
+        "title": "Sully",
+        "year": 2016,
+        "author_or_director": "Clint Eastwood",
+        "justification": "An official investigation and its reports."
+      }
     },
     {
       "delivery_id": 151,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "B2 review and consolidation",
-      "vocab_count": 33,
-      "phrasal_count": 7
+      "thematic_scope": "Debate and counter-arguments",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 28,
+      "phrasal_count": 10,
+      "source": {
+        "type": "movie",
+        "title": "The Great Debaters",
+        "year": 2007,
+        "author_or_director": "Denzel Washington",
+        "justification": "Formal debates with arguments and rebuttals."
+      }
     },
     {
       "delivery_id": 152,
       "level": "B2",
+      "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "B2 final project",
-      "vocab_count": 33,
-      "phrasal_count": 7
-    },
-    {
-      "_comment": "================= C1 (153–182) – 38,000 COP =================",
-      "_type": "section_marker"
+      "thematic_scope": "Critical thinking language",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 28,
+      "phrasal_count": 10,
+      "source": {
+        "type": "book",
+        "title": "The Demon-Haunted World",
+        "year": 1995,
+        "author_or_director": "Carl Sagan",
+        "justification": "Tools for questioning claims and evidence."
+      }
     },
     {
       "delivery_id": 153,
-      "level": "C1",
-      "price_cop": 38000,
-      "thematic_scope": "Inversion structures",
-      "vocab_count": 76,
-      "phrasal_count": 2
+      "level": "B2",
+      "track": "general",
+      "price_cop": 28000,
+      "thematic_scope": "Abstract ideas and complex concepts",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 36,
+      "phrasal_count": 6,
+      "source": {
+        "type": "book",
+        "title": "Gödel, Escher, Bach",
+        "year": 1979,
+        "author_or_director": "Douglas Hofstadter",
+        "justification": "Abstract ideas made concrete with analogies."
+      }
     },
     {
       "delivery_id": 154,
-      "level": "C1",
-      "price_cop": 38000,
-      "thematic_scope": "Advanced inversion: negative adverbials",
-      "vocab_count": 76,
-      "phrasal_count": 2
+      "level": "B2",
+      "track": "general",
+      "price_cop": 28000,
+      "thematic_scope": "Nuance and connotation",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 36,
+      "phrasal_count": 6,
+      "source": {
+        "type": "book",
+        "title": "Emma",
+        "year": 1815,
+        "author_or_director": "Jane Austen",
+        "justification": "Subtle irony and shades of meaning."
+      }
     },
     {
       "delivery_id": 155,
-      "level": "C1",
-      "price_cop": 38000,
-      "thematic_scope": "Fronting for emphasis",
-      "vocab_count": 109,
-      "phrasal_count": 13
+      "level": "B2",
+      "track": "general",
+      "price_cop": 28000,
+      "thematic_scope": "Intonation and emphasis",
+      "delivery_type": "pronunciation",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "The Importance of Being Earnest",
+        "year": 1895,
+        "author_or_director": "Oscar Wilde",
+        "justification": "Witty lines whose meaning depends on stress and tone."
+      }
     },
     {
       "delivery_id": 156,
-      "level": "C1",
-      "price_cop": 38000,
-      "thematic_scope": "Ellipsis and substitution",
-      "vocab_count": 76,
-      "phrasal_count": 2
+      "level": "B2",
+      "track": "general",
+      "price_cop": 28000,
+      "thematic_scope": "Lectures and talks: advanced listening",
+      "delivery_type": "integration",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 5,
+      "source": {
+        "type": "book",
+        "title": "The Last Lecture",
+        "year": 2008,
+        "author_or_director": "Randy Pausch",
+        "justification": "Built around a real university lecture."
+      }
     },
     {
       "delivery_id": 157,
-      "level": "C1",
-      "price_cop": 38000,
-      "thematic_scope": "Advanced conditional forms",
-      "vocab_count": 76,
-      "phrasal_count": 2
+      "level": "B2",
+      "track": "general",
+      "price_cop": 28000,
+      "thematic_scope": "Integrated project work",
+      "delivery_type": "integration",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 5,
+      "source": {
+        "type": "movie",
+        "title": "The Imitation Game",
+        "year": 2014,
+        "author_or_director": "Morten Tyldum",
+        "justification": "Teamwork, problem solving and persuasion."
+      }
     },
     {
       "delivery_id": 158,
-      "level": "C1",
-      "price_cop": 38000,
-      "thematic_scope": "Subjunctive mood usage",
-      "vocab_count": 76,
-      "phrasal_count": 2
+      "level": "B2",
+      "track": "general",
+      "price_cop": 28000,
+      "thematic_scope": "B2 final project",
+      "delivery_type": "project",
+      "phrasal_focus": false,
+      "vocab_count": 17,
+      "phrasal_count": 5,
+      "source": {
+        "type": "book",
+        "title": "Nineteen Eighty-Four",
+        "year": 1949,
+        "author_or_director": "George Orwell",
+        "justification": "Language, power and argument together."
+      }
     },
     {
       "delivery_id": 159,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Participle clauses: advanced",
-      "vocab_count": 76,
-      "phrasal_count": 2
+      "thematic_scope": "Inversion structures",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 21,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "Hamlet",
+        "year": 1603,
+        "author_or_director": "William Shakespeare",
+        "justification": "Rhetorical inversion in classic English."
+      }
     },
     {
       "delivery_id": 160,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Nominalisation techniques",
-      "vocab_count": 76,
-      "phrasal_count": 13
+      "thematic_scope": "Inversion after negative adverbials: never, rarely, not only",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 21,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "A Tale of Two Cities",
+        "year": 1859,
+        "author_or_director": "Charles Dickens",
+        "justification": "Famous contrasts and emphatic structures."
+      }
     },
     {
       "delivery_id": 161,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Hedging and tentative language",
-      "vocab_count": 109,
-      "phrasal_count": 13
+      "thematic_scope": "Fronting for emphasis",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 21,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "Moby-Dick",
+        "year": 1851,
+        "author_or_director": "Herman Melville",
+        "justification": "Dramatic sentence order for emphasis."
+      }
     },
     {
       "delivery_id": 162,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Boosting and intensifying language",
-      "vocab_count": 109,
-      "phrasal_count": 13
+      "thematic_scope": "Ellipsis and substitution",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 21,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Before Sunrise",
+        "year": 1995,
+        "author_or_director": "Richard Linklater",
+        "justification": "Long natural conversations that drop and replace words."
+      }
     },
     {
       "delivery_id": 163,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Complex discourse markers",
-      "vocab_count": 109,
-      "phrasal_count": 13
+      "thematic_scope": "Advanced conditionals: but for, provided that, otherwise",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 21,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "Middlemarch",
+        "year": 1871,
+        "author_or_director": "George Eliot",
+        "justification": "Complex reasoning about choices and consequences."
+      }
     },
     {
       "delivery_id": 164,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Register variation: formal to colloquial",
-      "vocab_count": 120,
-      "phrasal_count": 23
+      "thematic_scope": "The subjunctive: suggest that, it is vital that",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 21,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "Darkest Hour",
+        "year": 2017,
+        "author_or_director": "Joe Wright",
+        "justification": "Formal political speech and demands."
+      }
     },
     {
       "delivery_id": 165,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Metaphor and figurative language",
-      "vocab_count": 120,
-      "phrasal_count": 13
+      "thematic_scope": "Advanced participle clauses",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 21,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "Wuthering Heights",
+        "year": 1847,
+        "author_or_director": "Emily Brontë",
+        "justification": "Dense, descriptive narrative prose."
+      }
     },
     {
       "delivery_id": 166,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Idiomatic expressions and advanced phrasal verbs",
-      "vocab_count": 120,
-      "phrasal_count": 23
+      "thematic_scope": "Nominalisation",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 21,
+      "phrasal_count": 4,
+      "source": {
+        "type": "book",
+        "title": "The Structure of Scientific Revolutions",
+        "year": 1962,
+        "author_or_director": "Thomas S. Kuhn",
+        "justification": "Academic prose rich in abstract nouns."
+      }
     },
     {
       "delivery_id": 167,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Academic writing: research papers",
-      "vocab_count": 109,
-      "phrasal_count": 10
+      "thematic_scope": "Hedging and cautious language",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 11,
+      "source": {
+        "type": "movie",
+        "title": "Contagion",
+        "year": 2011,
+        "author_or_director": "Steven Soderbergh",
+        "justification": "Scientists speaking carefully under uncertainty."
+      }
     },
     {
       "delivery_id": 168,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Literature analysis techniques",
-      "vocab_count": 109,
-      "phrasal_count": 13
+      "thematic_scope": "Boosting and intensifying language",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 11,
+      "source": {
+        "type": "movie",
+        "title": "The Wolf of Wall Street",
+        "year": 2013,
+        "author_or_director": "Martin Scorsese",
+        "justification": "Exaggerated, high-pressure sales language."
+      }
     },
     {
       "delivery_id": 169,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Critical discourse analysis",
-      "vocab_count": 109,
-      "phrasal_count": 13
+      "thematic_scope": "Complex discourse markers",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 11,
+      "source": {
+        "type": "book",
+        "title": "A Room of One's Own",
+        "year": 1929,
+        "author_or_director": "Virginia Woolf",
+        "justification": "An essay that develops ideas step by step."
+      }
     },
     {
       "delivery_id": 170,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Rhetorical devices and persuasion",
-      "vocab_count": 109,
-      "phrasal_count": 13
+      "thematic_scope": "Register: from formal to colloquial",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 11,
+      "source": {
+        "type": "movie",
+        "title": "Gosford Park",
+        "year": 2001,
+        "author_or_director": "Robert Altman",
+        "justification": "Upstairs and downstairs speak very different English."
+      }
     },
     {
       "delivery_id": 171,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Complex argumentation strategies",
-      "vocab_count": 109,
-      "phrasal_count": 13
+      "thematic_scope": "Metaphor and figurative language",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 39,
+      "phrasal_count": 7,
+      "source": {
+        "type": "book",
+        "title": "The Old Man and the Sea",
+        "year": 1952,
+        "author_or_director": "Ernest Hemingway",
+        "justification": "Simple words carrying deep symbolic meaning."
+      }
     },
     {
       "delivery_id": 172,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Technical and specialized vocabulary",
-      "vocab_count": 153,
-      "phrasal_count": 13
+      "thematic_scope": "Idiomatic English and advanced phrasal verbs",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 30,
+      "phrasal_count": 18,
+      "source": {
+        "type": "book",
+        "title": "The Catcher in the Rye",
+        "year": 1951,
+        "author_or_director": "J. D. Salinger",
+        "justification": "A colloquial, idiomatic narrator."
+      }
     },
     {
       "delivery_id": 173,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Professional presentation skills",
-      "vocab_count": 109,
-      "phrasal_count": 13
+      "thematic_scope": "Word formation: prefixes, suffixes and roots",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 39,
+      "phrasal_count": 7,
+      "source": {
+        "type": "book",
+        "title": "The Mother Tongue: English and How It Got That Way",
+        "year": 1990,
+        "author_or_director": "Bill Bryson",
+        "justification": "Entertaining history of how English words are formed."
+      }
     },
     {
       "delivery_id": 174,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Negotiation and diplomacy language",
-      "vocab_count": 109,
-      "phrasal_count": 13
+      "thematic_scope": "Academic writing: research papers",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 7,
+      "source": {
+        "type": "book",
+        "title": "The Double Helix",
+        "year": 1968,
+        "author_or_director": "James D. Watson",
+        "justification": "The story behind a famous scientific paper."
+      }
     },
     {
       "delivery_id": 175,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Academic discussion and seminar language",
-      "vocab_count": 109,
-      "phrasal_count": 13
+      "thematic_scope": "Abstracts and summaries",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 7,
+      "source": {
+        "type": "book",
+        "title": "The Selfish Gene",
+        "year": 1976,
+        "author_or_director": "Richard Dawkins",
+        "justification": "Complex science condensed into clear ideas."
+      }
     },
     {
       "delivery_id": 176,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Writing abstracts and summaries",
-      "vocab_count": 109,
-      "phrasal_count": 10
+      "thematic_scope": "Proposals and grant writing",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 7,
+      "source": {
+        "type": "movie",
+        "title": "October Sky",
+        "year": 1999,
+        "author_or_director": "Joe Johnston",
+        "justification": "Students pitching a science project and asking for support."
+      }
     },
     {
       "delivery_id": 177,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Grant and proposal writing",
-      "vocab_count": 109,
-      "phrasal_count": 10
+      "thematic_scope": "Peer review and critique",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 11,
+      "source": {
+        "type": "movie",
+        "title": "Whiplash",
+        "year": 2014,
+        "author_or_director": "Damien Chazelle",
+        "justification": "Harsh feedback and how to respond to it."
+      }
     },
     {
       "delivery_id": 178,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Peer review and critique language",
-      "vocab_count": 54,
-      "phrasal_count": 10
+      "thematic_scope": "Literary analysis",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 7,
+      "source": {
+        "type": "book",
+        "title": "Frankenstein",
+        "year": 1818,
+        "author_or_director": "Mary Shelley",
+        "justification": "A classic open to many interpretations."
+      }
     },
     {
       "delivery_id": 179,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Conference and symposium language",
-      "vocab_count": 109,
-      "phrasal_count": 13
+      "thematic_scope": "Rhetoric and persuasion",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 11,
+      "source": {
+        "type": "book",
+        "title": "Julius Caesar",
+        "year": 1599,
+        "author_or_director": "William Shakespeare",
+        "justification": "Famous persuasive speeches."
+      }
     },
     {
       "delivery_id": 180,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Advanced listening: authentic lectures",
-      "vocab_count": 54,
-      "phrasal_count": 10
+      "thematic_scope": "Complex argumentation",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 7,
+      "source": {
+        "type": "book",
+        "title": "On Liberty",
+        "year": 1859,
+        "author_or_director": "John Stuart Mill",
+        "justification": "A model of careful, structured argument."
+      }
     },
     {
       "delivery_id": 181,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "C1 review and consolidation",
-      "vocab_count": 54,
-      "phrasal_count": 10
+      "thematic_scope": "Diplomacy and tactful language",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 11,
+      "source": {
+        "type": "movie",
+        "title": "Bridge of Spies",
+        "year": 2015,
+        "author_or_director": "Steven Spielberg",
+        "justification": "Delicate negotiations between rivals."
+      }
     },
     {
       "delivery_id": 182,
       "level": "C1",
+      "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "C1 final project",
-      "vocab_count": 54,
-      "phrasal_count": 10
-    },
-    {
-      "_comment": "================= C2 (183–202) – 50,000 COP =================",
-      "_type": "section_marker"
+      "thematic_scope": "Seminars and academic discussion",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 11,
+      "source": {
+        "type": "movie",
+        "title": "The Paper Chase",
+        "year": 1973,
+        "author_or_director": "James Bridges",
+        "justification": "Law school seminars and intense discussion."
+      }
     },
     {
       "delivery_id": 183,
-      "level": "C2",
-      "price_cop": 50000,
-      "thematic_scope": "Advanced syntax variation",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "level": "C1",
+      "track": "general",
+      "price_cop": 38000,
+      "thematic_scope": "Public speaking and storytelling",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 30,
+      "phrasal_count": 11,
+      "source": {
+        "type": "movie",
+        "title": "Selma",
+        "year": 2014,
+        "author_or_director": "Ava DuVernay",
+        "justification": "Speeches that move people to act."
+      }
     },
     {
       "delivery_id": 184,
-      "level": "C2",
-      "price_cop": 50000,
-      "thematic_scope": "Subtle meaning distinctions",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "level": "C1",
+      "track": "general",
+      "price_cop": 38000,
+      "thematic_scope": "Technical and specialized vocabulary",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 39,
+      "phrasal_count": 7,
+      "source": {
+        "type": "book",
+        "title": "The Andromeda Strain",
+        "year": 1969,
+        "author_or_director": "Michael Crichton",
+        "justification": "Scientific and technical language in a thriller."
+      }
     },
     {
       "delivery_id": 185,
-      "level": "C2",
-      "price_cop": 50000,
-      "thematic_scope": "Pragmatics and implicature",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "level": "C1",
+      "track": "general",
+      "price_cop": 38000,
+      "thematic_scope": "Accents of English: understanding varieties",
+      "delivery_type": "pronunciation",
+      "phrasal_focus": false,
+      "vocab_count": 18,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "The Full Monty",
+        "year": 1997,
+        "author_or_director": "Peter Cattaneo",
+        "justification": "Strong regional British accents."
+      }
     },
     {
       "delivery_id": 186,
-      "level": "C2",
-      "price_cop": 50000,
-      "thematic_scope": "Advanced stylistic devices",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "level": "C1",
+      "track": "general",
+      "price_cop": 38000,
+      "thematic_scope": "Authentic lectures and podcasts",
+      "delivery_type": "integration",
+      "phrasal_focus": false,
+      "vocab_count": 18,
+      "phrasal_count": 6,
+      "source": {
+        "type": "movie",
+        "title": "The Theory of Everything",
+        "year": 2014,
+        "author_or_director": "James Marsh",
+        "justification": "Academic talks and scientific conversation."
+      }
     },
     {
       "delivery_id": 187,
-      "level": "C2",
-      "price_cop": 50000,
-      "thematic_scope": "Complex sentence transformation",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "level": "C1",
+      "track": "general",
+      "price_cop": 38000,
+      "thematic_scope": "Integrated skills: C1 case study",
+      "delivery_type": "integration",
+      "phrasal_focus": false,
+      "vocab_count": 18,
+      "phrasal_count": 6,
+      "source": {
+        "type": "movie",
+        "title": "Margin Call",
+        "year": 2011,
+        "author_or_director": "J. C. Chandor",
+        "justification": "A crisis analysed through meetings and decisions."
+      }
     },
     {
       "delivery_id": 188,
-      "level": "C2",
-      "price_cop": 50000,
-      "thematic_scope": "Historical and dialectal variation",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "level": "C1",
+      "track": "general",
+      "price_cop": 38000,
+      "thematic_scope": "C1 final project",
+      "delivery_type": "project",
+      "phrasal_focus": false,
+      "vocab_count": 18,
+      "phrasal_count": 6,
+      "source": {
+        "type": "book",
+        "title": "Brave New World",
+        "year": 1932,
+        "author_or_director": "Aldous Huxley",
+        "justification": "Ideas for debate, analysis and argument."
+      }
     },
     {
       "delivery_id": 189,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "Literary criticism and theory",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "thematic_scope": "Syntactic variety and sentence transformation",
+      "delivery_type": "grammar",
+      "phrasal_focus": false,
+      "vocab_count": 22,
+      "phrasal_count": 5,
+      "source": {
+        "type": "book",
+        "title": "Ulysses",
+        "year": 1922,
+        "author_or_director": "James Joyce",
+        "justification": "Extreme variety of sentence structures."
+      }
     },
     {
       "delivery_id": 190,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "Philosophical discourse language",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "thematic_scope": "Near-synonyms and precise word choice",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 42,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "The Sense of Style",
+        "year": 2014,
+        "author_or_director": "Steven Pinker",
+        "justification": "How precise word choice makes writing clear."
+      }
     },
     {
       "delivery_id": 191,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "Research methodology writing",
-      "vocab_count": 273,
-      "phrasal_count": 24
+      "thematic_scope": "Pragmatics and implicature",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 32,
+      "phrasal_count": 13,
+      "source": {
+        "type": "movie",
+        "title": "Lost in Translation",
+        "year": 2003,
+        "author_or_director": "Sofia Coppola",
+        "justification": "What people mean but do not say."
+      }
     },
     {
       "delivery_id": 192,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "Publishing and peer review process",
-      "vocab_count": 136,
-      "phrasal_count": 24
+      "thematic_scope": "Stylistic devices: irony, understatement and ambiguity",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 32,
+      "phrasal_count": 13,
+      "source": {
+        "type": "book",
+        "title": "A Modest Proposal",
+        "year": 1729,
+        "author_or_director": "Jonathan Swift",
+        "justification": "The classic of sustained irony."
+      }
     },
     {
       "delivery_id": 193,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "Advanced academic genres",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "thematic_scope": "Varieties of English: history, dialects, British vs. American",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 42,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "The Adventure of English",
+        "year": 2003,
+        "author_or_director": "Melvyn Bragg",
+        "justification": "The history and spread of English worldwide."
+      }
     },
     {
       "delivery_id": 194,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "Thesis and dissertation language",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "thematic_scope": "Literary criticism",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 32,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "Aspects of the Novel",
+        "year": 1927,
+        "author_or_director": "E. M. Forster",
+        "justification": "Classic lectures on how novels work."
+      }
     },
     {
       "delivery_id": 195,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "Professional conference presentations",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "thematic_scope": "Philosophical and abstract discourse",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 32,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "The Problems of Philosophy",
+        "year": 1912,
+        "author_or_director": "Bertrand Russell",
+        "justification": "Philosophy written in clear, precise English."
+      }
     },
     {
       "delivery_id": 196,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "Policy and white paper writing",
-      "vocab_count": 273,
-      "phrasal_count": 24
+      "thematic_scope": "Humor, wordplay and puns",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 32,
+      "phrasal_count": 13,
+      "source": {
+        "type": "movie",
+        "title": "Monty Python and the Holy Grail",
+        "year": 1975,
+        "author_or_director": "Terry Gilliam and Terry Jones",
+        "justification": "British absurd humor and wordplay."
+      }
     },
     {
       "delivery_id": 197,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "Executive communication mastery",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "thematic_scope": "Critical discourse analysis: media and power",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 32,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "Manufacturing Consent",
+        "year": 1988,
+        "author_or_director": "Edward S. Herman and Noam Chomsky",
+        "justification": "How language and media shape opinion."
+      }
     },
     {
       "delivery_id": 198,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "Legal and contract language",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "thematic_scope": "Journalism and media writing",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 32,
+      "phrasal_count": 8,
+      "source": {
+        "type": "movie",
+        "title": "Good Night, and Good Luck",
+        "year": 2005,
+        "author_or_director": "George Clooney",
+        "justification": "Broadcast journalism and editorial courage."
+      }
     },
     {
       "delivery_id": 199,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "Media and journalism mastery",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "thematic_scope": "Legal and contract language",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 42,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "A Civil Action",
+        "year": 1995,
+        "author_or_director": "Jonathan Harr",
+        "justification": "A real legal case told in detail."
+      }
     },
     {
       "delivery_id": 200,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "Cultural and intercultural nuances",
-      "vocab_count": 273,
-      "phrasal_count": 30
+      "thematic_scope": "Thesis and dissertation writing",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 32,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "Writing Your Dissertation in Fifteen Minutes a Day",
+        "year": 1998,
+        "author_or_director": "Joan Bolker",
+        "justification": "Practical guide to writing a dissertation."
+      }
     },
     {
       "delivery_id": 201,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "C2 review and consolidation",
-      "vocab_count": 136,
-      "phrasal_count": 24
+      "thematic_scope": "Publishing and peer review",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 32,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "The Emperor of All Maladies",
+        "year": 2010,
+        "author_or_director": "Siddhartha Mukherjee",
+        "justification": "Research history and scientific publishing."
+      }
     },
     {
       "delivery_id": 202,
       "level": "C2",
+      "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "C2 mastery project",
-      "vocab_count": 273,
-      "phrasal_count": 30
-    },
-    {
-      "_comment": "================= C3 (203–212) – 75,000 COP =================",
-      "_type": "section_marker"
+      "thematic_scope": "Persuasive speeches and debate at mastery level",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 32,
+      "phrasal_count": 13,
+      "source": {
+        "type": "movie",
+        "title": "Inherit the Wind",
+        "year": 1960,
+        "author_or_director": "Stanley Kramer",
+        "justification": "A courtroom battle of ideas and rhetoric."
+      }
     },
     {
       "delivery_id": 203,
-      "level": "C3",
-      "price_cop": 75000,
-      "thematic_scope": "Business English foundations",
-      "vocab_count": 417,
-      "phrasal_count": 126
+      "level": "C2",
+      "track": "general",
+      "price_cop": 50000,
+      "thematic_scope": "Intercultural communication",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 32,
+      "phrasal_count": 13,
+      "source": {
+        "type": "book",
+        "title": "The Joy Luck Club",
+        "year": 1989,
+        "author_or_director": "Amy Tan",
+        "justification": "Generations and cultures in conversation."
+      }
     },
     {
       "delivery_id": 204,
-      "level": "C3",
-      "price_cop": 75000,
-      "thematic_scope": "Financial and trading terminology",
-      "vocab_count": 417,
-      "phrasal_count": 70
+      "level": "C2",
+      "track": "general",
+      "price_cop": 50000,
+      "thematic_scope": "Translation and cross-linguistic awareness: Spanish–English",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 32,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "The House on Mango Street",
+        "year": 1984,
+        "author_or_director": "Sandra Cisneros",
+        "justification": "A Latina voice moving between English and Spanish."
+      }
     },
     {
       "delivery_id": 205,
-      "level": "C3",
-      "price_cop": 75000,
-      "thematic_scope": "Market analysis language",
-      "vocab_count": 417,
-      "phrasal_count": 70
+      "level": "C2",
+      "track": "general",
+      "price_cop": 50000,
+      "thematic_scope": "Prosody and natural delivery",
+      "delivery_type": "pronunciation",
+      "phrasal_focus": false,
+      "vocab_count": 19,
+      "phrasal_count": 4,
+      "source": {
+        "type": "movie",
+        "title": "The King's Speech",
+        "year": 2010,
+        "author_or_director": "Tom Hooper",
+        "justification": "Rhythm, pausing and delivery in public speech."
+      }
     },
     {
       "delivery_id": 206,
-      "level": "C3",
-      "price_cop": 75000,
-      "thematic_scope": "Technical software English",
-      "vocab_count": 417,
-      "phrasal_count": 70
+      "level": "C2",
+      "track": "general",
+      "price_cop": 50000,
+      "thematic_scope": "Authentic media: unscripted speech",
+      "delivery_type": "integration",
+      "phrasal_focus": false,
+      "vocab_count": 19,
+      "phrasal_count": 6,
+      "source": {
+        "type": "movie",
+        "title": "Hoop Dreams",
+        "year": 1994,
+        "author_or_director": "Steve James",
+        "justification": "A documentary with real, unscripted English."
+      }
     },
     {
       "delivery_id": 207,
-      "level": "C3",
-      "price_cop": 75000,
-      "thematic_scope": "DevOps vocabulary",
-      "vocab_count": 584,
-      "phrasal_count": 70
+      "level": "C2",
+      "track": "general",
+      "price_cop": 50000,
+      "thematic_scope": "C2 review and consolidation",
+      "delivery_type": "integration",
+      "phrasal_focus": false,
+      "vocab_count": 19,
+      "phrasal_count": 6,
+      "source": {
+        "type": "book",
+        "title": "Infinite Jest",
+        "year": 1996,
+        "author_or_director": "David Foster Wallace",
+        "justification": "Demanding prose for full-range review."
+      }
     },
     {
       "delivery_id": 208,
-      "level": "C3",
-      "price_cop": 75000,
-      "thematic_scope": "Professional documentation writing",
-      "vocab_count": 417,
-      "phrasal_count": 56
+      "level": "C2",
+      "track": "general",
+      "price_cop": 50000,
+      "thematic_scope": "C2 mastery project",
+      "delivery_type": "project",
+      "phrasal_focus": false,
+      "vocab_count": 19,
+      "phrasal_count": 6,
+      "source": {
+        "type": "book",
+        "title": "Beloved",
+        "year": 1987,
+        "author_or_director": "Toni Morrison",
+        "justification": "Complex language, voice and theme for a final project."
+      }
     },
     {
       "delivery_id": 209,
       "level": "C3",
+      "track": "specialization",
       "price_cop": 75000,
-      "thematic_scope": "Academic research writing",
-      "vocab_count": 417,
-      "phrasal_count": 56
+      "thematic_scope": "Business English foundations",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 35,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "Good to Great",
+        "year": 2001,
+        "author_or_director": "Jim Collins",
+        "justification": "Core business language and strategy."
+      }
     },
     {
       "delivery_id": 210,
       "level": "C3",
+      "track": "specialization",
       "price_cop": 75000,
-      "thematic_scope": "White paper construction",
-      "vocab_count": 417,
-      "phrasal_count": 70
+      "thematic_scope": "Finance and trading terminology",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 46,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "The Intelligent Investor",
+        "year": 1949,
+        "author_or_director": "Benjamin Graham",
+        "justification": "The classic vocabulary of investing."
+      }
     },
     {
       "delivery_id": 211,
       "level": "C3",
+      "track": "specialization",
       "price_cop": 75000,
-      "thematic_scope": "Executive communication strategies",
-      "vocab_count": 417,
-      "phrasal_count": 70
+      "thematic_scope": "Market analysis and reports",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 35,
+      "phrasal_count": 8,
+      "source": {
+        "type": "movie",
+        "title": "The Big Short",
+        "year": 2015,
+        "author_or_director": "Adam McKay",
+        "justification": "Analysts reading and explaining market data."
+      }
     },
     {
       "delivery_id": 212,
       "level": "C3",
+      "track": "specialization",
+      "price_cop": 75000,
+      "thematic_scope": "Startups and venture capital",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 35,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "Zero to One",
+        "year": 2014,
+        "author_or_director": "Peter Thiel and Blake Masters",
+        "justification": "The language of founders and investors."
+      }
+    },
+    {
+      "delivery_id": 213,
+      "level": "C3",
+      "track": "specialization",
+      "price_cop": 75000,
+      "thematic_scope": "International trade and supply chains",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 46,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "The Box",
+        "year": 2006,
+        "author_or_director": "Marc Levinson",
+        "justification": "How shipping containers changed global trade."
+      }
+    },
+    {
+      "delivery_id": 214,
+      "level": "C3",
+      "track": "specialization",
+      "price_cop": 75000,
+      "thematic_scope": "Software engineering: code reviews, user stories and agile",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 35,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "Clean Code",
+        "year": 2008,
+        "author_or_director": "Robert C. Martin",
+        "justification": "Everyday language of professional developers."
+      }
+    },
+    {
+      "delivery_id": 215,
+      "level": "C3",
+      "track": "specialization",
+      "price_cop": 75000,
+      "thematic_scope": "DevOps and cloud vocabulary",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 46,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "The Phoenix Project",
+        "year": 2013,
+        "author_or_director": "Gene Kim, Kevin Behr and George Spafford",
+        "justification": "A novel about IT operations and DevOps."
+      }
+    },
+    {
+      "delivery_id": 216,
+      "level": "C3",
+      "track": "specialization",
+      "price_cop": 75000,
+      "thematic_scope": "Data science and AI vocabulary",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 46,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "Weapons of Math Destruction",
+        "year": 2016,
+        "author_or_director": "Cathy O'Neil",
+        "justification": "Data, algorithms and their impact explained clearly."
+      }
+    },
+    {
+      "delivery_id": 217,
+      "level": "C3",
+      "track": "specialization",
+      "price_cop": 75000,
+      "thematic_scope": "Technical documentation writing",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 35,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "Docs for Developers",
+        "year": 2021,
+        "author_or_director": "Jared Bhatti and others",
+        "justification": "A practical guide to writing technical docs."
+      }
+    },
+    {
+      "delivery_id": 218,
+      "level": "C3",
+      "track": "specialization",
+      "price_cop": 75000,
+      "thematic_scope": "White papers and policy documents",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 35,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "Nudge",
+        "year": 2008,
+        "author_or_director": "Richard H. Thaler and Cass R. Sunstein",
+        "justification": "Policy ideas built on evidence."
+      }
+    },
+    {
+      "delivery_id": 219,
+      "level": "C3",
+      "track": "specialization",
+      "price_cop": 75000,
+      "thematic_scope": "Executive communication",
+      "delivery_type": "standard",
+      "phrasal_focus": false,
+      "vocab_count": 35,
+      "phrasal_count": 8,
+      "source": {
+        "type": "book",
+        "title": "Made to Stick",
+        "year": 2007,
+        "author_or_director": "Chip Heath and Dan Heath",
+        "justification": "How leaders make messages memorable."
+      }
+    },
+    {
+      "delivery_id": 220,
+      "level": "C3",
+      "track": "specialization",
+      "price_cop": 75000,
+      "thematic_scope": "Job interviews and professional profiles",
+      "delivery_type": "expressions",
+      "phrasal_focus": false,
+      "vocab_count": 35,
+      "phrasal_count": 13,
+      "source": {
+        "type": "book",
+        "title": "What Color Is Your Parachute?",
+        "year": 1970,
+        "author_or_director": "Richard N. Bolles",
+        "justification": "The classic guide to job hunting and interviews."
+      }
+    },
+    {
+      "delivery_id": 221,
+      "level": "C3",
+      "track": "specialization",
       "price_cop": 75000,
       "thematic_scope": "Final expert integration project",
-      "vocab_count": 208,
-      "phrasal_count": 56
+      "delivery_type": "project",
+      "phrasal_focus": false,
+      "vocab_count": 21,
+      "phrasal_count": 6,
+      "source": {
+        "type": "book",
+        "title": "The Lean Startup",
+        "year": 2011,
+        "author_or_director": "Eric Ries",
+        "justification": "Combines business, product and technical language."
+      }
     }
   ]
 }
