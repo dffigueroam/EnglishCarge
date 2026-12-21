@@ -2769,24 +2769,23 @@ if (typeof require !== 'undefined') {
       const recipientEmail = document.body.dataset.recipientEmail ? document.body.dataset.recipientEmail.trim().toLowerCase() : '';
       const STORAGE_KEY = 'contentActivation_' + btoa(recipientEmail || 'default');
 
-      // Generar Device ID único (fingerprint simplificado)
+      // Device ID persistente: se genera al azar la primera vez y queda
+      // guardado en este navegador. No cambia cuando se actualiza el
+      // navegador, se conecta otra pantalla o cambia la zona horaria.
+      const DEVICE_ID_KEY = 'chargelearn_device_id';
       function generateDeviceID() {
-        const canvas = document.createElement('canvas');
-        const ctx = canvas.getContext('2d');
-        ctx.textBaseline = 'top';
-        ctx.font = '14px Arial';
-        ctx.fillText('Device Fingerprint', 2, 2);
-        const canvasData = canvas.toDataURL();
-        
-        const fingerprint = {
-          canvas: hashString(canvasData),
-          screen: window.screen.width + 'x' + window.screen.height + 'x' + window.screen.colorDepth,
-          timezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
-          cores: navigator.hardwareConcurrency || 0,
-          userAgent: hashString(navigator.userAgent)
-        };
-        
-        return hashString(JSON.stringify(fingerprint));
+        try {
+          let id = localStorage.getItem(DEVICE_ID_KEY);
+          if (!id) {
+            id = (window.crypto && crypto.randomUUID)
+              ? crypto.randomUUID()
+              : 'dev-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 12);
+            localStorage.setItem(DEVICE_ID_KEY, id);
+          }
+          return id;
+        } catch (e) {
+          return 'sin-almacenamiento';
+        }
       }
 
       // Función hash simple
@@ -2928,22 +2927,22 @@ if (typeof require !== 'undefined') {
           mainContent.classList.add('content-protected');
           handleActivation();
         } else {
-          // Ya está activado - verificar dispositivo
-          if (activation.deviceID === currentDeviceID) {
-            // Mismo dispositivo - permitir acceso
-            overlay.style.display = 'none';
-            mainContent.classList.remove('content-protected');
-            setActiveUserContext(activation.email);
-            
-            // Actualizar marca de agua
-            const watermark = document.querySelector('.watermark');
-            if (watermark) {
-              watermark.textContent = activation.email.split('@')[0].toUpperCase();
-            }
-          } else {
-            // Dispositivo diferente - bloquear
-            mainContent.classList.add('content-protected');
-            showBlockedMessage('Este contenido está vinculado a otro dispositivo');
+          // Ya está activado. La activación vive en el almacenamiento de este
+          // navegador, así que si existe es el mismo equipo. Las activaciones
+          // antiguas guardaban una huella que cambiaba con la pantalla, la zona
+          // horaria o la versión del navegador; se migran al ID persistente
+          // en lugar de bloquear al cliente.
+          if (activation.deviceID !== currentDeviceID) {
+            saveActivation(activation.email, currentDeviceID);
+          }
+          overlay.style.display = 'none';
+          mainContent.classList.remove('content-protected');
+          setActiveUserContext(activation.email);
+
+          // Actualizar marca de agua
+          const watermark = document.querySelector('.watermark');
+          if (watermark) {
+            watermark.textContent = activation.email.split('@')[0].toUpperCase();
           }
         }
       });
@@ -3253,20 +3252,9 @@ if (typeof require !== 'undefined') {
       return false;
     });
 
-    // 5. Detectar apertura de DevTools (método básico)
-    let devtoolsOpen = false;
-    const detectDevTools = () => {
-      const threshold = 160;
-      if (window.outerWidth - window.innerWidth > threshold || 
-          window.outerHeight - window.innerHeight > threshold) {
-        if (!devtoolsOpen) {
-          devtoolsOpen = true;
-          document.body.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100vh;font-size:2rem;color:#e03e2c;">⚠️ DevTools detectado - Contenido protegido</div>';
-        }
-      }
-    };
-    
-    setInterval(detectDevTools, 1000);
+    // 5. Sin detección de DevTools por tamaño de ventana: con zoom, barras
+    //    laterales o pantallas pequeñas daba falsos positivos y borraba la
+    //    página del estudiante. Siguen bloqueados F12 y los atajos de DevTools.
 
     // 6. Nota: evitamos bloquear mouse global para no romper toggles/botones
 
