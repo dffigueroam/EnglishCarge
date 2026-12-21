@@ -609,6 +609,8 @@ if (typeof require !== 'undefined') {
     // Generar HTML
     try {
       console.log("🔧 Generando HTML interactivo...");
+      // Mapa del nivel para el pasaporte del estudiante (desde el roadmap)
+      passportLevelInfo = await loadPassportLevelInfo(level);
       let html = generateInteractiveHTML({
         theme,
         description,
@@ -792,6 +794,10 @@ if (typeof require !== 'undefined') {
         console.log("🔐 HTML encriptado. Longitud:", finalHtml.length);
       } else {
         console.warn("⚠️ WebCrypto no disponible. Generando HTML sin cifrar.");
+        const localUrl = 'http://localhost:' + (location.port || '8081') + location.pathname;
+        if (!confirm('⚠️ Este navegador no permite cifrar desde ' + location.host + ', así que el archivo saldría SIN CIFRAR.\n\nPara cifrarlo, abre ' + localUrl + ' y exporta desde ahí.\n\n¿Exportar sin cifrar de todas formas?')) {
+          return false;
+        }
         finalHtml = htmlFinal;
         console.log("✅ HTML generado sin cifrar. Longitud:", htmlFinal.length);
       }
@@ -1468,7 +1474,10 @@ if (typeof require !== 'undefined') {
         }
       });
       checked = true;
-      if (!showSolution) saveBest(idx, ok, all.length);
+      if (!showSolution) {
+        saveBest(idx, ok, all.length);
+        try { window.dispatchEvent(new CustomEvent('chargelearn:progress', { detail: { kind: 'pinta', index: idx, score: ok, total: all.length } })); } catch (e) {}
+      }
       var r = el('pintaResult');
       if (showSolution) {
         r.textContent = '👀 Esta es la solución. Pasa a la siguiente oración.';
@@ -1740,6 +1749,7 @@ if (typeof require !== 'undefined') {
         renderAll();
         var n = Object.keys(recordings).length;
         setStatus('🎬 ¡Fin de la escena! ' + (n ? 'Escúchala completa con tu voz.' : 'Repítela y graba tus líneas.'), 'good');
+        try { window.dispatchEvent(new CustomEvent('chargelearn:progress', { detail: { kind: 'escena', scene: sceneIdx, recorded: n } })); } catch (e) {}
         return;
       }
       renderAll();
@@ -1876,6 +1886,314 @@ if (typeof require !== 'undefined') {
       <script>
         document.addEventListener('DOMContentLoaded', function () {
           (${sceneRuntime.toString()})(${data});
+        });
+      </script>
+`;
+  }
+
+  // ============================================================
+  // 5d. 🛂 PASAPORTE DEL ESTUDIANTE
+  // ============================================================
+  // Datos del nivel tomados del roadmap al exportar (para el mapa de sellos).
+  let passportLevelInfo = null;
+  async function loadPassportLevelInfo(level) {
+    try {
+      const r = await fetch('Contents/Planning/RoadMapContents.json', { cache: 'no-store' });
+      if (!r.ok) return null;
+      const rm = await r.json();
+      const lv = rm.levels && rm.levels[level];
+      if (!lv) return null;
+      return {
+        level: level,
+        label: lv.label,
+        deliveries: rm.deliveries.filter(d => d.level === level).map(d => ({ id: d.delivery_id, title: d.thematic_scope }))
+      };
+    } catch (e) {
+      return null;
+    }
+  }
+
+  // Script del pasaporte. Corre dentro del archivo exportado (toString).
+  function passportRuntime(DATA) {
+    var root = document.getElementById('passportSection');
+    if (!root) return;
+    var el = function (id) { return document.getElementById(id); };
+    var email = (document.body.dataset.recipientEmail || DATA.studentEmail || 'estudiante').trim().toLowerCase();
+    var KEY = 'chargelearn_passport_v1_' + email;
+    var me = DATA.deliveryId ? 'd' + DATA.deliveryId : 't:' + DATA.themeKey;
+    var progKey = 'chargelearn_passport_progress_' + me + '_' + email;
+
+    function load() {
+      try {
+        var p = JSON.parse(localStorage.getItem(KEY) || 'null');
+        if (p && p.stamps) return p;
+      } catch (e) {}
+      return { format: 'chargelearn-passport', version: 1, student: { name: DATA.studentName || '', email: email }, stamps: {} };
+    }
+    function save(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {} }
+    function loadProg() { try { return JSON.parse(localStorage.getItem(progKey) || '{}') || {}; } catch (e) { return {}; } }
+    function saveProg(g) { try { localStorage.setItem(progKey, JSON.stringify(g)); } catch (e) {} }
+
+    var hasPinta = !!document.getElementById('pintaSection') && DATA.pintaCount > 0;
+    var hasEscena = !!document.getElementById('escenaSection') && DATA.escenaCount > 0;
+    var hasPractice = !!document.querySelector('.practice-section');
+
+    function pintaStatus() {
+      var best = {};
+      try { best = JSON.parse(localStorage.getItem('chargelearn_pinta_' + DATA.pintaKey) || '{}') || {}; } catch (e) {}
+      var done = 0, score = 0, total = 0;
+      Object.keys(best).forEach(function (k) { done++; score += best[k].score; total += best[k].total; });
+      return { done: Math.min(done, DATA.pintaCount), count: DATA.pintaCount, score: score, total: total };
+    }
+    function practiceDone() {
+      var g = loadProg();
+      if (g.practica) return true;
+      try {
+        if (Array.isArray(window.practiceCards) && window.practiceCards.length) return true;
+        for (var i = 0; i < localStorage.length; i++) {
+          var k = localStorage.key(i);
+          if (k === 'practiceCardsData' || k.indexOf('writingPracticeCards_v1_') === 0) {
+            var v = JSON.parse(localStorage.getItem(k) || '[]');
+            if (Array.isArray(v) && v.length) return true;
+          }
+        }
+      } catch (e) {}
+      return false;
+    }
+    function requirements() {
+      var g = loadProg(), list = [];
+      if (hasPinta) {
+        var ps = pintaStatus();
+        list.push({ icon: '🎨', label: 'Pinta la oración: revisa las ' + ps.count + ' oraciones', done: ps.done >= ps.count, detail: ps.done + ' de ' + ps.count });
+      }
+      if (hasEscena) list.push({ icon: '🎭', label: 'Interpreta la escena: llega al final de la escena', done: !!g.escena, detail: g.escena ? 'hecho' : 'pendiente' });
+      if (hasPractice) list.push({ icon: '✍️', label: 'Practica tu escritura: guarda al menos un texto', done: practiceDone(), detail: '' });
+      return list;
+    }
+
+    function stampIfReady(manual) {
+      var p = load();
+      if (p.stamps[me]) return false;
+      var reqs = requirements();
+      if (!manual && (!reqs.length || reqs.some(function (r) { return !r.done; }))) return false;
+      var ps = hasPinta ? pintaStatus() : null;
+      p.student.name = p.student.name || DATA.studentName || '';
+      p.stamps[me] = {
+        id: DATA.deliveryId || null, level: DATA.level, theme: DATA.theme,
+        stampedAt: new Date().toISOString().slice(0, 10),
+        pinta: ps ? { score: ps.score, total: ps.total } : null,
+        escena: hasEscena ? !!loadProg().escena : null,
+        practica: hasPractice ? practiceDone() : null
+      };
+      save(p);
+      return true;
+    }
+
+    function levelStamps(p) {
+      return Object.keys(p.stamps).map(function (k) { return p.stamps[k]; }).filter(function (s) { return s.level === DATA.level; });
+    }
+
+    function toast() {
+      var t = document.createElement('div');
+      t.className = 'passport-toast';
+      t.textContent = '🛂 ¡Sello obtenido! Revisa tu pasaporte.';
+      t.addEventListener('click', function () { root.scrollIntoView({ behavior: 'smooth' }); });
+      document.body.appendChild(t);
+      setTimeout(function () { t.remove(); }, 6000);
+    }
+
+    function render(justStamped) {
+      if (justStamped) toast();
+      var p = load();
+      var stamped = !!p.stamps[me];
+      el('passportWho').textContent = (p.student.name || DATA.studentName || email) + ' · ' + (DATA.levelLabel || DATA.level);
+
+      var reqBox = el('passportReqs');
+      var reqs = requirements();
+      if (stamped) {
+        var s = p.stamps[me];
+        reqBox.innerHTML = '';
+        var d = document.createElement('div');
+        d.className = 'passport-stamped' + (justStamped ? ' pop' : '');
+        d.textContent = '🛂 Delivery sellado el ' + s.stampedAt + (s.pinta && s.pinta.total ? ' · Pinta la oración: ' + Math.round(s.pinta.score / s.pinta.total * 100) + '%' : '');
+        reqBox.appendChild(d);
+      } else {
+        reqBox.innerHTML = '';
+        var h = document.createElement('div');
+        h.className = 'passport-sub';
+        h.textContent = reqs.length ? 'Para sellar este delivery:' : 'Cuando termines de estudiar este delivery, séllalo:';
+        reqBox.appendChild(h);
+        reqs.forEach(function (r) {
+          var row = document.createElement('div');
+          row.className = 'passport-req' + (r.done ? ' done' : '');
+          row.textContent = (r.done ? '✅ ' : '⬜ ') + r.icon + ' ' + r.label + (r.detail && !r.done ? ' (' + r.detail + ')' : '');
+          reqBox.appendChild(row);
+        });
+        if (!reqs.length) {
+          var b = document.createElement('button');
+          b.type = 'button'; b.className = 'passport-btn'; b.textContent = '🛂 Sellar este delivery';
+          b.addEventListener('click', function () { stampIfReady(true); render(true); });
+          reqBox.appendChild(b);
+        }
+      }
+
+      // Mapa del nivel
+      var grid = el('passportGrid');
+      grid.innerHTML = '';
+      var mine = levelStamps(p);
+      var ids = {};
+      mine.forEach(function (s) { if (s.id) ids[s.id] = s; });
+      var total = DATA.levelDeliveries ? DATA.levelDeliveries.length : 0;
+      if (total) {
+        DATA.levelDeliveries.forEach(function (d) {
+          var c = document.createElement('span');
+          c.className = 'passport-cell' + (ids[d.id] ? ' on' : '') + (d.id === DATA.deliveryId ? ' here' : '');
+          c.textContent = ids[d.id] ? '✓' : d.id;
+          c.title = '#' + d.id + ' · ' + d.title + (ids[d.id] ? ' · sellado ' + ids[d.id].stampedAt : '');
+          grid.appendChild(c);
+        });
+      }
+      var count = total ? mine.filter(function (s) { return s.id && DATA.levelDeliveries.some(function (d) { return d.id === s.id; }); }).length : mine.length;
+      el('passportCount').textContent = total
+        ? count + ' de ' + total + ' sellos en ' + (DATA.levelLabel || DATA.level)
+        : count + ' delivery(s) sellados en ' + DATA.level;
+      var complete = total && count >= total;
+      el('passportCert').style.display = complete ? '' : 'none';
+      el('passportCertNote').style.display = complete ? 'none' : '';
+      el('passportCertNote').textContent = total
+        ? 'Completa los ' + total + ' deliveries de ' + DATA.level + ' para solicitar tu certificado (te faltan ' + Math.max(total - count, 0) + ').'
+        : '';
+    }
+
+    function download(obj, name) {
+      var blob = new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' });
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob); a.download = name;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    }
+    function fileName() { return 'pasaporte_chargelearn_' + email.replace(/[^a-z0-9]+/g, '_') + '.json'; }
+
+    el('passportSave').addEventListener('click', function () {
+      var p = load(); p.exportedAt = new Date().toISOString(); download(p, fileName());
+    });
+    el('passportLoad').addEventListener('click', function () { el('passportFile').value = ''; el('passportFile').click(); });
+    el('passportFile').addEventListener('change', function (ev) {
+      var f = ev.target.files && ev.target.files[0];
+      if (!f) return;
+      f.text().then(function (txt) {
+        var inc = JSON.parse(txt);
+        if (!inc || inc.format !== 'chargelearn-passport' || !inc.stamps) throw new Error('no es un pasaporte de ChargeLearn');
+        if (inc.student && inc.student.email && inc.student.email.toLowerCase() !== email) throw new Error('es de otro estudiante (' + inc.student.email + ')');
+        var p = load(), added = 0;
+        Object.keys(inc.stamps).forEach(function (k) { if (!p.stamps[k]) { p.stamps[k] = inc.stamps[k]; added++; } });
+        if (!p.student.name && inc.student && inc.student.name) p.student.name = inc.student.name;
+        save(p); render();
+        alert('✅ Pasaporte cargado: ' + added + ' sello(s) nuevo(s).');
+      }).catch(function (err) { alert('No se pudo cargar el pasaporte: ' + err.message); });
+    });
+    el('passportCert').addEventListener('click', function () {
+      var p = load(); p.exportedAt = new Date().toISOString(); p.certificateRequest = { level: DATA.level, requestedAt: p.exportedAt };
+      download(p, fileName());
+      var msg = '🎓 Se descargó tu pasaporte (' + fileName() + '). Envíalo por correo a ' + (DATA.authorEmail || 'tu profesor') + ' para recibir tu certificado de ' + DATA.level + '.';
+      el('passportCertMsg').textContent = msg;
+      if (DATA.authorEmail) {
+        var url = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(DATA.authorEmail) +
+          '&su=' + encodeURIComponent('Solicitud de certificado ' + DATA.level + ' - ' + (p.student.name || email)) +
+          '&body=' + encodeURIComponent('Hola,\n\nTerminé el nivel ' + DATA.level + ' y adjunto mi pasaporte (' + fileName() + ').\n\nNombre completo para el certificado: \nCorreo: ' + email + '\n');
+        var a = el('passportCertMail'); a.href = url; a.style.display = '';
+      }
+    });
+
+    // Eventos de las otras secciones
+    window.addEventListener('chargelearn:progress', function (e) {
+      var d = e.detail || {};
+      var g = loadProg();
+      if (d.kind === 'escena') { g.escena = true; saveProg(g); }
+      var was = !!load().stamps[me];
+      var now = stampIfReady(false);
+      render(now && !was);
+    });
+    document.addEventListener('click', function (e) {
+      if (e.target && e.target.id === 'practiceSaveBtn') {
+        setTimeout(function () {
+          if (practiceDone()) { var g = loadProg(); g.practica = true; saveProg(g); }
+          var now = stampIfReady(false); render(now);
+        }, 400);
+      }
+    });
+    render(stampIfReady(false));
+  }
+
+  function buildPassportSectionHtml(content, { theme, level, deliveryNumber, recipientName, recipientEmail }) {
+    let pintaCount = 0, escenaCount = 0;
+    try { pintaCount = buildPaintSentences(content).length; } catch (e) {}
+    try { escenaCount = buildSceneData(content).length; } catch (e) {}
+    const info = passportLevelInfo && passportLevelInfo.level === level ? passportLevelInfo : null;
+    const id = parseInt(deliveryNumber, 10);
+    const data = JSON.stringify({
+      deliveryId: id > 0 ? id : null,
+      theme: theme || '',
+      themeKey: slugify(theme || 'contenido'),
+      level: level || '',
+      levelLabel: info ? info.label : '',
+      levelDeliveries: info ? info.deliveries : null,
+      pintaKey: slugify(theme || 'contenido'),
+      pintaCount: pintaCount,
+      escenaCount: escenaCount,
+      studentName: recipientName || '',
+      studentEmail: recipientEmail || '',
+      authorEmail: String(window.CHARGELEARN_SURVEY_EMAIL || '').trim()
+    }).replace(/</g, '\\u003c');
+    return `
+      <!-- 🛂 PASAPORTE -->
+      <div class="section passport-section" id="passportSection">
+        <h2 class="passport-title">🛂 Mi pasaporte ChargeLearn</h2>
+        <div id="passportWho" class="passport-who"></div>
+        <div id="passportReqs" class="passport-reqs"></div>
+        <div class="passport-sub">Tu mapa del nivel: <b id="passportCount"></b></div>
+        <div id="passportGrid" class="passport-grid"></div>
+        <div class="passport-actions">
+          <button type="button" id="passportSave" class="passport-btn secondary">💾 Guardar mi pasaporte</button>
+          <button type="button" id="passportLoad" class="passport-btn secondary">📂 Cargar pasaporte</button>
+          <input type="file" id="passportFile" accept=".json,application/json" style="display:none">
+          <button type="button" id="passportCert" class="passport-btn" style="display:none">🎓 Solicitar certificado</button>
+          <a id="passportCertMail" class="passport-btn" target="_blank" rel="noopener" style="display:none">✉️ Abrir correo</a>
+        </div>
+        <div id="passportCertNote" class="passport-note"></div>
+        <div id="passportCertMsg" class="passport-note"></div>
+        <p class="passport-note">Los sellos se guardan en este navegador y se comparten entre todos tus archivos de ChargeLearn. Si cambias de computador, usa <b>Guardar</b> y <b>Cargar pasaporte</b>.</p>
+      </div>
+      <style>
+        .passport-section { border: 2px solid #b8860b; background: linear-gradient(180deg, #fffaf0, #fff); }
+        .passport-title { margin-top: 0; }
+        .passport-who { font-weight: 700; color: #7a5a00; margin-bottom: 8px; }
+        .passport-sub { margin: 8px 0 4px; font-weight: 600; color: #555; }
+        .passport-req { margin: 3px 0; color: #444; }
+        .passport-req.done { color: #1a7f37; }
+        .passport-stamped { display: inline-block; font-weight: 700; color: #7a1f1f; border: 3px double #b03030; border-radius: 10px; padding: 8px 14px; transform: rotate(-2deg); background: #fff5f5; }
+        .passport-stamped.pop { animation: passportPop .6s ease-out; }
+        @keyframes passportPop { 0% { transform: scale(2) rotate(-12deg); opacity: 0; } 100% { transform: scale(1) rotate(-2deg); opacity: 1; } }
+        .passport-grid { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; }
+        .passport-cell { width: 34px; height: 34px; border-radius: 50%; border: 2px dashed #d4b46a; display: inline-flex; align-items: center; justify-content: center; font-size: .8rem; color: #a08a5a; cursor: default; }
+        .passport-cell.on { background: #b8860b; border: 2px solid #8a6508; color: #fff; font-weight: 700; }
+        .passport-cell.here { box-shadow: 0 0 0 3px #7B68EE; }
+        .passport-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+        .passport-btn { background: #b8860b; color: #fff; border: none; border-radius: 8px; padding: 8px 14px; font-weight: 600; cursor: pointer; text-decoration: none; }
+        .passport-btn.secondary { background: #fff; color: #8a6508; border: 1px solid #b8860b; }
+        .passport-note { color: #6b6b6b; font-size: .9rem; margin: 6px 0; }
+        .passport-note:empty { display: none; }
+        .passport-toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #b8860b; color: #fff; font-weight: 700; padding: 12px 20px; border-radius: 24px; box-shadow: 0 6px 24px rgba(0,0,0,.25); z-index: 3000; cursor: pointer; animation: passportPop .5s ease-out; }
+        body.dark-mode .passport-section { background: #1f1a10; }
+        body.dark-mode .passport-who { color: #e7c66b; }
+        body.dark-mode .passport-sub, body.dark-mode .passport-req, body.dark-mode .passport-note { color: #d7cfbf; }
+        body.dark-mode .passport-req.done { color: #56d364; }
+        body.dark-mode .passport-btn.secondary { background: transparent; color: #e7c66b; }
+        body.dark-mode .passport-stamped { background: #2a1616; color: #ff9b9b; }
+      </style>
+      <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          setTimeout(function () { (${passportRuntime.toString()})(${data}); }, 0);
         });
       </script>
 `;
@@ -4099,6 +4417,8 @@ if (typeof require !== 'undefined') {
       ` : '';
       })()}
 
+
+      ${buildPassportSectionHtml(content, { theme, level, deliveryNumber, recipientName, recipientEmail })}
 
       ${buildSceneSectionHtml(content)}
 
