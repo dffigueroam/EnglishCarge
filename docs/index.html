@@ -1,0 +1,2345 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>ChargeLearn Plantilla de Carga</title>
+
+<!-- Encripta: funciones de encriptación simples -->
+<script src="encripta.js"></script>
+<link rel="stylesheet" href="styles.css?v=9">
+<link rel="stylesheet" href="item-title.css">
+
+
+<!-- IMPORTANTE: Este script debe estar fuera de cualquier zona encriptada/protegida para que los botones de cards funcionen siempre -->
+<script src="exporter.js"></script>
+<body class="academic">
+
+<!-- 1️⃣ Información General (ya existe como #metadata) -->
+
+  <div class="container" style="width:100%;max-width:1100px;margin:0 auto;">
+    <div style="width:100%;min-width:0;">
+      <!-- Toggle Dark Mode -->
+      <div style="position: fixed; top: 12px; right: 20px; z-index: 1001;">
+        <button id="darkModeToggle" style="padding: 8px 16px; border-radius: 6px; font-size: 0.9rem; cursor: pointer;">🌙 Dark Mode</button>
+      </div>
+      <script>
+      // 🌙 Dark Mode Toggle
+      document.addEventListener('DOMContentLoaded', function() {
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        if (darkModeToggle) {
+          const savedDarkMode = localStorage.getItem('darkMode') === 'true';
+          if (savedDarkMode) {
+            document.body.classList.add('dark-mode');
+            darkModeToggle.textContent = '☀️ Light Mode';
+            // Inicialización segura de variables globales para evitar errores de undefined
+            window.vocab = window.vocab || [];
+            window.phrases = window.phrases || [];
+            window.grammar = window.grammar || [];
+            window.paragraphs = window.paragraphs || [];
+            window.modals = window.modals || [];
+            window.tenses = window.tenses || [];
+            window.wordfamilies = window.wordfamilies || [];
+          darkModeToggle.addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+            const isDarkMode = document.body.classList.contains('dark-mode');
+            localStorage.setItem('darkMode', isDarkMode ? 'true' : 'false');
+            darkModeToggle.textContent = isDarkMode ? '☀️ Light Mode' : '🌙 Dark Mode';
+          });
+        }
+      });
+      </script>
+      <!-- Encabezado y guía de uso -->
+      <div class="section" style="background:#fffbe7; border:1.5px solid #ffe08a; margin-bottom:28px;" id="headerSection">
+        <h1 style="color:#0b5fff;font-size:1.35rem;margin:0 0 8px 0;">Plantilla para crear Contenido – English's Content</h1>
+        <div class="hint" style="color:#fffbe7;font-size:.97rem;margin-bottom:10px;">
+          1) Pulsa <b>Elegir carpeta base</b> → 2) Diligencia el formulario → 3) <b>Generar y Guardar</b>.<br>
+          Se creará <code>nombre del tema_YYYYMMDD_HHMMSS</code> con XML, JSON.<br>
+        </div>
+        <div class="toolbar" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+          <button class="secondary">Elegir carpeta base</button>
+          <button class="secondary">Solicitar almacenamiento persistente</button>
+          <span class="mini">Destino: (sin carpeta)</span>
+        </div>
+        <div id="colorGuideBar" style="display:flex; flex-wrap:wrap;gap:18px;align-items:center;justify-content:flex-start;padding:10px 0 6px 0;margin:0 0 10px 0;overflow-x:auto;border-bottom:1.5px solid #e0e6f0;">
+          <div class="legend-item"><label class="color-check interrogative"><input type="checkbox" checked data-type="interrogative"><span class="checkmark"></span></label>Interrogativo</div>
+          <div class="legend-item"><label class="color-check modal"><input type="checkbox" checked data-type="modal"><span class="checkmark"></span></label>Modal</div>
+          <div class="legend-item"><label class="color-check pronoun"><input type="checkbox" checked data-type="pronoun"><span class="checkmark"></span></label>Pronombre</div>
+          <div class="legend-item"><label class="color-check noun"><input type="checkbox" checked data-type="noun"><span class="checkmark"></span></label>Nombre</div>
+          <div class="legend-item"><label class="color-check verb"><input type="checkbox" checked data-type="verb"><span class="checkmark"></span></label>Verbo</div>
+          <div class="legend-item"><label class="color-check phrasal"><input type="checkbox" checked data-type="phrasal"><span class="checkmark"></span></label>Phrasal</div>
+          <div class="legend-item"><label class="color-check adjective"><input type="checkbox" checked data-type="adjective"><span class="checkmark"></span></label>Adjetivo</div>
+          <div class="legend-item"><label class="color-check adverb"><input type="checkbox" checked data-type="adverb"><span class="checkmark"></span></label>Adverbio</div>
+          <div class="legend-item"><label class="color-check quantifier"><input type="checkbox" checked data-type="quantifier"><span class="checkmark"></span></label>Cuantificador</div>
+          <div class="legend-item"><label class="color-check demonstrative"><input type="checkbox" checked data-type="demonstrative"><span class="checkmark"></span></label>Demostrativo</div>
+          <div class="legend-item"><label class="color-check article"><input type="checkbox" checked data-type="article"><span class="checkmark"></span></label>Artículo</div>
+          <div class="legend-item"><label class="color-check interjection"><input type="checkbox" checked data-type="interjection"><span class="checkmark"></span></label>Interjección</div>
+          <div class="legend-item"><label class="color-check conjunction"><input type="checkbox" checked data-type="conjunction"><span class="checkmark"></span></label>Conjunción</div>
+          <div class="legend-item"><label class="color-check unknown"><input type="checkbox" checked data-type="unknown"><span class="checkmark"></span></label>Otro</div>
+        </div>
+        <div style="margin-top:14px;">
+          <ol style="margin:0 0 0 18px;padding:0;font-size:1.04em;">
+            <li><b>Vocabulario:</b> Lista de palabras clave y su significado para el tema.</li>
+            <li><b>Phrasal Verbs / Combinaciones:</b> Expresiones y combinaciones relevantes para el contenido.</li>
+            <li><b>Gramática (Frase Completa):</b> Ejemplos de uso gramatical en contexto.</li>
+          </ol>
+        </div>
+      </div>
+      <!-- Botón para generar archivo encriptado -->
+      <div class="section">
+        <h2>1️⃣ Información General</h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end;">
+          <div style="grid-column:1 / -1;">
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Tema</label>
+            <input id="themeTitle" type="text" value="" placeholder="Tema principal (ej: Travel and Culture)" style="margin-top:0;" />
+          </div>
+          <div style="grid-column:1 / -1;">
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Descripción / Alcance del Contenido</label>
+            <textarea id="themeDescription" placeholder="Explica el alcance, objetivos y público target del contenido..." style="margin-top:0;min-height:48px;"></textarea>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Autor</label>
+            <select id="author" style="margin-top:0;">
+              <option value="">Selecciona un autor</option>
+              <option value="Diego Fdo Figueroa">Diego Fdo Figueroa</option>
+              <option value="Santiago Figueroa Giraldo">Santiago Figueroa Giraldo</option>
+            </select>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Nivel</label>
+            <select id="level" style="margin-top:0;">
+              <option value="A1">A1</option>
+              <option value="A2">A2</option>
+              <option value="B1">B1</option>
+              <option value="B2">B2</option>
+              <option value="C1">C1</option>
+              <option value="C2">C2</option>
+              <option value="C3">C3 (Profesional/Especializado)</option>
+            </select>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Fecha</label>
+            <input id="date" type="text" style="margin-top:0;" />
+          </div>
+          <div style="display:flex;align-items:flex-end;">
+            <button id="lockAuthor" style="margin-top:0;width:100%;">Bloquear autor</button>
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Nombre Destinatario</label>
+            <input id="recipientName" type="text" placeholder="Nombre del destinatario" style="margin-top:0;" />
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:4px;font-weight:500;">Correo</label>
+            <input id="recipientEmail" type="email" placeholder="correo@ejemplo.com" style="margin-top:0;" />
+          </div>
+        </div>
+      </div>
+      </div>
+      <!-- 2. Vocabulario -->
+      <div class="section">
+        <h2>2️⃣ Vocabulario</h2>
+        <div style="display:flex;flex-direction:column;gap:8px;max-width:600px;">
+          <input id="v_word" placeholder="Palabra">
+          <div id="vocabStatus" style="min-height:22px;font-size:.98em;color:#0b5fff;margin:2px 0 0 0;"></div>
+          <select id="v_type">
+            <option>Noun</option>
+            <option>Verb</option>
+            <option>Adjective</option>
+            <option>Adverb</option>
+            <option>Pronoun</option>
+            <option>Preposition</option>
+            <option>Phrasal Verbs</option>
+            <option>Modal</option>
+            <option>Interrogative</option>
+            <option>Quantifier</option>
+            <option>Demonstrative</option>
+            <option>Article</option>
+            <option>Interjection</option>
+            <option>Expressions</option>
+            <option>Other</option>
+          </select>
+          <textarea id="v_meaning" placeholder="Significado"></textarea>
+          <input id="v_origin" placeholder="Origen de la palabra">
+          <textarea id="v_examples" placeholder="Ejemplos prácticos (uno por línea)"></textarea>
+          <button type="button" id="btnAddVocab" disabled>Agregar</button>
+          <div id="vocabLoader" style="display:flex;align-items:center;gap:8px;margin-top:4px;">
+            <span class="loader" style="width:18px;height:18px;border:3px solid #0b5fff;border-top:3px solid #fff;border-radius:50%;display:inline-block;animation:spin 1s linear infinite;"></span>
+            <span style="color:#0b5fff;">Cargando vocabulario...</span>
+          </div>
+        </div>
+        <div id="vocabList"></div>
+      </div>
+      <!-- 3. Phrasal Verbs -->
+      <div class="section">
+        <h2>3️⃣ Phrasal Verbs</h2>
+        <div style="display:flex;flex-direction:column;gap:8px;max-width:600px;">
+          <input id="p_phrase" placeholder="look for">
+          <div id="phraseStatus" style="min-height:22px;font-size:.98em;color:#0b5fff;margin:2px 0 0 0;"></div>
+          <textarea id="p_example" placeholder="Ejemplo"></textarea>
+          <textarea id="p_meaning" placeholder="Significado"></textarea>
+          <input id="p_context" placeholder="Contexto">
+          <button type="button" id="btnAddPhrase">Agregar</button>
+        </div>
+        <div id="phraseList"></div>
+      </div>
+      <!-- 4. Gramática -->
+      <div class="section">
+        <h2>4️⃣ Gramática</h2>
+        <input id="g_title" placeholder="Título del ítem 4 (subtítulo relacionado con el tema)">
+        <textarea id="g_sentence" placeholder="Frase"></textarea>
+        <textarea id="g_explanation" placeholder="Explicación"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Element
+        if (surveyRecipient) surveyRecipient.textContent = draftData.recipientName || 'Sin destinatario';
+        if (surveySender) surveySender.textContent = draftData.recipientEmail || 'Sin correo';
+
+        // Habilitar el botón de enviar si el check está activo
+        const check = document.getElementById('authCheck');
+        const btn = document.getElementById('gmailBtn');
+        if (check && btn) {
+          btn.disabled = !check.checked;
+          btn.style.cursor = check.checked ? 'pointer' : 'not-allowed';
+          btn.style.opacity = check.checked ? '1' : '0.6';
+        }
+
+        // Cargar campos de entrada pendientes (no agregados)
+        if (draftData.pendingInputs) {
+          // Vocabulario
+          if (draftData.pendingInputs.vocabulary) {
+            setFieldValue('v_word', draftData.pendingInputs.vocabulary.word || '');
+            setFieldValue('v_type', draftData.pendingInputs.vocabulary.type || '');
+            setFieldValue('v_meaning', draftData.pendingInputs.vocabulary.meaning || '');
+            setFieldValue('v_origin', draftData.pendingInputs.vocabulary.origin || '');
+            setFieldValue('v_examples', draftData.pendingInputs.vocabulary.examples || '');
+          }
+          // Phrasal Verbs
+          if (draftData.pendingInputs.phrasal) {
+            setFieldValue('p_phrase', draftData.pendingInputs.phrasal.phrase || '');
+            setFieldValue('p_example', draftData.pendingInputs.phrasal.example || '');
+            setFieldValue('p_meaning', draftData.pendingInputs.phrasal.meaning || '');
+            setFieldValue('p_context', draftData.pendingInputs.phrasal.context || '');
+          }
+          // Grammar
+          if (draftData.pendingInputs.grammar) {
+            setFieldValue('g_title', draftData.pendingInputs.grammar.title || '');
+            setFieldValue('grammarInput', draftData.pendingInputs.grammar.input || '');
+          }
+          // Paragraph
+          if (draftData.pendingInputs.paragraph) {
+            setFieldValue('paragraph_title', draftData.pendingInputs.paragraph.title || '');
+            setFieldValue('paragraphInput', draftData.pendingInputs.paragraph.input || '');
+          }
+          // Modal Verbs
+          if (draftData.pendingInputs.modal) {
+            setFieldValue('m_modal', draftData.pendingInputs.modal.modal || '');
+            setFieldValue('m_example', draftData.pendingInputs.modal.example || '');
+            setFieldValue('m_meaning', draftData.pendingInputs.modal.meaning || '');
+            setFieldValue('m_context', draftData.pendingInputs.modal.context || '');
+          }
+          // Verb Tenses
+          if (draftData.pendingInputs.tense) {
+            setFieldValue('t_present', draftData.pendingInputs.tense.present || '');
+            setFieldValue('t_past', draftData.pendingInputs.tense.past || '');
+            setFieldValue('t_participle', draftData.pendingInputs.tense.participle || '');
+            setFieldValue('t_example', draftData.pendingInputs.tense.example || '');
+            setFieldValue('t_meaning', draftData.pendingInputs.tense.meaning || '');
+          }
+          // Conversation
+          if (draftData.pendingInputs.conversation) {
+            setFieldValue('conversation_title', draftData.pendingInputs.conversation.title || '');
+            setFieldValue('conversationInput', draftData.pendingInputs.conversation.input || '');
+          }
+          // Word Family
+          if (draftData.pendingInputs.wordFamily) {
+            setFieldValue('wf_root', draftData.pendingInputs.wordFamily.root || '');
+            setFieldValue('wf_noun', draftData.pendingInputs.wordFamily.noun || '');
+            setFieldValue('wf_noun_ctx', draftData.pendingInputs.wordFamily.noun_ctx || '');
+            setFieldValue('wf_noun_mean', draftData.pendingInputs.wordFamily.noun_mean || '');
+            setFieldValue('wf_verb', draftData.pendingInputs.wordFamily.verb || '');
+            setFieldValue('wf_verb_ctx', draftData.pendingInputs.wordFamily.verb_ctx || '');
+            setFieldValue('wf_verb_mean', draftData.pendingInputs.wordFamily.verb_mean || '');
+            setFieldValue('wf_adj', draftData.pendingInputs.wordFamily.adj || '');
+            setFieldValue('wf_adj_ctx', draftData.pendingInputs.wordFamily.adj_ctx || '');
+            setFieldValue('wf_adj_mean', draftData.pendingInputs.wordFamily.adj_mean || '');
+            setFieldValue('wf_adv', draftData.pendingInputs.wordFamily.adv || '');
+            setFieldValue('wf_adv_ctx', draftData.pendingInputs.wordFamily.adv_ctx || '');
+            setFieldValue('wf_adv_mean', draftData.pendingInputs.wordFamily.adv_mean || '');
+            setFieldValue('wf_example', draftData.pendingInputs.wordFamily.example || '');
+          }
+        }
+
+        // Función auxiliar para cargar elementos
+        const loadItems = (listId, items) => {
+          const list = document.getElementById(listId);
+          if (!list || !items) return;
+          list.innerHTML = '';
+          items.forEach(item => {
+            const div = document.createElement('div');
+            div.className = 'item';
+            try {
+              const safeHtml = (item && typeof item === 'object')
+                ? (item.html || item.text || '')
+                : String(item || '');
+              div.innerHTML = `<button class="delete-btn">×</button>${safeHtml}`;
+              const deleteBtn = div.querySelector('.delete-btn');
+              if (deleteBtn) {
+                deleteBtn.addEventListener('click', function() { div.remove(); });
+              }
+            } catch (e) {
+              console.warn('Error cargando item:', e);
+              div.textContent = String(item?.text || item || '');
+            }
+            list.appendChild(div);
+          });
+        };
+
+        // Función especial para cargar Word Family (para mantener estructura de columnas)
+        const loadWordFamilyItems = (items) => {
+          const list = document.getElementById('wfList');
+          if (!list || !items) return;
+          list.innerHTML = '';
+          items.forEach(item => {
+            const div = document.createElement('div');
+            // Restaurar las clases originales si están disponibles
+            div.className = item.className || 'item wf-item';
+            try {
+              div.innerHTML = `<button class="delete-btn">×</button>${item.html || item.text || ''}`;
+              const deleteBtn = div.querySelector('.delete-btn');
+              if (deleteBtn) {
+                deleteBtn.addEventListener('click', function() { div.remove(); });
+              }
+            } catch (e) {
+              console.warn('Error cargando Word Family item:', e);
+              div.textContent = String(item?.text || item || '');
+            }
+            list.appendChild(div);
+          });
+        };
+
+        // Cargar todos los elementos
+        loadItems('vocabList', draftData.vocabulary || []);
+        loadItems('phraseList', draftData.phrasal_verbs || []);
+        loadItems('modalList', draftData.modal_verbs || []);
+        loadItems('tenseList', draftData.verb_tenses || []);
+        loadItems('grammarList', draftData.grammar || []);
+        loadWordFamilyItems(draftData.word_family || []);
+        loadItems('paragraphList', draftData.paragraph || []);
+        loadItems('conversationList', draftData.conversation || []);
+
+        // Restaurar resumen automático
+        const summaryPreview = document.getElementById('summaryPreview');
+        if (summaryPreview && draftData.summary) {
+          summaryPreview.textContent = draftData.summary;
+          summaryPreview.style.color = 'var(--text-primary)';
+          summaryPreview.style.fontStyle = 'normal';
+        }
+
+        draftStatus.textContent = `✅ Borrador "${draftData.theme}" cargado desde archivo`;
+        draftStatus.style.color = '#4caf50';
+        
+        setTimeout(() => {
+          draftStatus.textContent = '';
+        }, 5000);
+
+        // Scroll al inicio
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      } catch (error) {
+        console.error('Error al cargar borrador:', error);
+        alert(`❌ Error al cargar el archivo: ${error?.message || 'formato inválido'}`);
+      }
+    };
+
+    reader.readAsText(file);
+  }
+
+  // Event listeners para los botones
+  const btnSaveDraftFile = document.getElementById('btnSaveDraftFile');
+  const btnLoadDraftFile = document.getElementById('btnLoadDraftFile');
+  const loadDraftFileInput = document.getElementById('loadDraftFileInput');
+
+  if (btnSaveDraft) {
+    btnSaveDraft.addEventListener('click', saveDraftToStorage);
+  }
+
+  if (btnLoadDraft) {
+    btnLoadDraft.addEventListener('click', showDraftModal);
+  }
+
+  if (btnSaveDraftFile) {
+    btnSaveDraftFile.addEventListener('click', saveDraftAsFile);
+  }
+
+  if (btnLoadDraftFile && loadDraftFileInput) {
+    btnLoadDraftFile.addEventListener('click', function() {
+      loadDraftFileInput.click();
+    });
+
+    loadDraftFileInput.addEventListener('change', function(e) {
+      if (e.target.files.length > 0) {
+        loadDraftFromFile(e.target.files[0]);
+        e.target.value = ''; // Limpiar input
+      }
+    });
+  }
+
+  // Exportar JSON incluyendo tema en el nombre resumido
+
+  const btnExportJSON = document.getElementById("btnExportJSON");
+  const btnImportJSON = document.getElementById("btnImportJSON");
+  const importJsonFile = document.getElementById("importJsonFile");
+  const themeTitleInput = document.getElementById("themeTitle");
+  const exportStatusMessage = document.getElementById("exportStatusMessage");
+
+  function updateExportAvailability() {
+    if (!btnExportJSON || !themeTitleInput) return;
+    const hasTheme = themeTitleInput.value.trim().length > 0;
+    btnExportJSON.disabled = !hasTheme;
+    if (!hasTheme) {
+      btnExportJSON.title = "⚠️ Completa el campo 'Tema' (Item 1) para exportar";
+      if (exportStatusMessage) {
+        exportStatusMessage.style.display = "block";
+        exportStatusMessage.textContent = "⚠️ El botón no se activa porque falta completar el campo 'Tema' en el Item 1.";
+      }
+    } else {
+      btnExportJSON.title = "Generar y descargar contenido";
+      if (exportStatusMessage) {
+        exportStatusMessage.style.display = "none";
+        exportStatusMessage.textContent = "";
+      }
+    }
+  }
+
+  if (themeTitleInput) {
+    themeTitleInput.addEventListener("input", updateExportAvailability);
+  }
+
+  updateExportAvailability();
+
+  // Exportar usando el módulo exporter.js
+  if (btnExportJSON) {
+    // Deshabilitar botón durante la exportación
+    const originalText = btnExportJSON.textContent;
+    const originalDisabled = btnExportJSON.disabled;
+    // Ajuste: Deshabilitar botón hasta que exporter.js esté listo
+    btnExportJSON.disabled = true;
+    function enableExportButtonIfReady() {
+      if (window.exportContent && typeof window.exportContent === 'function') {
+        btnExportJSON.disabled = false;
+      } else {
+        btnExportJSON.disabled = true;
+      }
+    }
+    // Esperar a que exporter.js cargue
+    document.addEventListener('DOMContentLoaded', function() {
+      setTimeout(enableExportButtonIfReady, 500);
+    });
+    // Re-verificar al cargar exporter.js
+    window.addEventListener('load', enableExportButtonIfReady);
+    btnExportJSON.addEventListener("click", async function() {
+      try {
+        if (!window.exportContent || typeof window.exportContent !== 'function') {
+          console.error('❌ window.exportContent NO es una función');
+          alert('⚠️ Error: módulo de exportación no cargado. Recarga la página.');
+          btnExportJSON.disabled = true;
+          return;
+        }
+        btnExportJSON.disabled = true;
+        btnExportJSON.textContent = '⏳ Generando...';
+        // Ejecutar la exportación
+        const formatType = document.getElementById("exportFormat")?.value || "html";
+        await window.exportContent({ formatType });
+        // Mostrar confirmación y restaurar el botón después de un tiempo
+        setTimeout(() => {
+          btnExportJSON.textContent = '✅ ¡Descargado!';
+          btnExportJSON.style.backgroundColor = '#10b981';
+          btnExportJSON.style.color = 'white';
+          setTimeout(() => {
+            btnExportJSON.textContent = originalText;
+            btnExportJSON.disabled = originalDisabled;
+            btnExportJSON.style.backgroundColor = '';
+            btnExportJSON.style.color = '';
+          }, 2000);
+        }, 300);
+      } catch (e) {
+        console.error('Error exportando:', e);
+        btnExportJSON.textContent = '❌ Error';
+        btnExportJSON.style.backgroundColor = '#ef4444';
+        btnExportJSON.style.color = 'white';
+        alert('❌ Error durante la exportación: ' + (e?.message || 'desconocido'));
+        setTimeout(() => {
+          btnExportJSON.textContent = 'Generar y Guardar';
+          btnExportJSON.disabled = false;
+          btnExportJSON.style.backgroundColor = '';
+          btnExportJSON.style.color = '';
+        }, 2000);
+      }
+    });
+  }
+
+  function clearList(listId) {
+    const list = document.getElementById(listId);
+    if (list) list.innerHTML = "";
+  }
+
+  function createImportedItem(listId, item) {
+    const list = document.getElementById(listId);
+    if (!list || !item) return;
+
+    const div = document.createElement("div");
+    // Para Word Family, preservar la clase wf-item
+    div.className = listId === "wfList" ? "item wf-item" : "item";
+
+    const sourceHtml = typeof item === "string" ? item : (item.html || "");
+    const sourceText = typeof item === "string" ? item : (item.text || "");
+
+    if (sourceHtml && sourceHtml.trim()) {
+      const temp = document.createElement("div");
+        div.innerHTML = `<button class="delete-btn">×</button>` +
+          (sectionTitle ? `<div style='font-weight:700;color:#0b5fff;margin-bottom:6px;font-size:1.35em;text-transform:capitalize;'>${sectionTitle}</div>` : "") + temp.innerHTML;
+    } else {
+      div.innerHTML = `<button class="delete-btn">×</button>${sourceText}`;
+    }
+
+    list.appendChild(div);
+  }
+
+  function restoreSingleContent(listId, payload) {
+    if (!payload) return;
+    const html = typeof payload === "string" ? payload : (payload.html || payload.text || "");
+    if (!html || !String(html).trim()) return;
+    createImportedItem(listId, { html: html, text: typeof payload === "string" ? payload : (payload.text || "") });
+  }
+
+  function applyImportedData(data) {
+    const metadata = data.metadata || {};
+
+    const themeField = document.getElementById("themeTitle");
+    const descriptionField = document.getElementById("themeDescription");
+    const authorField = document.getElementById("author");
+    const levelField = document.getElementById("level");
+
+    if (themeField) themeField.value = metadata.theme || data.theme || "";
+    if (descriptionField) descriptionField.value = metadata.description || data.description || "";
+    if (authorField) authorField.value = metadata.author || data.author || "";
+    if (levelField && (metadata.level || data.level)) {
+      levelField.value = metadata.level || data.level;
+      levelField.dispatchEvent(new Event("change"));
+    }
+
+    const sectionTitles = data.section_titles || {};
+    const grammarTitle = document.getElementById("g_title");
+    const paragraphTitle = document.getElementById("paragraph_title");
+    const conversationTitle = document.getElementById("conversation_title");
+    if (grammarTitle) grammarTitle.value = sectionTitles.grammar || "";
+    if (paragraphTitle) paragraphTitle.value = sectionTitles.paragraph || "";
+    if (conversationTitle) conversationTitle.value = sectionTitles.conversation || "";
+
+    ["vocabList", "phraseList", "modalList", "tenseList", "grammarList", "wfList", "paragraphList", "conversationList"].forEach(clearList);
+
+    (data.vocabulary || []).forEach(item => createImportedItem("vocabList", item));
+    (data.phrasal_verbs || []).forEach(item => createImportedItem("phraseList", item));
+    (data.modal_verbs || []).forEach(item => createImportedItem("modalList", item));
+    (data.verb_tenses || []).forEach(item => createImportedItem("tenseList", item));
+    (data.grammar || []).forEach(item => createImportedItem("grammarList", item));
+    (data.word_family || []).forEach(item => createImportedItem("wfList", item));
+    (data.paragraph || []).forEach(item => createImportedItem("paragraphList", item));
+    (data.conversation || []).forEach(item => createImportedItem("conversationList", item));
+
+    const previewIds = ["grammarPreview", "paragraphPreview", "conversationPreview"];
+    previewIds.forEach(id => {
+      const preview = document.getElementById(id);
+      if (preview) {
+        preview.innerHTML = "";
+        preview.style.display = "none";
+      }
+    });
+
+    const colorGuide = data.color_guide || {};
+    Object.entries(colorGuide).forEach(([type, checked]) => {
+      const checkbox = document.querySelector(`#colorGuideBar input[data-type="${type}"]`);
+      if (checkbox) {
+        checkbox.checked = !!checked;
+        checkbox.dispatchEvent(new Event("change", { bubbles: true }));
+      }
+    });
+
+    updateExportAvailability();
+  }
+
+  if (btnImportJSON && importJsonFile) {
+    btnImportJSON.addEventListener("click", function() {
+      importJsonFile.value = "";
+      importJsonFile.click();
+    });
+
+    importJsonFile.addEventListener("change", async function(e) {
+      const file = e.target.files?.[0];
+      if (!file) return;
+
+      try {
+        const raw = await file.text();
+        const parsed = JSON.parse(raw);
+
+        if (!parsed || typeof parsed !== "object") {
+          alert("⚠ El archivo no tiene un JSON válido.");
+          return;
+        }
+
+        if (!parsed.metadata && !parsed.vocabulary && !parsed.phrasal_verbs) {
+          alert("⚠ El JSON no parece ser del formato estructurado de ChargeLearn.");
+          return;
+        }
+
+        applyImportedData(parsed);
+        alert("✅ JSON cargado correctamente. Se restauró el contenido del formulario.");
+      } catch (error) {
+        console.error("Error importando JSON:", error);
+        alert("⚠ No se pudo importar el archivo JSON. Verifica que esté bien formado.");
+      }
+    });
+  }
+  
+  // Event delegation para eliminar items
+  document.addEventListener("click", function(e) {
+    if (e.target.classList.contains("delete-btn")) {
+      const itemDiv = e.target.closest(".item");
+      if (itemDiv) {
+        itemDiv.remove();
+      }
+    }
+  });
+
+  // ============================================================
+  // 🔟 RESUMEN AUTOMÁTICO DEL CONTENIDO
+  // ============================================================
+  const btnGenerateSummary = document.getElementById("btnGenerateSummary");
+  const btnClearSummary = document.getElementById("btnClearSummary");
+  const summaryPreview = document.getElementById("summaryPreview");
+
+  /**
+   * Genera resumen automático usando el módulo SummaryGenerator
+   * El módulo está en summary-generator.js y facilita futuras integraciones con IA
+   */
+  function generateAutomaticSummary() {
+    // Usar el generador modular
+    return SummaryGenerator.generate();
+  }
+
+  if (btnGenerateSummary) {
+    btnGenerateSummary.addEventListener("click", function() {
+      const summary = generateAutomaticSummary();
+      if (summaryPreview) {
+        summaryPreview.textContent = summary;
+        summaryPreview.style.color = 'var(--text-primary)';
+        summaryPreview.style.fontStyle = 'normal';
+      }
+    });
+  }
+
+  if (btnClearSummary) {
+    btnClearSummary.addEventListener("click", function() {
+      if (summaryPreview && confirm("¿Seguro que quieres limpiar el resumen?")) {
+        summaryPreview.innerHTML = '<span style="color:var(--text-tertiary);font-style:italic;">Haz clic en "Generar Resumen Analítico" para crear un análisis completo del contenido educativo...</span>';
+      }
+    });
+  }
+  
+
+  //11 seccion encuesta 
+  
+
+document.addEventListener('DOMContentLoaded', function() {
+  const emaildestino = "dffigueroam@gmail.com";
+  const ratings = { q1: 0, q2: 0, q3: 0, q4: 0 };
+  const weights = { q1: 0.20, q2: 0.35, q3: 0.25, q4: 0.20 };
+
+  function updateSurveyInfo() {
+    const recipient = document.getElementById("surveyRecipient");
+    const sender = document.getElementById("surveySender");
+    const name = document.getElementById("recipientName");
+    const email = document.getElementById("recipientEmail");
+    if (recipient && name) recipient.textContent = name.value || "Sin destinatario";
+    if (sender && email) sender.textContent = email.value || "Sin correo";
+  }
+  updateSurveyInfo();
+  const nameInput = document.getElementById("recipientName");
+  const emailInput = document.getElementById("recipientEmail");
+  if (nameInput) nameInput.addEventListener("input", updateSurveyInfo);
+  if (emailInput) emailInput.addEventListener("input", updateSurveyInfo);
+
+  document.querySelectorAll('#surveySection .stars span').forEach(star => {
+    star.addEventListener('click', function() {
+      const container = this.parentElement;
+      const qId = container.getAttribute('data-id');
+      const value = parseInt(this.getAttribute('data-v'));
+      ratings[qId] = value;
+      Array.from(container.children).forEach(s => {
+        s.textContent = parseInt(s.getAttribute('data-v')) <= value ? '★' : '☆';
+        s.classList.toggle('active', parseInt(s.getAttribute('data-v')) <= value);
+      });
+      calculateTotal();
+    });
+  });
+
+  function calculateTotal() {
+    let total = 0;
+    for (let key in ratings) {
+      total += ratings[key] * weights[key];
+    }
+    const totalScore = document.getElementById('totalScore');
+    if (totalScore) totalScore.textContent = total.toFixed(2);
+  }
+
+  const check = document.getElementById('authCheck');
+  const btn = document.getElementById('gmailBtn');
+  if (check && btn) {
+    check.addEventListener('change', () => {
+      btn.disabled = !check.checked;
+      btn.style.cursor = check.checked ? 'pointer' : 'not-allowed';
+      btn.style.opacity = check.checked ? '1' : '0.6';
+    });
+
+    btn.addEventListener('click', () => {
+      const tema = document.getElementById('themeTitle')?.value || "Sin_Titulo";
+      const nivel = document.getElementById('level')?.value || "Sin_Nivel";
+      const total = document.getElementById('totalScore')?.textContent || "0.00";
+      const author = document.getElementById('author')?.value || "Anonimo";
+      const email = document.getElementById('recipientEmail')?.value || "Sin correo";
+      const subject = `Calificación: ${tema}`;
+      let body = `RESUMEN DE EVALUACIÓN\n`;
+      body += `Tema: ${tema}\n\n`;
+      body += `Nivel: ${nivel}\n\n`;
+      body += `⭐ 1. Activación (20%): ${ratings.q1} estrellas\n`;
+      body += `⭐ 2. Contenido (35%): ${ratings.q2} estrellas\n`;
+      body += `⭐ 3. Interacciones (25%): ${ratings.q3} estrellas\n`;
+      body += `⭐ 4. Rendimiento (20%): ${ratings.q4} estrellas\n`;
+      body += `\nPUNTUACIÓN TOTAL: ${total} / 5.0\n`;
+      body += `Autor: ${author}\n`;
+      body += `Correo de origen: ${email}\n`;
+      body += `Estudiante: ${document.getElementById('recipientName')?.value || "Sin nombre"}\n`;
+      body = encodeURIComponent(body);
+
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${emaildestino}&su=${encodeURIComponent(subject)}&body=${body}`;
+      window.open(gmailUrl, '_blank');
+    });
+  }
+});
+
+
+
+  // 🎨 Alt+T: Toggle todos los checkboxes de la guía de colores
+  document.addEventListener("keydown", function(e) {
+    // Detectar Alt+T (atajo disponible)
+    if (e.altKey && (e.key === 't' || e.key === 'T')) {
+      e.preventDefault();
+      
+      const checkboxes = document.querySelectorAll('#colorGuideBar input[type="checkbox"]');
+      
+      // Determinar si activa o desactiva todos
+      const allChecked = Array.from(checkboxes).every(cb => cb.checked);
+      
+      checkboxes.forEach(checkbox => {
+        checkbox.checked = !allChecked;
+        checkbox.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+      
+      console.log(`✔ Todos los colores ${!allChecked ? 'activados' : 'desactivados'}`);
+    }
+    });
+</script>
+
+<section id="surveySection" class="survey-section">
+    <h2 style="margin-bottom: 0.5em;">Encuesta de Evaluación</h2>
+    <div style="margin-bottom: 1em;">
+      <strong>Destinatario:</strong> <span id="surveyRecipient">Sin destinatario</span><br>
+      <strong>Correo de origen:</strong> <span id="surveySender">Sin correo</span>
+    </div>
+    <div style="margin-bottom: 1em;">
+      <div data-id="q1" class="stars" style="margin-bottom: 0.5em;">Activación (20%):
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+      <div data-id="q2" class="stars" style="margin-bottom: 0.5em;">Contenido (35%):
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+      <div data-id="q3" class="stars" style="margin-bottom: 0.5em;">Interacciones (25%):
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+      <div data-id="q4" class="stars" style="margin-bottom: 0.5em;">Rendimiento (20%):
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+    </div>
+    <div style="margin-bottom: 1em;">
+      <strong>Puntuación total:</strong> <span id="totalScore">0.00</span> / 5.00
+    </div>
+    <div class="survey-auth-row">
+      <input type="checkbox" id="authCheck" style="margin:0;" />
+      <label for="authCheck" style="margin-left:0.4em; cursor:pointer;">Autorizo</label>
+    </div>
+    <button id="gmailBtn" disabled class="survey-btn">Se envia encuesta</button>
+  </section>
+  
+</body>

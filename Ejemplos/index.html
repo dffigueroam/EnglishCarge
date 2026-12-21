@@ -2,15 +2,14 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>Charging for Learning – English</title>
+<title>ChargeLearn Plantilla de Carga</title>
 
-
+<!-- Encripta: funciones de encriptación simples -->
+<script src="encripta.js"></script>
 <link rel="stylesheet" href="styles.css?v=9">
-
-</head>
+<link rel="stylesheet" href="item-title.css">
 
 <body class="academic">
-
 
 <!-- 1️⃣ Información General (ya existe como #metadata) -->
 
@@ -20,6 +19,25 @@
       <div style="position: fixed; top: 12px; right: 20px; z-index: 1001;">
         <button id="darkModeToggle" style="padding: 8px 16px; border-radius: 6px; font-size: 0.9rem; cursor: pointer;">🌙 Dark Mode</button>
       </div>
+      <script>
+      // 🌙 Dark Mode Toggle
+      document.addEventListener('DOMContentLoaded', function() {
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        if (darkModeToggle) {
+          const savedDarkMode = localStorage.getItem('darkMode') === 'true';
+          if (savedDarkMode) {
+            document.body.classList.add('dark-mode');
+            darkModeToggle.textContent = '☀️ Light Mode';
+          }
+          darkModeToggle.addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+            const isDarkMode = document.body.classList.contains('dark-mode');
+            localStorage.setItem('darkMode', isDarkMode ? 'true' : 'false');
+            darkModeToggle.textContent = isDarkMode ? '☀️ Light Mode' : '🌙 Dark Mode';
+          });
+        }
+      });
+      </script>
       <!-- Encabezado y guía de uso -->
       <div class="section" style="background:#fffbe7; border:1.5px solid #ffe08a; margin-bottom:28px;" id="headerSection">
         <h1 style="color:#0b5fff;font-size:1.35rem;margin:0 0 8px 0;">Plantilla para crear Contenido – English's Content</h1>
@@ -32,17 +50,15 @@
           <button class="secondary">Solicitar almacenamiento persistente</button>
           <span class="mini">Destino: (sin carpeta)</span>
         </div>
-        <!-- Guía de colores y checks -->
         <div id="colorGuideBar" style="display:flex; flex-wrap:wrap;gap:18px;align-items:center;justify-content:flex-start;padding:10px 0 6px 0;margin:0 0 10px 0;overflow-x:auto;border-bottom:1.5px solid #e0e6f0;">
           <div class="legend-item"><label class="color-check interrogative"><input type="checkbox" checked data-type="interrogative"><span class="checkmark"></span></label>Interrogativo</div>
+          <div class="legend-item"><label class="color-check modal"><input type="checkbox" checked data-type="modal"><span class="checkmark"></span></label>Modal</div>
           <div class="legend-item"><label class="color-check pronoun"><input type="checkbox" checked data-type="pronoun"><span class="checkmark"></span></label>Pronombre</div>
           <div class="legend-item"><label class="color-check noun"><input type="checkbox" checked data-type="noun"><span class="checkmark"></span></label>Nombre</div>
           <div class="legend-item"><label class="color-check verb"><input type="checkbox" checked data-type="verb"><span class="checkmark"></span></label>Verbo</div>
+          <div class="legend-item"><label class="color-check phrasal"><input type="checkbox" checked data-type="phrasal"><span class="checkmark"></span></label>Phrasal</div>
           <div class="legend-item"><label class="color-check adjective"><input type="checkbox" checked data-type="adjective"><span class="checkmark"></span></label>Adjetivo</div>
           <div class="legend-item"><label class="color-check adverb"><input type="checkbox" checked data-type="adverb"><span class="checkmark"></span></label>Adverbio</div>
-          <div class="legend-item"><label class="color-check preposition"><input type="checkbox" checked data-type="preposition"><span class="checkmark"></span></label>Preposición</div>
-          <div class="legend-item"><label class="color-check phrasal"><input type="checkbox" checked data-type="phrasal"><span class="checkmark"></span></label>Phrasal</div>
-          <div class="legend-item"><label class="color-check modal"><input type="checkbox" checked data-type="modal"><span class="checkmark"></span></label>Modal</div>
           <div class="legend-item"><label class="color-check quantifier"><input type="checkbox" checked data-type="quantifier"><span class="checkmark"></span></label>Cuantificador</div>
           <div class="legend-item"><label class="color-check demonstrative"><input type="checkbox" checked data-type="demonstrative"><span class="checkmark"></span></label>Demostrativo</div>
           <div class="legend-item"><label class="color-check article"><input type="checkbox" checked data-type="article"><span class="checkmark"></span></label>Artículo</div>
@@ -58,6 +74,7 @@
           </ol>
         </div>
       </div>
+      <!-- Botón para generar archivo encriptado -->
       <div class="section">
         <h2>1️⃣ Información General</h2>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end;">
@@ -90,12 +107,8 @@
             </select>
           </div>
           <div>
-            <label style="display:block;margin-bottom:4px;font-weight:500;">N° Entrega (Contents)</label>
-            <input id="deliveryNumber" type="text" placeholder="Ej: 1" style="margin-top:0;" />
-          </div>
-          <div>
             <label style="display:block;margin-bottom:4px;font-weight:500;">Fecha</label>
-            <input id="date" type="text" readonly style="margin-top:0;" />
+            <input id="date" type="text" style="margin-top:0;" />
           </div>
           <div style="display:flex;align-items:flex-end;">
             <button id="lockAuthor" style="margin-top:0;width:100%;">Bloquear autor</button>
@@ -249,7 +262,7 @@
           </div>
         </div>
         <textarea id="wf_example" placeholder="Ejemplo manual (se guarda en el contenido del item 9)" style="margin-bottom:8px;min-height:64px;"></textarea>
-        <button type="button" id="btnAddWF">Agregar</button>
+        <button type="button" id="btnAddWF" disabled="false">Agregar</button>
         <div id="wfList"></div>
       </div>
       <!-- 10. Resumen Automático -->
@@ -385,205 +398,15 @@
 <script src="summary-generator.js"></script>
 <script src="exporter.js"></script>
 <script>
-// ============ TODO EL CÓDIGO DENTRO DE DOMContentLoaded ============
-document.addEventListener('DOMContentLoaded', function() {
-  
-  console.log('🔵 DOM cargado. Verificando exporter.js...');
-  console.log('🔍 typeof window.exportContent:', typeof window.exportContent);
-  
-  // Variables globales (accesibles para exporter.js)
-  window.phrases = [];
-  window.vocabItems = [];
-
-  function formatTemplateDate(date) {
-    return new Intl.DateTimeFormat('es-ES', {
-      day: '2-digit',
-      month: 'short',
-      year: 'numeric',
-      hour: '2-digit',
-      minute: '2-digit',
-      hour12: false
-    })
-      .format(date)
-      .replace(',', '')
-      .replace(/\./g, '');
-  }
-
-  const dateInput = document.getElementById('date');
-  if (dateInput) {
-    dateInput.value = formatTemplateDate(new Date());
-  }
-  
-  // 🌙 Dark Mode Toggle
-  const darkModeToggle = document.getElementById('darkModeToggle');
-  const savedDarkMode = localStorage.getItem('darkMode') === 'true';
-  
-  if (savedDarkMode) {
-    document.body.classList.add('dark-mode');
-    darkModeToggle.textContent = '☀️ Light Mode';
-  }
-  
-  darkModeToggle.addEventListener('click', function() {
-    document.body.classList.toggle('dark-mode');
-    const isDarkMode = document.body.classList.contains('dark-mode');
-    localStorage.setItem('darkMode', isDarkMode ? 'true' : 'false');
-    darkModeToggle.textContent = isDarkMode ? '☀️ Light Mode' : '🌙 Dark Mode';
-  });
-  
-  // Cargar vocabulario, phrasal verbs, modales y tiempos verbales para el nivel seleccionado (por defecto A1)
-  const levelSelect = document.getElementById('level');
-  const initialLevel = levelSelect ? levelSelect.value : 'A1';
-  
-  // Esperar un momento para que las funciones estén disponibles
-  setTimeout(() => {
-    if (window.loadVocabularyData) {
-      window.loadVocabularyData(initialLevel);
-    }
-    if (window.loadPhrasalData) {
-      window.loadPhrasalData(initialLevel);
-    }
-    if (window.loadModalData) {
-      window.loadModalData();
-    }
-    if (window.loadVerbTenseData) {
-      window.loadVerbTenseData();
-    }
-  }, 100);
-  
-  // Listener para recargar vocabulario y phrasal verbs cuando cambia el nivel
-  if (levelSelect) {
-    levelSelect.addEventListener('change', function() {
-      const selectedLevel = this.value;
-      console.log(`Nivel cambiado a: ${selectedLevel}. Recargando datos...`);
-      
-      // Cargar datos del nuevo nivel
-      if (window.loadVocabularyData) {
-        window.loadVocabularyData(selectedLevel);
-      }
-      if (window.loadPhrasalData) {
-        window.loadPhrasalData(selectedLevel);
-      }
-      if (window.loadModalData) {
-        window.loadModalData();
-      }
-      if (window.loadVerbTenseData) {
-        window.loadVerbTenseData();
-      }
-      
-      // Limpiar campos del ítem 2 (Vocabulario)
-      const vWord = document.getElementById('v_word');
-      const vType = document.getElementById('v_type');
-      const vMeaning = document.getElementById('v_meaning');
-      const vOrigin = document.getElementById('v_origin');
-      const vExamples = document.getElementById('v_examples');
-      if (vWord) vWord.value = '';
-      if (vType) vType.value = vType.options[0].value;
-      if (vMeaning) vMeaning.value = '';
-      if (vOrigin) vOrigin.value = '';
-      if (vExamples) vExamples.value = '';
-      if (vWord) vWord.style.background = ''; // Reset background color
-      
-      // Limpiar campos del ítem 3 (Phrasal Verbs)
-      const pPhrase = document.getElementById('p_phrase');
-      const pExample = document.getElementById('p_example');
-      const pMeaning = document.getElementById('p_meaning');
-      const pContext = document.getElementById('p_context');
-      if (pPhrase) pPhrase.value = '';
-      if (pExample) pExample.value = '';
-      if (pMeaning) pMeaning.value = '';
-      if (pContext) pContext.value = '';
-      if (pPhrase) pPhrase.style.background = ''; // Reset background color
-
-      // Limpiar campos del ítem 6 (Verbos Modales)
-      const mModal = document.getElementById('m_modal');
-      const mExample = document.getElementById('m_example');
-      const mMeaning = document.getElementById('m_meaning');
-      const mContext = document.getElementById('m_context');
-      const modalStatus = document.getElementById('modalStatus');
-      if (mModal) mModal.value = '';
-      if (mExample) mExample.value = '';
-      if (mMeaning) mMeaning.value = '';
-      if (mContext) mContext.value = '';
-      if (mModal) mModal.style.background = '';
-      if (modalStatus) modalStatus.textContent = '';
-
-      // Limpiar campos del ítem 7 (Tiempos Verbales)
-      const tPresent = document.getElementById('t_present');
-      const tPast = document.getElementById('t_past');
-      const tParticiple = document.getElementById('t_participle');
-      const tenseStatus = document.getElementById('tenseStatus');
-      if (tPresent) tPresent.value = '';
-      if (tPast) tPast.value = '';
-      if (tParticiple) tParticiple.value = '';
-      if (tPresent) tPresent.style.borderColor = '';
-      if (tenseStatus) tenseStatus.textContent = '';
-
-      // Limpiar subtítulos de ítems 4, 5 y 8
-      const gTitle = document.getElementById('g_title');
-      const paragraphTitle = document.getElementById('paragraph_title');
-      const conversationTitle = document.getElementById('conversation_title');
-      const themeDescription = document.getElementById('themeDescription');
-      if (gTitle) gTitle.value = '';
-      if (paragraphTitle) paragraphTitle.value = '';
-      if (conversationTitle) conversationTitle.value = '';
-      if (themeDescription) themeDescription.value = '';
-
-      // Limpiar campos del ítem 9 (Word Family)
-      const wfRoot = document.getElementById('wf_root');
-      const wfStatus = document.getElementById('wfStatus');
-      const wfIds = [
-        'wf_noun', 'wf_noun_ctx', 'wf_noun_mean',
-        'wf_verb', 'wf_verb_ctx', 'wf_verb_mean',
-        'wf_adj', 'wf_adj_ctx', 'wf_adj_mean',
-        'wf_adv', 'wf_adv_ctx', 'wf_adv_mean',
-        'wf_example'
-      ];
-      if (wfRoot) wfRoot.value = '';
-      wfIds.forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) el.value = '';
-      });
-      if (wfStatus) wfStatus.textContent = '';
-    });
-  }
-  
-  // Ocultar/mostrar tokens según los checks de la barra de colores
-  document.querySelectorAll('#colorGuideBar input[type="checkbox"]').forEach(function(checkbox) {
-    checkbox.addEventListener('change', function() {
-      const type = this.getAttribute('data-type');
-      document.querySelectorAll('.token.' + type).forEach(function(el) {
-        if (checkbox.checked) {
-          el.classList.remove('hidden');
-        } else {
-          el.classList.add('hidden');
-        }
-      });
-    });
-  });
-
-  // 3️⃣ Phrasal Verbs: autocompletar desde phrasal-data-{level}.json
-  const pPhrase = document.getElementById("p_phrase");
-  const pExample = document.getElementById("p_example");
-  const pMeaning = document.getElementById("p_meaning");
-  const pContext = document.getElementById("p_context");
-  const phraseStatus = document.getElementById("phraseStatus");
-  
-  pPhrase.addEventListener("blur", function() {
-    const phrase = pPhrase.value.trim().toLowerCase();
-    if (!phrase) {
-      phraseStatus.textContent = "";
-      return;
-    }
-    
-    // Esperar a que phrasalBase esté cargado
-    if (!window.phrasalBase || !window.phrasalBase.phrasal_verbs) {
-      phraseStatus.textContent = "⏳ Cargando phrasal verbs... Intenta de nuevo en unos segundos.";
       phraseStatus.style.color = '#b30000';
-      return;
-    }
     
     // Buscar el phrasal verb
-    const entry = window.findPhrasalVerb(phrase);
+      const pMeaning = document.getElementById("p_meaning");
+      const pExample = document.getElementById("p_example");
+      const pContext = document.getElementById("p_context");
+      const pPhrase = document.getElementById("p_phrase");
+      const phrase = pPhrase.value.trim();
+      const entry = window.findPhrasalVerb(phrase);
     if (entry) {
       // Autocompletar campos
       pMeaning.value = entry.definition || "";
@@ -606,8 +429,7 @@ document.addEventListener('DOMContentLoaded', function() {
       phraseStatus.textContent = `✖ Phrasal verb no encontrado en el nivel actual`;
       phraseStatus.style.color = '#b30000';
       console.log(`✖ Phrasal verb no encontrado`);
-    }
-  });
+      }
   
   // Agregar phrasal verb con significado y contexto
   document.getElementById("btnAddPhrase").addEventListener("click", () => {
@@ -620,7 +442,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const div = document.createElement("div");
     div.className = "item";
     div.innerHTML = `<button class="delete-btn">×</button><b style='font-size:1.6em;font-weight:600;'>${phrase}</b>` +
-      (meaning ? ` | <span style='color:#0b5fff;font-weight:500;'>Significado:</span> <i>${meaning}</i>` : "") +
+      (meaning ? ` | <i style='color:#0b5fff;font-weight:500;'>${meaning}</i>` : "") +
       (context ? ` | <span style='color:#16A085;font-weight:500;'>Contexto:</span> <i>${context}</i>` : "") +
       (example ? ` | <span style='color:#555'>${example}</span>` : "");
     document.getElementById("phraseList").appendChild(div);
@@ -728,7 +550,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const div = document.createElement("div");
       div.className = "item";
       div.innerHTML = `<button class="delete-btn">×</button><b style='font-size:1.6em;font-weight:600;'>${modal}</b>` +
-        (meaning ? ` | <span style='color:#0b5fff;font-weight:500;'>Significado:</span> <i>${meaning}</i>` : "") +
+        (meaning ? ` | <i style='color:#0b5fff;font-weight:500;'>${meaning}</i>` : "") +
         (context ? ` | <span style='color:#16A085;font-weight:500;'>Contexto:</span> <i>${context}</i>` : "") +
         (example ? ` | <span style='color:#555'>${example.replace(/\n/g, ' | ')}</span>` : "");
 
@@ -820,7 +642,8 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   }
 
-  // 9️⃣ Word Family: autocompletar desde verb-tenses.json
+
+  // 9️⃣ Word Family: autocompletar desde wordfamily-{level}.json
   const wfRoot = document.getElementById("wf_root");
   const wfNoun = document.getElementById("wf_noun");
   const wfNounCtx = document.getElementById("wf_noun_ctx");
@@ -834,77 +657,112 @@ document.addEventListener('DOMContentLoaded', function() {
   const wfAdv = document.getElementById("wf_adv");
   const wfAdvCtx = document.getElementById("wf_adv_ctx");
   const wfAdvMean = document.getElementById("wf_adv_mean");
+  const btnAddWF = document.getElementById("btnAddWF");
+  // Habilitar el botón 'Agregar' cuando hay datos en wfRoot
+  if (wfRoot && btnAddWF) {
+    wfRoot.addEventListener("input", function() {
+      btnAddWF.disabled = !this.value.trim();
+    });
+    btnAddWF.disabled = !wfRoot.value.trim();
+  }
   const wfExample = document.getElementById("wf_example");
   const wfStatus = document.getElementById("wfStatus");
 
-  function normalizeOrNull(value) {
-    return (value || "").trim() || "null";
-  }
+  let wordFamilyBase = [];
 
-  function findVerbByAnyForm(word, level) {
-    if (!verbTenseBase || !Array.isArray(verbTenseBase.verbs)) return null;
-    const search = (word || '').toLowerCase().trim();
-    const selectedLevel = level || 'A1';
-
-    return verbTenseBase.verbs.find(entry => {
-      const present = (entry.present || '').toLowerCase();
-      const past = (entry.past || '').toLowerCase();
-      const participle = (entry.participle || '').toLowerCase();
-      const levelMatch = !Array.isArray(entry.levels) || entry.levels.includes(selectedLevel);
-      return levelMatch && (present === search || past === search || participle === search);
-    }) || null;
-  }
-
-  function completeWordFamilySchemaWithNulls() {
-    if (wfNoun) wfNoun.value = normalizeOrNull(wfNoun.value);
-    if (wfVerb) wfVerb.value = normalizeOrNull(wfVerb.value);
-    if (wfAdj) wfAdj.value = normalizeOrNull(wfAdj.value);
-    if (wfAdv) wfAdv.value = normalizeOrNull(wfAdv.value);
-
-    if (wfNounCtx) wfNounCtx.value = normalizeOrNull(wfNounCtx.value);
-    if (wfNounMean) wfNounMean.value = normalizeOrNull(wfNounMean.value);
-    if (wfVerbCtx) wfVerbCtx.value = normalizeOrNull(wfVerbCtx.value);
-    if (wfVerbMean) wfVerbMean.value = normalizeOrNull(wfVerbMean.value);
-    if (wfAdjCtx) wfAdjCtx.value = normalizeOrNull(wfAdjCtx.value);
-    if (wfAdjMean) wfAdjMean.value = normalizeOrNull(wfAdjMean.value);
-    if (wfAdvCtx) wfAdvCtx.value = normalizeOrNull(wfAdvCtx.value);
-    if (wfAdvMean) wfAdvMean.value = normalizeOrNull(wfAdvMean.value);
-  }
-
-  const wordFamilyPresets = {
-    create: {
-      roots: ["create", "creation", "creative", "creatively"],
-      root: "create",
-      noun: "creation",
-      nounCtx: "result",
-      nounMean: "Acto o proceso de crear",
-      verb: "create",
-      verbCtx: "verbo_regular",
-      verbMean: "Crear o producir algo",
-      adj: "creative",
-      adjCtx: "quality",
-      adjMean: "Que tiene creatividad",
-      adv: "creatively",
-      advCtx: "manner",
-      advMean: "De manera creativa"
-    },
-    act: {
-      roots: ["act", "action", "active", "actively"],
-      root: "act",
-      noun: "action",
-      nounCtx: "result",
-      nounMean: "Accion o acto realizado",
-      verb: "act",
-      verbCtx: "verbo_regular",
-      verbMean: "Actuar o realizar una accion",
-      adj: "active",
-      adjCtx: "quality",
-      adjMean: "Que realiza acciones",
-      adv: "actively",
-      advCtx: "manner",
-      advMean: "De forma activa"
+  async function loadWordFamilyData(level) {
+    const file = `./data/wordfamily/wordfamily-${level.toLowerCase()}.json`;
+    try {
+      const response = await fetch(file);
+      if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+      wordFamilyBase = await response.json();
+      window.wordFamilyBase = wordFamilyBase;
+      if (wfStatus) {
+        wfStatus.textContent = `✔ Word family cargada para nivel ${level}`;
+        wfStatus.style.color = '#0b5fff';
+      }
+    } catch (error) {
+      wordFamilyBase = [];
+      window.wordFamilyBase = wordFamilyBase;
+      if (wfStatus) {
+        wfStatus.textContent = `✖ Error cargando wordfamily para nivel ${level}`;
+        wfStatus.style.color = '#b30000';
+      }
     }
-  };
+  }
+
+  function findWordFamilyByRoot(root) {
+    if (!wordFamilyBase || !Array.isArray(wordFamilyBase)) return null;
+    const search = (root || '').toLowerCase().trim();
+    return wordFamilyBase.find(entry => (entry.root || '').toLowerCase() === search) || null;
+  }
+
+  function applyWordFamilyEntry(entry) {
+    if (!entry) return;
+    if (wfRoot) wfRoot.value = entry.root || "";
+    if (wfNoun) wfNoun.value = entry.noun || "";
+    if (wfVerb) wfVerb.value = entry.verb || "";
+    if (wfAdj) wfAdj.value = entry.adj || "";
+    if (wfAdv) wfAdv.value = entry.adv || "";
+    // Traer contexto y significado de la data si existen
+    if (wfNounCtx) wfNounCtx.value = entry.nounCtx || "";
+    if (wfNounMean) wfNounMean.value = entry.nounMean || "";
+    if (wfVerbCtx) wfVerbCtx.value = entry.verbCtx || "";
+    if (wfVerbMean) wfVerbMean.value = entry.verbMean || "";
+    if (wfAdjCtx) wfAdjCtx.value = entry.adjCtx || "";
+    if (wfAdjMean) wfAdjMean.value = entry.adjMean || "";
+    if (wfAdvCtx) wfAdvCtx.value = entry.advCtx || "";
+    if (wfAdvMean) wfAdvMean.value = entry.advMean || "";
+  }
+
+  // Cargar datos al cambiar el nivel
+    const levelSelect = document.getElementById("level");
+  if (levelSelect) {
+    levelSelect.addEventListener("change", function() {
+      loadWordFamilyData(this.value);
+    });
+    // Cargar al inicio
+    loadWordFamilyData(levelSelect.value);
+  }
+
+  // Autocompletar Word Family al cambiar raíz
+  if (wfRoot) {
+    wfRoot.addEventListener("change", function() {
+      if (this.value.trim()) {
+        const entry = findWordFamilyByRoot(this.value);
+        if (entry) {
+          applyWordFamilyEntry(entry);
+          if (wfStatus) {
+            wfStatus.textContent = `✔ Word family encontrada para raíz: ${entry.root}`;
+            wfStatus.style.color = '#0b5fff';
+          }
+        } else {
+          if (wfStatus) {
+            wfStatus.textContent = `✖ No se encontró word family para raíz: ${this.value}`;
+            wfStatus.style.color = '#b30000';
+          }
+        }
+      }
+    });
+  }
+
+  // Importar wordFamilyPresets desde archivo externo
+  let wordFamilyPresets = {};
+  // Cargar el archivo JS externo
+  function loadWordFamilyPresets(callback) {
+    const script = document.createElement('script');
+    script.src = 'data/wordfamily-presets.js';
+    script.onload = function() {
+      // El archivo debe definir window.wordFamilyPresets
+      if (window.wordFamilyPresets) {
+        wordFamilyPresets = window.wordFamilyPresets;
+        if (callback) callback();
+      }
+    };
+    document.head.appendChild(script);
+  }
+  // Cargar presets al inicio
+  loadWordFamilyPresets();
 
   function getWordFamilyPreset(word) {
     const normalized = (word || '').trim().toLowerCase();
@@ -982,18 +840,7 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   // Event listeners para autocompletar - mejorado
-  if (wfRoot) {
-    wfRoot.addEventListener("change", function() {
-      if (this.value.trim()) {
-        autocompleteWordFamily(this.value);
-      }
-    });
-    wfRoot.addEventListener("blur", function() {
-      if (this.value.trim() && (!wfVerb || !wfVerb.value.trim())) {
-        autocompleteWordFamily(this.value);
-      }
-    });
-  }
+  // (Desactivado) Autocompletar antiguo. Ahora solo usa findWordFamilyByRoot y applyWordFamilyEntry.
 
   if (wfVerb) {
     wfVerb.addEventListener("change", function() {
@@ -1009,25 +856,19 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   // Agregar Word Family en una sola línea y completar faltantes con "null"
-  const btnAddWF = document.getElementById("btnAddWF");
   if (btnAddWF) {
     btnAddWF.addEventListener("click", function() {
       const rootValue = normalizeOrNull(wfRoot ? wfRoot.value : "");
-
       completeWordFamilySchemaWithNulls();
-
       const nounValue = normalizeOrNull(wfNoun ? wfNoun.value : "");
       const nounCtxValue = normalizeOrNull(wfNounCtx ? wfNounCtx.value : "");
       const nounMeanValue = normalizeOrNull(wfNounMean ? wfNounMean.value : "");
-
       const verbValue = normalizeOrNull(wfVerb ? wfVerb.value : "");
       const verbCtxValue = normalizeOrNull(wfVerbCtx ? wfVerbCtx.value : "");
       const verbMeanValue = normalizeOrNull(wfVerbMean ? wfVerbMean.value : "");
-
       const adjValue = normalizeOrNull(wfAdj ? wfAdj.value : "");
       const adjCtxValue = normalizeOrNull(wfAdjCtx ? wfAdjCtx.value : "");
       const adjMeanValue = normalizeOrNull(wfAdjMean ? wfAdjMean.value : "");
-
       const advValue = normalizeOrNull(wfAdv ? wfAdv.value : "");
       const advCtxValue = normalizeOrNull(wfAdvCtx ? wfAdvCtx.value : "");
       const advMeanValue = normalizeOrNull(wfAdvMean ? wfAdvMean.value : "");
@@ -1055,26 +896,20 @@ document.addEventListener('DOMContentLoaded', function() {
         if (word === "null" || root === "null") return word;
         const rootLower = root.toLowerCase();
         const wordLower = word.toLowerCase();
-        
-        // Buscar el root dentro de la palabra
         const idx = wordLower.indexOf(rootLower);
-        if (idx === -1) return word; // Si no encuentra, devuelve la palabra sin resaltar
-        
+        if (idx === -1) return word;
         const before = word.substring(0, idx);
         const highlighted = word.substring(idx, idx + root.length);
         const after = word.substring(idx + root.length);
-        
         return `${before}<mark style="background-color:#FFD700;color:#000;font-weight:bold;padding:1px 3px;border-radius:2px;">${highlighted}</mark>${after}`;
       };
 
       const div = document.createElement("div");
       div.className = "item wf-item";
-      
       const createColumnHTML = (label, color, word, ctx, mean, root) => {
         const highlighted = highlightRoot(word, root);
         const ctxDisplay = ctx !== "null" ? `<div class="wf-column-context">${ctx}</div>` : "";
         const meanDisplay = mean !== "null" ? `<div class="wf-column-meaning">${mean}</div>` : "";
-        
         return `
           <div class="wf-column" style="border-color: ${color};">
             <div class="wf-column-label" style="color:${color};">${label}</div>
@@ -1090,10 +925,10 @@ document.addEventListener('DOMContentLoaded', function() {
           <div class="wf-root-value">${rootValue}</div>
           <div class="wf-arrow">→</div>
         </div>` +
-        createColumnHTML("Noun", "#2E86DE", nounValue, nounCtxValue, nounMeanValue, rootValue) +
-        createColumnHTML("Verb", "#e03e2c", verbValue, verbCtxValue, verbMeanValue, rootValue) +
-        createColumnHTML("Adjective", "#a35768", adjValue, adjCtxValue, adjMeanValue, rootValue) +
-        createColumnHTML("Adverb", "#34495E", advValue, advCtxValue, advMeanValue, rootValue) +
+        createColumnHTML("Noun", "var(--color-noun)", nounValue, nounCtxValue, nounMeanValue, rootValue) +
+        createColumnHTML("Verb", "var(--color-verb)", verbValue, verbCtxValue, verbMeanValue, rootValue) +
+        createColumnHTML("Adjective", "var(--color-adjective)", adjValue, adjCtxValue, adjMeanValue, rootValue) +
+        createColumnHTML("Adverb", "var(--color-adverb)", advValue, advCtxValue, advMeanValue, rootValue) +
         (exampleValue
           ? `<div class="wf-example"><span class="wf-example-label">Ejemplo:</span> ${exampleValue}</div>`
           : "");
@@ -1186,7 +1021,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const div = document.createElement("div");
     div.className = "item";
     div.innerHTML = `<button class="delete-btn">×</button><b style='font-size:1.6em;font-weight:600;'>${word}</b> <span style='color:#888;font-size:.95em;'>(${type})</span>` +
-      (meaning ? ` | <span style='color:#0b5fff;font-weight:500;'>Significado:</span> <i>${meaning}</i>` : "") +
+      (meaning ? ` | <i style='color:#0b5fff;font-weight:500;'>${meaning}</i>` : "") +
       (origin ? ` | <span style='color:#16A085;font-weight:500;'>Origen:</span> <i>${origin}</i>` : "") +
       (examples ? ` | <span style='color:#555'>${examples.replace(/\n/g, ' | ')}</span>` : "");
     vocabList.appendChild(div);
@@ -1252,17 +1087,16 @@ document.addEventListener('DOMContentLoaded', function() {
 
       if (!sentence) return;
 
+
       const div = document.createElement("div");
       div.className = "item";
-
       // Si hay tokenización en el preview, usarla; si no, usar texto plano
       const tokenizedContent = preview.innerHTML.trim() !== '' ? preview.innerHTML : sentence;
-
       div.innerHTML = `<button class="delete-btn">×</button>` +
-          (sectionTitle ? `<div style='font-weight:600;color:#0b5fff;margin-bottom:6px;'>${sectionTitle}</div>` : "") +
-          tokenizedContent +
-          (explanation ? ` | <span style='color:#16A085;font-weight:500;'>Explicación:</span> <i>${explanation}</i>` : "") +
-          (elements ? `<div style='margin-top:6px;color:#0b5fff;'><b>Elementos:</b> <span>${elements.replace(/\\n/g, '<br>')}</span></div>` : "");
+        (sectionTitle ? `<h3 class="item-title item-title-blue">${sectionTitle}</h3>` : "") +
+        tokenizedContent +
+        (explanation ? ` | <i style='color:#16A085;font-weight:500;'>${explanation}</i>` : "") +
+        (elements ? `<div style='margin-top:6px;color:#0b5fff;'><b>Elementos:</b> <span>${elements.replace(/\\n/g, '<br>')}</span></div>` : "");
 
       document.getElementById("grammarList").appendChild(div);
 
@@ -1293,12 +1127,12 @@ document.addEventListener('DOMContentLoaded', function() {
       
       if (!text) return;
       
+
       const div = document.createElement("div");
       div.className = "item";
-      
       const tokenizedContent = preview.innerHTML.trim() !== '' ? preview.innerHTML : text;
       div.innerHTML = `<button class="delete-btn">×</button>` +
-        (sectionTitle ? `<div style='font-weight:600;color:#0b5fff;margin-bottom:6px;'>${sectionTitle}</div>` : "") +
+        (sectionTitle ? `<h3 class="item-title item-title-blue">${sectionTitle}</h3>` : "") +
         tokenizedContent;
       
       document.getElementById("paragraphList").appendChild(div);
@@ -1327,12 +1161,12 @@ document.addEventListener('DOMContentLoaded', function() {
       
       if (!text) return;
       
+
       const div = document.createElement("div");
       div.className = "item";
-      
       const tokenizedContent = preview.innerHTML.trim() !== '' ? preview.innerHTML : text;
       div.innerHTML = `<button class="delete-btn">×</button>` +
-        (sectionTitle ? `<div style='font-weight:600;color:#0b5fff;margin-bottom:6px;'>${sectionTitle}</div>` : "") +
+        (sectionTitle ? `<h3 class="item-title item-title-blue">${sectionTitle}</h3>` : "") +
         tokenizedContent;
       
       document.getElementById("conversationList").appendChild(div);
@@ -1370,7 +1204,6 @@ document.addEventListener('DOMContentLoaded', function() {
       description: document.getElementById('themeDescription')?.value || '',
       author: document.getElementById('author')?.value || '',
       level: document.getElementById('level')?.value || 'A1',
-      deliveryNumber: document.getElementById('deliveryNumber')?.value || '',
       recipientName: document.getElementById('recipientName')?.value || '',
       recipientEmail: document.getElementById('recipientEmail')?.value || '',
       
@@ -1394,7 +1227,7 @@ document.addEventListener('DOMContentLoaded', function() {
         // Item 4: Grammar
         grammar: {
           title: document.getElementById('g_title')?.value || '',
-          input: document.getElementById('g_sentence')?.value || ''
+          input: document.getElementById('grammarInput')?.value || ''
         },
         // Item 5: Paragraph
         paragraph: {
@@ -1605,7 +1438,6 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('themeDescription').value = draft.description || '';
     document.getElementById('author').value = draft.author || '';
     document.getElementById('level').value = draft.level || 'A1';
-    document.getElementById('deliveryNumber').value = draft.deliveryNumber || '';
     document.getElementById('recipientName').value = draft.recipientName || '';
     document.getElementById('recipientEmail').value = draft.recipientEmail || '';
 
@@ -1629,7 +1461,7 @@ document.addEventListener('DOMContentLoaded', function() {
       // Grammar
       if (draft.pendingInputs.grammar) {
         document.getElementById('g_title').value = draft.pendingInputs.grammar.title || '';
-        document.getElementById('g_sentence').value = draft.pendingInputs.grammar.input || '';
+        document.getElementById('grammarInput').value = draft.pendingInputs.grammar.input || '';
       }
       // Paragraph
       if (draft.pendingInputs.paragraph) {
@@ -1828,7 +1660,6 @@ document.addEventListener('DOMContentLoaded', function() {
           description: source.description || parsedData.description || parsedData.metadata?.description || '',
           author: source.author || parsedData.author || parsedData.metadata?.author || '',
           level: source.level || parsedData.level || parsedData.metadata?.level || 'A1',
-          deliveryNumber: source.deliveryNumber || parsedData.deliveryNumber || parsedData.metadata?.deliveryNumber || '',
           recipientName: source.recipientName || parsedData.recipientName || '',
           recipientEmail: source.recipientEmail || parsedData.recipientEmail || '',
           vocabulary: Array.isArray(source.vocabulary) ? source.vocabulary : [],
@@ -1851,7 +1682,6 @@ document.addEventListener('DOMContentLoaded', function() {
         setFieldValue('themeDescription', draftData.description || '');
         setFieldValue('author', draftData.author || '');
         setFieldValue('level', draftData.level || 'A1');
-        setFieldValue('deliveryNumber', draftData.deliveryNumber || '');
         setFieldValue('recipientName', draftData.recipientName || '');
         setFieldValue('recipientEmail', draftData.recipientEmail || '');
 
@@ -1875,7 +1705,7 @@ document.addEventListener('DOMContentLoaded', function() {
           // Grammar
           if (draftData.pendingInputs.grammar) {
             setFieldValue('g_title', draftData.pendingInputs.grammar.title || '');
-            setFieldValue('g_sentence', draftData.pendingInputs.grammar.input || '');
+            setFieldValue('grammarInput', draftData.pendingInputs.grammar.input || '');
           }
           // Paragraph
           if (draftData.pendingInputs.paragraph) {
@@ -2071,35 +1901,42 @@ document.addEventListener('DOMContentLoaded', function() {
 
   // Exportar usando el módulo exporter.js
   if (btnExportJSON) {
+    // Deshabilitar botón durante la exportación
+    const originalText = btnExportJSON.textContent;
+    const originalDisabled = btnExportJSON.disabled;
+    // Ajuste: Deshabilitar botón hasta que exporter.js esté listo
+    btnExportJSON.disabled = true;
+    function enableExportButtonIfReady() {
+      if (window.exportContent && typeof window.exportContent === 'function') {
+        btnExportJSON.disabled = false;
+      } else {
+        btnExportJSON.disabled = true;
+      }
+    }
+    // Esperar a que exporter.js cargue
+    document.addEventListener('DOMContentLoaded', function() {
+      setTimeout(enableExportButtonIfReady, 500);
+    });
+    // Re-verificar al cargar exporter.js
+    window.addEventListener('load', enableExportButtonIfReady);
     btnExportJSON.addEventListener("click", async function() {
       try {
-        console.log('🔍 Verificando window.exportContent:', typeof window.exportContent);
-        console.log('🔍 window.exportContent existe?', !!window.exportContent);
-        
         if (!window.exportContent || typeof window.exportContent !== 'function') {
           console.error('❌ window.exportContent NO es una función');
           alert('⚠️ Error: módulo de exportación no cargado. Recarga la página.');
+          btnExportJSON.disabled = true;
           return;
         }
-        
-        console.log('✅ window.exportContent es función, procediendo...');
-        
-        // Deshabilitar botón durante la exportación
-        const originalText = btnExportJSON.textContent;
-        const originalDisabled = btnExportJSON.disabled;
         btnExportJSON.disabled = true;
         btnExportJSON.textContent = '⏳ Generando...';
-        
         // Ejecutar la exportación
         const formatType = document.getElementById("exportFormat")?.value || "html";
         await window.exportContent({ formatType });
-        
         // Mostrar confirmación y restaurar el botón después de un tiempo
         setTimeout(() => {
           btnExportJSON.textContent = '✅ ¡Descargado!';
           btnExportJSON.style.backgroundColor = '#10b981';
           btnExportJSON.style.color = 'white';
-          
           setTimeout(() => {
             btnExportJSON.textContent = originalText;
             btnExportJSON.disabled = originalDisabled;
@@ -2112,9 +1949,7 @@ document.addEventListener('DOMContentLoaded', function() {
         btnExportJSON.textContent = '❌ Error';
         btnExportJSON.style.backgroundColor = '#ef4444';
         btnExportJSON.style.color = 'white';
-        
         alert('❌ Error durante la exportación: ' + (e?.message || 'desconocido'));
-        
         setTimeout(() => {
           btnExportJSON.textContent = 'Generar y Guardar';
           btnExportJSON.disabled = false;
@@ -2143,10 +1978,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     if (sourceHtml && sourceHtml.trim()) {
       const temp = document.createElement("div");
-      temp.innerHTML = sourceHtml;
-      const innerDeleteBtn = temp.querySelector('.delete-btn');
-      if (innerDeleteBtn) innerDeleteBtn.remove();
-      div.innerHTML = `<button class="delete-btn">×</button>${temp.innerHTML}`;
+        div.innerHTML = `<button class="delete-btn">×</button>` +
+          (sectionTitle ? `<div style='font-weight:700;color:#0b5fff;margin-bottom:6px;font-size:1.35em;text-transform:capitalize;'>${sectionTitle}</div>` : "") + temp.innerHTML;
     } else {
       div.innerHTML = `<button class="delete-btn">×</button>${sourceText}`;
     }
@@ -2168,7 +2001,6 @@ document.addEventListener('DOMContentLoaded', function() {
     const descriptionField = document.getElementById("themeDescription");
     const authorField = document.getElementById("author");
     const levelField = document.getElementById("level");
-    const deliveryNumberField = document.getElementById("deliveryNumber");
 
     if (themeField) themeField.value = metadata.theme || data.theme || "";
     if (descriptionField) descriptionField.value = metadata.description || data.description || "";
@@ -2177,7 +2009,6 @@ document.addEventListener('DOMContentLoaded', function() {
       levelField.value = metadata.level || data.level;
       levelField.dispatchEvent(new Event("change"));
     }
-    if (deliveryNumberField) deliveryNumberField.value = metadata.deliveryNumber || data.deliveryNumber || "";
 
     const sectionTitles = data.section_titles || {};
     const grammarTitle = document.getElementById("g_title");
@@ -2315,9 +2146,6 @@ document.addEventListener('DOMContentLoaded', function() {
       
       console.log(`✔ Todos los colores ${!allChecked ? 'activados' : 'desactivados'}`);
     }
-  });
-  
-});
+    });
 </script>
 </body>
-</html>

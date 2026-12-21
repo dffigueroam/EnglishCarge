@@ -1,4 +1,21 @@
-﻿<!DOCTYPE html>
+﻿<script>
+// Habilita el botón de exportar si el campo Tema tiene valor
+document.addEventListener('DOMContentLoaded', function() {
+  const btnExportJSON = document.getElementById('btnExportJSON');
+  const themeTitleInput = document.getElementById('themeTitle');
+  function checkExportButton() {
+    if (!btnExportJSON || !themeTitleInput) return;
+    btnExportJSON.disabled = !themeTitleInput.value.trim();
+    btnExportJSON.title = btnExportJSON.disabled ? "⚠️ Completa el campo 'Tema' (Item 1) para exportar" : "Generar y descargar contenido";
+  }
+  if (themeTitleInput) {
+    themeTitleInput.addEventListener('input', checkExportButton);
+    checkExportButton();
+  }
+});
+</script>
+
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -9,6 +26,8 @@
 <link rel="stylesheet" href="styles.css?v=9">
 <link rel="stylesheet" href="item-title.css">
 
+
+<!-- IMPORTANTE: Este script debe estar fuera de cualquier zona encriptada/protegida para que los botones de cards funcionen siempre -->
 <body class="academic">
 
 <!-- 1️⃣ Información General (ya existe como #metadata) -->
@@ -49,6 +68,8 @@
           <button class="secondary">Elegir carpeta base</button>
           <button class="secondary">Solicitar almacenamiento persistente</button>
           <span class="mini">Destino: (sin carpeta)</span>
+          <!-- Botón para crear el ejecutable, ahora en la sección de exportación -->
+              <!-- Botón de crear ejecutable (.exe) eliminado -->
         </div>
         <div id="colorGuideBar" style="display:flex; flex-wrap:wrap;gap:18px;align-items:center;justify-content:flex-start;padding:10px 0 6px 0;margin:0 0 10px 0;overflow-x:auto;border-bottom:1.5px solid #e0e6f0;">
           <div class="legend-item"><label class="color-check interrogative"><input type="checkbox" checked data-type="interrogative"><span class="checkmark"></span></label>Interrogativo</div>
@@ -180,6 +201,12 @@
         <br />
         <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
         <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
+        <br />
+        <div style="margin-bottom:8px;color:#0b5fff;font-weight:500;">Puedes agregar elementos como ejemplos, reglas, notas o referencias aquí:</div>
+        <textarea id="g_elements" placeholder="Elementos adicionales (ejemplo, regla, nota, referencia)"></textarea>
         <div style="margin-top:8px;display:flex;gap:8px;">
           <button type="button" id="btnTokenGrammar">Tokenizar</button>
           <button type="button" id="btnAddGrammar">Agregar</button>
@@ -187,7 +214,8 @@
         <div id="grammarPreview" class="preview" data-tokenized="true"></div>
         <div id="grammarList"></div>
       </div>
-      <!-- 5. Cuento o parte de historia de un Libros -->
+      <!-- Sección de práctica interactiva (cards) -->
+      <!-- Sección de práctica interactiva (cards) eliminada del index por solicitud del usuario. Si es indispensable, mover al final del archivo. -->
       <div class="section">
         <h2>5️⃣ Cuento o parte de historia de un Libros</h2>
         <input id="paragraph_title" placeholder="Título del ítem 5 (subtítulo relacionado con el tema)">
@@ -315,9 +343,9 @@
               <option value="json">JSON Estructurado</option>
             </select>
           </div>
+          <!-- Opción de incluir instalador .exe eliminada -->
           <button type="button" id="btnExportJSON">Generar y Guardar</button>
-          <button type="button" id="btnImportJSON">Cargar JSON</button>
-          <input id="importJsonFile" type="file" accept="application/json,.json" style="display:none;" />
+          <!-- El botón 'Cargar JSON' y el input de archivo serán generados por JavaScript para máxima portabilidad. -->
         </div>
         <div style="margin:-4px 0 12px 0;padding:10px 12px;border-radius:8px;border:1px solid #f6c96f;background:#fff7e6;color:#8a5a00;font-size:.92rem;">
           Advertencia: al activar un archivo recibido, este solo podra verse en ese mismo equipo.
@@ -396,19 +424,46 @@
 <script src="vocabulario.js?v=8"></script>
 <script src="means.js?v=8"></script>
 <script src="summary-generator.js"></script>
+<!-- Correo de encuestas (archivo local, ver settings/survey-config.example.js) -->
+<script src="settings/survey-config.js" onerror="void 0"></script>
 <script src="exporter.js"></script>
+
 <script>
-      phraseStatus.style.color = '#b30000';
-    
-    // Buscar el phrasal verb
-      const pMeaning = document.getElementById("p_meaning");
-      const pExample = document.getElementById("p_example");
-      const pContext = document.getElementById("p_context");
-      const pPhrase = document.getElementById("p_phrase");
-      const phrase = pPhrase.value.trim();
-      const entry = window.findPhrasalVerb(phrase);
+
+  // Declarar levelSelect solo una vez al inicio absoluto del script principal
+  const levelSelect = document.getElementById("level");
+
+  // Eliminar cualquier declaración duplicada de levelSelect en el resto del archivo (si existe)
+
+
+  // Declarar levelSelect solo una vez al inicio del script principal
+  // (Si ya existe otra declaración, eliminarla más abajo en el archivo)
+
+  // --- Carga de datos por nivel para secciones 2, 3, 6, 7 ---
+  if (levelSelect) {
+    levelSelect.addEventListener("change", function() {
+      if (window.loadVocabularyData) window.loadVocabularyData(this.value);
+      if (window.loadPhrasalData) window.loadPhrasalData(this.value);
+      if (window.loadModalData) window.loadModalData(this.value);
+      if (window.loadVerbTenseData) window.loadVerbTenseData(this.value);
+    });
+    // Cargar al inicio
+    if (window.loadVocabularyData) window.loadVocabularyData(levelSelect.value);
+    if (window.loadPhrasalData) window.loadPhrasalData(levelSelect.value);
+    if (window.loadModalData) window.loadModalData(levelSelect.value);
+    if (window.loadVerbTenseData) window.loadVerbTenseData(levelSelect.value);
+  }
+  const pMeaning = document.getElementById("p_meaning");
+  const pExample = document.getElementById("p_example");
+  const pContext = document.getElementById("p_context");
+  const pPhrase = document.getElementById("p_phrase");
+  const phraseStatus = document.getElementById("phraseStatus");
+
+  function updatePhrasalVerbFields() {
+    if (!pPhrase) return;
+    const phrase = pPhrase.value.trim();
+    const entry = window.findPhrasalVerb(phrase);
     if (entry) {
-      // Autocompletar campos
       pMeaning.value = entry.definition || "";
       pExample.value = entry.examples && entry.examples.length > 0 
         ? entry.examples.join("\n") 
@@ -416,20 +471,29 @@
       pContext.value = entry.category 
         ? `${entry.category.primary}${entry.category.secondary && entry.category.secondary.length > 0 ? ', ' + entry.category.secondary.join(', ') : ""}` 
         : "";
-      
       pPhrase.style.background = '#e6ffe6';
-      phraseStatus.textContent = `✔ Phrasal verb encontrado: ${entry.base}`;
-      phraseStatus.style.color = '#0b5fff';
+      if (phraseStatus) {
+        phraseStatus.textContent = `✔ Phrasal verb encontrado: ${entry.base}`;
+        phraseStatus.style.color = '#0b5fff';
+      }
       console.log(`✔ Phrasal verb encontrado: ${entry.base}`);
     } else {
       pMeaning.value = "";
       pExample.value = "";
       pContext.value = "";
       pPhrase.style.background = '';
-      phraseStatus.textContent = `✖ Phrasal verb no encontrado en el nivel actual`;
-      phraseStatus.style.color = '#b30000';
-      console.log(`✖ Phrasal verb no encontrado`);
+      if (phraseStatus) {
+        phraseStatus.textContent = `✖ Phrasal verb no encontrado en el nivel actual`;
+        phraseStatus.style.color = '#b30000';
       }
+      console.log(`✖ Phrasal verb no encontrado`);
+    }
+  }
+
+  if (pPhrase) {
+    pPhrase.addEventListener("input", updatePhrasalVerbFields);
+    pPhrase.addEventListener("blur", updatePhrasalVerbFields);
+  }
   
   // Agregar phrasal verb con significado y contexto
   document.getElementById("btnAddPhrase").addEventListener("click", () => {
@@ -438,13 +502,14 @@
     const meaning = document.getElementById("p_meaning").value.trim();
     const context = document.getElementById("p_context").value.trim();
     if (!phrase) return;
+    if (!Array.isArray(window.phrases)) window.phrases = [];
     window.phrases.push({ phrase, example, meaning, context });
     const div = document.createElement("div");
     div.className = "item";
     div.innerHTML = `<button class="delete-btn">×</button><b style='font-size:1.6em;font-weight:600;'>${phrase}</b>` +
       (meaning ? ` | <i style='color:#0b5fff;font-weight:500;'>${meaning}</i>` : "") +
       (context ? ` | <span style='color:#16A085;font-weight:500;'>Contexto:</span> <i>${context}</i>` : "") +
-      (example ? ` | <span style='color:#555'>${example}</span>` : "");
+      (example ? ` | <span style='color:#555'>${example.replace(/\n/g, ' | ')}</span>` : "");
     document.getElementById("phraseList").appendChild(div);
     document.getElementById("p_phrase").value = "";
     document.getElementById("p_example").value = "";
@@ -716,7 +781,6 @@
   }
 
   // Cargar datos al cambiar el nivel
-    const levelSelect = document.getElementById("level");
   if (levelSelect) {
     levelSelect.addEventListener("change", function() {
       loadWordFamilyData(this.value);
@@ -966,6 +1030,26 @@
   const vocabList = document.getElementById("vocabList");
   const vocabStatus = document.getElementById("vocabStatus");
   
+  // Cargar vocabulario al cambiar el nivel
+  if (levelSelect) {
+    levelSelect.addEventListener("change", function() {
+      // Mostrar loader
+      const loader = document.getElementById('vocabLoader');
+      if (loader) loader.style.display = '';
+      if (vWord) vWord.disabled = true;
+      const addButton = document.getElementById('btnAddVocab');
+      if (addButton) addButton.disabled = true;
+      window.loadVocabularyData(this.value);
+    });
+    // Cargar al inicio
+    const loader = document.getElementById('vocabLoader');
+    if (loader) loader.style.display = '';
+    if (vWord) vWord.disabled = true;
+    const addButton = document.getElementById('btnAddVocab');
+    if (addButton) addButton.disabled = true;
+    window.loadVocabularyData(levelSelect.value);
+  }
+
   vWord.addEventListener("blur", function() {
     const word = vWord.value.trim().toLowerCase();
     if (!word) {
@@ -1017,6 +1101,7 @@
     const origin = vOrigin.value.trim();
     const examples = vExamples.value.trim();
     if (!word) return;
+    if (!Array.isArray(window.vocabItems)) window.vocabItems = [];
     window.vocabItems.push({ word, type, meaning, origin, examples });
     const div = document.createElement("div");
     div.className = "item";
@@ -1140,6 +1225,19 @@
       document.getElementById("paragraphInput").value = "";
       preview.innerHTML = "";
       preview.style.display = "none";
+
+        // NUEVO: Guardar también como card de práctica y actualizar sección práctica
+        if (typeof window.practiceCards === 'undefined') window.practiceCards = [];
+        window.practiceCards.push({
+          title: sectionTitle || '',
+          desc: text,
+          imgSrc: '',
+          createdAt: new Date().toISOString(),
+          selected: false
+        });
+        if (typeof renderPracticeCards === 'function') {
+          renderPracticeCards();
+        }
     });
   }
   
@@ -1515,13 +1613,20 @@
       items.forEach(item => {
         const div = document.createElement('div');
         div.className = 'item';
-        div.innerHTML = `<button class="delete-btn">×</button>${item.html}`;
+        try {
+          const safeHtml = (item && typeof item === 'object')
+            ? (item.html || item.text || '')
+            : String(item || '');
+          div.innerHTML = `<button class="delete-btn">×</button>${safeHtml}`;
+          const deleteBtn = div.querySelector('.delete-btn');
+          if (deleteBtn) {
+            deleteBtn.addEventListener('click', function() { div.remove(); });
+          }
+        } catch (e) {
+          console.warn('Error cargando item:', e);
+          div.textContent = String(item?.text || item || '');
+        }
         list.appendChild(div);
-
-        // Re-añadir event listeners a los botones de eliminar
-        div.querySelector('.delete-btn').addEventListener('click', function() {
-          div.remove();
-        });
       });
     };
 
@@ -1534,13 +1639,17 @@
         const div = document.createElement('div');
         // Restaurar las clases originales si están disponibles
         div.className = item.className || 'item wf-item';
-        div.innerHTML = `<button class="delete-btn">×</button>${item.html}`;
+        try {
+          div.innerHTML = `<button class="delete-btn">×</button>${item.html || item.text || ''}`;
+          const deleteBtn = div.querySelector('.delete-btn');
+          if (deleteBtn) {
+            deleteBtn.addEventListener('click', function() { div.remove(); });
+          }
+        } catch (e) {
+          console.warn('Error cargando Word Family item:', e);
+          div.textContent = String(item?.text || item || '');
+        }
         list.appendChild(div);
-
-        // Re-añadir event listeners a los botones de eliminar
-        div.querySelector('.delete-btn').addEventListener('click', function() {
-          div.remove();
-        });
       });
     };
 
@@ -1684,6 +1793,21 @@
         setFieldValue('level', draftData.level || 'A1');
         setFieldValue('recipientName', draftData.recipientName || '');
         setFieldValue('recipientEmail', draftData.recipientEmail || '');
+
+        // Actualizar destinatario y correo de origen en la encuesta
+        const surveyRecipient = document.getElementById('surveyRecipient');
+        const surveySender = document.getElementById('surveySender');
+        if (surveyRecipient) surveyRecipient.textContent = draftData.recipientName || 'Sin destinatario';
+        if (surveySender) surveySender.textContent = draftData.recipientEmail || 'Sin correo';
+
+        // Habilitar el botón de enviar si el check está activo
+        const check = document.getElementById('authCheck');
+        const btn = document.getElementById('gmailBtn');
+        if (check && btn) {
+          btn.disabled = !check.checked;
+          btn.style.cursor = check.checked ? 'pointer' : 'not-allowed';
+          btn.style.opacity = check.checked ? '1' : '0.6';
+        }
 
         // Cargar campos de entrada pendientes (no agregados)
         if (draftData.pendingInputs) {
@@ -2128,6 +2252,89 @@
     });
   }
   
+
+  //11 seccion encuesta 
+  
+
+document.addEventListener('DOMContentLoaded', function() {
+  const emaildestino = "dffigueroam@gmail.com";
+  const ratings = { q1: 0, q2: 0, q3: 0, q4: 0 };
+  const weights = { q1: 0.20, q2: 0.35, q3: 0.25, q4: 0.20 };
+
+  function updateSurveyInfo() {
+    const recipient = document.getElementById("surveyRecipient");
+    const sender = document.getElementById("surveySender");
+    const name = document.getElementById("recipientName");
+    const email = document.getElementById("recipientEmail");
+    if (recipient && name) recipient.textContent = name.value || "Sin destinatario";
+    if (sender && email) sender.textContent = email.value || "Sin correo";
+  }
+  updateSurveyInfo();
+  const nameInput = document.getElementById("recipientName");
+  const emailInput = document.getElementById("recipientEmail");
+  if (nameInput) nameInput.addEventListener("input", updateSurveyInfo);
+  if (emailInput) emailInput.addEventListener("input", updateSurveyInfo);
+
+  document.querySelectorAll('#surveySection .stars span').forEach(star => {
+    star.addEventListener('click', function() {
+      const container = this.parentElement;
+      const qId = container.getAttribute('data-id');
+      const value = parseInt(this.getAttribute('data-v'));
+      ratings[qId] = value;
+      Array.from(container.children).forEach(s => {
+        s.textContent = parseInt(s.getAttribute('data-v')) <= value ? '★' : '☆';
+        s.classList.toggle('active', parseInt(s.getAttribute('data-v')) <= value);
+      });
+      calculateTotal();
+    });
+  });
+
+  function calculateTotal() {
+    let total = 0;
+    for (let key in ratings) {
+      total += ratings[key] * weights[key];
+    }
+    const totalScore = document.getElementById('totalScore');
+    if (totalScore) totalScore.textContent = total.toFixed(2);
+  }
+
+  const check = document.getElementById('authCheck');
+  const btn = document.getElementById('gmailBtn');
+  if (check && btn) {
+    check.addEventListener('change', () => {
+      btn.disabled = !check.checked;
+      btn.style.cursor = check.checked ? 'pointer' : 'not-allowed';
+      btn.style.opacity = check.checked ? '1' : '0.6';
+    });
+
+    btn.addEventListener('click', () => {
+      const tema = document.getElementById('themeTitle')?.value || "Sin_Titulo";
+      const nivel = document.getElementById('level')?.value || "Sin_Nivel";
+      const total = document.getElementById('totalScore')?.textContent || "0.00";
+      const author = document.getElementById('author')?.value || "Anonimo";
+      const email = document.getElementById('recipientEmail')?.value || "Sin correo";
+      const subject = `Calificación: ${tema}`;
+      let body = `RESUMEN DE EVALUACIÓN\n`;
+      body += `Tema: ${tema}\n\n`;
+      body += `Nivel: ${nivel}\n\n`;
+      body += `⭐ 1. Activación (20%): ${ratings.q1} estrellas\n`;
+      body += `⭐ 2. Contenido (35%): ${ratings.q2} estrellas\n`;
+      body += `⭐ 3. Interacciones (25%): ${ratings.q3} estrellas\n`;
+      body += `⭐ 4. Rendimiento (20%): ${ratings.q4} estrellas\n`;
+      body += `\nPUNTUACIÓN TOTAL: ${total} / 5.0\n`;
+      body += `Autor: ${author}\n`;
+      body += `Correo de origen: ${email}\n`;
+      body += `Estudiante: ${document.getElementById('recipientName')?.value || "Sin nombre"}\n`;
+      body = encodeURIComponent(body);
+
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${emaildestino}&su=${encodeURIComponent(subject)}&body=${body}`;
+      window.open(gmailUrl, '_blank');
+    });
+  }
+});
+
+
+
   // 🎨 Alt+T: Toggle todos los checkboxes de la guía de colores
   document.addEventListener("keydown", function(e) {
     // Detectar Alt+T (atajo disponible)
@@ -2148,4 +2355,37 @@
     }
     });
 </script>
+
+      <!-- Script de empaquetador .exe eliminado -->
+
+<section id="surveySection" class="survey-section">
+    <h2 style="margin-bottom: 0.5em;">Encuesta de Evaluación</h2>
+    <div style="margin-bottom: 1em;">
+      <strong>Destinatario:</strong> <span id="surveyRecipient">Sin destinatario</span><br>
+      <strong>Correo de origen:</strong> <span id="surveySender">Sin correo</span>
+    </div>
+    <div style="margin-bottom: 1em;">
+      <div data-id="q1" class="stars" style="margin-bottom: 0.5em;">Activación (20%):
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+      <div data-id="q2" class="stars" style="margin-bottom: 0.5em;">Contenido (35%):
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+      <div data-id="q3" class="stars" style="margin-bottom: 0.5em;">Interacciones (25%):
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+      <div data-id="q4" class="stars" style="margin-bottom: 0.5em;">Rendimiento (20%):
+        <span data-v="1">☆</span><span data-v="2">☆</span><span data-v="3">☆</span><span data-v="4">☆</span><span data-v="5">☆</span>
+      </div>
+    </div>
+    <div style="margin-bottom: 1em;">
+      <strong>Puntuación total:</strong> <span id="totalScore">0.00</span> / 5.00
+    </div>
+    <div class="survey-auth-row">
+      <input type="checkbox" id="authCheck" style="margin:0;" />
+      <label for="authCheck" style="margin-left:0.4em; cursor:pointer;">Autorizo</label>
+    </div>
+    <button id="gmailBtn" disabled class="survey-btn">Se envia encuesta</button>
+  </section>
+  
 </body>

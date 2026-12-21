@@ -1,0 +1,27 @@
+Quiero que hagamos estas mejoras por etapas y validando todo antes de continuar
+
+
+3. pasemos al validar la guia de colores, mucho cuidado con las modificaciones pues he tenido errores repetitivos en este tema
+
+asegurar que el orden, tags y colores vistos en el index se repliquen en el archivo interactivo generado que se hace con exporter.js
+
+el orden que yo veo en el index es 
+
+Interrogativo
+Modal
+Pronombre
+Nombre
+Verbo
+Phrasal
+Adjetivo
+Adverbio
+Cuantificador
+Demostrativo
+Artículo
+Interjección
+Conjunción
+Otro
+
+4. la idea es que después de activar el archivo interactivo este no debe pedir activarse de nuevo y solo abrirse en esa ruta en esa maquina y con ese usuario de Windows, verificar que sea asi.
+
+
