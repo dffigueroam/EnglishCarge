@@ -1055,6 +1055,22 @@ if (typeof require !== 'undefined') {
   // ============================================================
   // 7B. ENVOLVER CONTENIDO EN INGLÉS PARA PRONUNCIACIÓN
   // ============================================================
+  // ¿El texto parece español aunque no tenga tildes? (2+ palabras típicas)
+  const SPANISH_HINT_WORDS = new Set(['el', 'la', 'los', 'las', 'del', 'que', 'y', 'es', 'son', 'con', 'para', 'por', 'una', 'uno', 'muy', 'pero',
+    'como', 'ejemplo', 'se', 'su', 'sus', 'lo', 'al', 'esta', 'este', 'ella', 'ellos', 'tiene', 'hay', 'cuando', 'donde', 'tambien', 'persona',
+    'forma', 'buena', 'bueno', 'usar', 'usa', 'significa', 'frase', 'palabra', 'verbo', 'nombre', 'pregunta', 'respuesta', 'mi', 'tu', 'te', 'le', 'les', 'nos']);
+  const SPANISH_FALSE_HITS = new Set(['a', 'me', 'no', 'he', 'i', 'son', 'mi', 'tu', 'te', 'le', 'lo', 'se']);
+  function looksSpanish(text) {
+    if (/[áéíóúñü¿¡]/i.test(text)) return true;
+    const words = String(text || '').toLowerCase().match(/[a-z]+/g) || [];
+    let strong = 0, weak = 0;
+    words.forEach(w => {
+      if (!SPANISH_HINT_WORDS.has(w)) return;
+      if (SPANISH_FALSE_HITS.has(w)) weak++; else strong++;
+    });
+    return strong >= 2 || (strong >= 1 && weak >= 2);
+  }
+
   function wrapContentWithPronunciation(html) {
     if (!html || typeof html !== 'string') {
       return html;
@@ -1072,7 +1088,7 @@ if (typeof require !== 'undefined') {
         // Además, marcar la letra 'I' (yo en inglés) solo si está sola o rodeada de espacios/puntuación
         if (text && text.length > 0) {
           // Marcar frases/palabras en inglés
-          if (/^[a-zA-Z0-9 ,.'"!?;:()\-]+$/.test(text) && text.trim().length > 1) {
+          if (/^[a-zA-Z0-9 ,.'"!?;:()\-]+$/.test(text) && text.trim().length > 1 && !looksSpanish(text)) {
             const span = document.createElement('span');
             span.className = 'pronounce-text';
             span.setAttribute('data-speak', text);
@@ -1171,7 +1187,7 @@ if (typeof require !== 'undefined') {
           const text = textNode.textContent.trim();
           const wordCount = countWords(text);
           // Solo envolver para pronunciación si tiene 4+ palabras (frases largas)
-          if (text && !isSpanishText(text) && wordCount >= 4) {
+          if (text && !isSpanishText(text) && !looksSpanish(text) && wordCount >= 4) {
             const span = document.createElement('span');
             span.className = 'pronounce-text';
             span.setAttribute('data-speak', text);
@@ -1637,7 +1653,9 @@ if (typeof require !== 'undefined') {
     function voiceFor(who) {
       var s = DATA.scenes[sceneIdx];
       var i = Math.max(0, s.speakers.indexOf(who));
-      var voices = synth ? synth.getVoices().filter(function (v) { return /^en/i.test(v.lang); }) : [];
+      var voices = window.ChargeLearnVoice ? window.ChargeLearnVoice.list() : (synth ? synth.getVoices().filter(function (v) { return /^en/i.test(v.lang); }) : []);
+      var chosen = window.ChargeLearnVoice ? window.ChargeLearnVoice.pick() : null;
+      if (chosen) voices = [chosen].concat(voices.filter(function (v) { return v !== chosen; }));
       return { voice: voices.length ? voices[i % voices.length] : null, pitch: [1, 0.8, 1.2, 0.9, 1.1, 0.7][i % 6] };
     }
     // Habla y resuelve al terminar. Si el navegador no avisa el final, sigue
@@ -1650,7 +1668,7 @@ if (typeof require !== 'undefined') {
         try { synth.cancel(); } catch (e) {}
         var u = new SpeechSynthesisUtterance(text);
         var v = voiceFor(who);
-        u.lang = 'en-US'; u.rate = rate(); u.pitch = v.pitch;
+        u.lang = v.voice ? v.voice.lang : 'en-US'; u.rate = rate(); u.pitch = v.pitch;
         if (v.voice) u.voice = v.voice;
         u.onend = finish; u.onerror = finish;
         synth.speak(u);
@@ -2196,6 +2214,26 @@ if (typeof require !== 'undefined') {
           setTimeout(function () { (${passportRuntime.toString()})(${data}); }, 0);
         });
       </script>
+`;
+  }
+
+  // ============================================================
+  // 5f. 🔊 VOZ EN INGLÉS (functions/english-voice.js)
+  // ============================================================
+  function buildVoiceScript() {
+    if (typeof englishVoiceRuntime !== 'function') {
+      console.warn('🔊 Selector de voz no cargado: falta functions/english-voice.js en index.html');
+      return '';
+    }
+    return `
+      <style>
+        .pronunciation-voice-select { max-width: 220px; font-size: .85rem; padding: 2px 4px; }
+        .pronunciation-voice-test { font-size: .8rem; padding: 2px 8px; border-radius: 6px; border: 1px solid #0b5fff; background: #fff; color: #0b5fff; cursor: pointer; }
+        .voice-warning { background: #fff7e6; border: 1.5px solid #f0a020; color: #7a4b00; border-radius: 8px; padding: 10px 12px; margin: 8px 0 12px; font-size: .92rem; line-height: 1.5; }
+        body.dark-mode .voice-warning { background: #3a2a0d; color: #ffd89b; }
+        body.dark-mode .pronunciation-voice-test { background: transparent; color: #7fb0ff; border-color: #7fb0ff; }
+      </style>
+      <script>(${englishVoiceRuntime.toString()})(window);</script>
 `;
   }
 
@@ -4305,7 +4343,17 @@ if (typeof require !== 'undefined') {
               <input id="pronunciationRate" type="range" min="0.6" max="1.1" step="0.05" value="0.85" />
               <span id="pronunciationRateValue" class="pronunciation-speed-value">0.85x</span>
             </div>
+            <label for="pronunciationVoice">Voz en inglés</label>
+            <div class="speed-row">
+              <select id="pronunciationVoice" class="pronunciation-voice-select"></select>
+              <button type="button" id="pronunciationVoiceTest" class="pronunciation-voice-test" title="Escuchar la voz">🔊 Probar</button>
+            </div>
           </div>
+        </div>
+        <div id="voiceWarning" class="voice-warning" style="display:none">
+          ⚠️ <b>Tu equipo no tiene una voz en inglés instalada</b>, así que el audio se escucha con pronunciación en español.
+          En Windows: <b>Configuración → Hora e idioma → Voz → Agregar voces → English (United States)</b> y vuelve a abrir el archivo.
+          También puedes abrirlo con <b>Microsoft Edge</b>, que trae voces en inglés.
         </div>
         ${content.vocabulary && content.vocabulary.length > 0 ? `
           ${content.vocabulary.map((item, idx) => `
@@ -4444,6 +4492,8 @@ if (typeof require !== 'undefined') {
       ` : '';
       })()}
 
+
+      ${buildVoiceScript()}
 
       ${buildSpanishCheckScript()}
 
@@ -5212,7 +5262,10 @@ if (typeof require !== 'undefined') {
     const pronunciationRateValue = document.getElementById('pronunciationRateValue');
 
     const clampRate = (rate) => Math.min(1.1, Math.max(0.6, rate));
-    const savedRate = Number(localStorage.getItem('chargelearn_pronunciation_rate'));
+    // Sin valor guardado, getItem devuelve null y Number(null) es 0: eso dejaba
+    // la velocidad en el mínimo (0.6x) para todo estudiante nuevo.
+    const savedRateRaw = localStorage.getItem('chargelearn_pronunciation_rate');
+    const savedRate = savedRateRaw === null ? NaN : Number(savedRateRaw);
     let pronunciationRate = clampRate(Number.isFinite(savedRate) ? savedRate : 0.85);
 
     const renderPronunciationRate = () => {
@@ -5268,7 +5321,10 @@ if (typeof require !== 'undefined') {
 
       // Crear utterance
       const utterance = new SpeechSynthesisUtterance(cleanText);
-      utterance.lang = 'en-US'; // Inglés estadounidense
+      // Voz en inglés explícita: sin ella, un Windows en español lee con voz española
+      const englishVoice = window.ChargeLearnVoice ? window.ChargeLearnVoice.pick() : null;
+      utterance.lang = englishVoice ? englishVoice.lang : 'en-US';
+      if (englishVoice) utterance.voice = englishVoice;
       utterance.rate = pronunciationRate;
       utterance.pitch = 1.0;
       utterance.volume = 1.0;
