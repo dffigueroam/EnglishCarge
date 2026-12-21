@@ -118,16 +118,15 @@ if (typeof require !== 'undefined') {
   async function exportAsHTML({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail }) {
     console.log("========== INICIO EXPORTACIÓN ==========");
 
-    // Inyectar script para limpiar cache/localStorage/sessionStorage al abrir el archivo exportado
+    // Limpia solo la Cache API al abrir el archivo exportado.
+    // No se toca localStorage: ahí viven la activación del dispositivo, las
+    // tarjetas de práctica, la velocidad de pronunciación y el modo oscuro.
     const clearCacheScript = `<script>
       try {
-        localStorage.clear();
-        sessionStorage.clear();
         if ('caches' in window) { caches.keys().then(keys => keys.forEach(k => caches.delete(k))); }
-        console.log('[INFO] Cache, localStorage y sessionStorage limpiados al cargar.');
       } catch (e) { console.warn('No se pudo limpiar cache:', e); }
     </script>`;
-    
+
     const now = new Date();
     const ddMmYyyy = `${String(now.getDate()).padStart(2, '0')}_${String(now.getMonth() + 1).padStart(2, '0')}_${now.getFullYear()}`;
     const hour = String(now.getHours()).padStart(2, '0');
@@ -173,23 +172,14 @@ if (typeof require !== 'undefined') {
       const hasWebCrypto = window.crypto && window.crypto.subtle;
       let finalHtml;
 
-      // Separar la sección de práctica de escritura
-      const practiceSectionStart = html.indexOf('<div class="section practice-section">');
-      const practiceSectionEnd = html.indexOf('</div>', practiceSectionStart) + 6;
-      let practiceSectionHtml = '';
-      let htmlWithoutPractice = html;
-      if (practiceSectionStart !== -1 && practiceSectionEnd !== -1) {
-        practiceSectionHtml = html.substring(practiceSectionStart, practiceSectionEnd);
-        htmlWithoutPractice = html.substring(0, practiceSectionStart) + html.substring(practiceSectionEnd);
-      }
-
-      // Encriptar solo el resto del contenido
+      // Se cifra el documento completo, incluida la sección de práctica.
+      // Antes se separaba la práctica cortando en el primer '</div>', lo que
+      // partía el HTML; además, al descifrar, document.write reemplaza toda
+      // la página y la parte separada se perdía.
       if (hasWebCrypto) {
-        let encryptedHtml = await buildEncryptedExportShell(htmlWithoutPractice, recipientEmail);
-        // Insertar la sección de práctica de escritura antes del contenido protegido
-        finalHtml = practiceSectionHtml + encryptedHtml;
+        finalHtml = await buildEncryptedExportShell(html, recipientEmail);
         console.log("✅ HTML generado. Longitud:", html.length);
-        console.log("🔐 HTML encriptado (excepto práctica de escritura). Longitud:", finalHtml.length);
+        console.log("🔐 HTML encriptado. Longitud:", finalHtml.length);
       } else {
         console.warn("⚠️ WebCrypto no disponible. Generando HTML sin cifrar.");
         finalHtml = html;
@@ -3040,6 +3030,15 @@ if (typeof require !== 'undefined') {
         }
         document.getElementById('practiceImagePreview').textContent = 'Selecciona o arrastra una imagen para previsualizarla';
       });
+    }
+
+    function escapeHtml(value) {
+      return String(value == null ? '' : value)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
     }
 
     function renderPracticeCards() {
