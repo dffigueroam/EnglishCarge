@@ -541,24 +541,28 @@ if (typeof require !== 'undefined') {
     if (!theme) {
       alert("⚠ Debes completar el campo Tema (item 1) antes de exportar.");
       document.getElementById("themeTitle")?.focus();
-      return;
+      return false;
     }
 
     if (!recipientName || !recipientEmail) {
       alert("⚠ Debes completar el nombre y correo del destinatario antes de exportar.");
       document.getElementById("recipientName")?.focus();
-      return;
+      return false;
     }
 
     const formatType = options.formatType || document.getElementById("exportFormat")?.value || "html";
 
     console.log("Formato seleccionado:", formatType);
 
+    // Devuelve true si se generó el archivo y false si no (validación o error),
+    // para que el botón no muestre "Descargado" cuando no hubo descarga.
     if (formatType === "html") {
-      await exportAsHTML({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail });
+      return (await exportAsHTML({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail })) !== false;
     } else if (formatType === "json") {
       exportAsJSON({ theme, description, author, level, deliveryNumber, recipientName, recipientEmail });
+      return true;
     }
+    return false;
 
     // Generar entregables después de exportar
     // console.log("Generando entregables para clientes...");
@@ -796,9 +800,11 @@ if (typeof require !== 'undefined') {
       downloadFile(finalHtml, fileName, "text/html");
       console.log("📥 Descarga iniciada");
       console.log("========== FIN EXPORTACIÓN ==========\n");
+      return true;
     } catch (error) {
       console.error("❌ Error al generar HTML:", error);
       alert("Error al generar el archivo: " + error.message);
+      return false;
     }
   }
 

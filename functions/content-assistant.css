@@ -42,6 +42,7 @@ body.dark-mode .ca-panel { background: #142033; border-color: #2b4a75; }
 body.dark-mode .ca-info, body.dark-mode .ca-review { background: #0f1928; border-color: #2b4a75; color: #dbe6f5; }
 body.dark-mode .ca-sub, body.dark-mode .ca-hint, body.dark-mode .ca-legend { color: #9fb3cc; }
 body.dark-mode .ca-step { border-top-color: #2b4a75; }
+body.dark-mode .ca-bar { background: #2b3a52; }
 body.dark-mode .ca-secondary { background: transparent !important; color: #7fb0ff !important; border-color: #7fb0ff !important; }
 body.dark-mode .ca-warn { color: #e3b341; }
 body.dark-mode .ca-ok { color: #56d364; }
