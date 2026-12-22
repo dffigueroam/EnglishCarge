@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "B2",
-    "total_words": 48,
+    "total_words": 149,
     "language": "English",
     "definitions": [
       "English",
@@ -17,6 +17,11 @@
       "Verb / Noun": 1,
       "Noun / Verb": 1,
       "Adverb": 2
+    },
+    "us_additions": {
+      "date": "2026-12-22",
+      "count": 100,
+      "note": "Entradas marcadas con \"variety\": \"US\" — vocabulario frecuente en inglés americano. \"uk_equivalent\" indica la palabra británica cuando es distinta."
     }
   },
   "vocabulary": [
@@ -326,25 +331,29 @@
         }
       ]
     },
-      {
-        "word": "scorch",
-        "pos": "Verb",
-        "level": "B2",
-        "origin": "Middle English 'scorchen' (to burn superficially)",
-        "variants": ["scorch", "scorched", "scorching"],
-        "meanings": [
-          {
-            "context": "general",
-            "definition_en": "To burn the surface of something with heat, or to cause intense heat damage. Also used figuratively for harsh criticism or intense speed.",
-            "definition_es": "Quemar superficialmente o causar daño intenso por calor. También se usa figurativamente para crítica severa o velocidad intensa."
-          }
-        ],
-        "examples": [
-          "The sun can scorch the grass in summer.",
-          "He delivered a scorching critique of the policy.",
-          "The car scorched down the highway at incredible speed."
-        ]
-      },
+    {
+      "word": "scorch",
+      "pos": "Verb",
+      "level": "B2",
+      "origin": "Middle English 'scorchen' (to burn superficially)",
+      "variants": [
+        "scorch",
+        "scorched",
+        "scorching"
+      ],
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To burn the surface of something with heat, or to cause intense heat damage. Also used figuratively for harsh criticism or intense speed.",
+          "definition_es": "Quemar superficialmente o causar daño intenso por calor. También se usa figurativamente para crítica severa o velocidad intensa."
+        }
+      ],
+      "examples": [
+        "The sun can scorch the grass in summer.",
+        "He delivered a scorching critique of the policy.",
+        "The car scorched down the highway at incredible speed."
+      ]
+    },
     {
       "word": "ambiguous",
       "pos": "Adjective",
@@ -857,6 +866,1323 @@
           "definition_es": "Contrario a lo que uno esperaría naturalmente; sorprendente de manera inesperada. Ejemplo: 'Parece contraintuitivo, pero tomar descansos en realidad aumenta la productividad.'"
         }
       ]
+    },
+    {
+      "word": "leverage",
+      "pos": "Verb / Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To use something you have to get the best result; power or advantage. Example: 'We need to leverage our customer data.'",
+          "definition_es": "Aprovechar, sacar partido de; ventaja, poder de negociación. Ejemplo: 'Tenemos que aprovechar los datos de nuestros clientes.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "stakeholder",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person or group with an interest in a project or business. Example: 'We met with all the stakeholders.'",
+          "definition_es": "Parte interesada. Ejemplo: 'Nos reunimos con todas las partes interesadas.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "onboarding",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The process of helping new employees or users start. Example: 'Onboarding takes two weeks.'",
+          "definition_es": "Proceso de inducción o incorporación. Ejemplo: 'La inducción dura dos semanas.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "pushback",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Opposition or resistance to a plan or idea. Example: 'The new policy got a lot of pushback.'",
+          "definition_es": "Resistencia, oposición. Ejemplo: 'La nueva política generó mucha resistencia.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "roadmap",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A plan that shows the steps to reach a goal. Example: \"Here's the product roadmap for next year.\"",
+          "definition_es": "Hoja de ruta. Ejemplo: 'Esta es la hoja de ruta del producto para el próximo año.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "deliverable",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Something that must be completed and given as part of a project. Example: 'What are the deliverables for this phase?'",
+          "definition_es": "Entregable. Ejemplo: '¿Cuáles son los entregables de esta fase?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "milestone",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An important event or stage in a process. Example: 'Launching the app was a major milestone.'",
+          "definition_es": "Hito. Ejemplo: 'El lanzamiento de la app fue un gran hito.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "benchmark",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A standard used to compare or measure things. Example: 'Their sales are the benchmark for the industry.'",
+          "definition_es": "Punto de referencia, estándar de comparación. Ejemplo: 'Sus ventas son el punto de referencia del sector.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "workload",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The amount of work a person has to do. Example: 'My workload doubled this month.'",
+          "definition_es": "Carga de trabajo. Ejemplo: 'Mi carga de trabajo se duplicó este mes.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "burnout",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Physical and mental exhaustion caused by too much work or stress. Example: 'Burnout is common among nurses.'",
+          "definition_es": "Agotamiento laboral, desgaste. Ejemplo: 'El desgaste laboral es común entre las enfermeras.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "layoff",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The act of ending workers' jobs, usually because there isn't enough work or money. Example: 'The company announced 500 layoffs.'",
+          "definition_es": "Despido masivo, recorte de personal. Ejemplo: 'La empresa anunció 500 despidos.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "redundancy"
+    },
+    {
+      "word": "severance",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money paid to an employee whose job ends. Example: \"He got three months' severance.\"",
+          "definition_es": "Indemnización por despido. Ejemplo: 'Recibió tres meses de indemnización.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "payroll",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The list of employees and the money paid to them. Example: 'We have forty people on the payroll.'",
+          "definition_es": "Nómina. Ejemplo: 'Tenemos cuarenta personas en la nómina.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "startup",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A new company, usually in technology. Example: 'She works at a fintech startup.'",
+          "definition_es": "Empresa emergente, startup. Ejemplo: 'Ella trabaja en una startup de tecnología financiera.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "entrepreneur",
+      "pos": "Noun",
+      "level": "B2",
+      "origin": "French 'entrepreneur' (one who undertakes)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person who starts a business. Example: \"He's a young entrepreneur from Austin.\"",
+          "definition_es": "Emprendedor. Ejemplo: 'Es un joven emprendedor de Austin.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "revenue",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The money a company receives from its business. Example: 'Revenue grew by 10% this year.'",
+          "definition_es": "Ingresos. Ejemplo: 'Los ingresos crecieron un 10 % este año.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "merger",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The joining of two companies into one. Example: 'The merger created the biggest airline in the country.'",
+          "definition_es": "Fusión empresarial. Ejemplo: 'La fusión creó la aerolínea más grande del país.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "lawsuit",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A case in a court brought by one person or group against another. Example: 'They filed a lawsuit against the company.'",
+          "definition_es": "Demanda judicial. Ejemplo: 'Interpusieron una demanda contra la empresa.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "attorney",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In the US, a lawyer. Example: 'You should talk to an attorney.'",
+          "definition_es": "Abogado (en EE. UU.). Ejemplo: 'Deberías hablar con un abogado.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "solicitor, barrister"
+    },
+    {
+      "word": "jury",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A group of citizens who decide a court case. Example: 'The jury found him not guilty.'",
+          "definition_es": "Jurado. Ejemplo: 'El jurado lo declaró inocente.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "verdict",
+      "pos": "Noun",
+      "level": "B2",
+      "origin": "Anglo-French 'verdit', from Latin 'vere dictum' (truly said)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The decision made by a jury or judge. Example: 'The verdict surprised everyone.'",
+          "definition_es": "Veredicto. Ejemplo: 'El veredicto sorprendió a todos.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "felony",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In the US, a serious crime. Example: 'Robbery is a felony.'",
+          "definition_es": "Delito grave. Ejemplo: 'El robo es un delito grave.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "misdemeanor",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In the US, a less serious crime. Example: 'He was charged with a misdemeanor.'",
+          "definition_es": "Delito menor, contravención. Ejemplo: 'Lo acusaron de un delito menor.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "bail",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money paid so that an accused person can leave jail until the trial. Example: 'She was released on bail.'",
+          "definition_es": "Fianza. Ejemplo: 'La dejaron en libertad bajo fianza.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "sheriff",
+      "pos": "Noun",
+      "level": "B2",
+      "origin": "Old English 'scīrgerēfa' (shire reeve)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The main law officer of a US county. Example: 'The sheriff closed the road.'",
+          "definition_es": "Sheriff, jefe de policía del condado. Ejemplo: 'El sheriff cerró la vía.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "county",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In the US, a division of a state with its own local government. Example: 'She lives in Orange County.'",
+          "definition_es": "Condado. Ejemplo: 'Ella vive en el condado de Orange.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "mayor",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The elected leader of a city. Example: 'The mayor announced a new park.'",
+          "definition_es": "Alcalde. Ejemplo: 'El alcalde anunció un parque nuevo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "governor",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The elected leader of a US state. Example: 'The governor declared a state of emergency.'",
+          "definition_es": "Gobernador. Ejemplo: 'El gobernador declaró el estado de emergencia.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "senator",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A member of the US Senate; each state has two. Example: 'The senator voted against the bill.'",
+          "definition_es": "Senador. Ejemplo: 'El senador votó en contra del proyecto de ley.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "congress",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The US national law-making body: the Senate and the House of Representatives. Example: 'Congress passed the budget.'",
+          "definition_es": "El Congreso (Senado y Cámara de Representantes). Ejemplo: 'El Congreso aprobó el presupuesto.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "Parliament"
+    },
+    {
+      "word": "primary",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In the US, an election to choose a party's candidate. Example: 'She won the Democratic primary.'",
+          "definition_es": "Elección primaria. Ejemplo: 'Ella ganó la primaria demócrata.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "ballot",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A paper or system used to vote. Example: 'Mail-in ballots are counted later.'",
+          "definition_es": "Papeleta, voto. Ejemplo: 'Los votos por correo se cuentan después.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "nominee",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person officially chosen as a candidate. Example: \"He's the party's nominee for president.\"",
+          "definition_es": "Candidato oficial, nominado. Ejemplo: 'Es el candidato del partido a la presidencia.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "grassroots",
+      "pos": "Adjective / Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Coming from ordinary people, not from leaders. Example: 'It started as a grassroots movement.'",
+          "definition_es": "De base, popular. Ejemplo: 'Empezó como un movimiento de base.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "landslide",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An election won by a very large number of votes; also a fall of earth from a hill. Example: 'She won in a landslide.'",
+          "definition_es": "Victoria aplastante; derrumbe. Ejemplo: 'Ganó por una diferencia aplastante.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "foreclosure",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "When a bank takes a house because the owner can't pay the mortgage. Example: 'Foreclosures rose during the crisis.'",
+          "definition_es": "Ejecución hipotecaria, embargo de la vivienda. Ejemplo: 'Los embargos de viviendas aumentaron durante la crisis.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "repossession"
+    },
+    {
+      "word": "appraisal",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An official judgment of how much something is worth. Example: 'The bank requires an appraisal of the house.'",
+          "definition_es": "Avalúo; evaluación. Ejemplo: 'El banco exige un avalúo de la casa.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "zoning",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Rules that decide what can be built in each area of a city. Example: \"Zoning laws don't allow stores here.\"",
+          "definition_es": "Normas de uso del suelo. Ejemplo: 'Las normas de uso del suelo no permiten tiendas aquí.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "deductible",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The amount you pay before your insurance starts paying. Example: 'My health plan has a $1,000 deductible.'",
+          "definition_es": "Deducible. Ejemplo: 'Mi plan de salud tiene un deducible de 1.000 dólares.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "excess"
+    },
+    {
+      "word": "copay",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A fixed amount you pay for a doctor's visit or medicine when you have insurance. Example: 'The copay is twenty dollars.'",
+          "definition_es": "Copago, cuota moderadora. Ejemplo: 'El copago es de veinte dólares.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "premium",
+      "pos": "Noun / Adjective",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The money you pay regularly for insurance; also high quality. Example: 'Insurance premiums went up again.'",
+          "definition_es": "Prima del seguro; de alta calidad. Ejemplo: 'Las primas de los seguros volvieron a subir.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "headline",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The title of a news story. Example: 'The story made headlines across the country.'",
+          "definition_es": "Titular. Ejemplo: 'La noticia fue titular en todo el país.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "anchor",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The main presenter of a TV news program. Example: \"She's the evening news anchor.\"",
+          "definition_es": "Presentador de noticias. Ejemplo: 'Ella es la presentadora del noticiero de la noche.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "newsreader"
+    },
+    {
+      "word": "podcast",
+      "pos": "Noun",
+      "level": "B2",
+      "origin": "Blend of 'iPod' and 'broadcast'",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A series of audio episodes you can listen to online. Example: 'I listen to podcasts on my commute.'",
+          "definition_es": "Pódcast. Ejemplo: 'Escucho pódcasts en el trayecto al trabajo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "streaming",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Watching or listening to content online without downloading it. Example: 'Streaming has changed television.'",
+          "definition_es": "Transmisión en línea, streaming. Ejemplo: 'El streaming cambió la televisión.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "subscription",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money paid regularly to receive a service or product. Example: 'I canceled my gym subscription.'",
+          "definition_es": "Suscripción. Ejemplo: 'Cancelé mi suscripción al gimnasio.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "sponsor",
+      "pos": "Noun / Verb",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A company that pays for an event or program in exchange for publicity; to do this. Example: 'The show is sponsored by a bank.'",
+          "definition_es": "Patrocinador; patrocinar. Ejemplo: 'El programa es patrocinado por un banco.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "influencer",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person who affects others' opinions through social media. Example: 'The brand works with influencers.'",
+          "definition_es": "Influenciador. Ejemplo: 'La marca trabaja con influenciadores.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "viral",
+      "pos": "Adjective",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Spreading very quickly on the internet. Example: 'The video went viral overnight.'",
+          "definition_es": "Viral. Ejemplo: 'El video se volvió viral de la noche a la mañana.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "clickbait",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Online content with a title designed to make people click. Example: 'That headline is pure clickbait.'",
+          "definition_es": "Anzuelo de clics, contenido gancho. Ejemplo: 'Ese titular es puro anzuelo para que le den clic.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "hassle",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Something annoying that takes time and effort. Example: 'Renewing a passport is such a hassle.'",
+          "definition_es": "Lío, molestia, engorro. Ejemplo: 'Renovar el pasaporte es un lío.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "gimmick",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A trick to attract attention, often with little real value. Example: 'The free gift is just a marketing gimmick.'",
+          "definition_es": "Truco publicitario, artimaña. Ejemplo: 'El regalo es solo un truco de mercadeo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "upscale",
+      "pos": "Adjective",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Expensive and for wealthy customers. Example: \"It's an upscale restaurant in Manhattan.\"",
+          "definition_es": "Exclusivo, de lujo. Ejemplo: 'Es un restaurante exclusivo en Manhattan.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "upmarket"
+    },
+    {
+      "word": "upbeat",
+      "pos": "Adjective",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Cheerful and optimistic. Example: 'The CEO sounded upbeat about the future.'",
+          "definition_es": "Optimista, alegre. Ejemplo: 'El director general sonó optimista sobre el futuro.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "savvy",
+      "pos": "Adjective / Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Having practical knowledge and good judgment. Example: \"She's very tech-savvy.\"",
+          "definition_es": "Hábil, astuto; conocimiento práctico. Ejemplo: 'Es muy hábil con la tecnología.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "nitpick",
+      "pos": "Verb",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To criticize small, unimportant details. Example: 'Stop nitpicking and look at the big picture.'",
+          "definition_es": "Criticar detalles insignificantes, buscarle la quinta pata al gato. Ejemplo: 'Deja de fijarte en detallitos y mira el panorama general.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "ballpark",
+      "pos": "Adjective / Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A ballpark figure is an approximate number; also a baseball stadium. Example: 'Can you give me a ballpark figure?'",
+          "definition_es": "Cifra aproximada; estadio de béisbol. Ejemplo: '¿Me puedes dar una cifra aproximada?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "curveball",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Something unexpected that causes problems (from baseball). Example: 'Life threw me a curveball.'",
+          "definition_es": "Imprevisto, sorpresa difícil (del béisbol). Ejemplo: 'La vida me puso un obstáculo inesperado.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "bottleneck",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A point where a process slows down. Example: 'Approvals are the main bottleneck.'",
+          "definition_es": "Cuello de botella. Ejemplo: 'Las aprobaciones son el principal cuello de botella.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "fallback",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An alternative plan to use if the first one fails. Example: \"What's our fallback if the vendor says no?\"",
+          "definition_es": "Plan de respaldo. Ejemplo: '¿Cuál es el plan B si el proveedor dice que no?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "loophole",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A gap in a law or rule that lets people avoid it. Example: 'They found a tax loophole.'",
+          "definition_es": "Vacío legal, resquicio. Ejemplo: 'Encontraron un vacío en la ley tributaria.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "kickback",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money paid illegally to someone who helped arrange a deal. Example: 'The official was accused of taking kickbacks.'",
+          "definition_es": "Soborno, comisión ilegal, coima. Ejemplo: 'Acusaron al funcionario de recibir coimas.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "showdown",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A final fight or contest that decides something. Example: \"It's a showdown between the two best teams.\"",
+          "definition_es": "Enfrentamiento decisivo. Ejemplo: 'Es el enfrentamiento decisivo entre los dos mejores equipos.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "turnaround",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A big change from a bad situation to a good one; also the time needed to complete a job. Example: 'The new CEO led a remarkable turnaround.'",
+          "definition_es": "Recuperación, cambio radical; tiempo de entrega. Ejemplo: 'El nuevo director general logró una recuperación notable.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "comeback",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A return to success after a period of failure. Example: 'The team made an amazing comeback.'",
+          "definition_es": "Regreso, remontada. Ejemplo: 'El equipo logró una remontada increíble.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "upside",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The positive part of a situation. Example: 'The upside is that we work from home.'",
+          "definition_es": "Lo bueno, la ventaja. Ejemplo: 'Lo bueno es que trabajamos desde casa.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "downside",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The negative part of a situation. Example: 'The downside is the long commute.'",
+          "definition_es": "La desventaja, lo malo. Ejemplo: 'La desventaja es lo largo del trayecto.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "takeaway",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In American business English, the main lesson or idea to remember. Example: 'The key takeaway is that we need more data.'",
+          "definition_es": "La conclusión o lección principal. Ejemplo: 'La conclusión principal es que necesitamos más datos.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "workaround",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A way to solve a problem without fixing its cause. Example: 'We found a workaround for the bug.'",
+          "definition_es": "Solución alternativa, paño de agua tibia. Ejemplo: 'Encontramos una solución alternativa para el error.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "tradeoff",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A balance between two things you can't have at the same time (also 'trade-off'). Example: \"There's a tradeoff between speed and quality.\"",
+          "definition_es": "Compensación, sacrificar algo a cambio de otra cosa. Ejemplo: 'Hay que sacrificar calidad para ganar velocidad, o al revés.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "brainstorm",
+      "pos": "Verb / Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To think of many ideas quickly as a group. Example: \"Let's brainstorm names for the product.\"",
+          "definition_es": "Hacer una lluvia de ideas. Ejemplo: 'Hagamos una lluvia de ideas de nombres para el producto.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "networking",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Meeting people who can help you professionally. Example: 'Networking is key in this industry.'",
+          "definition_es": "Hacer contactos profesionales. Ejemplo: 'Hacer contactos es clave en este sector.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "outsource",
+      "pos": "Verb",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To pay another company to do work instead of doing it yourself. Example: 'They outsource customer service.'",
+          "definition_es": "Tercerizar. Ejemplo: 'Tercerizan el servicio al cliente.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "overhead",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The regular costs of running a business, like rent and electricity. Example: 'Working remotely cuts overhead.'",
+          "definition_es": "Gastos generales. Ejemplo: 'Trabajar en remoto reduce los gastos generales.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "overheads"
+    },
+    {
+      "word": "lobby",
+      "pos": "Verb / Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To try to influence politicians; a group that does this; also the entrance hall of a building. Example: 'Oil companies lobbied against the law.'",
+          "definition_es": "Hacer cabildeo; grupo de presión; vestíbulo. Ejemplo: 'Las petroleras hicieron cabildeo contra la ley.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "pundit",
+      "pos": "Noun",
+      "level": "B2",
+      "origin": "Hindi 'paṇḍit' (learned man)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An expert who gives opinions in the media. Example: 'TV pundits predicted the wrong winner.'",
+          "definition_es": "Comentarista, analista de medios. Ejemplo: 'Los comentaristas de televisión pronosticaron mal al ganador.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "poll",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A survey of people's opinions; also the place or act of voting. Example: 'The latest poll shows a close race.'",
+          "definition_es": "Encuesta; votación. Ejemplo: 'La última encuesta muestra una contienda reñida.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "turnout",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The number of people who vote or attend an event. Example: 'Voter turnout was very high.'",
+          "definition_es": "Participación, asistencia. Ejemplo: 'La participación electoral fue muy alta.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "incumbent",
+      "pos": "Noun / Adjective",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The person who currently holds an official position. Example: 'The incumbent lost the election.'",
+          "definition_es": "El titular del cargo, quien está en el puesto. Ejemplo: 'El titular del cargo perdió las elecciones.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "recall",
+      "pos": "Noun / Verb",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "When a company asks customers to return a faulty product; also a vote to remove an official. Example: 'The carmaker issued a recall.'",
+          "definition_es": "Llamado a revisión de un producto; revocatoria. Ejemplo: 'El fabricante de carros hizo un llamado a revisión.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "warranty",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A written promise to repair or replace a product if it breaks. Example: 'The laptop has a two-year warranty.'",
+          "definition_es": "Garantía. Ejemplo: 'El portátil tiene garantía de dos años.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "guarantee"
+    },
+    {
+      "word": "paralegal",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person trained to help lawyers. Example: 'She works as a paralegal.'",
+          "definition_es": "Asistente jurídico. Ejemplo: 'Trabaja como asistente jurídica.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "plaintiff",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The person who starts a lawsuit. Example: 'The plaintiff asked for $2 million.'",
+          "definition_es": "Demandante. Ejemplo: 'El demandante pidió 2 millones de dólares.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "claimant"
+    },
+    {
+      "word": "settlement",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An agreement that ends a legal dispute. Example: 'They reached a settlement out of court.'",
+          "definition_es": "Acuerdo, conciliación. Ejemplo: 'Llegaron a un acuerdo extrajudicial.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "layover",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A short stop between two flights. Example: 'We have a three-hour layover in Atlanta.'",
+          "definition_es": "Escala. Ejemplo: 'Tenemos una escala de tres horas en Atlanta.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "stopover"
+    },
+    {
+      "word": "rebate",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money returned to you after you buy something. Example: 'You get a $50 rebate on this phone.'",
+          "definition_es": "Reembolso parcial, devolución. Ejemplo: 'Te devuelven 50 dólares por este celular.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "coupon",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A piece of paper or code that gives you a discount. Example: 'I have a coupon for 20% off.'",
+          "definition_es": "Cupón de descuento. Ejemplo: 'Tengo un cupón del 20 % de descuento.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "voucher"
+    },
+    {
+      "word": "overdraft",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "When you take out more money than you have in your bank account. Example: 'The bank charged me an overdraft fee.'",
+          "definition_es": "Sobregiro. Ejemplo: 'El banco me cobró por sobregiro.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "rideshare",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A service where you pay a driver through an app. Example: 'I took a rideshare to the airport.'",
+          "definition_es": "Servicio de transporte por aplicación. Ejemplo: 'Pedí un carro por aplicación para ir al aeropuerto.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "freelance",
+      "pos": "Adjective / Verb",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Working for different companies rather than for one employer. Example: \"She's a freelance designer.\"",
+          "definition_es": "Independiente, por cuenta propia. Ejemplo: 'Ella es diseñadora independiente.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "downsizing",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Reducing the number of employees in a company. Example: 'Downsizing hit the sales team hardest.'",
+          "definition_es": "Recorte de personal. Ejemplo: 'El recorte de personal golpeó más al equipo de ventas.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "rebrand",
+      "pos": "Verb",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To change a company's or product's image or name. Example: 'The company rebranded last year.'",
+          "definition_es": "Cambiar la imagen de marca. Ejemplo: 'La empresa cambió su imagen de marca el año pasado.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "upsell",
+      "pos": "Verb",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To persuade a customer to buy something more expensive or additional. Example: 'The waiter tried to upsell us dessert.'",
+          "definition_es": "Venderle al cliente algo más caro o adicional. Ejemplo: 'El mesero trató de vendernos postre.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "pipeline",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In business, the projects or deals in progress; also a pipe that carries oil or gas. Example: 'We have several deals in the pipeline.'",
+          "definition_es": "Proyectos o negocios en curso; oleoducto. Ejemplo: 'Tenemos varios negocios en curso.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "quota",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A fixed amount that someone must sell, produce or achieve. Example: 'She met her sales quota early.'",
+          "definition_es": "Cuota, meta. Ejemplo: 'Cumplió su cuota de ventas antes de tiempo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "commission",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money paid to a seller for each sale they make. Example: 'Realtors work on commission.'",
+          "definition_es": "Comisión. Ejemplo: 'Los agentes inmobiliarios trabajan por comisión.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "franchise",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A business that uses another company's name and products; also a series of movies. Example: 'He owns a fast-food franchise.'",
+          "definition_es": "Franquicia. Ejemplo: 'Tiene una franquicia de comida rápida.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "retail",
+      "pos": "Noun / Adjective",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The sale of goods directly to the public. Example: 'She works in retail.'",
+          "definition_es": "Comercio minorista, al detal. Ejemplo: 'Trabaja en el comercio.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "wholesale",
+      "pos": "Adjective / Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The sale of goods in large amounts, usually to stores. Example: 'We buy coffee wholesale.'",
+          "definition_es": "Al por mayor. Ejemplo: 'Compramos el café al por mayor.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "kickoff",
+      "pos": "Noun",
+      "level": "B2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The start of an event or project; in football, the start of the game. Example: 'The project kickoff is on Monday.'",
+          "definition_es": "Inicio, arranque; saque inicial. Ejemplo: 'El arranque del proyecto es el lunes.'"
+        }
+      ],
+      "variety": "US"
     }
   ]
 }

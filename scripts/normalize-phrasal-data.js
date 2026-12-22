@@ -23,10 +23,12 @@ const IRREGULAR = {
   see: ['saw', 'seen'], set: ['set', 'set'], shut: ['shut', 'shut'], stand: ['stood', 'stood'], take: ['took', 'taken'],
   think: ['thought', 'thought'], throw: ['threw', 'thrown'], underwrite: ['underwrote', 'underwritten'], write: ['wrote', 'written'],
   find: ['found', 'found'], leave: ['left', 'left'], pay: ['paid', 'paid'], say: ['said', 'said'], tell: ['told', 'told'],
-  sell: ['sold', 'sold'], send: ['sent', 'sent'], speak: ['spoke', 'spoken'], wear: ['wore', 'worn'], win: ['won', 'won']
+  sell: ['sold', 'sold'], send: ['sent', 'sent'], speak: ['spoke', 'spoken'], wear: ['wore', 'worn'], win: ['won', 'won'],
+  lie: ['lay', 'lain'], sleep: ['slept', 'slept'], hang: ['hung', 'hung'], speed: ['sped', 'sped'], swing: ['swung', 'swung'],
+  catch: ['caught', 'caught'], blow: ['blew', 'blown'], wind: ['wound', 'wound'], buy: ['bought', 'bought'], spin: ['spun', 'spun']
 };
 // Verbos que doblan la consonante final (cut → cutting, skim → skimmed)
-const DOUBLE = new Set(['cut', 'put', 'set', 'get', 'run', 'shut', 'let', 'skim', 'stop', 'drop', 'step', 'plan', 'chip', 'sit', 'hit', 'win', 'trip', 'tip', 'pin']);
+const DOUBLE = new Set(['cut', 'put', 'set', 'get', 'run', 'shut', 'let', 'skim', 'stop', 'drop', 'step', 'plan', 'chip', 'sit', 'hit', 'win', 'trip', 'tip', 'pin', 'drag', 'drum', 'glom', 'gin', 'spin', 'rip', 'wrap']);
 // Primeras palabras que no son el verbo principal: no se conjugan
 const NOT_A_VERB = new Set(['be', 'fail', 'not', 'refuse', 'no', 'conditions', 'will', 'to']);
 

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-A1",
-    "total_entries": 30,
+    "total_entries": 50,
     "structure": "Professional scalable architecture",
     "optimized_for": [
       "Web tokenization",
@@ -12,7 +12,12 @@
     "enriched": true,
     "last_update": "2026-03-13T00:00:00.000Z",
     "changelog": "v2.2: Added/normalized core A1 phrasal verbs for daily classroom use and fixed get up variants (gets up, got up, getting up). Metadata totals synchronized.",
-    "schema": "chargelearn-phrasal/1"
+    "schema": "chargelearn-phrasal/1",
+    "us_additions": {
+      "date": "2026-12-22",
+      "count": 20,
+      "note": "Entradas marcadas con \"variety\": \"US\" — phrasal verbs frecuentes en inglés americano."
+    }
   },
   "taxonomy": {
     "categories": [
@@ -849,6 +854,526 @@
       "token_key": "fall_down",
       "origin": "Anglo-Saxon \"fall\" + \"down\". Descent and collapse verb.",
       "definition_es": "Caer o caerse al suelo. Ejemplo: \"El niño se cayó del árbol.\""
+    },
+    {
+      "base": "hold on",
+      "variants": [
+        "hold on",
+        "holds on",
+        "held on",
+        "held on",
+        "holding on"
+      ],
+      "definition": "To wait for a short time, especially on the phone.",
+      "definition_es": "Esperar un momento, sobre todo al teléfono. Ej: 'Espera un momento, ya vuelvo.'",
+      "examples": [
+        "Hold on, I'll get my keys.",
+        "Can you hold on a minute?"
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "hold_on",
+      "variety": "US"
+    },
+    {
+      "base": "hang up",
+      "variants": [
+        "hang up",
+        "hangs up",
+        "hung up",
+        "hung up",
+        "hanging up"
+      ],
+      "definition": "To end a phone call.",
+      "definition_es": "Colgar el teléfono. Ej: 'No cuelgues, ya casi termino.'",
+      "examples": [
+        "Don't hang up!",
+        "She hung up on me."
+      ],
+      "category": {
+        "primary": "communication",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 5,
+      "token_key": "hang_up",
+      "variety": "US"
+    },
+    {
+      "base": "lie down",
+      "variants": [
+        "lie down",
+        "lies down",
+        "lay down",
+        "lain down",
+        "lying down"
+      ],
+      "definition": "To put your body flat on a bed or the floor to rest.",
+      "definition_es": "Acostarse, recostarse. Ej: 'Necesito recostarme un rato.'",
+      "examples": [
+        "I need to lie down for a minute.",
+        "Lie down and relax."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "lie_down",
+      "variety": "US"
+    },
+    {
+      "base": "check in",
+      "variants": [
+        "check in",
+        "checks in",
+        "checked in",
+        "checked in",
+        "checking in"
+      ],
+      "definition": "To tell the desk at a hotel or airport that you have arrived.",
+      "definition_es": "Registrarse en un hotel o aeropuerto. Ej: 'Hicimos el registro en el hotel a las tres.'",
+      "examples": [
+        "We checked in at the hotel at three.",
+        "You can check in online."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "check_in",
+      "variety": "US"
+    },
+    {
+      "base": "dress up",
+      "variants": [
+        "dress up",
+        "dresses up",
+        "dressed up",
+        "dressed up",
+        "dressing up"
+      ],
+      "definition": "To put on nice clothes or a costume.",
+      "definition_es": "Arreglarse, vestirse elegante; disfrazarse. Ej: 'Los niños se disfrazan en Halloween.'",
+      "examples": [
+        "Kids dress up on Halloween.",
+        "Do I need to dress up for the party?"
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "dress_up",
+      "variety": "US"
+    },
+    {
+      "base": "try on",
+      "variants": [
+        "try on",
+        "tries on",
+        "tried on",
+        "tried on",
+        "trying on"
+      ],
+      "definition": "To put on clothes to see if they fit.",
+      "definition_es": "Probarse ropa. Ej: '¿Me puedo probar estos zapatos?'",
+      "examples": [
+        "Can I try on these shoes?",
+        "Try it on first."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "try_on",
+      "variety": "US"
+    },
+    {
+      "base": "slow down",
+      "variants": [
+        "slow down",
+        "slows down",
+        "slowed down",
+        "slowed down",
+        "slowing down"
+      ],
+      "definition": "To go less fast.",
+      "definition_es": "Ir más despacio, bajar la velocidad. Ej: '¡Ve más despacio, vas muy rápido!'",
+      "examples": [
+        "Slow down, you're driving too fast!",
+        "Please slow down when you speak."
+      ],
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "slow_down",
+      "variety": "US"
+    },
+    {
+      "base": "speed up",
+      "variants": [
+        "speed up",
+        "speeds up",
+        "sped up",
+        "sped up",
+        "speeding up"
+      ],
+      "definition": "To go faster.",
+      "definition_es": "Acelerar, ir más rápido. Ej: 'El bus aceleró en la autopista.'",
+      "examples": [
+        "The bus sped up on the highway.",
+        "Can you speed up a little?"
+      ],
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "speed_up",
+      "variety": "US"
+    },
+    {
+      "base": "throw out",
+      "variants": [
+        "throw out",
+        "throws out",
+        "threw out",
+        "thrown out",
+        "throwing out"
+      ],
+      "definition": "To get rid of something you don't want; American English often uses this instead of 'throw away'.",
+      "definition_es": "Botar a la basura. Ej: 'Bota esa leche vieja.'",
+      "examples": [
+        "Throw out that old milk.",
+        "I threw out my old shoes."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "throw_out",
+      "variety": "US"
+    },
+    {
+      "base": "line up",
+      "variants": [
+        "line up",
+        "lines up",
+        "lined up",
+        "lined up",
+        "lining up"
+      ],
+      "definition": "To stand in a row, one person behind another.",
+      "definition_es": "Hacer fila. Ej: 'Los estudiantes hicieron fila para el almuerzo.'",
+      "examples": [
+        "The students lined up for lunch.",
+        "People lined up outside the store."
+      ],
+      "category": {
+        "primary": "social",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "line_up",
+      "variety": "US"
+    },
+    {
+      "base": "cheer up",
+      "variants": [
+        "cheer up",
+        "cheers up",
+        "cheered up",
+        "cheered up",
+        "cheering up"
+      ],
+      "definition": "To become or make someone happier.",
+      "definition_es": "Animarse; animar a alguien. Ej: '¡Ánimo! Mañana es otro día.'",
+      "examples": [
+        "Cheer up! Tomorrow is another day.",
+        "This song always cheers me up."
+      ],
+      "category": {
+        "primary": "emotional",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "cheer_up",
+      "variety": "US"
+    },
+    {
+      "base": "warm up",
+      "variants": [
+        "warm up",
+        "warms up",
+        "warmed up",
+        "warmed up",
+        "warming up"
+      ],
+      "definition": "To become warmer, or to do light exercise before sport.",
+      "definition_es": "Calentar; hacer calentamiento. Ej: 'Calentamos antes del partido.'",
+      "examples": [
+        "We warm up before the game.",
+        "I'll warm up the soup."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "warm_up",
+      "variety": "US"
+    },
+    {
+      "base": "come out",
+      "variants": [
+        "come out",
+        "comes out",
+        "came out",
+        "come out",
+        "coming out"
+      ],
+      "definition": "To leave a place; to become available (a movie, a book).",
+      "definition_es": "Salir; estrenarse o publicarse. Ej: 'La nueva película se estrena el viernes.'",
+      "examples": [
+        "The new movie comes out on Friday.",
+        "Come out and play!"
+      ],
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "come_out",
+      "variety": "US"
+    },
+    {
+      "base": "go up",
+      "variants": [
+        "go up",
+        "goes up",
+        "went up",
+        "gone up",
+        "going up"
+      ],
+      "definition": "To rise or increase.",
+      "definition_es": "Subir, aumentar. Ej: 'Los precios subieron otra vez.'",
+      "examples": [
+        "Prices went up again.",
+        "Go up the stairs and turn left."
+      ],
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "go_up",
+      "variety": "US"
+    },
+    {
+      "base": "go down",
+      "variants": [
+        "go down",
+        "goes down",
+        "went down",
+        "gone down",
+        "going down"
+      ],
+      "definition": "To fall or decrease; to move to a lower place.",
+      "definition_es": "Bajar, disminuir. Ej: 'La temperatura bajó en la noche.'",
+      "examples": [
+        "The temperature went down at night.",
+        "Go down to the first floor."
+      ],
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "go_down",
+      "variety": "US"
+    },
+    {
+      "base": "take back",
+      "variants": [
+        "take back",
+        "takes back",
+        "took back",
+        "taken back",
+        "taking back"
+      ],
+      "definition": "To return something to the store or place it came from.",
+      "definition_es": "Devolver algo (a la tienda). Ej: 'Tengo que devolver esta camisa.'",
+      "examples": [
+        "I need to take this shirt back.",
+        "Take it back to the store."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "take_back",
+      "variety": "US"
+    },
+    {
+      "base": "look out",
+      "variants": [
+        "look out",
+        "looks out",
+        "looked out",
+        "looked out",
+        "looking out"
+      ],
+      "definition": "To be careful; used as a warning.",
+      "definition_es": "¡Cuidado!; estar atento. Ej: '¡Cuidado! Viene un carro.'",
+      "examples": [
+        "Look out! A car is coming.",
+        "Look out for the bus."
+      ],
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "look_out",
+      "variety": "US"
+    },
+    {
+      "base": "pick out",
+      "variants": [
+        "pick out",
+        "picks out",
+        "picked out",
+        "picked out",
+        "picking out"
+      ],
+      "definition": "To choose something from a group.",
+      "definition_es": "Escoger. Ej: 'Escoge el sabor que quieras.'",
+      "examples": [
+        "Pick out a flavor you like.",
+        "She picked out a red dress."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "pick_out",
+      "variety": "US"
+    },
+    {
+      "base": "get together",
+      "variants": [
+        "get together",
+        "gets together",
+        "got together",
+        "gotten together",
+        "getting together"
+      ],
+      "definition": "To meet socially.",
+      "definition_es": "Reunirse. Ej: 'Reunámonos este fin de semana.'",
+      "examples": [
+        "Let's get together this weekend.",
+        "The family gets together on Thanksgiving."
+      ],
+      "category": {
+        "primary": "social",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "get_together",
+      "variety": "US"
+    },
+    {
+      "base": "sleep in",
+      "variants": [
+        "sleep in",
+        "sleeps in",
+        "slept in",
+        "slept in",
+        "sleeping in"
+      ],
+      "definition": "To sleep later than usual in the morning.",
+      "definition_es": "Levantarse tarde, quedarse durmiendo. Ej: 'Los domingos me quedo durmiendo hasta tarde.'",
+      "examples": [
+        "I sleep in on Sundays.",
+        "You can sleep in tomorrow."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "sleep_in",
+      "variety": "US"
     }
   ]
 }

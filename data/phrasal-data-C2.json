@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.0-C2",
-    "total_entries": 47,
+    "total_entries": 67,
     "structure": "Professional scalable architecture",
     "optimized_for": [
       "Web tokenization",
@@ -11,7 +11,12 @@
     "level": "C2",
     "last_updated": "2025",
     "notes": "C2 phrasal verbs are distinguished from C1 by their idiomatic opacity (meaning is not predictable from parts), register specificity (formal, literary, or highly idiomatic), and pragmatic complexity. Many operate primarily in fixed or semi-fixed collocational frames.",
-    "schema": "chargelearn-phrasal/1"
+    "schema": "chargelearn-phrasal/1",
+    "us_additions": {
+      "date": "2026-12-22",
+      "count": 20,
+      "note": "Entradas marcadas con \"variety\": \"US\" — phrasal verbs frecuentes en inglés americano."
+    }
   },
   "taxonomy": {
     "categories": [
@@ -1449,6 +1454,526 @@
       "register": "formal",
       "usage_note": "'Yield ground' is a military metaphor applied to intellectual and political debate — it suggests a tactical concession in a continuing struggle. 'Yield up' is literary and implies that something has been forced to surrender a secret.",
       "pragmatic_function": "Describes capitulation, revelation, or concession — all forms of giving way under sustained force"
+    },
+    {
+      "base": "bone up on",
+      "variants": [
+        "bone up on",
+        "bones up on",
+        "boned up on",
+        "boned up on",
+        "boning up on"
+      ],
+      "definition": "Informal American: to study a subject intensively, usually for a short time.",
+      "definition_es": "Estudiar algo a fondo y a la carrera. Ej: 'Estoy repasando a fondo derecho tributario antes del examen.'",
+      "examples": [
+        "I'm boning up on tax law before the exam.",
+        "Bone up on the company before the interview."
+      ],
+      "category": {
+        "primary": "academic",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "bone_up_on",
+      "variety": "US"
+    },
+    {
+      "base": "glom onto",
+      "variants": [
+        "glom onto",
+        "gloms onto",
+        "glommed onto",
+        "glommed onto",
+        "glomming onto"
+      ],
+      "definition": "Informal American: to seize or attach yourself to something eagerly.",
+      "definition_es": "Aferrarse o apropiarse con avidez de algo. Ej: 'Los medios se aferraron a la historia.'",
+      "examples": [
+        "The media glommed onto the story.",
+        "Politicians glommed onto the trend."
+      ],
+      "category": {
+        "primary": "power_dynamics",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 2,
+      "token_key": "glom_onto",
+      "variety": "US"
+    },
+    {
+      "base": "hunker down",
+      "variants": [
+        "hunker down",
+        "hunkers down",
+        "hunkered down",
+        "hunkered down",
+        "hunkering down"
+      ],
+      "definition": "To settle in for a long time, often to wait out a difficulty.",
+      "definition_es": "Atrincherarse, resguardarse por largo tiempo. Ej: 'Los residentes se resguardaron mientras pasaba la tormenta.'",
+      "examples": [
+        "Residents hunkered down as the storm passed.",
+        "We hunkered down to finish the report."
+      ],
+      "category": {
+        "primary": "resistance",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "hunker_down",
+      "variety": "US"
+    },
+    {
+      "base": "lawyer up",
+      "variants": [
+        "lawyer up",
+        "lawyers up",
+        "lawyered up",
+        "lawyered up",
+        "lawyering up"
+      ],
+      "definition": "Informal American: to hire a lawyer, especially when facing an investigation.",
+      "definition_es": "Contratar abogado ante un problema legal. Ej: 'El sospechoso contrató abogado de inmediato.'",
+      "examples": [
+        "The suspect lawyered up immediately.",
+        "Both sides have lawyered up."
+      ],
+      "category": {
+        "primary": "professional",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 2,
+      "token_key": "lawyer_up",
+      "variety": "US"
+    },
+    {
+      "base": "gussy up",
+      "variants": [
+        "gussy up",
+        "gussies up",
+        "gussied up",
+        "gussied up",
+        "gussying up"
+      ],
+      "definition": "Informal American: to dress or decorate in a showy way.",
+      "definition_es": "Emperifollar, arreglar de forma vistosa. Ej: 'Arreglaron el viejo teatro para la gala.'",
+      "examples": [
+        "They gussied up the old theater for the gala.",
+        "She got all gussied up."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 2,
+      "token_key": "gussy_up",
+      "variety": "US"
+    },
+    {
+      "base": "jack up",
+      "variants": [
+        "jack up",
+        "jacks up",
+        "jacked up",
+        "jacked up",
+        "jacking up"
+      ],
+      "definition": "Informal American: to raise prices or amounts sharply.",
+      "definition_es": "Subir mucho (precios), inflar. Ej: 'Las aerolíneas inflan los precios en temporada alta.'",
+      "examples": [
+        "Airlines jack up prices during the holidays.",
+        "The landlord jacked up the rent."
+      ],
+      "category": {
+        "primary": "power_dynamics",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "jack_up",
+      "variety": "US"
+    },
+    {
+      "base": "punt on",
+      "variants": [
+        "punt on",
+        "punts on",
+        "punted on",
+        "punted on",
+        "punting on"
+      ],
+      "definition": "Informal American: to postpone or avoid making a decision (from American football).",
+      "definition_es": "Aplazar o esquivar una decisión. Ej: 'La junta esquivó la decisión hasta el próximo trimestre.'",
+      "examples": [
+        "The board punted on the decision until next quarter.",
+        "Congress punted on immigration reform."
+      ],
+      "category": {
+        "primary": "discourse_management",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 2,
+      "token_key": "punt_on",
+      "variety": "US"
+    },
+    {
+      "base": "pony up",
+      "variants": [
+        "pony up",
+        "ponies up",
+        "ponied up",
+        "ponied up",
+        "ponying up"
+      ],
+      "definition": "Informal American: to pay money, often reluctantly.",
+      "definition_es": "Soltar el dinero, pagar a regañadientes. Ej: 'Los donantes tuvieron que pagar otro millón.'",
+      "examples": [
+        "Donors had to pony up another million.",
+        "Time to pony up."
+      ],
+      "category": {
+        "primary": "power_dynamics",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "both",
+      "frequency": 2,
+      "token_key": "pony_up",
+      "variety": "US"
+    },
+    {
+      "base": "shoehorn into",
+      "variants": [
+        "shoehorn into",
+        "shoehorns into",
+        "shoehorned into",
+        "shoehorned into",
+        "shoehorning into"
+      ],
+      "definition": "To force something into a space or situation where it doesn't fit well.",
+      "definition_es": "Meter algo a la fuerza donde no cabe bien. Ej: 'Metieron a la fuerza demasiados temas en un solo curso.'",
+      "examples": [
+        "They shoehorned too many topics into one course.",
+        "Don't shoehorn ads into the story."
+      ],
+      "category": {
+        "primary": "actions",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 2,
+      "token_key": "shoehorn_into",
+      "variety": "US"
+    },
+    {
+      "base": "railroad into",
+      "variants": [
+        "railroad into",
+        "railroads into",
+        "railroaded into",
+        "railroaded into",
+        "railroading into"
+      ],
+      "definition": "American: to force someone to do something quickly, without proper consideration.",
+      "definition_es": "Forzar a alguien a hacer algo sin el debido proceso. Ej: 'Los votantes sintieron que los forzaron a aceptar el plan.'",
+      "examples": [
+        "Voters felt railroaded into accepting the plan.",
+        "He was railroaded into signing."
+      ],
+      "category": {
+        "primary": "power_dynamics",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 2,
+      "token_key": "railroad_into",
+      "variety": "US"
+    },
+    {
+      "base": "parlay into",
+      "variants": [
+        "parlay into",
+        "parlays into",
+        "parlayed into",
+        "parlayed into",
+        "parlaying into"
+      ],
+      "definition": "American: to use an advantage to get something bigger.",
+      "definition_es": "Convertir una ventaja en algo mayor. Ej: 'Convirtió una pasantía en un puesto de gerencia.'",
+      "examples": [
+        "She parlayed an internship into a management job.",
+        "He parlayed his fame into a political career."
+      ],
+      "category": {
+        "primary": "transformation",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 2,
+      "token_key": "parlay_into",
+      "variety": "US"
+    },
+    {
+      "base": "hew to",
+      "variants": [
+        "hew to",
+        "hews to",
+        "hewed to",
+        "hewed to",
+        "hewing to"
+      ],
+      "definition": "Formal American: to follow a rule, principle or line closely.",
+      "definition_es": "Ceñirse estrictamente a algo. Ej: 'El juez se ciñó al texto de la ley.'",
+      "examples": [
+        "The judge hewed to the text of the statute.",
+        "The party hews to its platform."
+      ],
+      "category": {
+        "primary": "moral_philosophical",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 2,
+      "token_key": "hew_to",
+      "variety": "US"
+    },
+    {
+      "base": "skate by",
+      "variants": [
+        "skate by",
+        "skates by",
+        "skated by",
+        "skated by",
+        "skating by"
+      ],
+      "definition": "Informal American: to succeed with very little effort.",
+      "definition_es": "Arreglárselas con el mínimo esfuerzo. Ej: 'Pasó la universidad con el mínimo esfuerzo.'",
+      "examples": [
+        "He skated by in college.",
+        "You can't skate by on charm forever."
+      ],
+      "category": {
+        "primary": "effort",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 2,
+      "token_key": "skate_by",
+      "variety": "US"
+    },
+    {
+      "base": "bottom out",
+      "variants": [
+        "bottom out",
+        "bottoms out",
+        "bottomed out",
+        "bottomed out",
+        "bottoming out"
+      ],
+      "definition": "To reach the lowest point before improving.",
+      "definition_es": "Tocar fondo. Ej: 'Los precios de la vivienda tocaron fondo en 2011.'",
+      "examples": [
+        "Home prices bottomed out in 2011.",
+        "The market has bottomed out."
+      ],
+      "category": {
+        "primary": "reduction",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "bottom_out",
+      "variety": "US"
+    },
+    {
+      "base": "spin off",
+      "variants": [
+        "spin off",
+        "spins off",
+        "spun off",
+        "spun off",
+        "spinning off"
+      ],
+      "definition": "To create a new company or product from an existing one.",
+      "definition_es": "Escindir, crear algo derivado. Ej: 'La empresa escindió su división de nube.'",
+      "examples": [
+        "The company spun off its cloud division.",
+        "The show was spun off from a hit series."
+      ],
+      "category": {
+        "primary": "transformation",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "spin_off",
+      "variety": "US"
+    },
+    {
+      "base": "gin up",
+      "variants": [
+        "gin up",
+        "gins up",
+        "ginned up",
+        "ginned up",
+        "ginning up"
+      ],
+      "definition": "Informal American: to create or increase something artificially, such as excitement or support.",
+      "definition_es": "Generar o inflar algo de forma artificial. Ej: 'Intentaron inflar el entusiasmo con anuncios falsos.'",
+      "examples": [
+        "They tried to gin up excitement with fake ads.",
+        "The story was ginned up by partisans."
+      ],
+      "category": {
+        "primary": "concealment",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 2,
+      "token_key": "gin_up",
+      "variety": "US"
+    },
+    {
+      "base": "walk back",
+      "variants": [
+        "walk back",
+        "walks back",
+        "walked back",
+        "walked back",
+        "walking back"
+      ],
+      "definition": "To retract or soften something you said earlier.",
+      "definition_es": "Retractarse, matizar lo dicho. Ej: 'El vocero se retractó del comentario.'",
+      "examples": [
+        "The spokesman walked back the comment.",
+        "She walked back her earlier remarks."
+      ],
+      "category": {
+        "primary": "discourse_management",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "walk_back",
+      "variety": "US"
+    },
+    {
+      "base": "dial back",
+      "variants": [
+        "dial back",
+        "dials back",
+        "dialed back",
+        "dialed back",
+        "dialing back"
+      ],
+      "definition": "To reduce the intensity of something.",
+      "definition_es": "Bajarle el tono o la intensidad a algo. Ej: 'Bájale al sarcasmo.'",
+      "examples": [
+        "Dial back the sarcasm.",
+        "The brand dialed back its marketing."
+      ],
+      "category": {
+        "primary": "restraint",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "dial_back",
+      "variety": "US"
+    },
+    {
+      "base": "chew out",
+      "variants": [
+        "chew out",
+        "chews out",
+        "chewed out",
+        "chewed out",
+        "chewing out"
+      ],
+      "definition": "Informal American: to scold someone angrily.",
+      "definition_es": "Regañar fuertemente, cantarle la tabla a alguien. Ej: 'El entrenador le cantó la tabla al equipo en el medio tiempo.'",
+      "examples": [
+        "The coach chewed out the team at halftime.",
+        "My boss chewed me out."
+      ],
+      "category": {
+        "primary": "communication",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "chew_out",
+      "variety": "US"
+    },
+    {
+      "base": "fritter away",
+      "variants": [
+        "fritter away",
+        "fritters away",
+        "frittered away",
+        "frittered away",
+        "frittering away"
+      ],
+      "definition": "To waste money or time on unimportant things.",
+      "definition_es": "Malgastar, despilfarrar. Ej: 'Despilfarró la herencia.'",
+      "examples": [
+        "He frittered away his inheritance.",
+        "Don't fritter away your weekend."
+      ],
+      "category": {
+        "primary": "failure",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 2,
+      "token_key": "fritter_away",
+      "variety": "US"
     }
   ]
 }

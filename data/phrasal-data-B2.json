@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-B2",
-    "total_entries": 44,
+    "total_entries": 64,
     "structure": "Professional scalable architecture",
     "optimized_for": [
       "Web tokenization",
@@ -12,7 +12,12 @@
     "enriched": true,
     "last_update": "2026-03-05T00:00:00.000Z",
     "changelog": "v2.1: Full rebuild. Original file contained 421 fabricated entries with identical generic definitions and grammatically wrong examples ('They ask down the task yesterday.'). Replaced with 42 real high-frequency B2 phrasal verbs covering nuanced communication, professional contexts, critical thinking, hypothesis, persuasion, and complex social dynamics.",
-    "schema": "chargelearn-phrasal/1"
+    "schema": "chargelearn-phrasal/1",
+    "us_additions": {
+      "date": "2026-12-22",
+      "count": 20,
+      "note": "Entradas marcadas con \"variety\": \"US\" — phrasal verbs frecuentes en inglés americano."
+    }
   },
   "taxonomy": {
     "categories": [
@@ -1366,6 +1371,526 @@
       "register": "neutral",
       "token_key": "narrow_down",
       "origin": "Old English 'nearu' + 'down'. To make the scope smaller, like narrowing a channel."
+    },
+    {
+      "base": "loop in",
+      "variants": [
+        "loop in",
+        "loops in",
+        "looped in",
+        "looped in",
+        "looping in"
+      ],
+      "definition": "American business English: to include someone in a conversation or email so they are informed.",
+      "definition_es": "Incluir a alguien en la conversación o copiarlo para que esté enterado. Ej: 'Te copio en el correo con el equipo.'",
+      "examples": [
+        "I'll loop you in on the email.",
+        "Loop in legal before we sign."
+      ],
+      "category": {
+        "primary": "professional",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "loop_in",
+      "variety": "US"
+    },
+    {
+      "base": "follow through",
+      "variants": [
+        "follow through",
+        "follows through",
+        "followed through",
+        "followed through",
+        "following through"
+      ],
+      "definition": "To complete something you said you would do.",
+      "definition_es": "Cumplir lo prometido, llevar algo hasta el final. Ej: 'Siempre cumple sus promesas.'",
+      "examples": [
+        "She always follows through on her promises.",
+        "We need to follow through with the plan."
+      ],
+      "category": {
+        "primary": "responsibility",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "follow_through",
+      "variety": "US"
+    },
+    {
+      "base": "iron out",
+      "variants": [
+        "iron out",
+        "irons out",
+        "ironed out",
+        "ironed out",
+        "ironing out"
+      ],
+      "definition": "To solve small problems or disagreements.",
+      "definition_es": "Limar asperezas, resolver detalles. Ej: 'Todavía estamos resolviendo los detalles.'",
+      "examples": [
+        "We're still ironing out the details.",
+        "They ironed out their differences."
+      ],
+      "category": {
+        "primary": "problem_solving",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "iron_out",
+      "variety": "US"
+    },
+    {
+      "base": "roll out",
+      "variants": [
+        "roll out",
+        "rolls out",
+        "rolled out",
+        "rolled out",
+        "rolling out"
+      ],
+      "definition": "To introduce a new product or service gradually.",
+      "definition_es": "Lanzar o implementar de forma gradual. Ej: 'La función se implementará el próximo mes.'",
+      "examples": [
+        "The feature will roll out next month.",
+        "They rolled out the update to all users."
+      ],
+      "category": {
+        "primary": "professional",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "roll_out",
+      "variety": "US"
+    },
+    {
+      "base": "scale up",
+      "variants": [
+        "scale up",
+        "scales up",
+        "scaled up",
+        "scaled up",
+        "scaling up"
+      ],
+      "definition": "To increase the size or amount of something.",
+      "definition_es": "Escalar, ampliar. Ej: 'Tenemos que ampliar la producción.'",
+      "examples": [
+        "We need to scale up production.",
+        "The startup is scaling up fast."
+      ],
+      "category": {
+        "primary": "professional",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "scale_up",
+      "variety": "US"
+    },
+    {
+      "base": "scale back",
+      "variants": [
+        "scale back",
+        "scales back",
+        "scaled back",
+        "scaled back",
+        "scaling back"
+      ],
+      "definition": "To reduce the size or amount of something.",
+      "definition_es": "Reducir, recortar. Ej: 'Recortaron el proyecto por falta de fondos.'",
+      "examples": [
+        "They scaled back the project due to lack of funds.",
+        "We had to scale back our plans."
+      ],
+      "category": {
+        "primary": "reduction",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "scale_back",
+      "variety": "US"
+    },
+    {
+      "base": "buy into",
+      "variants": [
+        "buy into",
+        "buys into",
+        "bought into",
+        "bought into",
+        "buying into"
+      ],
+      "definition": "To believe in an idea or plan; also to buy part of a company.",
+      "definition_es": "Creerse una idea, apostarle. Ej: 'No me creo esa teoría.'",
+      "examples": [
+        "I don't buy into that theory.",
+        "The team bought into the new strategy."
+      ],
+      "category": {
+        "primary": "reasoning",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "buy_into",
+      "variety": "US"
+    },
+    {
+      "base": "sign off on",
+      "variants": [
+        "sign off on",
+        "signs off on",
+        "signed off on",
+        "signed off on",
+        "signing off on"
+      ],
+      "definition": "To give official approval to something.",
+      "definition_es": "Dar el visto bueno. Ej: 'El director todavía no ha aprobado el presupuesto.'",
+      "examples": [
+        "The director hasn't signed off on the budget yet.",
+        "Legal signed off on the contract."
+      ],
+      "category": {
+        "primary": "professional",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "sign_off_on",
+      "variety": "US"
+    },
+    {
+      "base": "push back",
+      "variants": [
+        "push back",
+        "pushes back",
+        "pushed back",
+        "pushed back",
+        "pushing back"
+      ],
+      "definition": "To resist or oppose a plan; to move something to a later time.",
+      "definition_es": "Oponerse, resistirse; aplazar. Ej: 'Aplazamos el lanzamiento una semana.'",
+      "examples": [
+        "We pushed back the launch by a week.",
+        "Employees pushed back on the new policy."
+      ],
+      "category": {
+        "primary": "power_resistance",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "push_back",
+      "variety": "US"
+    },
+    {
+      "base": "weigh in",
+      "variants": [
+        "weigh in",
+        "weighs in",
+        "weighed in",
+        "weighed in",
+        "weighing in"
+      ],
+      "definition": "To give your opinion in a discussion.",
+      "definition_es": "Opinar, dar su punto de vista. Ej: 'Varios expertos opinaron sobre el tema.'",
+      "examples": [
+        "Several experts weighed in on the issue.",
+        "Feel free to weigh in."
+      ],
+      "category": {
+        "primary": "communication",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "weigh_in",
+      "variety": "US"
+    },
+    {
+      "base": "ramp up",
+      "variants": [
+        "ramp up",
+        "ramps up",
+        "ramped up",
+        "ramped up",
+        "ramping up"
+      ],
+      "definition": "To increase the speed, amount or intensity of something.",
+      "definition_es": "Intensificar, aumentar. Ej: 'La empresa está aumentando la contratación.'",
+      "examples": [
+        "The company is ramping up hiring.",
+        "They ramped up security."
+      ],
+      "category": {
+        "primary": "professional",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "ramp_up",
+      "variety": "US"
+    },
+    {
+      "base": "wind down",
+      "variants": [
+        "wind down",
+        "winds down",
+        "wound down",
+        "wound down",
+        "winding down"
+      ],
+      "definition": "To gradually end an activity; to relax after work.",
+      "definition_es": "Ir terminando poco a poco; relajarse. Ej: 'La fiesta se fue acabando hacia la medianoche.'",
+      "examples": [
+        "The party wound down around midnight.",
+        "I read to wind down."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "wind_down",
+      "variety": "US"
+    },
+    {
+      "base": "spell out",
+      "variants": [
+        "spell out",
+        "spells out",
+        "spelled out",
+        "spelled out",
+        "spelling out"
+      ],
+      "definition": "To explain something very clearly and in detail.",
+      "definition_es": "Explicar con todos los detalles. Ej: 'El contrato explica claramente las reglas.'",
+      "examples": [
+        "The contract spells out the rules.",
+        "Do I have to spell it out for you?"
+      ],
+      "category": {
+        "primary": "communication",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "spell_out",
+      "variety": "US"
+    },
+    {
+      "base": "bounce back",
+      "variants": [
+        "bounce back",
+        "bounces back",
+        "bounced back",
+        "bounced back",
+        "bouncing back"
+      ],
+      "definition": "To recover quickly after a difficulty.",
+      "definition_es": "Recuperarse rápido. Ej: 'La economía se recuperó rápido.'",
+      "examples": [
+        "The economy bounced back quickly.",
+        "She bounced back after the injury."
+      ],
+      "category": {
+        "primary": "resolution",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "bounce_back",
+      "variety": "US"
+    },
+    {
+      "base": "single out",
+      "variants": [
+        "single out",
+        "singles out",
+        "singled out",
+        "singled out",
+        "singling out"
+      ],
+      "definition": "To choose one person or thing from a group for special attention, good or bad.",
+      "definition_es": "Señalar, destacar a alguien entre un grupo. Ej: 'La señalaron por su trabajo excelente.'",
+      "examples": [
+        "She was singled out for her excellent work.",
+        "Why single me out?"
+      ],
+      "category": {
+        "primary": "communication",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "single_out",
+      "variety": "US"
+    },
+    {
+      "base": "crack down on",
+      "variants": [
+        "crack down on",
+        "cracks down on",
+        "cracked down on",
+        "cracked down on",
+        "cracking down on"
+      ],
+      "definition": "To start dealing with a problem much more strictly.",
+      "definition_es": "Tomar medidas drásticas contra algo. Ej: 'La ciudad está tomando medidas contra el parqueo ilegal.'",
+      "examples": [
+        "The city is cracking down on illegal parking.",
+        "Police cracked down on speeding."
+      ],
+      "category": {
+        "primary": "power_resistance",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "crack_down_on",
+      "variety": "US"
+    },
+    {
+      "base": "drum up",
+      "variants": [
+        "drum up",
+        "drums up",
+        "drummed up",
+        "drummed up",
+        "drumming up"
+      ],
+      "definition": "To get support or business through effort.",
+      "definition_es": "Conseguir, generar (apoyo o clientes). Ej: 'Están buscando generar apoyo para la campaña.'",
+      "examples": [
+        "They're trying to drum up support for the campaign.",
+        "We need to drum up new business."
+      ],
+      "category": {
+        "primary": "professional",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "drum_up",
+      "variety": "US"
+    },
+    {
+      "base": "shell out",
+      "variants": [
+        "shell out",
+        "shells out",
+        "shelled out",
+        "shelled out",
+        "shelling out"
+      ],
+      "definition": "Informal: to pay a lot of money, often unwillingly.",
+      "definition_es": "Soltar plata, desembolsar (informal). Ej: 'Tuvimos que desembolsar 500 dólares por la reparación.'",
+      "examples": [
+        "We had to shell out $500 for the repair.",
+        "Fans shell out a fortune for tickets."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 3,
+      "token_key": "shell_out",
+      "variety": "US"
+    },
+    {
+      "base": "rack up",
+      "variants": [
+        "rack up",
+        "racks up",
+        "racked up",
+        "racked up",
+        "racking up"
+      ],
+      "definition": "To accumulate something, such as points, debts or wins.",
+      "definition_es": "Acumular. Ej: 'Acumuló miles de dólares en deudas.'",
+      "examples": [
+        "He racked up thousands in debt.",
+        "The team racked up five wins in a row."
+      ],
+      "category": {
+        "primary": "actions",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "rack_up",
+      "variety": "US"
+    },
+    {
+      "base": "luck out",
+      "variants": [
+        "luck out",
+        "lucks out",
+        "lucked out",
+        "lucked out",
+        "lucking out"
+      ],
+      "definition": "Informal American: to be very lucky.",
+      "definition_es": "Tener mucha suerte (informal americano). Ej: 'Tuvimos suerte y conseguimos los últimos dos puestos.'",
+      "examples": [
+        "We lucked out and got the last two seats.",
+        "You really lucked out with that apartment."
+      ],
+      "category": {
+        "primary": "emotional",
+        "secondary": []
+      },
+      "level": "B2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "luck_out",
+      "variety": "US"
     }
   ]
 }

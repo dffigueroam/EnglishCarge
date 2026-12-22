@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-B1",
-    "total_entries": 42,
+    "total_entries": 62,
     "structure": "Professional scalable architecture",
     "optimized_for": [
       "Web tokenization",
@@ -12,7 +12,12 @@
     "enriched": true,
     "last_update": "2026-03-04T00:00:00.000Z",
     "changelog": "v2.1: Full rebuild. Original file contained 377 fabricated entries (e.g. 'ask away', 'kick for') with identical generic definitions and grammatically wrong examples. Replaced with 40 real high-frequency B1 phrasal verbs covering work, relationships, opinions, personal development and complex communication.",
-    "schema": "chargelearn-phrasal/1"
+    "schema": "chargelearn-phrasal/1",
+    "us_additions": {
+      "date": "2026-12-22",
+      "count": 20,
+      "note": "Entradas marcadas con \"variety\": \"US\" — phrasal verbs frecuentes en inglés americano."
+    }
   },
   "taxonomy": {
     "categories": [
@@ -1236,6 +1241,526 @@
       "frequency": 4,
       "token_key": "show_around",
       "definition_es": "Dar un recorrido a alguien por un lugar. Ej emplo: 'Déjame mostrarte la oficina.'"
+    },
+    {
+      "base": "blow off",
+      "variants": [
+        "blow off",
+        "blows off",
+        "blew off",
+        "blown off",
+        "blowing off"
+      ],
+      "definition": "Informal American: to ignore someone or decide not to do something you should do.",
+      "definition_es": "Dejar plantado a alguien; no hacer algo que se debía (informal americano). Ej: 'Me dejó plantado otra vez.'",
+      "examples": [
+        "He blew me off again.",
+        "Don't blow off your homework."
+      ],
+      "category": {
+        "primary": "social",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "blow_off",
+      "variety": "US"
+    },
+    {
+      "base": "goof off",
+      "variants": [
+        "goof off",
+        "goofs off",
+        "goofed off",
+        "goofed off",
+        "goofing off"
+      ],
+      "definition": "Informal American: to waste time instead of working.",
+      "definition_es": "Perder el tiempo en vez de trabajar (informal americano). Ej: 'Deja de perder el tiempo y estudia.'",
+      "examples": [
+        "Stop goofing off and study.",
+        "We goofed off all afternoon."
+      ],
+      "category": {
+        "primary": "work_study",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "goof_off",
+      "variety": "US"
+    },
+    {
+      "base": "hang around",
+      "variants": [
+        "hang around",
+        "hangs around",
+        "hung around",
+        "hung around",
+        "hanging around"
+      ],
+      "definition": "To stay in a place without doing much.",
+      "definition_es": "Quedarse por ahí, pasar el rato. Ej: 'Nos quedamos por ahí después de clase.'",
+      "examples": [
+        "We hung around after class.",
+        "Don't hang around the parking lot."
+      ],
+      "category": {
+        "primary": "social",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": false,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "hang_around",
+      "variety": "US"
+    },
+    {
+      "base": "kick off",
+      "variants": [
+        "kick off",
+        "kicks off",
+        "kicked off",
+        "kicked off",
+        "kicking off"
+      ],
+      "definition": "To start an event or activity.",
+      "definition_es": "Dar inicio. Ej: 'El evento arranca a las nueve.'",
+      "examples": [
+        "The event kicks off at nine.",
+        "Let's kick off the meeting."
+      ],
+      "category": {
+        "primary": "initiation",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "kick_off",
+      "variety": "US"
+    },
+    {
+      "base": "wrap up",
+      "variants": [
+        "wrap up",
+        "wraps up",
+        "wrapped up",
+        "wrapped up",
+        "wrapping up"
+      ],
+      "definition": "To finish something; to cover something in paper.",
+      "definition_es": "Terminar, concluir; envolver. Ej: 'Terminemos la reunión.'",
+      "examples": [
+        "Let's wrap up the meeting.",
+        "I need to wrap up this gift."
+      ],
+      "category": {
+        "primary": "work_study",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "wrap_up",
+      "variety": "US"
+    },
+    {
+      "base": "follow up",
+      "variants": [
+        "follow up",
+        "follows up",
+        "followed up",
+        "followed up",
+        "following up"
+      ],
+      "definition": "To take further action after something, such as checking on a request.",
+      "definition_es": "Hacer seguimiento. Ej: 'Le haré seguimiento a tu solicitud.'",
+      "examples": [
+        "I'll follow up on your request.",
+        "She followed up with an email."
+      ],
+      "category": {
+        "primary": "work_study",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "follow_up",
+      "variety": "US"
+    },
+    {
+      "base": "max out",
+      "variants": [
+        "max out",
+        "maxes out",
+        "maxed out",
+        "maxed out",
+        "maxing out"
+      ],
+      "definition": "Informal American: to use all of something, such as the limit on a credit card.",
+      "definition_es": "Llegar al límite, copar (informal americano). Ej: 'Copé la tarjeta de crédito.'",
+      "examples": [
+        "I maxed out my credit card.",
+        "The gym is maxed out at this hour."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "max_out",
+      "variety": "US"
+    },
+    {
+      "base": "rip off",
+      "variants": [
+        "rip off",
+        "rips off",
+        "ripped off",
+        "ripped off",
+        "ripping off"
+      ],
+      "definition": "Informal: to charge someone too much or cheat them.",
+      "definition_es": "Robar, tumbar con el precio (informal). Ej: 'Ese taxista nos tumbó.'",
+      "examples": [
+        "That taxi driver ripped us off.",
+        "Twenty dollars for a coffee is a rip-off."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "rip_off",
+      "variety": "US"
+    },
+    {
+      "base": "chip in",
+      "variants": [
+        "chip in",
+        "chips in",
+        "chipped in",
+        "chipped in",
+        "chipping in"
+      ],
+      "definition": "To give a small amount of money or help as part of a group.",
+      "definition_es": "Poner una cuota, colaborar. Ej: 'Todos pusimos para el regalo.'",
+      "examples": [
+        "We all chipped in for the gift.",
+        "Can you chip in five bucks?"
+      ],
+      "category": {
+        "primary": "social",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "chip_in",
+      "variety": "US"
+    },
+    {
+      "base": "pitch in",
+      "variants": [
+        "pitch in",
+        "pitches in",
+        "pitched in",
+        "pitched in",
+        "pitching in"
+      ],
+      "definition": "To help with a task as part of a group.",
+      "definition_es": "Echar una mano, colaborar. Ej: 'Todos ayudaron a limpiar.'",
+      "examples": [
+        "Everyone pitched in to clean up.",
+        "If we all pitch in, we'll finish faster."
+      ],
+      "category": {
+        "primary": "social",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "pitch_in",
+      "variety": "US"
+    },
+    {
+      "base": "pay off",
+      "variants": [
+        "pay off",
+        "pays off",
+        "paid off",
+        "paid off",
+        "paying off"
+      ],
+      "definition": "To finish paying a debt; to bring good results.",
+      "definition_es": "Terminar de pagar; dar frutos. Ej: 'Todo el esfuerzo dio frutos.'",
+      "examples": [
+        "All the hard work paid off.",
+        "I paid off my car loan."
+      ],
+      "category": {
+        "primary": "work_study",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 5,
+      "token_key": "pay_off",
+      "variety": "US"
+    },
+    {
+      "base": "pay back",
+      "variants": [
+        "pay back",
+        "pays back",
+        "paid back",
+        "paid back",
+        "paying back"
+      ],
+      "definition": "To return money you borrowed.",
+      "definition_es": "Devolver dinero prestado. Ej: 'Te devuelvo la plata el viernes.'",
+      "examples": [
+        "I'll pay you back on Friday.",
+        "He never paid back the loan."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "pay_back",
+      "variety": "US"
+    },
+    {
+      "base": "save up",
+      "variants": [
+        "save up",
+        "saves up",
+        "saved up",
+        "saved up",
+        "saving up"
+      ],
+      "definition": "To keep money for a long time to buy something.",
+      "definition_es": "Ahorrar para algo. Ej: 'Estoy ahorrando para un carro.'",
+      "examples": [
+        "I'm saving up for a car.",
+        "She saved up for the trip."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "save_up",
+      "variety": "US"
+    },
+    {
+      "base": "tune in",
+      "variants": [
+        "tune in",
+        "tunes in",
+        "tuned in",
+        "tuned in",
+        "tuning in"
+      ],
+      "definition": "To watch or listen to a program.",
+      "definition_es": "Sintonizar, conectarse para ver o escuchar. Ej: 'Conéctense la próxima semana.'",
+      "examples": [
+        "Tune in next week!",
+        "Millions tuned in to watch the game."
+      ],
+      "category": {
+        "primary": "communication",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "tune_in",
+      "variety": "US"
+    },
+    {
+      "base": "zone out",
+      "variants": [
+        "zone out",
+        "zones out",
+        "zoned out",
+        "zoned out",
+        "zoning out"
+      ],
+      "definition": "Informal American: to stop paying attention.",
+      "definition_es": "Desconectarse, quedarse elevado (informal americano). Ej: 'Me desconecté en la mitad de la clase.'",
+      "examples": [
+        "I zoned out halfway through the lecture.",
+        "Sorry, I zoned out."
+      ],
+      "category": {
+        "primary": "emotional",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "zone_out",
+      "variety": "US"
+    },
+    {
+      "base": "burn out",
+      "variants": [
+        "burn out",
+        "burns out",
+        "burned out",
+        "burned out",
+        "burning out"
+      ],
+      "definition": "To become extremely tired from working too hard.",
+      "definition_es": "Agotarse por exceso de trabajo, quemarse. Ej: 'Se quemó después de dos años trabajando horas extra.'",
+      "examples": [
+        "He burned out after two years of overtime.",
+        "Don't burn yourself out."
+      ],
+      "category": {
+        "primary": "work_study",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "burn_out",
+      "variety": "US"
+    },
+    {
+      "base": "drag on",
+      "variants": [
+        "drag on",
+        "drags on",
+        "dragged on",
+        "dragged on",
+        "dragging on"
+      ],
+      "definition": "To continue for too long.",
+      "definition_es": "Alargarse demasiado. Ej: 'La reunión se alargó tres horas.'",
+      "examples": [
+        "The meeting dragged on for three hours.",
+        "The case dragged on for years."
+      ],
+      "category": {
+        "primary": "work_study",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "drag_on",
+      "variety": "US"
+    },
+    {
+      "base": "run by",
+      "variants": [
+        "run by",
+        "runs by",
+        "ran by",
+        "run by",
+        "running by"
+      ],
+      "definition": "To tell someone about an idea to get their opinion ('run something by someone').",
+      "definition_es": "Consultar algo con alguien. Ej: 'Déjame consultarlo con mi jefe.'",
+      "examples": [
+        "Let me run it by my boss.",
+        "Can I run an idea by you?"
+      ],
+      "category": {
+        "primary": "communication",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "run_by",
+      "variety": "US"
+    },
+    {
+      "base": "step up",
+      "variants": [
+        "step up",
+        "steps up",
+        "stepped up",
+        "stepped up",
+        "stepping up"
+      ],
+      "definition": "To take responsibility or make more effort when needed; to increase.",
+      "definition_es": "Dar un paso al frente; intensificar. Ej: 'Ella dio un paso al frente cuando el gerente renunció.'",
+      "examples": [
+        "She stepped up when the manager quit.",
+        "Police stepped up security."
+      ],
+      "category": {
+        "primary": "work_study",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "step_up",
+      "variety": "US"
+    },
+    {
+      "base": "check in on",
+      "variants": [
+        "check in on",
+        "checks in on",
+        "checked in on",
+        "checked in on",
+        "checking in on"
+      ],
+      "definition": "To visit or contact someone to see if they are OK.",
+      "definition_es": "Ver cómo está alguien. Ej: 'Voy a ver cómo está mi abuela.'",
+      "examples": [
+        "I'm going to check in on my grandma.",
+        "The nurse checks in on him every hour."
+      ],
+      "category": {
+        "primary": "relationships",
+        "secondary": []
+      },
+      "level": "B1",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "check_in_on",
+      "variety": "US"
     }
   ]
 }

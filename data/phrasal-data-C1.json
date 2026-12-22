@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "3.0-C1",
-    "total_entries": 107,
+    "total_entries": 127,
     "structure": "Professional scalable architecture",
     "optimized_for": [
       "Web tokenization",
@@ -10,7 +10,12 @@
     ],
     "level": "C1",
     "last_updated": "2025",
-    "schema": "chargelearn-phrasal/1"
+    "schema": "chargelearn-phrasal/1",
+    "us_additions": {
+      "date": "2026-12-22",
+      "count": 20,
+      "note": "Entradas marcadas con \"variety\": \"US\" — phrasal verbs frecuentes en inglés americano."
+    }
   },
   "taxonomy": {
     "categories": [
@@ -3179,6 +3184,526 @@
       "id": "pv_022_05",
       "origin": "Old English 'wyrcan' (to work)",
       "register": "neutral"
+    },
+    {
+      "base": "bank on",
+      "variants": [
+        "bank on",
+        "banks on",
+        "banked on",
+        "banked on",
+        "banking on"
+      ],
+      "definition": "To rely on something happening.",
+      "definition_es": "Contar con que algo ocurra. Ej: 'No cuentes con que suban las ventas pronto.'",
+      "examples": [
+        "Don't bank on sales picking up soon.",
+        "The campaign is banking on young voters."
+      ],
+      "category": {
+        "primary": "reasoning",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "bank_on",
+      "variety": "US"
+    },
+    {
+      "base": "bow out",
+      "variants": [
+        "bow out",
+        "bows out",
+        "bowed out",
+        "bowed out",
+        "bowing out"
+      ],
+      "definition": "To withdraw from an activity or position.",
+      "definition_es": "Retirarse, hacerse a un lado. Ej: 'Se retiró de la carrera después de la primaria.'",
+      "examples": [
+        "He bowed out of the race after the primary.",
+        "She bowed out gracefully."
+      ],
+      "category": {
+        "primary": "yielding",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "bow_out",
+      "variety": "US"
+    },
+    {
+      "base": "chalk up to",
+      "variants": [
+        "chalk up to",
+        "chalks up to",
+        "chalked up to",
+        "chalked up to",
+        "chalking up to"
+      ],
+      "definition": "To explain something as being caused by a particular thing.",
+      "definition_es": "Atribuir algo a una causa. Ej: 'Atribúyelo a la inexperiencia.'",
+      "examples": [
+        "Chalk it up to inexperience.",
+        "They chalked the loss up to bad luck."
+      ],
+      "category": {
+        "primary": "causation",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "chalk_up_to",
+      "variety": "US"
+    },
+    {
+      "base": "double down",
+      "variants": [
+        "double down",
+        "doubles down",
+        "doubled down",
+        "doubled down",
+        "doubling down"
+      ],
+      "definition": "To become more committed to a risky position or strategy.",
+      "definition_es": "Redoblar la apuesta, insistir en una postura. Ej: 'En vez de disculparse, redobló la apuesta.'",
+      "examples": [
+        "Instead of apologizing, he doubled down.",
+        "The company doubled down on streaming."
+      ],
+      "category": {
+        "primary": "argumentation",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "double_down",
+      "variety": "US"
+    },
+    {
+      "base": "gear up",
+      "variants": [
+        "gear up",
+        "gears up",
+        "geared up",
+        "geared up",
+        "gearing up"
+      ],
+      "definition": "To prepare for an activity or event.",
+      "definition_es": "Prepararse. Ej: 'Los minoristas se preparan para la temporada navideña.'",
+      "examples": [
+        "Retailers are gearing up for the holiday season.",
+        "Gear up for a busy week."
+      ],
+      "category": {
+        "primary": "preparation",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "gear_up",
+      "variety": "US"
+    },
+    {
+      "base": "hash out",
+      "variants": [
+        "hash out",
+        "hashes out",
+        "hashed out",
+        "hashed out",
+        "hashing out"
+      ],
+      "definition": "To discuss something in detail until you reach an agreement.",
+      "definition_es": "Discutir a fondo hasta llegar a un acuerdo. Ej: 'Necesitamos discutir los detalles del contrato.'",
+      "examples": [
+        "We need to hash out the details of the contract.",
+        "They hashed out a compromise."
+      ],
+      "category": {
+        "primary": "negotiation",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "hash_out",
+      "variety": "US"
+    },
+    {
+      "base": "kick back",
+      "variants": [
+        "kick back",
+        "kicks back",
+        "kicked back",
+        "kicked back",
+        "kicking back"
+      ],
+      "definition": "Informal American: to relax.",
+      "definition_es": "Relajarse, descansar (informal americano). Ej: 'Este fin de semana voy a descansar.'",
+      "examples": [
+        "This weekend I'm just going to kick back.",
+        "Kick back and enjoy the show."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "kick_back",
+      "variety": "US"
+    },
+    {
+      "base": "level with",
+      "variants": [
+        "level with",
+        "levels with",
+        "leveled with",
+        "leveled with",
+        "leveling with"
+      ],
+      "definition": "To speak honestly to someone, especially about something difficult.",
+      "definition_es": "Ser franco con alguien. Ej: 'Voy a ser franco contigo: el proyecto va atrasado.'",
+      "examples": [
+        "I'll level with you: the project is behind schedule.",
+        "Level with me."
+      ],
+      "category": {
+        "primary": "communication",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "level_with",
+      "variety": "US"
+    },
+    {
+      "base": "mull over",
+      "variants": [
+        "mull over",
+        "mulls over",
+        "mulled over",
+        "mulled over",
+        "mulling over"
+      ],
+      "definition": "To think about something carefully for a period of time.",
+      "definition_es": "Darle vueltas a algo, reflexionar. Ej: 'Déjame pensarlo con calma.'",
+      "examples": [
+        "Let me mull it over.",
+        "She's mulling over the job offer."
+      ],
+      "category": {
+        "primary": "intellectual_process",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "mull_over",
+      "variety": "US"
+    },
+    {
+      "base": "own up to",
+      "variants": [
+        "own up to",
+        "owns up to",
+        "owned up to",
+        "owned up to",
+        "owning up to"
+      ],
+      "definition": "To admit that you did something wrong.",
+      "definition_es": "Reconocer, admitir un error. Ej: 'Nadie quiso reconocer el error.'",
+      "examples": [
+        "Nobody wanted to own up to the mistake.",
+        "He finally owned up to it."
+      ],
+      "category": {
+        "primary": "responsibility",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "own_up_to",
+      "variety": "US"
+    },
+    {
+      "base": "peter out",
+      "variants": [
+        "peter out",
+        "peters out",
+        "petered out",
+        "petered out",
+        "petering out"
+      ],
+      "definition": "To gradually become smaller and then end.",
+      "definition_es": "Irse apagando, extinguirse poco a poco. Ej: 'Las protestas se fueron apagando después de una semana.'",
+      "examples": [
+        "The protests petered out after a week.",
+        "The conversation petered out."
+      ],
+      "category": {
+        "primary": "reduction",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "peter_out",
+      "variety": "US"
+    },
+    {
+      "base": "play up",
+      "variants": [
+        "play up",
+        "plays up",
+        "played up",
+        "played up",
+        "playing up"
+      ],
+      "definition": "To emphasize something to make it seem more important.",
+      "definition_es": "Resaltar, exagerar la importancia de algo. Ej: 'La campaña resaltó su experiencia militar.'",
+      "examples": [
+        "The campaign played up his military record.",
+        "Don't play up the risks."
+      ],
+      "category": {
+        "primary": "argumentation",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "play_up",
+      "variety": "US"
+    },
+    {
+      "base": "rein in",
+      "variants": [
+        "rein in",
+        "reins in",
+        "reined in",
+        "reined in",
+        "reining in"
+      ],
+      "definition": "To control or limit something more strictly.",
+      "definition_es": "Controlar, poner freno. Ej: 'El Congreso intentó frenar el gasto.'",
+      "examples": [
+        "Congress tried to rein in spending.",
+        "We need to rein in costs."
+      ],
+      "category": {
+        "primary": "restraint",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "rein_in",
+      "variety": "US"
+    },
+    {
+      "base": "shore up",
+      "variants": [
+        "shore up",
+        "shores up",
+        "shored up",
+        "shored up",
+        "shoring up"
+      ],
+      "definition": "To strengthen or support something weak.",
+      "definition_es": "Reforzar, apuntalar. Ej: 'El banco central actuó para apuntalar el dólar.'",
+      "examples": [
+        "The central bank acted to shore up the dollar.",
+        "The candidate is shoring up his base."
+      ],
+      "category": {
+        "primary": "support",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "shore_up",
+      "variety": "US"
+    },
+    {
+      "base": "square off",
+      "variants": [
+        "square off",
+        "squares off",
+        "squared off",
+        "squared off",
+        "squaring off"
+      ],
+      "definition": "To prepare to fight or compete against someone.",
+      "definition_es": "Enfrentarse. Ej: 'Los dos candidatos se enfrentan en un debate esta noche.'",
+      "examples": [
+        "The two candidates square off in a debate tonight.",
+        "The teams square off on Sunday."
+      ],
+      "category": {
+        "primary": "conflict",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "square_off",
+      "variety": "US"
+    },
+    {
+      "base": "stave off",
+      "variants": [
+        "stave off",
+        "staves off",
+        "staved off",
+        "staved off",
+        "staving off"
+      ],
+      "definition": "To prevent something bad from happening for a time.",
+      "definition_es": "Evitar, contener. Ej: 'Recortaron costos para evitar la quiebra.'",
+      "examples": [
+        "They cut costs to stave off bankruptcy.",
+        "Coffee staves off sleep."
+      ],
+      "category": {
+        "primary": "resistance",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "stave_off",
+      "variety": "US"
+    },
+    {
+      "base": "tamp down",
+      "variants": [
+        "tamp down",
+        "tamps down",
+        "tamped down",
+        "tamped down",
+        "tamping down"
+      ],
+      "definition": "To reduce or control a feeling or situation.",
+      "definition_es": "Contener, aplacar. Ej: 'El gobierno intentó aplacar los temores de recesión.'",
+      "examples": [
+        "The government tried to tamp down fears of a recession.",
+        "He tamped down expectations."
+      ],
+      "category": {
+        "primary": "restraint",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 2,
+      "token_key": "tamp_down",
+      "variety": "US"
+    },
+    {
+      "base": "carve out",
+      "variants": [
+        "carve out",
+        "carves out",
+        "carved out",
+        "carved out",
+        "carving out"
+      ],
+      "definition": "To create something with effort, such as a career, time, or an exception.",
+      "definition_es": "Abrirse paso, crear con esfuerzo; reservar. Ej: 'Se abrió paso en el sector tecnológico.'",
+      "examples": [
+        "She carved out a career in tech.",
+        "Carve out time for your family."
+      ],
+      "category": {
+        "primary": "effort",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "carve_out",
+      "variety": "US"
+    },
+    {
+      "base": "ferret out",
+      "variants": [
+        "ferret out",
+        "ferrets out",
+        "ferreted out",
+        "ferreted out",
+        "ferreting out"
+      ],
+      "definition": "To discover something after searching carefully.",
+      "definition_es": "Descubrir algo tras una búsqueda minuciosa. Ej: 'Los auditores descubrieron el fraude.'",
+      "examples": [
+        "Auditors ferreted out the fraud.",
+        "Journalists ferreted out the truth."
+      ],
+      "category": {
+        "primary": "investigation",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 2,
+      "token_key": "ferret_out",
+      "variety": "US"
+    },
+    {
+      "base": "grandfather in",
+      "variants": [
+        "grandfather in",
+        "grandfathers in",
+        "grandfathered in",
+        "grandfathered in",
+        "grandfathering in"
+      ],
+      "definition": "American: to allow something to continue under old rules after a new rule is introduced.",
+      "definition_es": "Permitir que algo siga con las reglas anteriores. Ej: 'Los clientes actuales conservan el precio anterior.'",
+      "examples": [
+        "Current customers were grandfathered in at the old price.",
+        "The building was grandfathered in."
+      ],
+      "category": {
+        "primary": "professional",
+        "secondary": []
+      },
+      "level": "C1",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 2,
+      "token_key": "grandfather_in",
+      "variety": "US"
     }
   ]
 }
