@@ -5,12 +5,13 @@
 // Errores (detienen): JSON inválido, palabra sin "word", "pos" o significado en
 // español, total_words que no coincide.
 // Avisos (no detienen): palabras repetidas dentro de un nivel o en varios niveles.
+// PV (complemento) se arma con npm run generar-complemento y repite palabras de B1–C2 a propósito.
 
 const fs = require('fs');
 const path = require('path');
 
 const DATA = path.join(__dirname, '..', 'data');
-const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'C3'];
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'C3', 'PV'];
 
 const errors = [];
 const warnings = [];
@@ -39,12 +40,13 @@ LEVELS.forEach(level => {
     const m = Array.isArray(e.meanings) ? e.meanings[0] : null;
     if (!m || !(m.definition_es || '').trim()) errors.push(`${where}: falta el significado en español (meanings[0].definition_es)`);
     if (m && !(m.definition_en || '').trim()) errors.push(`${where}: falta la definición en inglés (meanings[0].definition_en)`);
-    if (e.variety === 'US') usCount++;
+    if (e.variety === 'US' && level !== 'PV') usCount++;
 
     const key = String(e.word || '').toLowerCase().trim();
     if (!key) return;
     if (seen.has(key)) warnings.push(`${level}: «${key}» está repetida en el mismo nivel`);
     seen.add(key);
+    if (level === 'PV') return; // el complemento copia palabras de B1–C2 a propósito
     if (!firstLevel.has(key)) firstLevel.set(key, level);
     else if (firstLevel.get(key) !== level && e.variety === 'US') {
       warnings.push(`${level}: «${key}» ya está en ${firstLevel.get(key)}`);
