@@ -77,8 +77,10 @@ function tokenizeToPreview(text, previewId) {
         preview.appendChild(document.createTextNode(" "));
         return;
       }
-      // Only render as token if it's a valid English word (not Spanish, not punctuation, not number)
-      if (!shouldRenderToken(token.text, token.type) || /[^a-zA-Z]/.test(word) || isLikelySpanishWord(word) || word === "") {
+      // Only render as token if it's a valid English word (not Spanish, not punctuation, not number).
+      // Un phrasal verb tiene espacios ("get up"): antes ese espacio lo descartaba y nunca se coloreaba.
+      const lettersOnly = token.type === "phrasal" ? word.replace(/\s+/g, "") : word;
+      if (!shouldRenderToken(token.text, token.type) || /[^a-zA-Z]/.test(lettersOnly) || isLikelySpanishWord(word) || word === "") {
         preview.appendChild(document.createTextNode(token.text + " "));
         return;
       }
@@ -88,6 +90,10 @@ function tokenizeToPreview(text, previewId) {
       let meaning = null;
       if (typeof getMeaning === 'function') {
         meaning = getMeaning(word);
+      }
+      if (!meaning && token.type === "phrasal" && typeof findPhrasalVerb === 'function') {
+        const entry = findPhrasalVerb(word);
+        if (entry) meaning = entry.definition_es || entry.definition || null;
       }
       if (meaning) {
         span.title = meaning;
@@ -118,6 +124,8 @@ window.tokenizeToPreview = tokenizeToPreview;
 
 let phrasalSet = new Set();
 let phrasalBase = null;
+// Índice forma → entrada: búsqueda instantánea por la base o por cualquier forma
+let phrasalIndex = new Map();
 
 // Verbos modales
 const modalVerbs = ["can", "could", "may", "might", "must", "shall", "should", "will", "would", "ought"];
@@ -163,18 +171,13 @@ Object.defineProperty(window, 'phrasalBase', {
   }
 });
 
-// Función para buscar phrasal verb por base
+// Busca un phrasal verb por su base o por cualquiera de sus formas
+// ("woke up" encuentra "wake up"). Usa el índice armado al cargar el nivel.
 function findPhrasalVerb(phrase) {
   if (!phrasalBase || !phrasalBase.phrasal_verbs) return null;
-  
-  const search = (phrase || '').toLowerCase().trim();
-  
-  // Buscar coincidencia exacta en base
-  const found = phrasalBase.phrasal_verbs.find(pv => 
-    (pv.base || '').toLowerCase() === search
-  );
-  
-  return found || null;
+  const search = (phrase || '').toLowerCase().trim().replace(/\s+/g, ' ');
+  if (!search) return null;
+  return phrasalIndex.get(search) || null;
 }
 
 // Exponer función de búsqueda globalmente
@@ -186,12 +189,24 @@ window.findPhrasalVerb = findPhrasalVerb;
 
 function buildPhrasalSet(){
   phrasalSet.clear();
+  phrasalIndex = new Map();
 
   if(!phrasalBase || !phrasalBase.phrasal_verbs) return;
 
+  const norm = (v) => String(v || '').toLowerCase().trim().replace(/\s+/g, ' ');
+  // Primero las bases, para que una base nunca quede tapada por la forma de otra entrada
   phrasalBase.phrasal_verbs.forEach(entry => {
+    if (!entry) return;
+    const base = norm(entry.base);
+    if (base && !phrasalIndex.has(base)) phrasalIndex.set(base, entry);
+  });
+  phrasalBase.phrasal_verbs.forEach(entry => {
+    if (!entry || !Array.isArray(entry.variants)) return;
     entry.variants.forEach(v => {
-      phrasalSet.add(v.toLowerCase().trim());
+      const form = norm(v);
+      if (!form) return;
+      phrasalSet.add(form);
+      if (!phrasalIndex.has(form)) phrasalIndex.set(form, entry);
     });
   });
 

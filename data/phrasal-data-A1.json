@@ -11,7 +11,8 @@
     "level": "A1",
     "enriched": true,
     "last_update": "2026-03-13T00:00:00.000Z",
-    "changelog": "v2.2: Added/normalized core A1 phrasal verbs for daily classroom use and fixed get up variants (gets up, got up, getting up). Metadata totals synchronized."
+    "changelog": "v2.2: Added/normalized core A1 phrasal verbs for daily classroom use and fixed get up variants (gets up, got up, getting up). Metadata totals synchronized.",
+    "schema": "chargelearn-phrasal/1"
   },
   "taxonomy": {
     "categories": [
