@@ -20,6 +20,17 @@ function spanishSpeakerCheckRuntime(root) {
         return m.replace(/\b(have|has|had)\b/i, be) + ' old';
       },
       example: 'I am 20 years old.' },
+    { id: 'causative', re: /\b(?:I|we|you|they|he|she) (?:cut|cuts|fixed|fixes|repaired|repairs|painted|paints|cleaned|cleans|dyed|dyes) (?:my|our|your|their|his|her) (?:hair|car|nails|teeth|house|computer|phone|laptop|bike|lawn|grass|roof) (?:at|in) the (?:barber(?:shop|'s)?|(?:hair |beauty )?salon|hairdresser(?:'s)?|mechanic(?:'s)?|garage|repair shop|shop|dentist(?:'s)?)\b/gi,
+      msg: 'Si otra persona lo hizo por ti (el peluquero, el mecánico), se usa el causativo: have / get + objeto + participio.',
+      fix: function (m) {
+        var PART = { cut: 'cut', cuts: 'cut', fixed: 'fixed', fixes: 'fixed', repaired: 'repaired', repairs: 'repaired', painted: 'painted', paints: 'painted', cleaned: 'cleaned', cleans: 'cleaned', dyed: 'dyed', dyes: 'dyed' };
+        return m.replace(/\b(cut|cuts|fixed|fixes|repaired|repairs|painted|paints|cleaned|cleans|dyed|dyes) (my|our|your|their|his|her) (\w+)/i, function (all, v, pos, obj) {
+          var lv = v.toLowerCase();
+          var aux = /s$/.test(lv) && lv !== 'cut' ? 'gets' : (lv === 'cut' ? 'had' : 'had');
+          return aux + ' ' + pos + ' ' + obj + ' ' + PART[lv];
+        });
+      },
+      example: 'I had my hair cut at the barbershop. / She gets her nails done at the salon.' },
     { id: 'am-agree', re: /\b(?:am|is|are|was|were|'m|'re|'s) (?:agree|disagree)\b/gi,
       msg: '"Agree" ya es un verbo: no lleva "to be".', fix: function (m) { return m.replace(/^(?:am|is|are|was|were|'m|'re|'s) /i, ''); }, example: 'I agree with you.' },
     { id: 'people-is', re: /\b(?:the )?people (?:is|was|has|does)\b/gi,

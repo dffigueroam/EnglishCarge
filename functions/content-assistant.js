@@ -34,6 +34,10 @@
 
   let roadmap = null;
   let promptTemplate = '';
+  const LEVEL_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'C3'];
+  // Palabras y phrasal verbs de cada nivel según data/*.json: nivel → { vocab: Set, phrasal: Map(forma → base) }
+  const levelData = {};
+  let levelDataPromise = null;
   let parsedResponse = null;
   let lastReview = null;
 
@@ -103,6 +107,7 @@
       'delivery_id          : ' + d.delivery_id,
       'level                : ' + d.level + (d.level === 'C3' ? ' (ruta profesional de especialización, requiere C1+)' : ''),
       'thematic_scope       : ' + d.thematic_scope,
+      'thematic_scope_es    : ' + (d.thematic_scope_es || ''),
       'delivery_type        : ' + d.delivery_type,
       'vocab_count          : ' + d.vocab_count,
       'phrasal_count        : ' + d.phrasal_count,
@@ -129,6 +134,17 @@
     const used = usedWordsForLevel(d.level, d.delivery_id);
     if (used.vocab.length) {
       text += '\n\n## Palabras ya usadas en otros deliveries de ' + d.level + ' (no las repitas)\n' + used.vocab.slice(0, 400).join(', ') + '\n';
+    }
+    if (used.phrasal.length) {
+      text += '\n## Phrasal verbs ya usados en otros deliveries de ' + d.level + ' (no los repitas)\n' + used.phrasal.join(', ') + '\n';
+    }
+    const before = taughtBefore(d.level);
+    if (before.phrasalBases.length) {
+      text += '\n## Phrasal verbs que el estudiante ya aprendió en ' + before.levels.join(', ') +
+        ' (no los uses como phrasal verbs nuevos; elige otros propios de ' + d.level + ')\n' + before.phrasalBases.join(', ') + '\n';
+    }
+    if (before.levels.length) {
+      text += '\nEl vocabulario nuevo debe ser propio de ' + d.level + ': no enseñes como palabra nueva vocabulario básico de ' + before.levels.join(', ') + '.\n';
     }
     text += '\nResponde únicamente con el JSON, sin texto antes ni después.\n';
     return text;
@@ -159,6 +175,54 @@
     const last = text.lastIndexOf('}');
     if (first === -1 || last === -1) throw new Error('No encontré un objeto JSON en la respuesta.');
     return JSON.parse(text.slice(first, last + 1));
+  }
+
+  // Carga en segundo plano el vocabulario y los phrasal verbs de todos los niveles
+  function loadLevelData() {
+    if (levelDataPromise) return levelDataPromise;
+    const get = (url) => fetch(url).then((x) => (x.ok ? x.json() : null)).catch(() => null);
+    levelDataPromise = Promise.all(LEVEL_ORDER.map((lv) => Promise.all([
+      get('data/vocabulary-data-' + lv + '.json'),
+      get('data/phrasal-data-' + lv + '.json')
+    ]).then(([v, p]) => {
+      const vocab = new Set();
+      ((v && v.vocabulary) || []).forEach((e) => { const w = norm(e && e.word); if (w) vocab.add(w); });
+      const phrasal = new Map();
+      ((p && p.phrasal_verbs) || []).forEach((e) => {
+        const base = norm(e && e.base);
+        if (!base) return;
+        [base, ...((e && e.variants) || [])].forEach((f) => { const k = norm(f); if (k && !phrasal.has(k)) phrasal.set(k, base); });
+      });
+      levelData[lv] = { vocab, phrasal };
+    })));
+    return levelDataPromise;
+  }
+
+  // Lo que ya se enseñó en los niveles anteriores: archivos de datos + deliveries hechos.
+  // A C3 (ruta profesional) se llega desde C1, así que no se compara con C2.
+  function taughtBefore(level) {
+    const idx = LEVEL_ORDER.indexOf(level);
+    const lower = LEVEL_ORDER.slice(0, Math.max(idx, 0)).filter((lv) => !(level === 'C3' && lv === 'C2'));
+    const vocab = new Map();   // palabra → "A1" o "#12"
+    const phrasal = new Map(); // forma → { base, where }
+    lower.forEach((lv) => {
+      const ld = levelData[lv];
+      if (!ld) return;
+      ld.vocab.forEach((w) => { if (!vocab.has(w)) vocab.set(w, lv); });
+      ld.phrasal.forEach((base, f) => { if (!phrasal.has(f)) phrasal.set(f, { base, where: lv }); });
+    });
+    if (roadmap) {
+      const store = loadStore();
+      roadmap.deliveries.forEach((d) => {
+        if (!lower.includes(d.level)) return;
+        const e = store.deliveries[d.delivery_id];
+        if (!e || e.status === 'pendiente') return;
+        (e.vocab || []).forEach((w) => { const k = norm(w); if (k && !vocab.has(k)) vocab.set(k, '#' + d.delivery_id); });
+        (e.phrasal || []).forEach((w) => { const k = norm(w); if (k && !phrasal.has(k)) phrasal.set(k, { base: k, where: '#' + d.delivery_id }); });
+      });
+    }
+    const phrasalBases = [...new Set([...phrasal.values()].map((x) => x.base))];
+    return { vocab, phrasal, phrasalBases, levels: lower };
   }
 
   function usedWordsForLevel(level, exceptId) {
@@ -259,6 +323,22 @@
       fixes.push('Cambia estos phrasal verbs porque ya se usaron: ' + repP.join(', ') + '.');
     }
     if (!repV.length && !repP.length) oks.push('Sin palabras repetidas de otros deliveries de ' + d.level);
+
+    // Ya enseñadas en niveles anteriores (aviso: se puede cargar igual)
+    const before = taughtBefore(d.level);
+    if (before.levels.length) {
+      const lowV = (json.vocabulary || []).map((v) => norm(v && v.word)).filter((w) => w && before.vocab.has(w) && !repV.includes(w));
+      if (lowV.length) {
+        warnings.push('Ya se enseñan en niveles anteriores: ' + lowV.map((w) => esc(w) + ' (' + before.vocab.get(w) + ')').join(', ') + '.');
+        fixes.push('Cambia estas palabras porque ya se enseñan en niveles anteriores; usa vocabulario propio de ' + d.level + ': ' + lowV.join(', ') + '.');
+      }
+      const lowP = (json.phrasal_verbs || []).map((v) => norm(v && v.phrase)).filter((w) => w && before.phrasal.has(w) && !repP.includes(w));
+      if (lowP.length) {
+        warnings.push('Phrasal verbs de niveles anteriores: ' + lowP.map((w) => esc(w) + ' (' + before.phrasal.get(w).where + ')').join(', ') + '.');
+        fixes.push('Cambia estos phrasal verbs porque ya se enseñan en niveles anteriores; usa otros propios de ' + d.level + ': ' + lowP.join(', ') + '.');
+      }
+      if (!lowV.length && !lowP.length) oks.push('Nada repetido de ' + before.levels.join(', '));
+    }
 
     const correction = fixes.length
       ? 'Revisé el JSON y hay que corregir lo siguiente:\n- ' + fixes.join('\n- ') +
@@ -497,7 +577,7 @@
     const e = getEntry(d.delivery_id);
     const s = d.source;
     $('caInfo').innerHTML =
-      '<div><b>#' + d.delivery_id + ' · ' + esc(d.thematic_scope) + '</b></div>' +
+      '<div><b>#' + d.delivery_id + ' · ' + esc(d.thematic_scope) + '</b>' + (d.thematic_scope_es ? ' <span class="ca-sub">(' + esc(d.thematic_scope_es) + ')</span>' : '') + '</div>' +
       '<div>Nivel <b>' + d.level + '</b>' + (d.track === 'specialization' ? ' (ruta profesional)' : '') +
       ' · Tipo <b>' + d.delivery_type + '</b> · Vocabulario <b>' + d.vocab_count + '</b> · Phrasal verbs <b>' + d.phrasal_count + '</b>' +
       ' · Precio <b>$' + Number(d.price_cop).toLocaleString('es-CO') + '</b></div>' +
@@ -658,6 +738,8 @@
       ]);
       roadmap = r;
       promptTemplate = p;
+      // Cuando termine de cargar, el prompt del delivery abierto incluye lo de niveles anteriores
+      loadLevelData().then(() => { const d = currentDelivery(); if (d) $('caPrompt').value = buildPrompt(d); });
     } catch (err) {
       $('caInfo').innerHTML = '<span class="ca-err">❌ No pude leer ' + esc(err.message) + '. Abre index.html desde el servidor local (npm run dev).</span>';
       return;

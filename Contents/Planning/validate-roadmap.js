@@ -25,7 +25,7 @@ deliveries.forEach((d, i) => {
   const id = d.delivery_id;
   if (id !== i + 1) err(id, `ID fuera de secuencia; se esperaba ${i + 1}`);
 
-  for (const k of ['level', 'track', 'price_cop', 'thematic_scope', 'delivery_type', 'vocab_count', 'phrasal_count', 'source']) {
+  for (const k of ['level', 'track', 'price_cop', 'thematic_scope', 'thematic_scope_es', 'delivery_type', 'vocab_count', 'phrasal_count', 'source']) {
     if (d[k] === undefined || d[k] === '') err(id, `falta el campo "${k}"`);
   }
   if (!TYPES.includes(d.delivery_type)) err(id, `delivery_type inválido: ${d.delivery_type}`);
