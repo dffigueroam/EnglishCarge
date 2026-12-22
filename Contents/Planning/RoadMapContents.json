@@ -3,7 +3,7 @@
   "version": 5,
   "currency": "COP",
   "bundle_discount_percentage": 20,
-  "total_deliveries": 221,
+  "total_deliveries": 245,
   "levels": {
     "A1": {
       "label": "A1 – Principiante",
@@ -60,6 +60,14 @@
       "deliveries": 13,
       "price_cop": 75000,
       "track": "specialization"
+    },
+    "PV": {
+      "label": "Complemento: Phrasal Verbs Mastery (requiere B1+)",
+      "first_id": 222,
+      "last_id": 245,
+      "deliveries": 24,
+      "price_cop": 38000,
+      "track": "complement"
     }
   },
   "count_rules": {
@@ -92,6 +100,10 @@
       "C3": {
         "vocab": 35,
         "phrasal": 8
+      },
+      "PV": {
+        "vocab": 16,
+        "phrasal": 6
       }
     },
     "multiplier_by_type": {
@@ -4324,6 +4336,462 @@
         "year": 2011,
         "author_or_director": "Eric Ries",
         "justification": "Combines business, product and technical language."
+      }
+    },
+    {
+      "delivery_id": 222,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "How phrasal verbs work: particles, meaning and word order",
+      "thematic_scope_es": "Cómo funcionan los phrasal verbs: partículas, significado y orden",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "book",
+        "title": "Word by Word",
+        "year": 2017,
+        "author_or_director": "Kory Stamper",
+        "justification": "A Merriam-Webster lexicographer explains how English words really get their meanings."
+      }
+    },
+    {
+      "delivery_id": 223,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "UP: finishing, increasing and improving",
+      "thematic_scope_es": "UP: terminar, aumentar y mejorar",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "The Karate Kid",
+        "year": 1984,
+        "author_or_director": "John G. Avildsen",
+        "justification": "Training to warm up, speed up and never give up."
+      }
+    },
+    {
+      "delivery_id": 224,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "OUT: discovering, removing and leaving out",
+      "thematic_scope_es": "OUT: descubrir, quitar y dejar por fuera",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "Clue",
+        "year": 1985,
+        "author_or_director": "Jonathan Lynn",
+        "justification": "Guests trying to figure out who did it and find out the truth."
+      }
+    },
+    {
+      "delivery_id": 225,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "OFF: leaving, stopping and cancelling",
+      "thematic_scope_es": "OFF: salir, detener y cancelar",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "Top Gun",
+        "year": 1986,
+        "author_or_director": "Tony Scott",
+        "justification": "Pilots taking off, showing off and being cut off."
+      }
+    },
+    {
+      "delivery_id": 226,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "ON: continuing, connecting and accepting",
+      "thematic_scope_es": "ON: continuar, conectar y aceptar",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "Forrest Gump",
+        "year": 1994,
+        "author_or_director": "Robert Zemeckis",
+        "justification": "A man who keeps going on, carries on and moves on."
+      }
+    },
+    {
+      "delivery_id": 227,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "DOWN: reducing, controlling and stopping",
+      "thematic_scope_es": "DOWN: reducir, controlar y detener",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "Speed",
+        "year": 1994,
+        "author_or_director": "Jan de Bont",
+        "justification": "A bus that cannot slow down and passengers who must calm down."
+      }
+    },
+    {
+      "delivery_id": 228,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "IN and INTO: entering, joining and getting involved",
+      "thematic_scope_es": "IN e INTO: entrar, unirse e involucrarse",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "The Italian Job",
+        "year": 2003,
+        "author_or_director": "F. Gary Gray",
+        "justification": "A crew planning to break into a vault and fill each other in."
+      }
+    },
+    {
+      "delivery_id": 229,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "OVER: reviewing, controlling and recovering",
+      "thematic_scope_es": "OVER: revisar, controlar y recuperarse",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "Wall Street",
+        "year": 1987,
+        "author_or_director": "Oliver Stone",
+        "justification": "Takeovers, deals looked over and fortunes turned over."
+      }
+    },
+    {
+      "delivery_id": 230,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "BACK: returning, reversing and holding back",
+      "thematic_scope_es": "BACK: volver, retroceder y contenerse",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "Creed",
+        "year": 2015,
+        "author_or_director": "Ryan Coogler",
+        "justification": "A young boxer who keeps bouncing back and won't hold back."
+      }
+    },
+    {
+      "delivery_id": 231,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "THROUGH and ACROSS: completing and communicating",
+      "thematic_scope_es": "THROUGH y ACROSS: completar y comunicar",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "127 Hours",
+        "year": 2010,
+        "author_or_director": "Danny Boyle",
+        "justification": "A climber who has to get through the impossible."
+      }
+    },
+    {
+      "delivery_id": 232,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "AROUND, ABOUT and AWAY: moving, happening and leaving",
+      "thematic_scope_es": "AROUND, ABOUT y AWAY: moverse, suceder e irse",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "Into the Wild",
+        "year": 2007,
+        "author_or_director": "Sean Penn",
+        "justification": "A young man who gives everything away and wanders around America."
+      }
+    },
+    {
+      "delivery_id": 233,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "Three-word phrasal verbs in everyday English",
+      "thematic_scope_es": "Phrasal verbs de tres palabras en el inglés cotidiano",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "10 Things I Hate About You",
+        "year": 1999,
+        "author_or_director": "Gil Junger",
+        "justification": "Teenagers putting up with, getting away with and coming up with plans."
+      }
+    },
+    {
+      "delivery_id": 234,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "Phrasal verbs at work and in meetings",
+      "thematic_scope_es": "Phrasal verbs en el trabajo y en reuniones",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "Office Space",
+        "year": 1999,
+        "author_or_director": "Mike Judge",
+        "justification": "Office workers who want to drop out of the corporate routine."
+      }
+    },
+    {
+      "delivery_id": 235,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "Phrasal verbs for money and shopping",
+      "thematic_scope_es": "Phrasal verbs del dinero y las compras",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "book",
+        "title": "The Total Money Makeover",
+        "year": 2003,
+        "author_or_director": "Dave Ramsey",
+        "justification": "An American guide to paying off debt, saving up and cutting back."
+      }
+    },
+    {
+      "delivery_id": 236,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "Phrasal verbs for relationships and dating",
+      "thematic_scope_es": "Phrasal verbs de las relaciones y las citas",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "When Harry Met Sally...",
+        "year": 1989,
+        "author_or_director": "Rob Reiner",
+        "justification": "Two friends who get along, fall out and make up over the years."
+      }
+    },
+    {
+      "delivery_id": 237,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "Phrasal verbs for travel and road trips",
+      "thematic_scope_es": "Phrasal verbs para viajes y paseos en carretera",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "National Lampoon's Vacation",
+        "year": 1983,
+        "author_or_director": "Harold Ramis",
+        "justification": "A family road trip: setting off, pulling over and checking in."
+      }
+    },
+    {
+      "delivery_id": 238,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "Phrasal verbs for emotions and personality",
+      "thematic_scope_es": "Phrasal verbs de las emociones y la personalidad",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "Silver Linings Playbook",
+        "year": 2012,
+        "author_or_director": "David O. Russell",
+        "justification": "Characters who freak out, calm down and open up."
+      }
+    },
+    {
+      "delivery_id": 239,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "Phrasal verbs for problems and solutions",
+      "thematic_scope_es": "Phrasal verbs de los problemas y las soluciones",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "Ford v Ferrari",
+        "year": 2019,
+        "author_or_director": "James Mangold",
+        "justification": "Engineers sorting out breakdowns and working out solutions."
+      }
+    },
+    {
+      "delivery_id": 240,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "Phrasal verbs for health and daily habits",
+      "thematic_scope_es": "Phrasal verbs de la salud y los hábitos diarios",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "book",
+        "title": "Atomic Habits",
+        "year": 2018,
+        "author_or_director": "James Clear",
+        "justification": "Building habits: waking up early, working out and cutting down."
+      }
+    },
+    {
+      "delivery_id": 241,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "Phrasal verbs for technology and the internet",
+      "thematic_scope_es": "Phrasal verbs de la tecnología e internet",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "The Internship",
+        "year": 2013,
+        "author_or_director": "Shawn Levy",
+        "justification": "Two salesmen logging in, signing up and catching up at a tech company."
+      }
+    },
+    {
+      "delivery_id": 242,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "Phrasal verbs in the news and politics",
+      "thematic_scope_es": "Phrasal verbs en las noticias y la política",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "Network",
+        "year": 1976,
+        "author_or_director": "Sidney Lumet",
+        "justification": "A TV newsroom where anchors speak out and networks crack down."
+      }
+    },
+    {
+      "delivery_id": 243,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "Informal American phrasal verbs and slang",
+      "thematic_scope_es": "Phrasal verbs informales y jerga americana",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "movie",
+        "title": "Clueless",
+        "year": 1995,
+        "author_or_director": "Amy Heckerling",
+        "justification": "Iconic American teen slang full of informal phrasal verbs."
+      }
+    },
+    {
+      "delivery_id": 244,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "Phrasal verbs vs. one-word verbs: choosing the right register",
+      "thematic_scope_es": "Phrasal verbs frente a verbos de una palabra: elegir el registro",
+      "delivery_type": "expressions",
+      "phrasal_focus": true,
+      "vocab_count": 16,
+      "phrasal_count": 15,
+      "source": {
+        "type": "book",
+        "title": "Woe Is I",
+        "year": 1996,
+        "author_or_director": "Patricia T. O'Conner",
+        "justification": "An American guide to choosing plain or formal words."
+      }
+    },
+    {
+      "delivery_id": 245,
+      "level": "PV",
+      "track": "complement",
+      "price_cop": 38000,
+      "thematic_scope": "Phrasal Verbs Mastery: final project",
+      "thematic_scope_es": "Phrasal Verbs Mastery: proyecto final",
+      "delivery_type": "project",
+      "phrasal_focus": true,
+      "vocab_count": 10,
+      "phrasal_count": 15,
+      "source": {
+        "type": "book",
+        "title": "The Catcher in the Rye",
+        "year": 1951,
+        "author_or_director": "J. D. Salinger",
+        "justification": "A colloquial American narrator who speaks almost entirely in phrasal verbs."
       }
     }
   ]

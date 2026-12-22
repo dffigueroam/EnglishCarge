@@ -31,7 +31,7 @@ Responde **solo en el formato JSON** indicado al final. Sin texto adicional fuer
 
 ```
 delivery_id          : [NÚMERO]
-level                : [NIVEL]       ← A1 | A2 | B1 | B2 | C1 | C2 | C3 (C3 = ruta profesional de especialización, requiere C1+)
+level                : [NIVEL]       ← A1 | A2 | B1 | B2 | C1 | C2 | C3 | PV (C3 = ruta profesional, requiere C1+; PV = complemento Phrasal Verbs Mastery, requiere B1+)
 thematic_scope       : [TEMA]
 delivery_type        : [TIPO]        ← grammar | vocabulary | standard | expressions | integration | project | pronunciation
 vocab_count          : [NÚMERO]      ← del RoadMapContents.json
@@ -172,6 +172,7 @@ Las cantidades ya vienen calculadas en `RoadMapContents.json`; esta tabla solo e
 | C1    | 30         | 7            |
 | C2    | 32         | 8            |
 | C3    | 35         | 8            |
+| PV    | 16         | 6            |
 
 | Tipo | Vocab | Phrasal |
 |------|:-----:|:-------:|
@@ -191,7 +192,7 @@ Las cantidades ya vienen calculadas en `RoadMapContents.json`; esta tabla solo e
 ## 🗂️ ROADMAP
 ## ════════════════════════════════════════════════
 
-El roadmap completo (221 deliveries, A1–C2 más la ruta profesional C3) está en
+El roadmap completo (245 deliveries: A1–C2, la ruta profesional C3 y el complemento PV de phrasal verbs) está en
 `Contents/Planning/RoadMapContents.json`. Es la única fuente de verdad: no copies aquí la tabla.
 Después de editarlo, corre `npm run validar-roadmap` para revisar IDs, rangos, cantidades y fuentes.
 
@@ -208,6 +209,7 @@ Después de editarlo, corre `npm run validar-roadmap` para revisar IDs, rangos, 
 5. En C2 y en la ruta profesional (C3) el fragmento (5️⃣) puede ser denso y técnico. Si el `source` es un libro técnico o de negocios, escribe un texto original con su terminología, no un resumen de sus capítulos.
 6. Para `Common mistakes for Spanish speakers` (ID 74): los ejemplos deben mostrar el error frecuente y la corrección lado a lado.
 7. Para `Thinking in English` (ID 112): los ejemplos de gramática deben incluir estrategias de paráfrasis y circunlocución.
+8. Para el complemento PV (Phrasal Verbs Mastery, IDs 222–245): los phrasal verbs son el centro del delivery. Explica la lógica de la partícula (qué aporta UP, OUT, OFF…), marca si es separable y su registro (informal, neutro o formal), y da un equivalente de una sola palabra cuando exista (put off → postpone). Puede usar phrasal verbs de niveles anteriores si enseña un uso o un matiz nuevo. Prefiere usos del inglés americano.
 
 ---
-*ChargeLearn English Mastery Roadmap — Plantilla v4.0 | RoadMap v5 | 221 deliveries | $6.075.000 COP*
+*ChargeLearn English Mastery Roadmap — Plantilla v4.0 | RoadMap v5 | 245 deliveries | $6.987.000 COP*

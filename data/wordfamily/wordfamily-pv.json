@@ -1,0 +1,142 @@
+[
+  {
+    "root": "analysis",
+    "noun": "analysis",
+    "verb": "analyze",
+    "adj": "analytical",
+    "adv": "analytically"
+  },
+  {
+    "root": "appreciation",
+    "noun": "appreciation",
+    "verb": "appreciate",
+    "adj": "appreciative",
+    "adv": "appreciatively"
+  },
+  {
+    "root": "assumption",
+    "noun": "assumption",
+    "verb": "assume",
+    "adj": "assumable",
+    "adv": "null"
+  },
+  {
+    "root": "benefit",
+    "noun": "benefit",
+    "verb": "benefit",
+    "adj": "beneficial",
+    "adv": "beneficially"
+  },
+  {
+    "root": "challenge",
+    "noun": "challenge",
+    "verb": "challenge",
+    "adj": "challenging",
+    "adv": "null"
+  },
+  {
+    "root": "conclusion",
+    "noun": "conclusion",
+    "verb": "conclude",
+    "adj": "conclusive",
+    "adv": "conclusively"
+  },
+  {
+    "root": "contribution",
+    "noun": "contribution",
+    "verb": "contribute",
+    "adj": "contributive",
+    "adv": "contributively"
+  },
+  {
+    "root": "creation",
+    "noun": "creation",
+    "verb": "create",
+    "adj": "creative",
+    "adv": "creatively"
+  },
+  {
+    "root": "decision",
+    "noun": "decision",
+    "verb": "decide",
+    "adj": "decisive",
+    "adv": "decisively"
+  },
+  {
+    "root": "description",
+    "noun": "description",
+    "verb": "describe",
+    "adj": "descriptive",
+    "adv": "descriptively"
+  },
+  {
+    "root": "distinction",
+    "noun": "distinction",
+    "verb": "distinguish",
+    "adj": "distinctive",
+    "adv": "distinctively"
+  },
+  {
+    "root": "evaluation",
+    "noun": "evaluation",
+    "verb": "evaluate",
+    "adj": "evaluative",
+    "adv": "evaluatively"
+  },
+  {
+    "root": "explanation",
+    "noun": "explanation",
+    "verb": "explain",
+    "adj": "explanatory",
+    "adv": "null"
+  },
+  {
+    "root": "identification",
+    "noun": "identification",
+    "verb": "identify",
+    "adj": "identifiable",
+    "adv": "identifiably"
+  },
+  {
+    "root": "interpretation",
+    "noun": "interpretation",
+    "verb": "interpret",
+    "adj": "interpretative",
+    "adv": "interpretatively"
+  },
+  {
+    "root": "justification",
+    "noun": "justification",
+    "verb": "justify",
+    "adj": "justifiable",
+    "adv": "justifiably"
+  },
+  {
+    "root": "modification",
+    "noun": "modification",
+    "verb": "modify",
+    "adj": "modifiable",
+    "adv": "modifiably"
+  },
+  {
+    "root": "observation",
+    "noun": "observation",
+    "verb": "observe",
+    "adj": "observational",
+    "adv": "observationally"
+  },
+  {
+    "root": "perception",
+    "noun": "perception",
+    "verb": "perceive",
+    "adj": "perceptive",
+    "adv": "perceptively"
+  },
+  {
+    "root": "specification",
+    "noun": "specification",
+    "verb": "specify",
+    "adj": "specific",
+    "adv": "specifically"
+  }
+]

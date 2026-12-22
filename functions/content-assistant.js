@@ -105,7 +105,8 @@
   function buildPrompt(d) {
     const data = [
       'delivery_id          : ' + d.delivery_id,
-      'level                : ' + d.level + (d.level === 'C3' ? ' (ruta profesional de especialización, requiere C1+)' : ''),
+      'level                : ' + d.level + (d.level === 'C3' ? ' (ruta profesional de especialización, requiere C1+)' : '') +
+        (d.level === 'PV' ? ' (complemento Phrasal Verbs Mastery, requiere B1+; puede usar phrasal verbs de cualquier nivel si enseña usos, matices o contextos nuevos)' : ''),
       'thematic_scope       : ' + d.thematic_scope,
       'thematic_scope_es    : ' + (d.thematic_scope_es || ''),
       'delivery_type        : ' + d.delivery_type,
