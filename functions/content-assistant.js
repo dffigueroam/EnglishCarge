@@ -107,6 +107,7 @@
       'delivery_id          : ' + d.delivery_id,
       'level                : ' + d.level + (d.level === 'C3' ? ' (ruta profesional de especialización, requiere C1+)' : ''),
       'thematic_scope       : ' + d.thematic_scope,
+      'thematic_scope_es    : ' + (d.thematic_scope_es || ''),
       'delivery_type        : ' + d.delivery_type,
       'vocab_count          : ' + d.vocab_count,
       'phrasal_count        : ' + d.phrasal_count,
@@ -576,7 +577,7 @@
     const e = getEntry(d.delivery_id);
     const s = d.source;
     $('caInfo').innerHTML =
-      '<div><b>#' + d.delivery_id + ' · ' + esc(d.thematic_scope) + '</b></div>' +
+      '<div><b>#' + d.delivery_id + ' · ' + esc(d.thematic_scope) + '</b>' + (d.thematic_scope_es ? ' <span class="ca-sub">(' + esc(d.thematic_scope_es) + ')</span>' : '') + '</div>' +
       '<div>Nivel <b>' + d.level + '</b>' + (d.track === 'specialization' ? ' (ruta profesional)' : '') +
       ' · Tipo <b>' + d.delivery_type + '</b> · Vocabulario <b>' + d.vocab_count + '</b> · Phrasal verbs <b>' + d.phrasal_count + '</b>' +
       ' · Precio <b>$' + Number(d.price_cop).toLocaleString('es-CO') + '</b></div>' +

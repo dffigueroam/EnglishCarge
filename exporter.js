@@ -1924,7 +1924,7 @@ if (typeof require !== 'undefined') {
       return {
         level: level,
         label: lv.label,
-        deliveries: rm.deliveries.filter(d => d.level === level).map(d => ({ id: d.delivery_id, title: d.thematic_scope }))
+        deliveries: rm.deliveries.filter(d => d.level === level).map(d => ({ id: d.delivery_id, title: d.thematic_scope, title_es: d.thematic_scope_es || '' }))
       };
     } catch (e) {
       return null;
@@ -2067,7 +2067,7 @@ if (typeof require !== 'undefined') {
           var c = document.createElement('span');
           c.className = 'passport-cell' + (ids[d.id] ? ' on' : '') + (d.id === DATA.deliveryId ? ' here' : '');
           c.textContent = ids[d.id] ? '✓' : d.id;
-          c.title = '#' + d.id + ' · ' + d.title + (ids[d.id] ? ' · sellado ' + ids[d.id].stampedAt : '');
+          c.title = '#' + d.id + ' · ' + d.title + (d.title_es ? ' (' + d.title_es + ')' : '') + (ids[d.id] ? ' · sellado ' + ids[d.id].stampedAt : '');
           grid.appendChild(c);
         });
       }

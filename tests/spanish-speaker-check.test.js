@@ -4,6 +4,9 @@
 const path = require('path');
 const C = require(path.join(__dirname, '..', 'functions', 'spanish-speaker-check.js'));
 const pos = [
+  ['I cut my hair at the barbershop yesterday.', 'causative', 'had my hair cut'],
+  ['She cuts her hair at the salon every month.', 'causative', 'gets her hair cut'],
+  ['We fixed our car at the mechanic.', 'causative', 'had our car fixed'],
   ['I have 20 years.', 'age-have', 'I am 20 years old'], ['They have 30 years', 'age-have', 'They are 30 years old'], ['My sister has 25 years', 'age-have', 'My sister is 25 years old'],
   ['My sister has twenty-five years', 'age-have'],
   ["I am agree with you.", 'am-agree', 'agree'],
@@ -39,6 +42,11 @@ const pos = [
   ['She is very sensible.', 'sensible'],
 ];
 const neg = [
+  'I had my hair cut at the barbershop.',
+  'She gets her nails done at the salon.',
+  'I cut my hair at home.',
+  'The barber cut my hair at the barbershop.',
+  'I cut the bread.',
   'I am 20 years old.', 'I have lived here for three years.', 'I have two years of experience.', 'Two years ago I moved.',
   'I agree with you.', 'People are friendly.', 'She works in a bank.', 'Does she have a dog?', 'Can he play the guitar?',
   'I want to help her study.', 'Let her go.', 'Why not?', "He doesn't like coffee.", 'Can you explain the rule to me?',
