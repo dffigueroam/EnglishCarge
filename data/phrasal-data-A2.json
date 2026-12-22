@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.3-A2",
-    "total_entries": 69,
+    "total_entries": 89,
     "structure": "Professional scalable architecture",
     "optimized_for": [
       "Web tokenization",
@@ -12,7 +12,12 @@
     "enriched": true,
     "last_update": "2026-03-13T00:00:00.000Z",
     "changelog": "v2.4: Added 7 high-utility A2 phrasal verbs (pick up, drop off, log in, log out, run out of, put away, come back). Updated total_entries and metadata consistency.",
-    "schema": "chargelearn-phrasal/1"
+    "schema": "chargelearn-phrasal/1",
+    "us_additions": {
+      "date": "2026-12-22",
+      "count": 20,
+      "note": "Entradas marcadas con \"variety\": \"US\" — phrasal verbs frecuentes en inglés americano."
+    }
   },
   "taxonomy": {
     "categories": [
@@ -2207,6 +2212,526 @@
       "transitivity": "intransitive + preposition",
       "frequency": 5,
       "token_key": "run_out_of"
+    },
+    {
+      "base": "stop by",
+      "variants": [
+        "stop by",
+        "stops by",
+        "stopped by",
+        "stopped by",
+        "stopping by"
+      ],
+      "definition": "To visit a place for a short time, often on the way to somewhere else.",
+      "definition_es": "Pasar un momento por un lugar. Ej: 'Paso por tu casa después del trabajo.'",
+      "examples": [
+        "I'll stop by your place after work.",
+        "Stop by anytime!"
+      ],
+      "category": {
+        "primary": "social",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "both",
+      "frequency": 5,
+      "token_key": "stop_by",
+      "variety": "US"
+    },
+    {
+      "base": "swing by",
+      "variants": [
+        "swing by",
+        "swings by",
+        "swung by",
+        "swung by",
+        "swinging by"
+      ],
+      "definition": "Informal American: to visit a place quickly on the way somewhere.",
+      "definition_es": "Pasar rápido por un lugar (informal americano). Ej: '¿Puedes pasar por la tienda de camino?'",
+      "examples": [
+        "Can you swing by the store on the way?",
+        "I'll swing by and pick you up."
+      ],
+      "category": {
+        "primary": "social",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "swing_by",
+      "variety": "US"
+    },
+    {
+      "base": "drop by",
+      "variants": [
+        "drop by",
+        "drops by",
+        "dropped by",
+        "dropped by",
+        "dropping by"
+      ],
+      "definition": "To visit someone without planning it in advance.",
+      "definition_es": "Caerle de visita a alguien. Ej: 'Mis vecinos me cayeron de visita ayer.'",
+      "examples": [
+        "My neighbors dropped by yesterday.",
+        "Feel free to drop by."
+      ],
+      "category": {
+        "primary": "social",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "drop_by",
+      "variety": "US"
+    },
+    {
+      "base": "pull over",
+      "variants": [
+        "pull over",
+        "pulls over",
+        "pulled over",
+        "pulled over",
+        "pulling over"
+      ],
+      "definition": "To drive a car to the side of the road and stop.",
+      "definition_es": "Orillarse, parar a un lado de la vía. Ej: 'La policía me hizo orillar.'",
+      "examples": [
+        "The police officer told me to pull over.",
+        "Pull over here, please."
+      ],
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "pull_over",
+      "variety": "US"
+    },
+    {
+      "base": "pull up",
+      "variants": [
+        "pull up",
+        "pulls up",
+        "pulled up",
+        "pulled up",
+        "pulling up"
+      ],
+      "definition": "To stop a vehicle in a place; to bring something closer or show it on a screen.",
+      "definition_es": "Detenerse con el carro; abrir algo en pantalla. Ej: 'Un taxi se detuvo frente al hotel.'",
+      "examples": [
+        "A cab pulled up in front of the hotel.",
+        "Let me pull up the map."
+      ],
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "pull_up",
+      "variety": "US"
+    },
+    {
+      "base": "chill out",
+      "variants": [
+        "chill out",
+        "chills out",
+        "chilled out",
+        "chilled out",
+        "chilling out"
+      ],
+      "definition": "Informal American: to relax or calm down.",
+      "definition_es": "Relajarse, calmarse (informal americano). Ej: 'Relájate, todo está bien.'",
+      "examples": [
+        "Chill out, everything is fine.",
+        "We just chilled out at home."
+      ],
+      "category": {
+        "primary": "emotional",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "chill_out",
+      "variety": "US"
+    },
+    {
+      "base": "freak out",
+      "variants": [
+        "freak out",
+        "freaks out",
+        "freaked out",
+        "freaked out",
+        "freaking out"
+      ],
+      "definition": "Informal: to become very scared, angry or excited.",
+      "definition_es": "Asustarse mucho, enloquecerse (informal). Ej: 'No te asustes, solo es un ratón.'",
+      "examples": [
+        "Don't freak out, it's just a mouse.",
+        "She freaked out when she saw the bill."
+      ],
+      "category": {
+        "primary": "emotional",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "freak_out",
+      "variety": "US"
+    },
+    {
+      "base": "mess up",
+      "variants": [
+        "mess up",
+        "messes up",
+        "messed up",
+        "messed up",
+        "messing up"
+      ],
+      "definition": "To make a mistake or ruin something.",
+      "definition_es": "Arruinar, embarrarla. Ej: 'La embarré en el examen.'",
+      "examples": [
+        "I messed up on the test.",
+        "Don't mess up my room."
+      ],
+      "category": {
+        "primary": "problem_solving",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 5,
+      "token_key": "mess_up",
+      "variety": "US"
+    },
+    {
+      "base": "pass out",
+      "variants": [
+        "pass out",
+        "passes out",
+        "passed out",
+        "passed out",
+        "passing out"
+      ],
+      "definition": "To become unconscious; also to give things to a group of people.",
+      "definition_es": "Desmayarse; repartir. Ej: 'Se desmayó del calor.'",
+      "examples": [
+        "He passed out from the heat.",
+        "The teacher passed out the tests."
+      ],
+      "category": {
+        "primary": "health",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "pass_out",
+      "variety": "US"
+    },
+    {
+      "base": "sign in",
+      "variants": [
+        "sign in",
+        "signs in",
+        "signed in",
+        "signed in",
+        "signing in"
+      ],
+      "definition": "To write your name or enter your details to show you have arrived or to use a website.",
+      "definition_es": "Registrarse al llegar; iniciar sesión. Ej: 'Regístrate en la recepción.'",
+      "examples": [
+        "Please sign in at the front desk.",
+        "I can't sign in to my account."
+      ],
+      "category": {
+        "primary": "technology",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "sign_in",
+      "variety": "US"
+    },
+    {
+      "base": "get along",
+      "variants": [
+        "get along",
+        "gets along",
+        "got along",
+        "gotten along",
+        "getting along"
+      ],
+      "definition": "To have a friendly relationship with someone.",
+      "definition_es": "Llevarse bien. Ej: 'Me llevo bien con mi compañera de apartamento.'",
+      "examples": [
+        "I get along with my roommate.",
+        "Do you get along with your boss?"
+      ],
+      "category": {
+        "primary": "relationships",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "get_along",
+      "variety": "US"
+    },
+    {
+      "base": "get over",
+      "variants": [
+        "get over",
+        "gets over",
+        "got over",
+        "gotten over",
+        "getting over"
+      ],
+      "definition": "To recover from an illness or a sad experience.",
+      "definition_es": "Superar, recuperarse. Ej: 'Tardó meses en superar la ruptura.'",
+      "examples": [
+        "It took her months to get over the breakup.",
+        "I'm getting over a cold."
+      ],
+      "category": {
+        "primary": "emotional",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "get_over",
+      "variety": "US"
+    },
+    {
+      "base": "show off",
+      "variants": [
+        "show off",
+        "shows off",
+        "showed off",
+        "showed off",
+        "showing off"
+      ],
+      "definition": "To try to impress people with your abilities or things.",
+      "definition_es": "Presumir, chicanear. Ej: 'Siempre está presumiendo de su carro nuevo.'",
+      "examples": [
+        "He's always showing off his new car.",
+        "Stop showing off!"
+      ],
+      "category": {
+        "primary": "social",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "show_off",
+      "variety": "US"
+    },
+    {
+      "base": "sell out",
+      "variants": [
+        "sell out",
+        "sells out",
+        "sold out",
+        "sold out",
+        "selling out"
+      ],
+      "definition": "To sell all of something, so there is none left.",
+      "definition_es": "Agotarse. Ej: 'Las boletas se agotaron en una hora.'",
+      "examples": [
+        "The tickets sold out in an hour.",
+        "The store sold out of milk."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "sell_out",
+      "variety": "US"
+    },
+    {
+      "base": "catch up",
+      "variants": [
+        "catch up",
+        "catches up",
+        "caught up",
+        "caught up",
+        "catching up"
+      ],
+      "definition": "To reach the same level as others; to talk with a friend about recent news.",
+      "definition_es": "Ponerse al día. Ej: 'Tomemos un café y nos ponemos al día.'",
+      "examples": [
+        "Let's get coffee and catch up.",
+        "I'll catch up with you later."
+      ],
+      "category": {
+        "primary": "social",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "catch_up",
+      "variety": "US"
+    },
+    {
+      "base": "cool down",
+      "variants": [
+        "cool down",
+        "cools down",
+        "cooled down",
+        "cooled down",
+        "cooling down"
+      ],
+      "definition": "To become less hot, or less angry.",
+      "definition_es": "Enfriarse; calmarse. Ej: 'Deja que se enfríe la sopa.'",
+      "examples": [
+        "Let the soup cool down.",
+        "Take a minute to cool down."
+      ],
+      "category": {
+        "primary": "emotional",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "cool_down",
+      "variety": "US"
+    },
+    {
+      "base": "clean out",
+      "variants": [
+        "clean out",
+        "cleans out",
+        "cleaned out",
+        "cleaned out",
+        "cleaning out"
+      ],
+      "definition": "To clean a space completely by removing things.",
+      "definition_es": "Desocupar y limpiar a fondo. Ej: 'Tengo que limpiar el garaje.'",
+      "examples": [
+        "I need to clean out the garage.",
+        "We cleaned out the fridge."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "clean_out",
+      "variety": "US"
+    },
+    {
+      "base": "heat up",
+      "variants": [
+        "heat up",
+        "heats up",
+        "heated up",
+        "heated up",
+        "heating up"
+      ],
+      "definition": "To make food or drink hot again.",
+      "definition_es": "Calentar (comida). Ej: 'Calienta las sobras en el microondas.'",
+      "examples": [
+        "Heat up the leftovers in the microwave.",
+        "The day is heating up."
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 4,
+      "token_key": "heat_up",
+      "variety": "US"
+    },
+    {
+      "base": "buckle up",
+      "variants": [
+        "buckle up",
+        "buckles up",
+        "buckled up",
+        "buckled up",
+        "buckling up"
+      ],
+      "definition": "To fasten your seat belt in a car or plane.",
+      "definition_es": "Abrocharse el cinturón. Ej: 'Abróchate el cinturón, ya nos vamos.'",
+      "examples": [
+        "Buckle up, we're leaving.",
+        "Always buckle up your kids."
+      ],
+      "category": {
+        "primary": "movement",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": true,
+      "transitivity": "both",
+      "frequency": 3,
+      "token_key": "buckle_up",
+      "variety": "US"
+    },
+    {
+      "base": "hang on",
+      "variants": [
+        "hang on",
+        "hangs on",
+        "hung on",
+        "hung on",
+        "hanging on"
+      ],
+      "definition": "To wait a moment; to hold something tightly.",
+      "definition_es": "Esperar un momento; agarrarse fuerte. Ej: 'Espera, ya casi estoy lista.'",
+      "examples": [
+        "Hang on, I'm almost ready.",
+        "Hang on tight!"
+      ],
+      "category": {
+        "primary": "daily_routine",
+        "secondary": []
+      },
+      "level": "A2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "hang_on",
+      "variety": "US"
     }
   ]
 }

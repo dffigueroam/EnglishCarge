@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-C1",
-    "total_words": 50,
+    "total_words": 150,
     "language": "English",
     "definitions": [
       "English",
@@ -11,7 +11,12 @@
     "description": "Curated C1 vocabulary focused on academic, formal, and analytical English. Entries prioritise high-transfer words that are useful in essays, presentations, literary discussion, and nuanced argumentation.",
     "last_updated": "2026-03-13",
     "selection_criteria": "Words selected for strong utility in upper-intermediate to advanced communication, especially when explaining, contrasting, qualifying, analysing, or evaluating ideas.",
-    "changelog": "v2.1 — Added 'register' field; expanded collocations to 6 per word; refined usage notes; improved common_error with contrastive examples; added 30 new entries (v_c1_021 to v_c1_050) covering high-utility C1 vocabulary across academic, analytical, political, and literary registers."
+    "changelog": "v2.1 — Added 'register' field; expanded collocations to 6 per word; refined usage notes; improved common_error with contrastive examples; added 30 new entries (v_c1_021 to v_c1_050) covering high-utility C1 vocabulary across academic, analytical, political, and literary registers.",
+    "us_additions": {
+      "date": "2026-12-22",
+      "count": 100,
+      "note": "Entradas marcadas con \"variety\": \"US\" — vocabulario frecuente en inglés americano. \"uk_equivalent\" indica la palabra británica cuando es distinta."
+    }
   },
   "taxonomy": {
     "pos_labels": {
@@ -1804,6 +1809,2525 @@
       ],
       "usage_note": "Functions as both adjective ('it is imperative that') and noun ('a moral imperative'). The adjective is usually followed by 'that' + subjunctive: 'it is imperative that action be taken'. The noun form is common in political and ethical discourse: 'moral imperative', 'strategic imperative'. Both forms signal urgency and non-negotiability.",
       "common_error": "Imperative implies necessity, not just strong preference. Compare: ✗ 'It is imperative that we choose a pleasant venue for the meeting.' ✓ 'It is imperative that all parties sign the agreement before the deadline or the process collapses.' Reserve it for genuine urgency with real consequences."
+    },
+    {
+      "id": "v_c1_051",
+      "word": "bipartisan",
+      "pos": "adjective",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Supported by or involving both major US political parties.",
+          "definition_es": "Con apoyo de los dos grandes partidos de EE. UU.; bipartidista."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The bill passed with bipartisan support."
+      ],
+      "examples_es": [
+        "El proyecto de ley se aprobó con apoyo de ambos partidos."
+      ],
+      "variety": "US",
+      "uk_equivalent": "cross-party"
+    },
+    {
+      "id": "v_c1_052",
+      "word": "filibuster",
+      "pos": "noun / verb",
+      "register": "formal",
+      "origin": "Spanish 'filibustero' (freebooter, pirate)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A long speech used in the US Senate to delay or block a vote; to use this tactic.",
+          "definition_es": "Obstruccionismo parlamentario mediante discursos largos en el Senado de EE. UU."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "Senators threatened to filibuster the nomination."
+      ],
+      "examples_es": [
+        "Los senadores amenazaron con bloquear la nominación con discursos dilatorios."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_053",
+      "word": "caucus",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A meeting of party members to choose candidates; also a group of legislators with shared interests.",
+          "definition_es": "Asamblea partidista para elegir candidatos; bancada con intereses comunes."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The Iowa caucuses open the primary season."
+      ],
+      "examples_es": [
+        "Las asambleas de Iowa abren la temporada de primarias."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_054",
+      "word": "constituency",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The voters or groups whose support a politician depends on.",
+          "definition_es": "Electorado, base de apoyo de un político."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "She remains popular with her core constituency."
+      ],
+      "examples_es": [
+        "Sigue siendo popular entre su electorado principal."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_055",
+      "word": "gubernatorial",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Latin 'gubernator' (governor, steersman)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Relating to a state governor.",
+          "definition_es": "Relativo al gobernador de un estado."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The gubernatorial race is very close."
+      ],
+      "examples_es": [
+        "La carrera por la gobernación está muy reñida."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_056",
+      "word": "lobbyist",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A person paid to influence lawmakers on behalf of a group.",
+          "definition_es": "Cabildero, miembro de un grupo de presión."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "Lobbyists spent millions on the campaign."
+      ],
+      "examples_es": [
+        "Los cabilderos gastaron millones en la campaña."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_057",
+      "word": "subpoena",
+      "pos": "noun / verb",
+      "register": "specialist",
+      "origin": "Latin 'sub poena' (under penalty)",
+      "meanings": [
+        {
+          "context": "specialist",
+          "definition_en": "A legal order to appear in court or provide documents; to issue such an order.",
+          "definition_es": "Citación judicial obligatoria; citar a declarar."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "law"
+      ],
+      "examples": [
+        "The committee subpoenaed the company's records."
+      ],
+      "examples_es": [
+        "El comité citó los registros de la empresa."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_058",
+      "word": "indictment",
+      "pos": "noun",
+      "register": "specialist",
+      "meanings": [
+        {
+          "context": "specialist",
+          "definition_en": "A formal accusation of a serious crime by a grand jury.",
+          "definition_es": "Acusación formal de un gran jurado."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "law"
+      ],
+      "examples": [
+        "The indictment lists twelve charges."
+      ],
+      "examples_es": [
+        "La acusación formal incluye doce cargos."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_059",
+      "word": "arraignment",
+      "pos": "noun",
+      "register": "specialist",
+      "meanings": [
+        {
+          "context": "specialist",
+          "definition_en": "A court hearing where a defendant is formally charged and asked to plead.",
+          "definition_es": "Comparecencia inicial en la que se leen los cargos."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "law"
+      ],
+      "examples": [
+        "His arraignment is scheduled for Monday."
+      ],
+      "examples_es": [
+        "Su comparecencia está programada para el lunes."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_060",
+      "word": "defendant",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The person accused or sued in a court case.",
+          "definition_es": "Acusado, demandado."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "law"
+      ],
+      "examples": [
+        "The defendant pleaded not guilty."
+      ],
+      "examples_es": [
+        "El acusado se declaró inocente."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_061",
+      "word": "litigation",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The process of taking legal action in court.",
+          "definition_es": "Litigio."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "law"
+      ],
+      "examples": [
+        "The case could be in litigation for years."
+      ],
+      "examples_es": [
+        "El caso podría estar en litigio durante años."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_062",
+      "word": "deposition",
+      "pos": "noun",
+      "register": "specialist",
+      "meanings": [
+        {
+          "context": "specialist",
+          "definition_en": "Sworn testimony given outside court and recorded for later use.",
+          "definition_es": "Declaración jurada fuera del tribunal."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "law"
+      ],
+      "examples": [
+        "The CEO gave a six-hour deposition."
+      ],
+      "examples_es": [
+        "El director general rindió una declaración de seis horas."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_063",
+      "word": "testimony",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A formal statement given as evidence, especially in court or before Congress.",
+          "definition_es": "Testimonio."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "law"
+      ],
+      "examples": [
+        "Her testimony before Congress made headlines."
+      ],
+      "examples_es": [
+        "Su testimonio ante el Congreso fue noticia."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_064",
+      "word": "statute",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A written law passed by a legislature.",
+          "definition_es": "Ley escrita, estatuto."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "law"
+      ],
+      "examples": [
+        "The statute of limitations has expired."
+      ],
+      "examples_es": [
+        "El plazo de prescripción ya venció."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_065",
+      "word": "amendment",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A change to a law; in the US, also one of the changes to the Constitution, such as the First Amendment.",
+          "definition_es": "Enmienda."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "law"
+      ],
+      "examples": [
+        "Free speech is protected by the First Amendment."
+      ],
+      "examples_es": [
+        "La libertad de expresión está protegida por la Primera Enmienda."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_066",
+      "word": "appropriation",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Money officially set aside by Congress for a specific purpose.",
+          "definition_es": "Asignación presupuestal."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The appropriations bill funds the military."
+      ],
+      "examples_es": [
+        "La ley de asignaciones financia a las fuerzas militares."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_067",
+      "word": "earmark",
+      "pos": "noun / verb",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Money set aside for a specific project, often in a politician's district; to set it aside.",
+          "definition_es": "Partida destinada a un fin específico; destinar."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The funds were earmarked for schools."
+      ],
+      "examples_es": [
+        "Los fondos se destinaron a colegios."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_068",
+      "word": "entitlement",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A government benefit people have a legal right to, such as Social Security; also a feeling that you deserve special treatment.",
+          "definition_es": "Prestación social a la que se tiene derecho; sensación de merecerlo todo."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "Entitlement programs make up most of the budget."
+      ],
+      "examples_es": [
+        "Los programas de prestaciones son la mayor parte del presupuesto."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_069",
+      "word": "deficit",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The amount by which spending is greater than income.",
+          "definition_es": "Déficit."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "economics"
+      ],
+      "examples": [
+        "The federal deficit grew last year."
+      ],
+      "examples_es": [
+        "El déficit federal creció el año pasado."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_070",
+      "word": "stimulus",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Government spending designed to boost the economy.",
+          "definition_es": "Estímulo económico."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "economics"
+      ],
+      "examples": [
+        "Families received stimulus checks."
+      ],
+      "examples_es": [
+        "Las familias recibieron cheques de estímulo."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_071",
+      "word": "recession",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A period when the economy shrinks and unemployment rises.",
+          "definition_es": "Recesión."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "economics"
+      ],
+      "examples": [
+        "Economists fear a recession next year."
+      ],
+      "examples_es": [
+        "Los economistas temen una recesión el próximo año."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_072",
+      "word": "fiscal",
+      "pos": "adjective",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Relating to government money, taxes and spending.",
+          "definition_es": "Fiscal."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "economics"
+      ],
+      "examples": [
+        "The fiscal year starts on October 1."
+      ],
+      "examples_es": [
+        "El año fiscal empieza el 1 de octubre."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_073",
+      "word": "tariff",
+      "pos": "noun",
+      "register": "formal",
+      "origin": "Italian 'tariffa', from Arabic 'taʿrīf' (notification)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A tax on imported goods.",
+          "definition_es": "Arancel."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "economics"
+      ],
+      "examples": [
+        "New tariffs raised the price of steel."
+      ],
+      "examples_es": [
+        "Los nuevos aranceles subieron el precio del acero."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_074",
+      "word": "subsidy",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Money given by the government to reduce the cost of something.",
+          "definition_es": "Subsidio."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "economics"
+      ],
+      "examples": [
+        "Farm subsidies are a hot topic."
+      ],
+      "examples_es": [
+        "Los subsidios agrícolas son un tema candente."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_075",
+      "word": "antitrust",
+      "pos": "adjective",
+      "register": "specialist",
+      "meanings": [
+        {
+          "context": "specialist",
+          "definition_en": "Relating to laws that prevent companies from controlling a market unfairly.",
+          "definition_es": "Antimonopolio."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "law"
+      ],
+      "examples": [
+        "Regulators filed an antitrust lawsuit against the tech giant."
+      ],
+      "examples_es": [
+        "Los reguladores presentaron una demanda antimonopolio contra el gigante tecnológico."
+      ],
+      "variety": "US",
+      "uk_equivalent": "competition (law)"
+    },
+    {
+      "id": "v_c1_076",
+      "word": "deregulation",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The removal of government rules from an industry.",
+          "definition_es": "Desregulación."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "economics"
+      ],
+      "examples": [
+        "Airline deregulation lowered ticket prices."
+      ],
+      "examples_es": [
+        "La desregulación de las aerolíneas bajó los precios de los tiquetes."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_077",
+      "word": "partisan",
+      "pos": "adjective",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Strongly supporting one party and refusing to compromise.",
+          "definition_es": "Partidista."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The debate became bitterly partisan."
+      ],
+      "examples_es": [
+        "El debate se volvió amargamente partidista."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_078",
+      "word": "polarize",
+      "pos": "verb",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To divide people into two strongly opposed groups (American spelling of 'polarise').",
+          "definition_es": "Polarizar."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The issue has polarized the country."
+      ],
+      "examples_es": [
+        "El tema ha polarizado al país."
+      ],
+      "variety": "US",
+      "uk_equivalent": "polarise"
+    },
+    {
+      "id": "v_c1_079",
+      "word": "watershed",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "An event that marks a major turning point.",
+          "definition_es": "Punto de inflexión, hito decisivo."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "history"
+      ],
+      "examples": [
+        "The ruling was a watershed moment for civil rights."
+      ],
+      "examples_es": [
+        "El fallo fue un punto de inflexión para los derechos civiles."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_080",
+      "word": "bellwether",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Something that shows the direction of a trend; in US politics, a state that usually votes for the winner.",
+          "definition_es": "Indicador de tendencia; estado que anticipa el resultado electoral."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "Ohio was long seen as a bellwether state."
+      ],
+      "examples_es": [
+        "Ohio fue visto por mucho tiempo como un estado que anticipaba al ganador."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_081",
+      "word": "gridlock",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A situation where no progress is possible, especially in Congress; also a traffic jam.",
+          "definition_es": "Parálisis, bloqueo; trancón total."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "Partisan gridlock stalled the reform."
+      ],
+      "examples_es": [
+        "La parálisis partidista frenó la reforma."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_082",
+      "word": "stalemate",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A situation in which neither side can win or make progress.",
+          "definition_es": "Punto muerto, estancamiento."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "Talks ended in a stalemate."
+      ],
+      "examples_es": [
+        "Las negociaciones terminaron en un punto muerto."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_083",
+      "word": "bandwagon",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A popular trend that many people join ('jump on the bandwagon').",
+          "definition_es": "Moda o tendencia a la que muchos se suben."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "society"
+      ],
+      "examples": [
+        "Every company jumped on the AI bandwagon."
+      ],
+      "examples_es": [
+        "Todas las empresas se subieron al tren de la IA."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_084",
+      "word": "spin",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A biased way of presenting information to make it look favorable.",
+          "definition_es": "Manipulación interesada de la información."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "media"
+      ],
+      "examples": [
+        "The press office put a positive spin on the numbers."
+      ],
+      "examples_es": [
+        "La oficina de prensa le dio un giro positivo a las cifras."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_085",
+      "word": "soundbite",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A short, memorable phrase from a speech, used in the news.",
+          "definition_es": "Frase corta y llamativa para los medios."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "media"
+      ],
+      "examples": [
+        "He speaks in soundbites, not policies."
+      ],
+      "examples_es": [
+        "Habla con frases efectistas, no con propuestas."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_086",
+      "word": "punditry",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The opinions of media experts, often seen as superficial.",
+          "definition_es": "El comentario de los analistas de medios."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "media"
+      ],
+      "examples": [
+        "Cable-news punditry rarely changes minds."
+      ],
+      "examples_es": [
+        "Los comentarios de los analistas en televisión rara vez cambian opiniones."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_087",
+      "word": "bombshell",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A piece of news that is very surprising and shocking.",
+          "definition_es": "Noticia bomba."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "media"
+      ],
+      "examples": [
+        "The report was a political bombshell."
+      ],
+      "examples_es": [
+        "El informe fue una bomba política."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_088",
+      "word": "whistleblower",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A person who reveals wrongdoing inside an organization.",
+          "definition_es": "Denunciante, informante."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "society"
+      ],
+      "examples": [
+        "The whistleblower was protected by federal law."
+      ],
+      "examples_es": [
+        "La denunciante estaba protegida por la ley federal."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_089",
+      "word": "scrutiny",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Close, critical examination.",
+          "definition_es": "Escrutinio, examen minucioso."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "society"
+      ],
+      "examples": [
+        "The deal is under intense scrutiny."
+      ],
+      "examples_es": [
+        "El acuerdo está bajo un escrutinio intenso."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_090",
+      "word": "accountability",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The fact of being responsible for your actions and having to explain them.",
+          "definition_es": "Rendición de cuentas, responsabilidad."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "society"
+      ],
+      "examples": [
+        "Voters demand accountability from officials."
+      ],
+      "examples_es": [
+        "Los votantes exigen rendición de cuentas a los funcionarios."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_091",
+      "word": "oversight",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Official supervision; also a mistake caused by not noticing something.",
+          "definition_es": "Supervisión, control; descuido."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "Congress has oversight of federal agencies."
+      ],
+      "examples_es": [
+        "El Congreso supervisa a las agencias federales."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_092",
+      "word": "mandate",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The authority given to a government by voters; also an official order.",
+          "definition_es": "Mandato."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The president claimed a mandate for change."
+      ],
+      "examples_es": [
+        "El presidente reclamó un mandato para el cambio."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_093",
+      "word": "veto",
+      "pos": "noun / verb",
+      "register": "formal",
+      "origin": "Latin 'veto' (I forbid)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The power to reject a law; to reject it.",
+          "definition_es": "Veto; vetar."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The governor vetoed the bill."
+      ],
+      "examples_es": [
+        "El gobernador vetó el proyecto de ley."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_094",
+      "word": "impeachment",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The formal process of charging a high official with misconduct.",
+          "definition_es": "Juicio político, acusación constitucional."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The House voted for impeachment."
+      ],
+      "examples_es": [
+        "La Cámara votó a favor del juicio político."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_095",
+      "word": "quorum",
+      "pos": "noun",
+      "register": "formal",
+      "origin": "Latin 'quorum' (of whom)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The minimum number of members needed for a meeting to make decisions.",
+          "definition_es": "Quórum."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The vote was delayed for lack of a quorum."
+      ],
+      "examples_es": [
+        "La votación se aplazó por falta de quórum."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_096",
+      "word": "referendum",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A vote by the public on a single question.",
+          "definition_es": "Referendo."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "Voters approved the measure in a referendum."
+      ],
+      "examples_es": [
+        "Los votantes aprobaron la medida en un referendo."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_097",
+      "word": "electorate",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "All the people who can vote.",
+          "definition_es": "Electorado."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The electorate is deeply divided."
+      ],
+      "examples_es": [
+        "El electorado está profundamente dividido."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_098",
+      "word": "demographic",
+      "pos": "noun / adjective",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A group of people with similar characteristics; relating to the population.",
+          "definition_es": "Grupo demográfico; demográfico."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "society"
+      ],
+      "examples": [
+        "Young voters are a key demographic."
+      ],
+      "examples_es": [
+        "Los votantes jóvenes son un grupo demográfico clave."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_099",
+      "word": "gentrification",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The process of wealthier people moving into a poorer area, raising prices.",
+          "definition_es": "Gentrificación, aburguesamiento de un barrio."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "society"
+      ],
+      "examples": [
+        "Gentrification has pushed out longtime residents."
+      ],
+      "examples_es": [
+        "La gentrificación ha desplazado a residentes de toda la vida."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_100",
+      "word": "redlining",
+      "pos": "noun",
+      "register": "specialist",
+      "meanings": [
+        {
+          "context": "specialist",
+          "definition_en": "The historical US practice of denying loans to people in certain, usually minority, neighborhoods.",
+          "definition_es": "Práctica discriminatoria de negar créditos en ciertos barrios, en EE. UU."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "society"
+      ],
+      "examples": [
+        "Redlining still shapes American cities."
+      ],
+      "examples_es": [
+        "La discriminación en créditos por barrio todavía marca las ciudades americanas."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_101",
+      "word": "segregation",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The forced separation of racial groups.",
+          "definition_es": "Segregación."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "history"
+      ],
+      "examples": [
+        "The Supreme Court struck down school segregation in 1954."
+      ],
+      "examples_es": [
+        "La Corte Suprema anuló la segregación escolar en 1954."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_102",
+      "word": "monetize",
+      "pos": "verb",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "To earn money from something.",
+          "definition_es": "Monetizar."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "The app struggled to monetize its users."
+      ],
+      "examples_es": [
+        "A la app le costó monetizar a sus usuarios."
+      ],
+      "variety": "US",
+      "uk_equivalent": "monetise"
+    },
+    {
+      "id": "v_c1_103",
+      "word": "incentivize",
+      "pos": "verb",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "To encourage someone to do something by offering a reward.",
+          "definition_es": "Incentivar."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "The plan incentivizes companies to hire locally."
+      ],
+      "examples_es": [
+        "El plan incentiva a las empresas a contratar personal local."
+      ],
+      "variety": "US",
+      "uk_equivalent": "incentivise"
+    },
+    {
+      "id": "v_c1_104",
+      "word": "prioritize",
+      "pos": "verb",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "To decide which things are most important and do them first.",
+          "definition_es": "Priorizar."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "We need to prioritize customer safety."
+      ],
+      "examples_es": [
+        "Tenemos que priorizar la seguridad de los clientes."
+      ],
+      "variety": "US",
+      "uk_equivalent": "prioritise"
+    },
+    {
+      "id": "v_c1_105",
+      "word": "optimize",
+      "pos": "verb",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "To make something as effective as possible.",
+          "definition_es": "Optimizar."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "We optimized the website for mobile."
+      ],
+      "examples_es": [
+        "Optimizamos el sitio web para celulares."
+      ],
+      "variety": "US",
+      "uk_equivalent": "optimise"
+    },
+    {
+      "id": "v_c1_106",
+      "word": "synergy",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "The extra benefit of working together, greater than working separately.",
+          "definition_es": "Sinergia."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "The merger promised synergies that never appeared."
+      ],
+      "examples_es": [
+        "La fusión prometía sinergias que nunca aparecieron."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_107",
+      "word": "headwinds",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "Difficulties that slow progress.",
+          "definition_es": "Vientos en contra, obstáculos."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "The industry faces strong headwinds."
+      ],
+      "examples_es": [
+        "El sector enfrenta fuertes vientos en contra."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_108",
+      "word": "tailwind",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A situation or force that helps progress.",
+          "definition_es": "Viento a favor, impulso."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "Low interest rates were a tailwind for housing."
+      ],
+      "examples_es": [
+        "Las tasas bajas fueron un viento a favor para la vivienda."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_109",
+      "word": "pivot",
+      "pos": "verb / noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "To change strategy or direction; such a change.",
+          "definition_es": "Cambiar de estrategia; giro estratégico."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "The startup pivoted to selling software."
+      ],
+      "examples_es": [
+        "La startup cambió de estrategia y pasó a vender software."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_110",
+      "word": "runway",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "The time a startup can operate before it runs out of money.",
+          "definition_es": "Tiempo que le queda a una startup antes de quedarse sin dinero."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "We have eighteen months of runway."
+      ],
+      "examples_es": [
+        "Tenemos plata para dieciocho meses."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_111",
+      "word": "valuation",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "An estimate of how much a company or asset is worth.",
+          "definition_es": "Valoración."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "The startup reached a billion-dollar valuation."
+      ],
+      "examples_es": [
+        "La startup alcanzó una valoración de mil millones de dólares."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_112",
+      "word": "dissertation",
+      "pos": "noun",
+      "register": "academic",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "A long piece of academic writing, especially for a doctorate.",
+          "definition_es": "Tesis doctoral."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "education"
+      ],
+      "examples": [
+        "She is finishing her dissertation."
+      ],
+      "examples_es": [
+        "Ella está terminando su tesis doctoral."
+      ],
+      "variety": "US",
+      "uk_equivalent": "thesis"
+    },
+    {
+      "id": "v_c1_113",
+      "word": "tenure",
+      "pos": "noun",
+      "register": "academic",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "A permanent university teaching position; also the time someone holds a job.",
+          "definition_es": "Plaza permanente de profesor; período en el cargo."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "education"
+      ],
+      "examples": [
+        "He finally got tenure at Yale."
+      ],
+      "examples_es": [
+        "Finalmente obtuvo plaza permanente en Yale."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_114",
+      "word": "adjunct",
+      "pos": "noun / adjective",
+      "register": "academic",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "A part-time, non-permanent university teacher.",
+          "definition_es": "Profesor de cátedra, no de planta."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "education"
+      ],
+      "examples": [
+        "Adjuncts teach many college courses."
+      ],
+      "examples_es": [
+        "Los profesores de cátedra dictan muchos cursos universitarios."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_115",
+      "word": "alumni",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "origin": "Latin 'alumnus' (pupil, foster child)",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "Former students of a school or university (singular: alumnus or alumna).",
+          "definition_es": "Exalumnos, egresados."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "education"
+      ],
+      "examples": [
+        "The alumni raised money for a new library."
+      ],
+      "examples_es": [
+        "Los egresados recaudaron dinero para una nueva biblioteca."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_116",
+      "word": "rubric",
+      "pos": "noun",
+      "register": "academic",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "A set of criteria used to grade students' work.",
+          "definition_es": "Rúbrica de evaluación."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "education"
+      ],
+      "examples": [
+        "The rubric explains how essays are graded."
+      ],
+      "examples_es": [
+        "La rúbrica explica cómo se califican los ensayos."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_117",
+      "word": "syllabus",
+      "pos": "noun",
+      "register": "academic",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "A document outlining a course's topics, readings and requirements.",
+          "definition_es": "Programa del curso."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "education"
+      ],
+      "examples": [
+        "Read the syllabus before the first class."
+      ],
+      "examples_es": [
+        "Lean el programa antes de la primera clase."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_118",
+      "word": "hubris",
+      "pos": "noun",
+      "register": "formal",
+      "origin": "Greek 'hubris' (insolence, excessive pride)",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Excessive pride or self-confidence that leads to failure.",
+          "definition_es": "Arrogancia desmedida."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "character"
+      ],
+      "examples": [
+        "The company's hubris led to its collapse."
+      ],
+      "examples_es": [
+        "La arrogancia de la empresa la llevó al colapso."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_119",
+      "word": "chutzpah",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "origin": "Yiddish 'khutspe', from Hebrew (insolence)",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "Bold confidence or nerve, sometimes rude (from Yiddish, common in American English).",
+          "definition_es": "Descaro, audacia (del yidis, común en EE. UU.)."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "character"
+      ],
+      "examples": [
+        "It took chutzpah to ask for a raise on day one."
+      ],
+      "examples_es": [
+        "Hacía falta descaro para pedir aumento el primer día."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_120",
+      "word": "pushover",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A person who is easily persuaded or defeated.",
+          "definition_es": "Persona fácil de convencer o dominar."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "character"
+      ],
+      "examples": [
+        "Don't be a pushover in negotiations."
+      ],
+      "examples_es": [
+        "No te dejes dominar en las negociaciones."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_121",
+      "word": "grit",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "Courage and determination to keep going despite difficulties.",
+          "definition_es": "Determinación, coraje, garra."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "character"
+      ],
+      "examples": [
+        "Success takes talent and grit."
+      ],
+      "examples_es": [
+        "El éxito exige talento y garra."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_122",
+      "word": "resilience",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The ability to recover quickly from difficulties.",
+          "definition_es": "Resiliencia."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "character"
+      ],
+      "examples": [
+        "The town showed remarkable resilience after the hurricane."
+      ],
+      "examples_es": [
+        "El pueblo mostró una resiliencia notable después del huracán."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_123",
+      "word": "due diligence",
+      "pos": "noun",
+      "register": "specialist",
+      "meanings": [
+        {
+          "context": "specialist",
+          "definition_en": "Careful investigation before signing a deal or making a decision.",
+          "definition_es": "Debida diligencia, revisión previa."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "The buyers did their due diligence."
+      ],
+      "examples_es": [
+        "Los compradores hicieron la revisión previa."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_124",
+      "word": "liability",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Legal responsibility for something; also a person or thing that causes problems.",
+          "definition_es": "Responsabilidad legal; lastre."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "law"
+      ],
+      "examples": [
+        "The company denied liability for the accident."
+      ],
+      "examples_es": [
+        "La empresa negó su responsabilidad en el accidente."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_125",
+      "word": "fiduciary",
+      "pos": "adjective / noun",
+      "register": "specialist",
+      "meanings": [
+        {
+          "context": "specialist",
+          "definition_en": "Relating to someone legally trusted to manage money for another person.",
+          "definition_es": "Fiduciario."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "law"
+      ],
+      "examples": [
+        "Advisers have a fiduciary duty to their clients."
+      ],
+      "examples_es": [
+        "Los asesores tienen un deber fiduciario con sus clientes."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_126",
+      "word": "equity",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Ownership in a company; also fairness and justice.",
+          "definition_es": "Participación accionaria; equidad."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "Employees receive equity in the startup."
+      ],
+      "examples_es": [
+        "Los empleados reciben acciones de la startup."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_127",
+      "word": "dividend",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A part of a company's profit paid to shareholders.",
+          "definition_es": "Dividendo."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "The company raised its dividend."
+      ],
+      "examples_es": [
+        "La empresa aumentó su dividendo."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_128",
+      "word": "shareholder",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A person who owns shares in a company.",
+          "definition_es": "Accionista."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "Shareholders rejected the proposal."
+      ],
+      "examples_es": [
+        "Los accionistas rechazaron la propuesta."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_129",
+      "word": "bankruptcy",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The legal state of being unable to pay debts.",
+          "definition_es": "Quiebra, bancarrota."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "The airline filed for bankruptcy."
+      ],
+      "examples_es": [
+        "La aerolínea se declaró en quiebra."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_130",
+      "word": "bailout",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Financial help given to rescue a company or country.",
+          "definition_es": "Rescate financiero."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "economics"
+      ],
+      "examples": [
+        "The bank bailout cost billions."
+      ],
+      "examples_es": [
+        "El rescate de los bancos costó miles de millones."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_131",
+      "word": "outlier",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Something very different from the rest of a group.",
+          "definition_es": "Caso atípico, valor atípico."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "analysis"
+      ],
+      "examples": [
+        "That result is an outlier."
+      ],
+      "examples_es": [
+        "Ese resultado es un caso atípico."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_132",
+      "word": "metric",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A standard of measurement, especially in business.",
+          "definition_es": "Métrica, indicador."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "analysis"
+      ],
+      "examples": [
+        "Engagement is our key metric."
+      ],
+      "examples_es": [
+        "La interacción es nuestro indicador clave."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_133",
+      "word": "crowdfunding",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "Raising money from many people, usually online.",
+          "definition_es": "Financiación colectiva."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "The film was financed through crowdfunding."
+      ],
+      "examples_es": [
+        "La película se financió con financiación colectiva."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_134",
+      "word": "upskill",
+      "pos": "verb",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "To learn new skills, especially for work.",
+          "definition_es": "Actualizar o mejorar las habilidades laborales."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "The company is upskilling its workforce in AI."
+      ],
+      "examples_es": [
+        "La empresa está capacitando a su personal en IA."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_135",
+      "word": "gig",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A short-term job; 'the gig economy' is work based on such jobs.",
+          "definition_es": "Trabajo temporal o por encargo."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "work"
+      ],
+      "examples": [
+        "He drives for a delivery app as a side gig."
+      ],
+      "examples_es": [
+        "Maneja para una app de domicilios como trabajo extra."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_136",
+      "word": "sabbatical",
+      "pos": "noun",
+      "register": "academic",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "A period of paid leave for study or travel.",
+          "definition_es": "Año sabático."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "work"
+      ],
+      "examples": [
+        "She is on sabbatical this year."
+      ],
+      "examples_es": [
+        "Está en año sabático este año."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_137",
+      "word": "telecommute",
+      "pos": "verb",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "To work from home using the internet.",
+          "definition_es": "Teletrabajar."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "work"
+      ],
+      "examples": [
+        "Half the staff telecommutes."
+      ],
+      "examples_es": [
+        "La mitad del personal teletrabaja."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_138",
+      "word": "watchdog",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A person or organization that monitors others to prevent wrongdoing.",
+          "definition_es": "Organismo de control, vigilante."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "society"
+      ],
+      "examples": [
+        "A consumer watchdog criticized the bank."
+      ],
+      "examples_es": [
+        "Un organismo de defensa del consumidor criticó al banco."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_139",
+      "word": "crackdown",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "Strong official action against an illegal or unwanted activity.",
+          "definition_es": "Ofensiva, mano dura."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "There's a crackdown on drunk driving."
+      ],
+      "examples_es": [
+        "Hay una ofensiva contra los conductores borrachos."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_140",
+      "word": "backlash",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A strong negative reaction by many people.",
+          "definition_es": "Reacción negativa, rechazo masivo."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "society"
+      ],
+      "examples": [
+        "The ad caused a huge backlash online."
+      ],
+      "examples_es": [
+        "El comercial generó un enorme rechazo en internet."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_141",
+      "word": "groundbreaking",
+      "pos": "adjective",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "Very new and important; never done before.",
+          "definition_es": "Innovador, pionero."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "innovation"
+      ],
+      "examples": [
+        "It was a groundbreaking study."
+      ],
+      "examples_es": [
+        "Fue un estudio pionero."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_142",
+      "word": "cutting-edge",
+      "pos": "adjective",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "The newest and most advanced.",
+          "definition_es": "De vanguardia."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "innovation"
+      ],
+      "examples": [
+        "The lab uses cutting-edge technology."
+      ],
+      "examples_es": [
+        "El laboratorio usa tecnología de vanguardia."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_143",
+      "word": "groundswell",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A sudden rise of public feeling or support.",
+          "definition_es": "Oleada de apoyo popular."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "There was a groundswell of support for the reform."
+      ],
+      "examples_es": [
+        "Hubo una oleada de apoyo a la reforma."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_144",
+      "word": "flashpoint",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A place or issue likely to cause sudden conflict.",
+          "definition_es": "Foco de tensión, detonante."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "society"
+      ],
+      "examples": [
+        "The border became a flashpoint."
+      ],
+      "examples_es": [
+        "La frontera se convirtió en un foco de tensión."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_145",
+      "word": "blowback",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "Unintended negative consequences of an action.",
+          "definition_es": "Efecto rebote, consecuencias adversas imprevistas."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The policy caused unexpected blowback."
+      ],
+      "examples_es": [
+        "La política tuvo un efecto rebote inesperado."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_146",
+      "word": "frontrunner",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "The person most likely to win a competition or election.",
+          "definition_es": "Favorito, puntero."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "She is the frontrunner for the nomination."
+      ],
+      "examples_es": [
+        "Ella es la favorita para la nominación."
+      ],
+      "variety": "US",
+      "uk_equivalent": "front-runner"
+    },
+    {
+      "id": "v_c1_147",
+      "word": "underdog",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A person or team that is expected to lose.",
+          "definition_es": "El que tiene menos opciones de ganar."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "society"
+      ],
+      "examples": [
+        "Americans love an underdog."
+      ],
+      "examples_es": [
+        "A los estadounidenses les encanta apoyar al que menos opciones tiene."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_148",
+      "word": "kingmaker",
+      "pos": "noun",
+      "register": "neutral-formal",
+      "meanings": [
+        {
+          "context": "neutral-formal",
+          "definition_en": "A person with the power to decide who gets a position.",
+          "definition_es": "Persona que decide quién llega al poder."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "politics"
+      ],
+      "examples": [
+        "The governor acted as kingmaker in the primary."
+      ],
+      "examples_es": [
+        "El gobernador fue quien definió la primaria."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_149",
+      "word": "linchpin",
+      "pos": "noun",
+      "register": "formal",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "The most important part of a complex system.",
+          "definition_es": "Pieza clave, eje."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "analysis"
+      ],
+      "examples": [
+        "Trust is the linchpin of the alliance."
+      ],
+      "examples_es": [
+        "La confianza es la pieza clave de la alianza."
+      ],
+      "variety": "US"
+    },
+    {
+      "id": "v_c1_150",
+      "word": "juggernaut",
+      "pos": "noun",
+      "register": "formal",
+      "origin": "Hindi 'Jagannāth', a form of the god Vishnu carried on a huge chariot",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A huge, powerful force or organization that is hard to stop.",
+          "definition_es": "Fuerza arrolladora, gigante imparable."
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "business"
+      ],
+      "examples": [
+        "The company became a retail juggernaut."
+      ],
+      "examples_es": [
+        "La empresa se convirtió en un gigante imparable del comercio."
+      ],
+      "variety": "US"
     }
   ]
 }

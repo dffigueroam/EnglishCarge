@@ -8,7 +8,8 @@
     "validar-roadmap": "node Contents/Planning/validate-roadmap.js",
     "probar-detector": "node tests/spanish-speaker-check.test.js",
     "normalizar-phrasal": "node scripts/normalize-phrasal-data.js",
-    "validar-phrasal": "node scripts/validate-phrasal-data.js"
+    "validar-phrasal": "node scripts/validate-phrasal-data.js",
+    "validar-vocabulario": "node scripts/validate-vocabulary-data.js"
   },
   "devDependencies": {
     "http-server": "^14.1.1"

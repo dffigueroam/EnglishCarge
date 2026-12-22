@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "B1",
-    "total_words": 47,
+    "total_words": 143,
     "language": "English",
     "definitions": [
       "English",
@@ -16,6 +16,11 @@
       "Adverb": 4,
       "Conjunction": 1,
       "Preposition": 1
+    },
+    "us_additions": {
+      "date": "2026-12-22",
+      "count": 96,
+      "note": "Entradas marcadas con \"variety\": \"US\" — vocabulario frecuente en inglés americano. \"uk_equivalent\" indica la palabra británica cuando es distinta."
     }
   },
   "vocabulary": [
@@ -744,6 +749,1283 @@
           "definition_es": "Como resultado o efecto de algo mencionado anteriormente. Ejemplo: 'Él no estudió; en consecuencia, reprobó el examen.'"
         }
       ]
+    },
+    {
+      "word": "commute",
+      "pos": "Noun / Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The trip between home and work every day; to make that trip. Example: 'My commute takes forty minutes.'",
+          "definition_es": "El trayecto diario entre la casa y el trabajo; hacer ese recorrido. Ejemplo: 'Me demoro cuarenta minutos en llegar al trabajo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "paycheck",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The money you receive from your job, usually every two weeks in the US. Example: 'I get my paycheck on Friday.'",
+          "definition_es": "El pago del sueldo, la quincena. Ejemplo: 'Me pagan el viernes.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "wage packet, pay slip"
+    },
+    {
+      "word": "resume",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A document that lists your education and work experience (also written 'résumé'). Example: 'Send your resume to the HR department.'",
+          "definition_es": "Hoja de vida. Ejemplo: 'Envía tu hoja de vida al departamento de recursos humanos.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "CV"
+    },
+    {
+      "word": "internship",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A short period of work to get experience, often for students. Example: 'She has a summer internship at a law firm.'",
+          "definition_es": "Práctica, pasantía. Ejemplo: 'Ella hace una pasantía de verano en una firma de abogados.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "landlord",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person who owns a house or apartment and rents it to others. Example: 'Call the landlord if the heater breaks.'",
+          "definition_es": "Arrendador, dueño del inmueble. Ejemplo: 'Llama al arrendador si se daña la calefacción.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "lease",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A legal agreement to rent a place for a period of time. Example: 'We signed a one-year lease.'",
+          "definition_es": "Contrato de arrendamiento. Ejemplo: 'Firmamos un contrato de arriendo por un año.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "deposit",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money you pay first, which you may get back later. Example: \"The deposit is one month's rent.\"",
+          "definition_es": "Depósito. Ejemplo: 'El depósito es de un mes de arriendo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "utilities",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Services like electricity, water and gas for a home. Example: 'Are utilities included in the rent?'",
+          "definition_es": "Servicios públicos. Ejemplo: '¿Los servicios están incluidos en el arriendo?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "insurance",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An arrangement where you pay a company and it pays you if something bad happens. Example: 'Do you have health insurance?'",
+          "definition_es": "Seguro. Ejemplo: '¿Tienes seguro médico?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "appointment",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A fixed time to meet someone, like a doctor. Example: \"I have a doctor's appointment at three.\"",
+          "definition_es": "Cita. Ejemplo: 'Tengo cita con el médico a las tres.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "checkup",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A general medical exam to see if you are healthy. Example: \"It's time for your annual checkup.\"",
+          "definition_es": "Chequeo médico. Ejemplo: 'Ya te toca el chequeo anual.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "ambulance",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A vehicle that takes sick or hurt people to the hospital. Example: 'Call an ambulance!'",
+          "definition_es": "Ambulancia. Ejemplo: '¡Llamen una ambulancia!'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "realtor",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person whose job is to sell or rent houses. Example: 'Our realtor found us a great house.'",
+          "definition_es": "Agente inmobiliario. Ejemplo: 'Nuestro agente inmobiliario nos encontró una casa excelente.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "estate agent"
+    },
+    {
+      "word": "condo",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An apartment that you own in a building with other owners (short for 'condominium'). Example: 'They bought a condo in Miami.'",
+          "definition_es": "Apartamento propio en un conjunto. Ejemplo: 'Compraron un apartamento en Miami.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "flat"
+    },
+    {
+      "word": "suburb",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An area of houses outside the center of a city. Example: 'Many families live in the suburbs.'",
+          "definition_es": "Barrio residencial en las afueras. Ejemplo: 'Muchas familias viven en las afueras.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "traffic",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The cars and other vehicles on a road. Example: 'Traffic is terrible this morning.'",
+          "definition_es": "Tráfico, trancón. Ejemplo: 'El trancón está terrible esta mañana.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "intersection",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A place where two or more roads cross. Example: 'Turn right at the next intersection.'",
+          "definition_es": "Intersección, cruce. Ejemplo: 'Voltea a la derecha en el siguiente cruce.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "junction"
+    },
+    {
+      "word": "crosswalk",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Marked lines where people can cross the street. Example: 'Always cross at the crosswalk.'",
+          "definition_es": "Paso de cebra, paso peatonal. Ejemplo: 'Cruza siempre por el paso peatonal.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "zebra crossing"
+    },
+    {
+      "word": "stoplight",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A traffic light. Example: 'Turn left at the second stoplight.'",
+          "definition_es": "Semáforo. Ejemplo: 'Voltea a la izquierda en el segundo semáforo.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "traffic lights"
+    },
+    {
+      "word": "license",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An official document that allows you to do something, like drive. Example: \"You need a driver's license to rent a car.\"",
+          "definition_es": "Licencia, pase. Ejemplo: 'Necesitas pase para alquilar un carro.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "licence"
+    },
+    {
+      "word": "carpool",
+      "pos": "Noun / Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An arrangement where people share a car to go to work or school. Example: 'We carpool to save gas.'",
+          "definition_es": "Compartir el carro para ir al trabajo o al colegio. Ejemplo: 'Compartimos el carro para ahorrar gasolina.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "coworker",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person you work with. Example: 'My coworkers are very friendly.'",
+          "definition_es": "Compañero de trabajo. Ejemplo: 'Mis compañeros de trabajo son muy amables.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "colleague"
+    },
+    {
+      "word": "boss",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The person in charge of you at work. Example: 'My boss gave me the day off.'",
+          "definition_es": "Jefe. Ejemplo: 'Mi jefe me dio el día libre.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "manager",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person who controls a business or a team. Example: \"I'd like to speak to the manager.\"",
+          "definition_es": "Gerente, encargado. Ejemplo: 'Quisiera hablar con el gerente.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "deadline",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The time or day by which something must be done. Example: 'The deadline is Friday at noon.'",
+          "definition_es": "Fecha límite. Ejemplo: 'La fecha límite es el viernes al mediodía.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "paperwork",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Forms and documents you must complete. Example: \"There's a lot of paperwork to rent an apartment.\"",
+          "definition_es": "Papeleo, trámites. Ejemplo: 'Hay mucho papeleo para arrendar un apartamento.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "overtime",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Extra hours of work beyond your normal hours. Example: 'He worked overtime all week.'",
+          "definition_es": "Horas extra. Ejemplo: 'Trabajó horas extra toda la semana.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "shift",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A period of work, like the morning or night shift. Example: 'She works the night shift.'",
+          "definition_es": "Turno. Ejemplo: 'Ella trabaja en el turno de la noche.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "budget",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A plan for how to spend money. Example: 'We need to stay on budget.'",
+          "definition_es": "Presupuesto. Ejemplo: 'Tenemos que mantenernos dentro del presupuesto.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "tax",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money you must pay to the government. In the US, sales tax is added at the register. Example: \"The price doesn't include tax.\"",
+          "definition_es": "Impuesto; en EE. UU. el impuesto se suma al pagar en la caja. Ejemplo: 'El precio no incluye impuestos.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "loan",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money that you borrow and must pay back. Example: 'He got a loan to buy a car.'",
+          "definition_es": "Préstamo. Ejemplo: 'Sacó un préstamo para comprar carro.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "debt",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money that you owe. Example: 'Student debt is a big problem in the US.'",
+          "definition_es": "Deuda. Ejemplo: 'Las deudas estudiantiles son un gran problema en EE. UU.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "savings",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money you have kept for the future. Example: 'I used my savings to travel.'",
+          "definition_es": "Ahorros. Ejemplo: 'Usé mis ahorros para viajar.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "major",
+      "pos": "Noun / Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The main subject you study in college; to study it ('major in'). Example: \"What's your major?\"",
+          "definition_es": "Carrera o énfasis principal en la universidad. Ejemplo: '¿Qué carrera estudias?'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "subject, degree"
+    },
+    {
+      "word": "tuition",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The money you pay to study at a school or college. Example: 'Tuition is very expensive in the US.'",
+          "definition_es": "Matrícula (costo de estudiar). Ejemplo: 'La matrícula es muy cara en EE. UU.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "tuition fees"
+    },
+    {
+      "word": "dorm",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A college building where students live (short for 'dormitory'). Example: 'Freshmen usually live in the dorms.'",
+          "definition_es": "Residencia estudiantil. Ejemplo: 'Los de primer año suelen vivir en las residencias.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "hall of residence"
+    },
+    {
+      "word": "freshman",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A student in the first year of high school or college. Example: \"I'm a freshman at UCLA.\"",
+          "definition_es": "Estudiante de primer año. Ejemplo: 'Estoy en primer año en UCLA.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "first-year, fresher"
+    },
+    {
+      "word": "sophomore",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A student in the second year of high school or college. Example: \"She's a sophomore in high school.\"",
+          "definition_es": "Estudiante de segundo año. Ejemplo: 'Ella está en segundo año de secundaria.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "senior",
+      "pos": "Noun / Adjective",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A student in the last year of high school or college; also an older person. Example: 'Seniors graduate in June.'",
+          "definition_es": "Estudiante de último año; persona mayor. Ejemplo: 'Los de último año se gradúan en junio.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "graduate",
+      "pos": "Verb / Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To finish school or college successfully; a person who has done so. Example: 'He graduated from college last year.'",
+          "definition_es": "Graduarse; egresado. Ejemplo: 'Se graduó de la universidad el año pasado.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "scholarship",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money given to a student to pay for their studies. Example: 'She got a full scholarship.'",
+          "definition_es": "Beca. Ejemplo: 'Ella consiguió una beca completa.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "campus",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "Latin 'campus' (field)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The land and buildings of a college or university. Example: 'The campus is beautiful in the fall.'",
+          "definition_es": "Campus, sede universitaria. Ejemplo: 'El campus es hermoso en otoño.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "brunch",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "Blend of 'breakfast' and 'lunch'",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A late morning meal that combines breakfast and lunch. Example: \"Let's have brunch on Sunday.\"",
+          "definition_es": "Comida de media mañana, entre desayuno y almuerzo. Ejemplo: 'Vamos a un brunch el domingo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "leftovers",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Food that remains after a meal. Example: \"We're having leftovers for dinner.\"",
+          "definition_es": "Sobras. Ejemplo: 'Vamos a comer las sobras de cena.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "appetizer",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A small dish before the main meal. Example: \"Let's order an appetizer to share.\"",
+          "definition_es": "Entrada, aperitivo. Ejemplo: 'Pidamos una entrada para compartir.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "starter"
+    },
+    {
+      "word": "entree",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In the US, the main dish of a meal (also written 'entrée'). Example: 'The entrees come with a salad.'",
+          "definition_es": "Plato fuerte (en EE. UU.). Ejemplo: 'Los platos fuertes vienen con ensalada.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "main course"
+    },
+    {
+      "word": "refill",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Another serving of a drink in the same glass; often free in the US. Example: 'Can I get a refill?'",
+          "definition_es": "Otra porción de bebida, a menudo gratis en EE. UU. Ejemplo: '¿Me puede llenar el vaso otra vez?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "diner",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A small, simple American restaurant serving traditional food. Example: 'We had pancakes at a diner.'",
+          "definition_es": "Restaurante sencillo de comida típica americana. Ejemplo: 'Comimos pancakes en un diner.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "deli",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A store or counter that sells sandwiches, meat and cheese (short for 'delicatessen'). Example: 'I get lunch at the deli near work.'",
+          "definition_es": "Charcutería o tienda de sándwiches. Ejemplo: 'Almuerzo en la charcutería cerca del trabajo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "barbecue",
+      "pos": "Noun / Verb",
+      "level": "B1",
+      "origin": "Spanish 'barbacoa', from Taíno",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A party where food is cooked outside on a grill; to cook that way. Example: \"We're having a barbecue on Saturday.\"",
+          "definition_es": "Asado; asar a la parrilla. Ejemplo: 'Vamos a hacer un asado el sábado.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "potluck",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A meal where every guest brings a dish to share. Example: 'The office is having a potluck.'",
+          "definition_es": "Comida en la que cada invitado lleva un plato. Ejemplo: 'En la oficina cada uno va a llevar un plato.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "episode",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "One part of a TV series. Example: 'I watched three episodes last night.'",
+          "definition_es": "Episodio, capítulo. Ejemplo: 'Anoche vi tres capítulos.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "series",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A set of TV programs with the same characters. Example: \"It's my favorite series on Netflix.\"",
+          "definition_es": "Serie. Ejemplo: 'Es mi serie favorita en Netflix.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "fan",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person who really likes a team, singer or activity. Example: \"He's a big Yankees fan.\"",
+          "definition_es": "Fanático, hincha. Ejemplo: 'Él es muy hincha de los Yankees.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "playoffs",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Games played at the end of a season to choose the champion. Example: 'The team made the playoffs.'",
+          "definition_es": "Fase final, eliminatorias. Ejemplo: 'El equipo clasificó a las finales.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "halftime",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The break in the middle of a game. Example: 'The halftime show was amazing.'",
+          "definition_es": "Medio tiempo. Ejemplo: 'El show del medio tiempo fue increíble.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "half-time"
+    },
+    {
+      "word": "vacuum",
+      "pos": "Verb / Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To clean the floor with a machine that sucks up dirt; the machine. Example: 'I need to vacuum the living room.'",
+          "definition_es": "Aspirar; aspiradora. Ejemplo: 'Tengo que aspirar la sala.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "hoover"
+    },
+    {
+      "word": "faucet",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The device that controls the flow of water from a pipe. Example: 'The faucet is dripping.'",
+          "definition_es": "Llave del agua, grifo. Ejemplo: 'La llave está goteando.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "tap"
+    },
+    {
+      "word": "couch",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A long, soft seat for two or more people. Example: 'He fell asleep on the couch.'",
+          "definition_es": "Sofá. Ejemplo: 'Se quedó dormido en el sofá.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "sofa"
+    },
+    {
+      "word": "mailbox",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A box where mail is delivered or where you put letters to send. Example: 'Check the mailbox, please.'",
+          "definition_es": "Buzón. Ejemplo: 'Revisa el buzón, por favor.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "postbox, letterbox"
+    },
+    {
+      "word": "zipper",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A device with two rows of metal or plastic teeth used to close clothes or bags. Example: 'My zipper is stuck.'",
+          "definition_es": "Cremallera. Ejemplo: 'Se me trabó la cremallera.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "zip"
+    },
+    {
+      "word": "awkward",
+      "pos": "Adjective",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Uncomfortable or embarrassing. Example: 'There was an awkward silence.'",
+          "definition_es": "Incómodo, embarazoso. Ejemplo: 'Hubo un silencio incómodo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "annoying",
+      "pos": "Adjective",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Making you a little angry. Example: 'That noise is so annoying.'",
+          "definition_es": "Molesto, fastidioso. Ejemplo: 'Ese ruido es muy fastidioso.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "convenient",
+      "pos": "Adjective",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Easy or useful for your plans. Example: 'Is Monday convenient for you?'",
+          "definition_es": "Conveniente, práctico. Ejemplo: '¿Te queda bien el lunes?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "reliable",
+      "pos": "Adjective",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Something or someone you can trust. Example: 'This car is very reliable.'",
+          "definition_es": "Confiable. Ejemplo: 'Este carro es muy confiable.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "gorgeous",
+      "pos": "Adjective",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Very beautiful. Example: 'The view is gorgeous.'",
+          "definition_es": "Hermosísimo, precioso. Ejemplo: 'La vista es preciosa.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "hilarious",
+      "pos": "Adjective",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Extremely funny. Example: 'The movie was hilarious.'",
+          "definition_es": "Comiquísimo, divertidísimo. Ejemplo: 'La película fue comiquísima.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "weird",
+      "pos": "Adjective",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Strange or unusual. Example: \"That's weird; the door was open.\"",
+          "definition_es": "Raro, extraño. Ejemplo: 'Qué raro; la puerta estaba abierta.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "random",
+      "pos": "Adjective",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Happening without a plan; informal US: strange and unexpected. Example: 'A random guy started talking to me.'",
+          "definition_es": "Al azar; (informal) inesperado o raro. Ejemplo: 'Un tipo cualquiera empezó a hablarme.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "stressed",
+      "pos": "Adjective",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Worried and tense because of too much work or problems. Example: \"I'm so stressed about finals.\"",
+          "definition_es": "Estresado. Ejemplo: 'Estoy muy estresado por los finales.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "thrilled",
+      "pos": "Adjective",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Extremely happy and excited. Example: \"We're thrilled with the news.\"",
+          "definition_es": "Feliz, emocionadísimo. Ejemplo: 'Estamos felices con la noticia.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "exhausted",
+      "pos": "Adjective",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Extremely tired. Example: \"I'm exhausted after the trip.\"",
+          "definition_es": "Agotado. Ejemplo: 'Estoy agotado después del viaje.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "overwhelmed",
+      "pos": "Adjective",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Feeling that there is too much to handle. Example: 'I feel overwhelmed at work.'",
+          "definition_es": "Abrumado, agobiado. Ejemplo: 'Me siento agobiado en el trabajo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "apply",
+      "pos": "Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To formally ask for a job, a place at school, etc. Example: 'I applied for three jobs.'",
+          "definition_es": "Postularse, aplicar a. Ejemplo: 'Me postulé a tres trabajos.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "hire",
+      "pos": "Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To give someone a job. Example: 'They hired two new nurses.'",
+          "definition_es": "Contratar. Ejemplo: 'Contrataron dos enfermeras nuevas.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "afford",
+      "pos": "Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To have enough money to pay for something. Example: \"We can't afford a new car.\"",
+          "definition_es": "Tener con qué pagar algo, alcanzar. Ejemplo: 'No nos alcanza para un carro nuevo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "manage",
+      "pos": "Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To control or be in charge of something; to succeed in doing something difficult. Example: 'She manages a team of ten people.'",
+          "definition_es": "Administrar, dirigir; lograr. Ejemplo: 'Ella dirige un equipo de diez personas.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "reschedule",
+      "pos": "Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To change the time or date of a plan. Example: 'Can we reschedule the meeting?'",
+          "definition_es": "Reprogramar. Ejemplo: '¿Podemos reprogramar la reunión?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "postpone",
+      "pos": "Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To move an event to a later time. Example: 'The game was postponed until Monday.'",
+          "definition_es": "Aplazar. Ejemplo: 'El partido se aplazó hasta el lunes.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "deserve",
+      "pos": "Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To have earned something because of what you did. Example: 'You deserve a vacation.'",
+          "definition_es": "Merecer. Ejemplo: 'Te mereces unas vacaciones.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "complain",
+      "pos": "Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To say that you are not happy about something. Example: 'He always complains about the food.'",
+          "definition_es": "Quejarse. Ejemplo: 'Siempre se queja de la comida.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "recommend",
+      "pos": "Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To suggest something because it is good. Example: 'Can you recommend a good restaurant?'",
+          "definition_es": "Recomendar. Ejemplo: '¿Me recomiendas un buen restaurante?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "refund",
+      "pos": "Noun / Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money given back to you; to give money back. Example: \"I'd like a refund, please.\"",
+          "definition_es": "Reembolso; devolver el dinero. Ejemplo: 'Quisiera que me devolvieran el dinero, por favor.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "warn",
+      "pos": "Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To tell someone about a possible danger or problem. Example: 'I warned you about the traffic.'",
+          "definition_es": "Advertir. Ejemplo: 'Te advertí lo del tráfico.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "bummer",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Informal American: a disappointing situation. Example: 'The concert is canceled? What a bummer!'",
+          "definition_es": "Qué mala suerte, qué pesar (informal americano). Ejemplo: '¿Cancelaron el concierto? ¡Qué pesar!'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "buddy",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Informal: a friend. Example: \"He's my best buddy.\"",
+          "definition_es": "Amigo, parcero (informal). Ejemplo: 'Es mi mejor amigo.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "mate"
+    },
+    {
+      "word": "folks",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Informal American: people; also your parents. Example: \"I'm visiting my folks this weekend.\"",
+          "definition_es": "Gente; (informal) los papás. Ejemplo: 'Voy a visitar a mis papás este fin de semana.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "neighbor",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person who lives near you. Example: 'Our neighbors are very friendly.'",
+          "definition_es": "Vecino. Ejemplo: 'Nuestros vecinos son muy amables.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "neighbour"
+    },
+    {
+      "word": "holiday",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In the US, an official day off like Thanksgiving; 'the holidays' = the end-of-year season. Example: 'Happy holidays!'",
+          "definition_es": "Día festivo; 'the holidays' = temporada de fin de año. Ejemplo: '¡Felices fiestas!'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "bank holiday"
+    },
+    {
+      "word": "mortgage",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A loan from a bank to buy a house. Example: 'We pay the mortgage every month.'",
+          "definition_es": "Crédito hipotecario, hipoteca. Ejemplo: 'Pagamos la hipoteca cada mes.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "cellphone",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A mobile phone (also 'cell phone' or just 'cell'). Example: 'Turn off your cellphone, please.'",
+          "definition_es": "Celular. Ejemplo: 'Apaga el celular, por favor.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "mobile, mobile phone"
+    },
+    {
+      "word": "garage",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A building or part of a house where a car is kept. Example: 'The car is in the garage.'",
+          "definition_es": "Garaje. Ejemplo: 'El carro está en el garaje.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "basement",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A room or floor of a house below the ground. Example: 'We keep old toys in the basement.'",
+          "definition_es": "Sótano. Ejemplo: 'Guardamos los juguetes viejos en el sótano.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "attic",
+      "pos": "Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The space under the roof of a house. Example: 'The boxes are in the attic.'",
+          "definition_es": "Ático, desván. Ejemplo: 'Las cajas están en el ático.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "loft"
+    },
+    {
+      "word": "yell",
+      "pos": "Verb",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To shout loudly. Example: \"Don't yell at me!\"",
+          "definition_es": "Gritar. Ejemplo: '¡No me grites!'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "rush",
+      "pos": "Verb / Noun",
+      "level": "B1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To hurry; a situation where you must hurry. Example: \"Sorry, I'm in a rush.\"",
+          "definition_es": "Apurarse; afán. Ejemplo: 'Perdón, voy de afán.'"
+        }
+      ],
+      "variety": "US"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "A2",
-    "total_words": 65,
+    "total_words": 167,
     "language": "English",
     "definitions": [
       "English",
@@ -14,6 +14,11 @@
       "Adjective": 21,
       "Verb": 10,
       "Adverb": 9
+    },
+    "us_additions": {
+      "date": "2026-12-22",
+      "count": 102,
+      "note": "Entradas marcadas con \"variety\": \"US\" — vocabulario frecuente en inglés americano. \"uk_equivalent\" indica la palabra británica cuando es distinta."
     }
   },
   "vocabulary": [
@@ -891,6 +896,1366 @@
           "definition_es": "R?pida e inesperadamente. Ejemplo: 'De repente empez? a llover.'"
         }
       ]
+    },
+    {
+      "word": "line",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A row of people waiting for something. Example: 'There is a long line at the bank.'",
+          "definition_es": "Fila. Ejemplo: 'Hay una fila larga en el banco.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "queue"
+    },
+    {
+      "word": "sidewalk",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The path for walking next to a street. Example: 'Walk on the sidewalk, not in the street.'",
+          "definition_es": "Andén, acera. Ejemplo: 'Camina por el andén, no por la calle.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "pavement"
+    },
+    {
+      "word": "check",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In a restaurant, the paper that shows how much you must pay. Example: 'Can we have the check, please?'",
+          "definition_es": "La cuenta (en un restaurante). Ejemplo: '¿Nos trae la cuenta, por favor?'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "bill"
+    },
+    {
+      "word": "flashlight",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A small electric light you carry in your hand. Example: 'We need a flashlight for the camping trip.'",
+          "definition_es": "Linterna. Ejemplo: 'Necesitamos una linterna para el paseo de camping.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "torch"
+    },
+    {
+      "word": "downtown",
+      "pos": "Noun / Adverb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The center of a city, where the stores and offices are. Example: 'I work downtown.'",
+          "definition_es": "El centro de la ciudad. Ejemplo: 'Trabajo en el centro.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "city centre"
+    },
+    {
+      "word": "drugstore",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A store that sells medicine and also other things like snacks and makeup. Example: \"I'm going to the drugstore for some aspirin.\"",
+          "definition_es": "Droguería, farmacia. Ejemplo: 'Voy a la droguería por unas aspirinas.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "chemist's"
+    },
+    {
+      "word": "pharmacy",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A place where medicine is prepared and sold. Example: 'The pharmacy is open 24 hours.'",
+          "definition_es": "Farmacia. Ejemplo: 'La farmacia está abierta las 24 horas.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "mailman",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person who delivers mail (also 'mail carrier'). Example: 'The mailman comes at noon.'",
+          "definition_es": "Cartero. Ejemplo: 'El cartero viene al mediodía.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "postman"
+    },
+    {
+      "word": "garbage",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Waste food and other things you throw away. Example: 'Put the garbage outside.'",
+          "definition_es": "Basura. Ejemplo: 'Saca la basura.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "rubbish"
+    },
+    {
+      "word": "closet",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A small room or space in a wall for storing clothes. Example: 'Hang your coat in the closet.'",
+          "definition_es": "Clóset. Ejemplo: 'Cuelga tu abrigo en el clóset.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "wardrobe"
+    },
+    {
+      "word": "roommate",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person you share an apartment or room with. Example: 'My roommate is from Chicago.'",
+          "definition_es": "Compañero de apartamento o de cuarto. Ejemplo: 'Mi compañero de apartamento es de Chicago.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "flatmate"
+    },
+    {
+      "word": "grade",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A year of school (first grade, second grade…), or a score on a test. Example: 'My son is in fifth grade.'",
+          "definition_es": "Grado escolar; nota, calificación. Ejemplo: 'Mi hijo está en quinto grado.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "year, mark"
+    },
+    {
+      "word": "semester",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "One of the two parts of the school or college year. Example: \"I'm taking four classes this semester.\"",
+          "definition_es": "Semestre. Ejemplo: 'Este semestre estoy viendo cuatro materias.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "term"
+    },
+    {
+      "word": "college",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In the US, any university or school of higher education. Example: 'She goes to college in Boston.'",
+          "definition_es": "Universidad (en EE. UU.). Ejemplo: 'Ella estudia en una universidad en Boston.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "university, uni"
+    },
+    {
+      "word": "diaper",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A piece of cloth or paper a baby wears. Example: 'The baby needs a clean diaper.'",
+          "definition_es": "Pañal. Ejemplo: 'El bebé necesita un pañal limpio.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "nappy"
+    },
+    {
+      "word": "chips",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Thin, crispy slices of potato sold in bags. Example: 'We have chips and salsa.'",
+          "definition_es": "Papas fritas de paquete. Ejemplo: 'Tenemos papas de paquete y salsa.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "crisps"
+    },
+    {
+      "word": "eggplant",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A large purple vegetable. Example: \"I don't like eggplant.\"",
+          "definition_es": "Berenjena. Ejemplo: 'No me gusta la berenjena.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "aubergine"
+    },
+    {
+      "word": "zucchini",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Italian 'zucchini' (small squashes)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A long green vegetable. Example: 'Cut the zucchini into small pieces.'",
+          "definition_es": "Calabacín, zucchini. Ejemplo: 'Corta el calabacín en trozos pequeños.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "courgette"
+    },
+    {
+      "word": "cilantro",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Spanish 'cilantro'",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The leaves of a plant used in cooking, very common in Mexican food. Example: 'Add some cilantro to the soup.'",
+          "definition_es": "Cilantro. Ejemplo: 'Agrégale un poco de cilantro a la sopa.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "coriander"
+    },
+    {
+      "word": "takeout",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Food you buy at a restaurant and eat somewhere else. Example: \"Let's get takeout tonight.\"",
+          "definition_es": "Comida para llevar. Ejemplo: 'Pidamos comida para llevar esta noche.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "takeaway"
+    },
+    {
+      "word": "dessert",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Sweet food eaten at the end of a meal. Example: \"What's for dessert?\"",
+          "definition_es": "Postre. Ejemplo: '¿Qué hay de postre?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "menu",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A list of the food you can order in a restaurant. Example: 'Can I see the menu?'",
+          "definition_es": "Menú, carta. Ejemplo: '¿Me deja ver la carta?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "waiter",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person who serves food in a restaurant. Example: 'The waiter brought our drinks.'",
+          "definition_es": "Mesero. Ejemplo: 'El mesero nos trajo las bebidas.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "tip",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Extra money you give to a waiter or driver for good service; in the US, usually 15–20%. Example: \"Don't forget to leave a tip.\"",
+          "definition_es": "Propina (en EE. UU., normalmente del 15 al 20 %). Ejemplo: 'No olvides dejar propina.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "quarter",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A coin worth 25 cents; also one of four equal parts. Example: 'Do you have a quarter for the machine?'",
+          "definition_es": "Moneda de 25 centavos; un cuarto. Ejemplo: '¿Tienes una moneda de 25 centavos para la máquina?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "dime",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A US coin worth 10 cents. Example: 'It only costs a dime.'",
+          "definition_es": "Moneda de 10 centavos. Ejemplo: 'Solo cuesta diez centavos.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "nickel",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A US coin worth 5 cents. Example: 'I found a nickel on the floor.'",
+          "definition_es": "Moneda de 5 centavos. Ejemplo: 'Encontré una moneda de cinco centavos en el piso.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "penny",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A US coin worth 1 cent. Example: 'Save every penny.'",
+          "definition_es": "Moneda de un centavo. Ejemplo: 'Ahorra cada centavo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "buck",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Informal: a dollar. Example: 'Can you lend me ten bucks?'",
+          "definition_es": "Dólar (informal). Ejemplo: '¿Me prestas diez dólares?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "highway",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A big, fast road between cities. Example: 'Take the highway to get there faster.'",
+          "definition_es": "Autopista, carretera principal. Ejemplo: 'Toma la autopista para llegar más rápido.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "motorway"
+    },
+    {
+      "word": "trunk",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The space at the back of a car for bags. Example: 'Put the bags in the trunk.'",
+          "definition_es": "Baúl, maletero del carro. Ejemplo: 'Pon las maletas en el baúl.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "boot"
+    },
+    {
+      "word": "airplane",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A vehicle with wings that flies. Example: 'It was my first time on an airplane.'",
+          "definition_es": "Avión. Ejemplo: 'Era mi primera vez en un avión.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "aeroplane"
+    },
+    {
+      "word": "soccer",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The game where two teams kick a ball into a goal; 'football' in the US means American football. Example: 'Do you play soccer?'",
+          "definition_es": "Fútbol; en EE. UU. 'football' es el fútbol americano. Ejemplo: '¿Juegas fútbol?'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "football"
+    },
+    {
+      "word": "baseball",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A popular American game played with a bat and a ball. Example: 'We watched a baseball game on TV.'",
+          "definition_es": "Béisbol. Ejemplo: 'Vimos un partido de béisbol en la tele.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "basketball",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A game where two teams throw a ball through a high ring. Example: 'He plays basketball after school.'",
+          "definition_es": "Baloncesto. Ejemplo: 'Él juega baloncesto después del colegio.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "team",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A group of people who play or work together. Example: 'Our team won the game.'",
+          "definition_es": "Equipo. Ejemplo: 'Nuestro equipo ganó el partido.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "coach",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person who trains a sports team. Example: 'The coach is very strict.'",
+          "definition_es": "Entrenador. Ejemplo: 'El entrenador es muy estricto.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "alarm",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A clock or device that makes a sound to wake you up or warn you. Example: 'My alarm goes off at six.'",
+          "definition_es": "Alarma, despertador. Ejemplo: 'Mi alarma suena a las seis.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "shower",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A way of washing your body under falling water. Example: 'I take a shower every morning.'",
+          "definition_es": "Ducha. Ejemplo: 'Me baño todas las mañanas.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "laundry",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Clothes that need to be washed, or the activity of washing them. Example: 'I do the laundry on Sundays.'",
+          "definition_es": "Ropa sucia; lavar la ropa. Ejemplo: 'Lavo la ropa los domingos.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "chores",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Regular jobs at home, like cleaning or washing dishes. Example: 'The kids help with the chores.'",
+          "definition_es": "Oficios de la casa. Ejemplo: 'Los niños ayudan con los oficios de la casa.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "groceries",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Food and other things you buy at a supermarket. Example: 'I need to buy groceries.'",
+          "definition_es": "Mercado, víveres. Ejemplo: 'Tengo que hacer mercado.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "cart",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A metal basket on wheels for shopping. Example: 'Get a cart; we need a lot of things.'",
+          "definition_es": "Carrito de compras. Ejemplo: 'Coge un carrito; necesitamos muchas cosas.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "trolley"
+    },
+    {
+      "word": "cashier",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person who takes your money in a store. Example: 'Pay the cashier at the front.'",
+          "definition_es": "Cajero. Ejemplo: 'Págale al cajero adelante.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "receipt",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A paper that shows what you paid. Example: 'Keep the receipt.'",
+          "definition_es": "Recibo, tiquete de compra. Ejemplo: 'Guarda el recibo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "cash",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Money in coins and bills. Example: 'Do you pay in cash or by card?'",
+          "definition_es": "Efectivo. Ejemplo: '¿Paga en efectivo o con tarjeta?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "bill",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In the US, paper money (a ten-dollar bill); also a list of money you owe. Example: 'I only have a twenty-dollar bill.'",
+          "definition_es": "Billete; factura. Ejemplo: 'Solo tengo un billete de veinte dólares.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "note (for paper money)"
+    },
+    {
+      "word": "sale",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A time when things are sold at lower prices. Example: 'These shoes are on sale.'",
+          "definition_es": "Rebaja, oferta; venta. Ejemplo: 'Estos zapatos están en oferta.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "price",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The money you pay for something. Example: \"What's the price of this jacket?\"",
+          "definition_es": "Precio. Ejemplo: '¿Cuál es el precio de esta chaqueta?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "size",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "How big something is; a number for clothes or shoes. Example: 'What size do you wear?'",
+          "definition_es": "Talla, tamaño. Ejemplo: '¿Qué talla usas?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "wallet",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A small flat case for money and cards. Example: 'I left my wallet at home.'",
+          "definition_es": "Billetera. Ejemplo: 'Dejé mi billetera en la casa.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "purse",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A bag a woman carries for her things. Example: 'Her phone is in her purse.'",
+          "definition_es": "Cartera, bolso. Ejemplo: 'Su celular está en su cartera.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "handbag"
+    },
+    {
+      "word": "sneakers",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Shoes for sports or casual use. Example: 'I need new sneakers for the gym.'",
+          "definition_es": "Tenis (zapatos). Ejemplo: 'Necesito tenis nuevos para el gimnasio.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "trainers"
+    },
+    {
+      "word": "jeans",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Pants made of strong blue cotton. Example: 'I always wear jeans.'",
+          "definition_es": "Jeans, bluyines. Ejemplo: 'Siempre uso jeans.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "pajamas",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Loose clothes you wear to sleep. Example: 'The kids are in their pajamas.'",
+          "definition_es": "Pijama. Ejemplo: 'Los niños ya tienen la pijama puesta.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "pyjamas"
+    },
+    {
+      "word": "upset",
+      "pos": "Adjective",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Unhappy or worried because something bad happened. Example: \"She's upset about the test.\"",
+          "definition_es": "Molesto, disgustado. Ejemplo: 'Está disgustada por el examen.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "nervous",
+      "pos": "Adjective",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Worried and a little afraid. Example: \"I'm nervous about my interview.\"",
+          "definition_es": "Nervioso. Ejemplo: 'Estoy nervioso por mi entrevista.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "scared",
+      "pos": "Adjective",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Afraid. Example: 'My little brother is scared of the dark.'",
+          "definition_es": "Asustado. Ejemplo: 'Mi hermanito le tiene miedo a la oscuridad.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "proud",
+      "pos": "Adjective",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Happy about something you or someone close to you did. Example: \"I'm so proud of you!\"",
+          "definition_es": "Orgulloso. Ejemplo: '¡Estoy muy orgulloso de ti!'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "lonely",
+      "pos": "Adjective",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Sad because you are alone. Example: 'He feels lonely in the new city.'",
+          "definition_es": "Solo, sintiéndose solo. Ejemplo: 'Se siente solo en la nueva ciudad.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "mad",
+      "pos": "Adjective",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In American English, angry. Example: 'Are you mad at me?'",
+          "definition_es": "Bravo, enojado (en inglés americano). Ejemplo: '¿Estás bravo conmigo?'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "angry, cross"
+    },
+    {
+      "word": "glad",
+      "pos": "Adjective",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Happy and pleased. Example: \"I'm glad you came.\"",
+          "definition_es": "Contento. Ejemplo: 'Me alegra que hayas venido.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "sure",
+      "pos": "Adjective / Adverb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Certain; in the US also 'yes, of course'. Example: \"'Can you help me?' 'Sure!'\"",
+          "definition_es": "Seguro; en EE. UU. también 'claro'. Ejemplo: \"'¿Me ayudas?' '¡Claro!'\""
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "anyway",
+      "pos": "Adverb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Used to change the subject or continue a conversation. Example: \"Anyway, let's talk about something else.\"",
+          "definition_es": "De todos modos, en fin. Ejemplo: 'En fin, hablemos de otra cosa.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "actually",
+      "pos": "Adverb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In fact; used to correct or add information. Example: \"Actually, I'm from Ohio, not Iowa.\"",
+          "definition_es": "En realidad (no 'actualmente'). Ejemplo: 'En realidad soy de Ohio, no de Iowa.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "pretty",
+      "pos": "Adverb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Informal: quite; fairly. Example: 'The test was pretty easy.'",
+          "definition_es": "Bastante (informal). Ejemplo: 'El examen fue bastante fácil.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "totally",
+      "pos": "Adverb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Completely; informal American: 'I agree'. Example: 'I totally forgot!'",
+          "definition_es": "Totalmente; (informal) 'totalmente de acuerdo'. Ejemplo: '¡Se me olvidó por completo!'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "almost",
+      "pos": "Adverb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Nearly; not quite. Example: \"It's almost ten o'clock.\"",
+          "definition_es": "Casi. Ejemplo: 'Ya son casi las diez.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "ever",
+      "pos": "Adverb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "At any time. Example: 'Have you ever been to New York?'",
+          "definition_es": "Alguna vez. Ejemplo: '¿Has estado alguna vez en Nueva York?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "once",
+      "pos": "Adverb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "One time. Example: 'I go to the gym once a week.'",
+          "definition_es": "Una vez. Ejemplo: 'Voy al gimnasio una vez por semana.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "twice",
+      "pos": "Adverb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Two times. Example: 'I called you twice.'",
+          "definition_es": "Dos veces. Ejemplo: 'Te llamé dos veces.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "soon",
+      "pos": "Adverb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In a short time from now. Example: 'See you soon!'",
+          "definition_es": "Pronto. Ejemplo: '¡Nos vemos pronto!'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "rent",
+      "pos": "Verb / Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To pay money to live in a place or use something; the money you pay. Example: 'We rent a small apartment.'",
+          "definition_es": "Arrendar, alquilar; el arriendo. Ejemplo: 'Arrendamos un apartamento pequeño.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "pack",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To put things in a bag or box for a trip. Example: 'Did you pack your bag?'",
+          "definition_es": "Empacar. Ejemplo: '¿Ya empacaste tu maleta?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "order",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To ask for food or a product. Example: 'Are you ready to order?'",
+          "definition_es": "Pedir, ordenar. Ejemplo: '¿Ya van a ordenar?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "text",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To send a message by cell phone. Example: 'Text me when you get home.'",
+          "definition_es": "Escribir un mensaje de texto. Ejemplo: 'Escríbeme cuando llegues a la casa.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "guess",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To give an answer without knowing; 'I guess' = 'I think so' (very American). Example: \"I guess you're right.\"",
+          "definition_es": "Adivinar; 'I guess' = 'supongo'. Ejemplo: 'Supongo que tienes razón.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "bake",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To cook food like bread or cake in an oven. Example: \"Let's bake a cake.\"",
+          "definition_es": "Hornear. Ejemplo: 'Horneemos una torta.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "save",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To keep money for later; to keep something safe. Example: \"I'm saving money for a car.\"",
+          "definition_es": "Ahorrar; guardar; salvar. Ejemplo: 'Estoy ahorrando para un carro.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "share",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To use or have something together with others. Example: 'Can we share a pizza?'",
+          "definition_es": "Compartir. Ejemplo: '¿Compartimos una pizza?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "invite",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To ask someone to come to an event. Example: 'I want to invite you to my party.'",
+          "definition_es": "Invitar. Ejemplo: 'Te quiero invitar a mi fiesta.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "celebrate",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To do something fun for a special day. Example: 'We celebrate the Fourth of July with fireworks.'",
+          "definition_es": "Celebrar. Ejemplo: 'Celebramos el 4 de julio con fuegos artificiales.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "worry",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To think too much about problems. Example: \"Don't worry, it's fine.\"",
+          "definition_es": "Preocuparse. Ejemplo: 'No te preocupes, todo está bien.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "hurry",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To do something or go somewhere quickly. Example: 'Hurry, the bus is here!'",
+          "definition_es": "Apurarse. Ejemplo: '¡Apúrate, llegó el bus!'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "relax",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To rest and feel calm. Example: 'On weekends I just relax.'",
+          "definition_es": "Relajarse, descansar. Ejemplo: 'Los fines de semana solo descanso.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "cancel",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To decide that something planned will not happen. Example: 'They canceled the game because of the rain.'",
+          "definition_es": "Cancelar. Ejemplo: 'Cancelaron el partido por la lluvia.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "quit",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To stop doing something, or to leave a job. Example: 'He quit his job last week.'",
+          "definition_es": "Renunciar; dejar de hacer algo. Ejemplo: 'Él renunció a su trabajo la semana pasada.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "babysit",
+      "pos": "Verb",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To take care of children while their parents are out. Example: 'Can you babysit on Friday?'",
+          "definition_es": "Cuidar niños. Ejemplo: '¿Puedes cuidar a los niños el viernes?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "bakery",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A store that makes and sells bread and cakes. Example: \"There's a bakery on the corner.\"",
+          "definition_es": "Panadería. Ejemplo: 'Hay una panadería en la esquina.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "gym",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A place with equipment for exercise. Example: 'I go to the gym after work.'",
+          "definition_es": "Gimnasio. Ejemplo: 'Voy al gimnasio después del trabajo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "zoo",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A place where people can see wild animals. Example: \"Let's take the kids to the zoo.\"",
+          "definition_es": "Zoológico. Ejemplo: 'Llevemos a los niños al zoológico.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "block",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In a US city, the distance from one street to the next. Example: 'The bank is two blocks from here.'",
+          "definition_es": "Cuadra. Ejemplo: 'El banco está a dos cuadras de aquí.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "corner",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The place where two streets meet. Example: 'Turn left at the corner.'",
+          "definition_es": "Esquina. Ejemplo: 'Voltea a la izquierda en la esquina.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "bridge",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A structure that goes over a river or road. Example: 'We drove over the bridge.'",
+          "definition_es": "Puente. Ejemplo: 'Pasamos el puente en carro.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "thanksgiving",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A US holiday on the fourth Thursday of November, when families eat a big dinner together. Example: 'We eat turkey on Thanksgiving.'",
+          "definition_es": "Día de Acción de Gracias (cuarto jueves de noviembre en EE. UU.). Ejemplo: 'Comemos pavo en Acción de Gracias.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "halloween",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Short for 'All Hallows' Eve' (the evening before All Saints' Day)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "October 31, when children wear costumes and ask for candy. Example: 'What are you going to be for Halloween?'",
+          "definition_es": "Halloween, 31 de octubre. Ejemplo: '¿De qué te vas a disfrazar en Halloween?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "homework",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "School work that students do at home. Example: 'I have a lot of homework tonight.'",
+          "definition_es": "Tareas. Ejemplo: 'Tengo muchas tareas esta noche.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "test",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A set of questions to check what you know. Example: 'I have a math test tomorrow.'",
+          "definition_es": "Examen, prueba. Ejemplo: 'Mañana tengo examen de matemáticas.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "quiz",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A short test. Example: 'The teacher gave us a quiz.'",
+          "definition_es": "Prueba corta, quiz. Ejemplo: 'El profesor nos hizo un quiz.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "recess",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A break between classes when children play. Example: 'The kids play soccer at recess.'",
+          "definition_es": "Recreo. Ejemplo: 'Los niños juegan fútbol en el recreo.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "break, playtime"
+    },
+    {
+      "word": "principal",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The person in charge of a school. Example: 'The principal talked to the parents.'",
+          "definition_es": "Rector o director de un colegio. Ejemplo: 'El rector habló con los papás.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "head teacher"
+    },
+    {
+      "word": "locker",
+      "pos": "Noun",
+      "level": "A2",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A small metal cabinet with a lock, at school or at the gym. Example: 'I left my books in my locker.'",
+          "definition_es": "Casillero, locker. Ejemplo: 'Dejé mis libros en el casillero.'"
+        }
+      ],
+      "variety": "US"
     }
   ]
 }

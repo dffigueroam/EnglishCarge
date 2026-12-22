@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "A1",
-    "total_words": 763,
+    "total_words": 871,
     "language": "English",
     "definitions": [
       "English",
@@ -23,6 +23,11 @@
       "Demonstrative": 4,
       "Preposition": 22,
       "noun": 1
+    },
+    "us_additions": {
+      "date": "2026-12-22",
+      "count": 108,
+      "note": "Entradas marcadas con \"variety\": \"US\" — vocabulario frecuente en inglés americano. \"uk_equivalent\" indica la palabra británica cuando es distinta."
     }
   },
   "vocabulary": [
@@ -11544,6 +11549,1446 @@
           "definition_es": "Se usa para referirse a este momento, caso o situación. Ejemplo: 'Aquí debemos tener cuidado.'"
         }
       ]
+    },
+    {
+      "word": "mom",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Mother (informal, used in American English). Example: 'My mom is a nurse.'",
+          "definition_es": "Mamá (informal, en inglés americano). Ejemplo: 'Mi mamá es enfermera.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "mum"
+    },
+    {
+      "word": "dad",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Father (informal). Example: 'My dad cooks dinner on Sundays.'",
+          "definition_es": "Papá (informal). Ejemplo: 'Mi papá cocina la cena los domingos.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "kid",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A child or young person (informal and very common in the US). Example: 'They have two kids.'",
+          "definition_es": "Niño o niña; hijo o hija (informal y muy común en EE. UU.). Ejemplo: 'Ellos tienen dos hijos.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "guy",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A man (informal); 'you guys' means 'all of you'. Example: 'He is a really nice guy.'",
+          "definition_es": "Tipo, chico (informal); 'you guys' significa 'ustedes'. Ejemplo: 'Él es un tipo muy amable.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "baby",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A very young child. Example: 'The baby is sleeping.'",
+          "definition_es": "Bebé. Ejemplo: 'El bebé está durmiendo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "boy",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A male child. Example: 'The boy is eight years old.'",
+          "definition_es": "Niño, muchacho. Ejemplo: 'El niño tiene ocho años.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "girl",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A female child. Example: 'The girl plays soccer.'",
+          "definition_es": "Niña, muchacha. Ejemplo: 'La niña juega fútbol.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "man",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An adult male person. Example: 'That man is my teacher.'",
+          "definition_es": "Hombre. Ejemplo: 'Ese hombre es mi profesor.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "woman",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An adult female person. Example: 'The woman at the desk is very helpful.'",
+          "definition_es": "Mujer. Ejemplo: 'La mujer del escritorio es muy amable.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "people",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Persons in general; the plural of 'person'. Example: 'Many people live in this city.'",
+          "definition_es": "Gente, personas. Ejemplo: 'Mucha gente vive en esta ciudad.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "son",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person's male child. Example: 'Their son is in college.'",
+          "definition_es": "Hijo. Ejemplo: 'Su hijo está en la universidad.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "daughter",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A person's female child. Example: 'My daughter likes to draw.'",
+          "definition_es": "Hija. Ejemplo: 'A mi hija le gusta dibujar.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "husband",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The man a person is married to. Example: 'Her husband works at a bank.'",
+          "definition_es": "Esposo. Ejemplo: 'Su esposo trabaja en un banco.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "wife",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The woman a person is married to. Example: 'His wife is from Texas.'",
+          "definition_es": "Esposa. Ejemplo: 'Su esposa es de Texas.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "grandma",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Grandmother (informal). Example: 'We visit Grandma every Sunday.'",
+          "definition_es": "Abuela (informal). Ejemplo: 'Visitamos a la abuela todos los domingos.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "gran, nan"
+    },
+    {
+      "word": "cookie",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "Dutch 'koekje' (little cake)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A small, flat, sweet baked food. Example: 'Can I have a chocolate chip cookie?'",
+          "definition_es": "Galleta dulce. Ejemplo: '¿Me das una galleta con chispas de chocolate?'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "biscuit"
+    },
+    {
+      "word": "candy",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "French 'sucre candi', from Arabic 'qandī' (made of sugar)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Sweet food made with sugar or chocolate. Example: \"Don't eat too much candy.\"",
+          "definition_es": "Dulces, golosinas. Ejemplo: 'No comas demasiados dulces.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "sweets"
+    },
+    {
+      "word": "fries",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Long thin pieces of fried potato. Example: 'I want a burger and fries.'",
+          "definition_es": "Papas fritas (a la francesa). Ejemplo: 'Quiero una hamburguesa con papas fritas.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "chips"
+    },
+    {
+      "word": "soda",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A sweet drink with bubbles. Example: 'Would you like a soda?'",
+          "definition_es": "Gaseosa. Ejemplo: '¿Quieres una gaseosa?'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "fizzy drink"
+    },
+    {
+      "word": "sandwich",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "Named after the Earl of Sandwich (18th century)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Two pieces of bread with food between them. Example: 'I eat a sandwich for lunch.'",
+          "definition_es": "Sándwich. Ejemplo: 'Como un sándwich al almuerzo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "pizza",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "Italian 'pizza'",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A flat round bread with tomato, cheese and other toppings, baked in an oven. Example: \"Let's order a pizza tonight.\"",
+          "definition_es": "Pizza. Ejemplo: 'Pidamos una pizza esta noche.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "lunch",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The meal you eat in the middle of the day. Example: 'What do you want for lunch?'",
+          "definition_es": "Almuerzo. Ejemplo: '¿Qué quieres de almuerzo?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "dinner",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The main meal of the day, usually in the evening. Example: 'Dinner is at seven.'",
+          "definition_es": "Cena. Ejemplo: 'La cena es a las siete.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "apple",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A round fruit that is red, green or yellow. Example: 'I eat an apple every day.'",
+          "definition_es": "Manzana. Ejemplo: 'Como una manzana todos los días.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "egg",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An oval food produced by a chicken. Example: 'I have eggs for breakfast.'",
+          "definition_es": "Huevo. Ejemplo: 'Desayuno huevos.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "cheese",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A solid food made from milk. Example: 'I like cheese on my pizza.'",
+          "definition_es": "Queso. Ejemplo: 'Me gusta el queso en la pizza.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "chicken",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A bird kept on farms; its meat, used as food. Example: 'We are having chicken and rice.'",
+          "definition_es": "Pollo. Ejemplo: 'Vamos a comer pollo con arroz.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "rice",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Small white or brown grains cooked as food. Example: 'Rice is easy to cook.'",
+          "definition_es": "Arroz. Ejemplo: 'El arroz es fácil de cocinar.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "juice",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The liquid from fruit, used as a drink. Example: 'Do you want orange juice?'",
+          "definition_es": "Jugo. Ejemplo: '¿Quieres jugo de naranja?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "tea",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A hot drink made with dried leaves and water. Example: 'She drinks tea in the morning.'",
+          "definition_es": "Té. Ejemplo: 'Ella toma té en la mañana.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "sugar",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A sweet white or brown substance used in food and drinks. Example: 'No sugar in my coffee, please.'",
+          "definition_es": "Azúcar. Ejemplo: 'Sin azúcar en mi café, por favor.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "fruit",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The sweet part of a plant that you can eat, like an apple or a banana. Example: 'Fruit is good for you.'",
+          "definition_es": "Fruta. Ejemplo: 'La fruta es buena para ti.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "pants",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Clothing that covers each leg separately, from the waist to the feet. Example: 'These pants are too long.'",
+          "definition_es": "Pantalones. Ejemplo: 'Estos pantalones me quedan largos.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "trousers"
+    },
+    {
+      "word": "shirt",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A piece of clothing for the upper body, often with buttons and a collar. Example: 'He is wearing a blue shirt.'",
+          "definition_es": "Camisa. Ejemplo: 'Él lleva una camisa azul.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "shoe",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Something you wear on your foot. Example: 'Take off your shoes, please.'",
+          "definition_es": "Zapato. Ejemplo: 'Quítate los zapatos, por favor.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "jacket",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A short coat. Example: \"Take a jacket; it's cold outside.\"",
+          "definition_es": "Chaqueta. Ejemplo: 'Lleva una chaqueta; hace frío afuera.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "sweater",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A warm piece of clothing with long sleeves, often made of wool. Example: 'I need a sweater tonight.'",
+          "definition_es": "Suéter, saco de lana. Ejemplo: 'Necesito un suéter esta noche.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "jumper"
+    },
+    {
+      "word": "hat",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Something you wear on your head. Example: 'She has a red hat.'",
+          "definition_es": "Sombrero, gorro. Ejemplo: 'Ella tiene un gorro rojo.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "store",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A place where you buy things. Example: 'The store opens at nine.'",
+          "definition_es": "Tienda. Ejemplo: 'La tienda abre a las nueve.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "shop"
+    },
+    {
+      "word": "mall",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A large building with many stores and restaurants. Example: 'We go to the mall on Saturdays.'",
+          "definition_es": "Centro comercial. Ejemplo: 'Vamos al centro comercial los sábados.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "shopping centre"
+    },
+    {
+      "word": "kitchen",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The room where you cook. Example: 'Mom is in the kitchen.'",
+          "definition_es": "Cocina (el cuarto). Ejemplo: 'Mamá está en la cocina.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "bedroom",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The room where you sleep. Example: 'My bedroom is small.'",
+          "definition_es": "Habitación, cuarto. Ejemplo: 'Mi cuarto es pequeño.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "yard",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The area of grass around a house. Example: 'The kids are playing in the yard.'",
+          "definition_es": "Patio, jardín de la casa. Ejemplo: 'Los niños están jugando en el patio.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "garden"
+    },
+    {
+      "word": "elevator",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A machine that carries people up and down in a building. Example: 'Take the elevator to the fifth floor.'",
+          "definition_es": "Ascensor. Ejemplo: 'Toma el ascensor hasta el quinto piso.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "lift"
+    },
+    {
+      "word": "restroom",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A room with a toilet in a public place. Example: 'Where is the restroom?'",
+          "definition_es": "Baño (en un lugar público). Ejemplo: '¿Dónde está el baño?'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "toilet, loo"
+    },
+    {
+      "word": "bank",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A place where people keep and borrow money. Example: 'The bank is next to the park.'",
+          "definition_es": "Banco. Ejemplo: 'El banco está al lado del parque.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "beach",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An area of sand next to the ocean. Example: 'We go to the beach in summer.'",
+          "definition_es": "Playa. Ejemplo: 'Vamos a la playa en verano.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "town",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A place where people live that is smaller than a city. Example: 'I live in a small town.'",
+          "definition_es": "Pueblo, ciudad pequeña. Ejemplo: 'Vivo en un pueblo pequeño.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "truck",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A large vehicle that carries things. Example: 'A big truck is on the street.'",
+          "definition_es": "Camión. Ejemplo: 'Hay un camión grande en la calle.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "lorry"
+    },
+    {
+      "word": "subway",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A train that travels under the ground in a city. Example: 'I take the subway to work.'",
+          "definition_es": "Metro. Ejemplo: 'Tomo el metro para ir al trabajo.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "underground, tube"
+    },
+    {
+      "word": "cab",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "Short for 'cabriolet', a light carriage",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A taxi. Example: \"Let's take a cab to the airport.\"",
+          "definition_es": "Taxi. Ejemplo: 'Tomemos un taxi al aeropuerto.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "bike",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A bicycle (informal). Example: 'I ride my bike to school.'",
+          "definition_es": "Bicicleta (informal). Ejemplo: 'Voy a la escuela en bicicleta.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "plane",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A vehicle that flies. Example: 'The plane leaves at noon.'",
+          "definition_es": "Avión. Ejemplo: 'El avión sale al mediodía.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "mail",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Letters and packages sent by post. Example: 'Is there any mail for me?'",
+          "definition_es": "Correo (cartas y paquetes). Ejemplo: '¿Hay correo para mí?'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "post"
+    },
+    {
+      "word": "trash",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Things you throw away. Example: 'Please take out the trash.'",
+          "definition_es": "Basura. Ejemplo: 'Por favor, saca la basura.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "rubbish"
+    },
+    {
+      "word": "movie",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A story shown with moving pictures, at the movies or on TV. Example: \"Let's watch a movie tonight.\"",
+          "definition_es": "Película. Ejemplo: 'Veamos una película esta noche.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "film"
+    },
+    {
+      "word": "tv",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Television. Example: 'The kids are watching TV.'",
+          "definition_es": "Televisión, televisor. Ejemplo: 'Los niños están viendo televisión.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "computer",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An electronic machine for working, writing and using the internet. Example: 'I use my computer for work.'",
+          "definition_es": "Computador. Ejemplo: 'Uso mi computador para trabajar.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "game",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "An activity you play for fun, often with rules. Example: 'We have a game on Saturday.'",
+          "definition_es": "Juego, partido. Ejemplo: 'Tenemos un partido el sábado.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "music",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Sounds made by instruments or voices in a pleasant way. Example: 'I listen to music every day.'",
+          "definition_es": "Música. Ejemplo: 'Escucho música todos los días.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "picture",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A photo or a drawing. Example: 'Can you take a picture of us?'",
+          "definition_es": "Foto, imagen, dibujo. Ejemplo: '¿Nos puedes tomar una foto?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "key",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A piece of metal used to open a lock. Example: \"I can't find my keys.\"",
+          "definition_es": "Llave. Ejemplo: 'No encuentro mis llaves.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "bag",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A container used to carry things. Example: 'Put your books in your bag.'",
+          "definition_es": "Bolsa, maleta, morral. Ejemplo: 'Pon tus libros en el morral.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "dollar",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "From 'thaler', a silver coin from Joachimsthal (Bohemia)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The money used in the United States; 100 cents. Example: 'It costs five dollars.'",
+          "definition_es": "Dólar. Ejemplo: 'Cuesta cinco dólares.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "gas",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Fuel for cars (short for 'gasoline'). Example: 'We need to stop for gas.'",
+          "definition_es": "Gasolina. Ejemplo: 'Tenemos que parar a echar gasolina.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "petrol"
+    },
+    {
+      "word": "monday",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "Old English 'Mōnandæg' (day of the moon)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The day after Sunday. Example: 'I start work on Monday.'",
+          "definition_es": "Lunes. Ejemplo: 'Empiezo a trabajar el lunes.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "tuesday",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "Old English 'Tīwesdæg' (day of Tiw, a god)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The day after Monday. Example: 'The class is on Tuesday.'",
+          "definition_es": "Martes. Ejemplo: 'La clase es el martes.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "wednesday",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "Old English 'Wōdnesdæg' (day of Woden)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The day after Tuesday. Example: 'See you on Wednesday.'",
+          "definition_es": "Miércoles. Ejemplo: 'Nos vemos el miércoles.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "thursday",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "Old English 'Thursdæg' (day of Thor)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The day after Wednesday. Example: 'We have a meeting on Thursday.'",
+          "definition_es": "Jueves. Ejemplo: 'Tenemos una reunión el jueves.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "friday",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "Old English 'Frīgedæg' (day of Frigg)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The day after Thursday. Example: 'Friday is my favorite day.'",
+          "definition_es": "Viernes. Ejemplo: 'El viernes es mi día favorito.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "saturday",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "Old English 'Sæternesdæg' (day of Saturn)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The day after Friday. Example: 'We play soccer on Saturday.'",
+          "definition_es": "Sábado. Ejemplo: 'Jugamos fútbol el sábado.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "sunday",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "Old English 'Sunnandæg' (day of the sun)",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The day after Saturday. Example: 'On Sunday we rest.'",
+          "definition_es": "Domingo. Ejemplo: 'El domingo descansamos.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "week",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "A period of seven days. Example: 'I go to the gym three times a week.'",
+          "definition_es": "Semana. Ejemplo: 'Voy al gimnasio tres veces por semana.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "month",
+      "pos": "Noun",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "One of the twelve parts of a year. Example: 'My birthday is next month.'",
+          "definition_es": "Mes. Ejemplo: 'Mi cumpleaños es el próximo mes.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "tonight",
+      "pos": "Adverb",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "This evening or night. Example: 'What are you doing tonight?'",
+          "definition_es": "Esta noche. Ejemplo: '¿Qué vas a hacer esta noche?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "later",
+      "pos": "Adverb",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "At a time after now. Example: 'See you later!'",
+          "definition_es": "Más tarde, después. Ejemplo: '¡Nos vemos más tarde!'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "eleven",
+      "pos": "Number",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The number 11. Example: 'The store opens at eleven.'",
+          "definition_es": "Once. Ejemplo: 'La tienda abre a las once.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "twelve",
+      "pos": "Number",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The number 12. Example: 'There are twelve students in the class.'",
+          "definition_es": "Doce. Ejemplo: 'Hay doce estudiantes en la clase.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "twenty",
+      "pos": "Number",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The number 20. Example: 'It costs twenty dollars.'",
+          "definition_es": "Veinte. Ejemplo: 'Cuesta veinte dólares.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "hundred",
+      "pos": "Number",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The number 100. Example: 'There are a hundred people here.'",
+          "definition_es": "Cien. Ejemplo: 'Hay cien personas aquí.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "zero",
+      "pos": "Number",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The number 0. Example: \"It's zero degrees outside.\"",
+          "definition_es": "Cero. Ejemplo: 'Hace cero grados afuera.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "nice",
+      "pos": "Adjective",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Pleasant, good or kind. Example: 'Have a nice day!'",
+          "definition_es": "Agradable, amable, bonito. Ejemplo: '¡Que tengas un buen día!'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "great",
+      "pos": "Adjective",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Very good; excellent. Example: \"That's a great idea!\"",
+          "definition_es": "Excelente, genial. Ejemplo: '¡Es una idea excelente!'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "cool",
+      "pos": "Adjective",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Informal: very good or fashionable; also a little cold. Example: 'Your new bike is so cool!'",
+          "definition_es": "Chévere (informal); fresco, un poco frío. Ejemplo: '¡Tu bicicleta nueva es muy chévere!'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "awesome",
+      "pos": "Adjective",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Informal, very American: extremely good. Example: 'The concert was awesome!'",
+          "definition_es": "Increíble, genial (informal, muy americano). Ejemplo: '¡El concierto estuvo increíble!'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "favorite",
+      "pos": "Adjective",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Liked more than all the others. Example: 'Blue is my favorite color.'",
+          "definition_es": "Favorito. Ejemplo: 'El azul es mi color favorito.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "favourite"
+    },
+    {
+      "word": "sick",
+      "pos": "Adjective",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Not healthy; ill. In the US 'sick' is the usual word. Example: \"I'm sick today, so I'm staying home.\"",
+          "definition_es": "Enfermo. Ejemplo: 'Hoy estoy enfermo, así que me quedo en casa.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "ill"
+    },
+    {
+      "word": "tall",
+      "pos": "Adjective",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Having a big height. Example: 'My brother is very tall.'",
+          "definition_es": "Alto (de estatura). Ejemplo: 'Mi hermano es muy alto.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "short",
+      "pos": "Adjective",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Not tall or not long. Example: 'The movie is short.'",
+          "definition_es": "Bajo (de estatura), corto. Ejemplo: 'La película es corta.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "young",
+      "pos": "Adjective",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Not old; in an early part of life. Example: 'My sister is young.'",
+          "definition_es": "Joven. Ejemplo: 'Mi hermana es joven.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "beautiful",
+      "pos": "Adjective",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Very attractive or pleasant to see. Example: 'What a beautiful day!'",
+          "definition_es": "Hermoso, bello. Ejemplo: '¡Qué día tan hermoso!'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "ready",
+      "pos": "Adjective",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Prepared to do something. Example: 'Are you ready to go?'",
+          "definition_es": "Listo, preparado. Ejemplo: '¿Estás listo para irnos?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "fine",
+      "pos": "Adjective",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Well, OK, or good enough. Example: \"I'm fine, thanks.\"",
+          "definition_es": "Bien. Ejemplo: 'Estoy bien, gracias.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "gray",
+      "pos": "Adjective",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "The color between black and white. Example: 'He has a gray car.'",
+          "definition_es": "Gris. Ejemplo: 'Él tiene un carro gris.'"
+        }
+      ],
+      "variety": "US",
+      "uk_equivalent": "grey"
+    },
+    {
+      "word": "really",
+      "pos": "Adverb",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Very; also used to show surprise ('Really?'). Example: \"I'm really tired.\"",
+          "definition_es": "Muy, de verdad; '¿En serio?'. Ejemplo: 'Estoy muy cansado.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "very",
+      "pos": "Adverb",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "To a high degree. Example: \"It's very hot today.\"",
+          "definition_es": "Muy. Ejemplo: 'Hoy hace mucho calor.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "also",
+      "pos": "Adverb",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In addition; too. Example: 'I also speak French.'",
+          "definition_es": "También. Ejemplo: 'También hablo francés.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "maybe",
+      "pos": "Adverb",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Possibly; perhaps. Example: 'Maybe we can meet tomorrow.'",
+          "definition_es": "Tal vez, quizás. Ejemplo: 'Tal vez podamos vernos mañana.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "okay",
+      "pos": "Adjective / Adverb",
+      "level": "A1",
+      "origin": "American English, 1830s; usually traced to 'oll korrect', a joke spelling of 'all correct'",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "All right; acceptable; also written 'OK'. Example: 'Is it okay if I sit here?'",
+          "definition_es": "Bien, de acuerdo; también se escribe 'OK'. Ejemplo: '¿Está bien si me siento aquí?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "there",
+      "pos": "Adverb",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "In or at that place. Example: 'Put it over there.'",
+          "definition_es": "Allí, allá. Ejemplo: 'Ponlo allá.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "my",
+      "pos": "Determiner",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Belonging to me. Example: 'This is my house.'",
+          "definition_es": "Mi, mis. Ejemplo: 'Esta es mi casa.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "your",
+      "pos": "Determiner",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Belonging to you. Example: 'Is this your phone?'",
+          "definition_es": "Tu, tus, su, sus (de usted o ustedes). Ejemplo: '¿Este es tu celular?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "what",
+      "pos": "Interrogative",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Used to ask about things or information. Example: 'What is your name?'",
+          "definition_es": "Qué, cuál. Ejemplo: '¿Cuál es tu nombre?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "when",
+      "pos": "Interrogative",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Used to ask about time. Example: 'When is the party?'",
+          "definition_es": "Cuándo. Ejemplo: '¿Cuándo es la fiesta?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "why",
+      "pos": "Interrogative",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Used to ask for a reason. Example: 'Why are you sad?'",
+          "definition_es": "Por qué. Ejemplo: '¿Por qué estás triste?'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "and",
+      "pos": "Conjunction",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Used to join words or ideas. Example: 'I like coffee and tea.'",
+          "definition_es": "Y. Ejemplo: 'Me gustan el café y el té.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "but",
+      "pos": "Conjunction",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "Used to show a contrast. Example: \"It's small but nice.\"",
+          "definition_es": "Pero. Ejemplo: 'Es pequeño pero bonito.'"
+        }
+      ],
+      "variety": "US"
+    },
+    {
+      "word": "because",
+      "pos": "Conjunction",
+      "level": "A1",
+      "meanings": [
+        {
+          "context": "general",
+          "definition_en": "For the reason that. Example: \"I'm happy because it's Friday.\"",
+          "definition_es": "Porque. Ejemplo: 'Estoy feliz porque es viernes.'"
+        }
+      ],
+      "variety": "US"
     }
   ]
 }

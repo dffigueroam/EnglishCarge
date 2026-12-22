@@ -1118,9 +1118,14 @@ document.addEventListener('DOMContentLoaded', function() {
       
       // Establecer el tipo en el dropdown si se detectó
       if (detectedType) {
-        const hasOption = Array.from(vType.options).some(opt => opt.value === detectedType);
-        if (hasOption) {
-          vType.value = detectedType;
+        // Coincidencia exacta; si no hay, sin distinguir mayúsculas y con la primera
+        // etiqueta de tipos dobles ("adjective" → Adjective, "Noun / Verb" → Noun)
+        const options = Array.from(vType.options);
+        const firstLabel = String(detectedType).split('/')[0].trim().toLowerCase();
+        const match = options.find(opt => opt.value === detectedType)
+          || options.find(opt => opt.value.toLowerCase() === firstLabel);
+        if (match) {
+          vType.value = match.value;
           vocabStatus.textContent = `✔ Palabra encontrada - Tipo detectado: ${detectedType}`;
           vocabStatus.style.color = '#0b5fff';
         }
