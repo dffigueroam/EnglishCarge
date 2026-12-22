@@ -5937,7 +5937,7 @@ if (typeof require !== 'undefined') {
       : [];
 
     const phrasalWords = phrasalEntries
-      .map(entry => (entry?.phrasal || "").toString().trim().toLowerCase())
+      .map(entry => (entry?.base || "").toString().trim().toLowerCase())
       .filter(phrasal => phrasal && phrasal.length > 0);
 
     const uniqueLevelWords = Array.from(new Set([...levelWords, ...phrasalWords]));

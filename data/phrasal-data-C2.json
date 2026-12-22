@@ -1,20 +1,36 @@
 {
   "metadata": {
     "version": "2.0-C2",
-    "total_entries": 22,
+    "total_entries": 47,
     "structure": "Professional scalable architecture",
-    "optimized_for": ["Web tokenization", "Adaptive learning", "Fast lookup"],
+    "optimized_for": [
+      "Web tokenization",
+      "Adaptive learning",
+      "Fast lookup"
+    ],
     "level": "C2",
     "last_updated": "2025",
-    "notes": "C2 phrasal verbs are distinguished from C1 by their idiomatic opacity (meaning is not predictable from parts), register specificity (formal, literary, or highly idiomatic), and pragmatic complexity. Many operate primarily in fixed or semi-fixed collocational frames."
+    "notes": "C2 phrasal verbs are distinguished from C1 by their idiomatic opacity (meaning is not predictable from parts), register specificity (formal, literary, or highly idiomatic), and pragmatic complexity. Many operate primarily in fixed or semi-fixed collocational frames.",
+    "schema": "chargelearn-phrasal/1"
   },
   "taxonomy": {
     "categories": [
-      "argumentation", "causation", "concealment", "critical_discourse",
-      "disengagement", "emergence", "escalation", "formal_register",
-      "intellectual", "power_dynamics", "resolution", "transformation"
+      "argumentation",
+      "causation",
+      "concealment",
+      "critical_discourse",
+      "disengagement",
+      "emergence",
+      "escalation",
+      "formal_register",
+      "intellectual",
+      "power_dynamics",
+      "resolution",
+      "transformation"
     ],
-    "levels": ["C2"],
+    "levels": [
+      "C2"
+    ],
     "frequency_scale": {
       "1": "Very rare — literary or archaic contexts",
       "2": "Uncommon — specialist formal writing",
@@ -45,668 +61,1394 @@
   },
   "adaptive_system": {
     "progress_tracking": true,
-    "track_by": ["category", "frequency", "register", "pragmatic_function"],
+    "track_by": [
+      "category",
+      "frequency",
+      "register",
+      "pragmatic_function"
+    ],
     "recommendation_logic": "Prioritize pragmatic function and register range before raw frequency.",
     "spaced_repetition": true
   },
   "phrasal_verbs": [
     {
-      "id": "pv_c2_001",
-      "base": "account",
-      "variants": ["account for", "be accounted for", "fail to account for"],
-      "definitions": {
-        "account for": {
-          "en": "To provide a satisfactory explanation for something; to constitute a particular proportion of something",
-          "es": "Proporcionar una explicación satisfactoria de algo; constituir una proporción particular de algo"
-        },
-        "fail to account for": {
-          "en": "To omit a relevant factor from one's reasoning or analysis",
-          "es": "Omitir un factor relevante del razonamiento o análisis"
-        }
+      "base": "account for",
+      "variants": [
+        "account for",
+        "accounts for",
+        "accounted for",
+        "accounting for",
+        "be accounted for"
+      ],
+      "definition": "To provide a satisfactory explanation for something; to constitute a particular proportion of something",
+      "definition_es": "Proporcionar una explicación satisfactoria de algo; constituir una proporción particular de algo",
+      "examples": [
+        "The model fails to account for the non-linear feedback mechanisms that dominate once tipping points are crossed."
+      ],
+      "category": {
+        "primary": "argumentation",
+        "secondary": []
       },
-      "examples": {
-        "account for": "The model fails to account for the non-linear feedback mechanisms that dominate once tipping points are crossed.",
-        "fail to account for": "Any theory that fails to account for these anomalies cannot be considered adequate."
-      },
-      "category": "argumentation",
       "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Signals analytical rigour or its absence; common in methodological critique",
-      "separable": { "account for": false, "fail to account for": false },
-      "transitivity": { "account for": "transitive", "fail to account for": "transitive" },
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "account_for",
+      "family": "account",
+      "id": "pv_c2_001_01",
       "origin": "Old French 'acompter' — to reckon",
-      "frequency": 5,
+      "register": "formal",
       "usage_note": "At C2, 'account for' is most powerful when used to identify what a framework or theory systematically excludes, not just what it describes.",
-      "token_key": "account_for|fail_to_account_for"
+      "pragmatic_function": "Signals analytical rigour or its absence; common in methodological critique"
     },
     {
-      "id": "pv_c2_002",
-      "base": "bear",
-      "variants": ["bear out", "bear upon", "bear the brunt of", "bear witness to"],
-      "definitions": {
-        "bear out": {
-          "en": "To confirm or validate a hypothesis, claim, or prediction through evidence",
-          "es": "Confirmar o validar una hipótesis, afirmación o predicción mediante evidencia"
-        },
-        "bear upon": {
-          "en": "To have direct relevance or pressure on a question or situation",
-          "es": "Tener relevancia directa o presión sobre una pregunta o situación"
-        },
-        "bear the brunt of": {
-          "en": "To suffer the worst or largest part of something harmful or difficult",
-          "es": "Sufrir la peor o mayor parte de algo perjudicial o difícil"
-        },
-        "bear witness to": {
-          "en": "To observe or give testimony to something; to serve as evidence of",
-          "es": "Observar o dar testimonio de algo; servir como evidencia de"
-        }
+      "base": "fail to account for",
+      "variants": [
+        "fail to account for"
+      ],
+      "definition": "To omit a relevant factor from one's reasoning or analysis",
+      "definition_es": "Omitir un factor relevante del razonamiento o análisis",
+      "examples": [
+        "Any theory that fails to account for these anomalies cannot be considered adequate."
+      ],
+      "category": {
+        "primary": "argumentation",
+        "secondary": []
       },
-      "examples": {
-        "bear out": "Longitudinal data across four decades bears out the hypothesis that early intervention produces compounding returns.",
-        "bear upon": "Several overlapping jurisdictional issues bear directly upon the court's authority to rule.",
-        "bear the brunt of": "As is historically consistent, it is the most economically marginal communities that bear the brunt of austerity.",
-        "bear witness to": "The archive bears witness to a period of institutional failure that has never been adequately acknowledged."
-      },
-      "category": "argumentation",
       "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Evidential and testimonial — used when marshalling or dismissing proof",
-      "separable": { "bear out": true, "bear upon": false, "bear the brunt of": false, "bear witness to": false },
-      "transitivity": { "bear out": "transitive", "bear upon": "transitive", "bear the brunt of": "transitive", "bear witness to": "transitive" },
-      "origin": "Old English 'beran' — to carry",
-      "frequency": 4,
-      "usage_note": "'Bear the brunt of' and 'bear witness to' are semi-fixed idioms; 'bear upon' is primarily used in formal legal and academic contexts.",
-      "token_key": "bear_out|bear_upon|bear_the_brunt_of|bear_witness_to"
-    },
-    {
-      "id": "pv_c2_003",
-      "base": "boil",
-      "variants": ["boil down to", "boil over", "boil away"],
-      "definitions": {
-        "boil down to": {
-          "en": "To be reducible, at the most fundamental level, to a single essential point or factor",
-          "es": "Reducirse, en el nivel más fundamental, a un solo punto o factor esencial"
-        },
-        "boil over": {
-          "en": "To reach a point of uncontrolled release, especially of suppressed tension or conflict",
-          "es": "Llegar a un punto de liberación descontrolada, especialmente de tensión o conflicto reprimido"
-        },
-        "boil away": {
-          "en": "To be eliminated through prolonged analysis until only the essential remains",
-          "es": "Ser eliminado mediante un análisis prolongado hasta que solo queda lo esencial"
-        }
-      },
-      "examples": {
-        "boil down to": "When the ideological framing is stripped away, the argument boils down to a dispute over who controls allocation of scarce resources.",
-        "boil over": "Decades of structural grievances finally boiled over into the sustained protests of that year.",
-        "boil away": "Once the rhetorical excess is allowed to boil away, what remains is a surprisingly conventional policy position."
-      },
-      "category": "reduction/escalation",
-      "level": "C2",
-      "register": "semi-formal",
-      "pragmatic_function": "Analytical reduction — used to strip complexity to its core; or to describe uncontrolled escalation",
-      "separable": { "boil down to": false, "boil over": false, "boil away": false },
-      "transitivity": { "boil down to": "intransitive", "boil over": "intransitive", "boil away": "intransitive" },
-      "origin": "Old English 'byligan' — to boil",
-      "frequency": 4,
-      "usage_note": "'Boil down to' is one of the most useful C2 analytical phrases — it signals that the speaker is cutting through complexity to reveal a fundamental truth.",
-      "token_key": "boil_down_to|boil_over|boil_away"
-    },
-    {
-      "id": "pv_c2_004",
-      "base": "brook",
-      "variants": ["brook no", "will brook no"],
-      "definitions": {
-        "brook no": {
-          "en": "To refuse to tolerate or accept any opposition, compromise, or deviation whatsoever",
-          "es": "Negarse a tolerar o aceptar ninguna oposición, compromiso o desviación en absoluto"
-        }
-      },
-      "examples": {
-        "brook no": "The committee's founding charter brooks no interference from external bodies in its appointment process.",
-        "will brook no": "She made clear that she will brook no deviation from the agreed methodology."
-      },
-      "category": "power_dynamics",
-      "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Asserts absolute authority or intolerance; strongly rhetorical",
-      "separable": { "brook no": false },
-      "transitivity": { "brook no": "transitive" },
-      "origin": "Old English 'brucan' — to make use of; meaning evolved to 'to put up with'",
-      "frequency": 2,
-      "usage_note": "Almost exclusively appears in the fixed frame 'brook no [noun]' — 'brook no interference', 'brook no dissent', 'brook no compromise'. Its rarity makes it rhetorically emphatic when used.",
-      "token_key": "brook_no"
-    },
-    {
-      "id": "pv_c2_005",
-      "base": "collude",
-      "variants": ["collude with", "collude in", "be seen to collude"],
-      "definitions": {
-        "collude with": {
-          "en": "To cooperate secretly with another party for a deceptive or illegal purpose",
-          "es": "Cooperar secretamente con otra parte con un propósito engañoso o ilegal"
-        },
-        "collude in": {
-          "en": "To be complicit in a deceptive scheme through active or passive participation",
-          "es": "Ser cómplice en un esquema engañoso mediante participación activa o pasiva"
-        }
-      },
-      "examples": {
-        "collude with": "Evidence emerged that several senior officials had colluded with the contractors to manipulate the tender process.",
-        "collude in": "By remaining silent, the regulatory body effectively colluded in a cover-up that persisted for years."
-      },
-      "category": "concealment",
-      "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Accusatory — attributes deliberate, covert wrongdoing through collaboration",
-      "separable": { "collude with": false, "collude in": false },
-      "transitivity": { "collude with": "transitive", "collude in": "transitive" },
-      "origin": "Latin 'colludere' — to play together, from 'com-' + 'ludere' (to play)",
-      "frequency": 3,
-      "usage_note": "A serious charge in legal and political discourse. 'Collude in' implies complicity through inaction or passive enablement, making it subtler and often more devastating analytically.",
-      "token_key": "collude_with|collude_in"
-    },
-    {
-      "id": "pv_c2_006",
-      "base": "contend",
-      "variants": ["contend with", "contend against", "have to contend with"],
-      "definitions": {
-        "contend with": {
-          "en": "To struggle against a serious difficulty, opponent, or set of circumstances",
-          "es": "Luchar contra una dificultad, oponente o conjunto de circunstancias serios"
-        },
-        "contend against": {
-          "en": "To oppose or compete against a formidable force or argument",
-          "es": "Oponerse o competir contra una fuerza o argumento formidable"
-        }
-      },
-      "examples": {
-        "contend with": "The administration had to contend with simultaneous crises across four distinct policy domains, each demanding immediate attention.",
-        "contend against": "It is difficult for any reform agenda to contend against the combined inertia of institutional self-interest and public apathy."
-      },
-      "category": "power_dynamics",
-      "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Frames an agent as facing formidable external resistance — implies struggle and persistence",
-      "separable": { "contend with": false, "contend against": false },
-      "transitivity": { "contend with": "transitive", "contend against": "transitive" },
-      "origin": "Latin 'contendere' — to stretch, compete",
-      "frequency": 4,
-      "usage_note": "At C2, 'contend with' is particularly powerful when describing structural or systemic obstacles rather than personal ones. Compare with 'grapple with' — both are C2, but 'contend with' is more formal.",
-      "token_key": "contend_with|contend_against|have_to_contend_with"
-    },
-    {
-      "id": "pv_c2_007",
-      "base": "dissemble",
-      "variants": ["dissemble about", "dissemble in"],
-      "definitions": {
-        "dissemble about": {
-          "en": "To conceal one's true feelings, intentions, or knowledge behind a false appearance",
-          "es": "Ocultar los verdaderos sentimientos, intenciones o conocimiento tras una apariencia falsa"
-        }
-      },
-      "examples": {
-        "dissemble about": "The diplomat dissembled expertly about the government's true position, maintaining plausible deniability throughout.",
-        "dissemble in": "Politicians who dissemble in public while acknowledging reality in private corrode the foundations of democratic accountability."
-      },
-      "category": "concealment",
-      "level": "C2",
-      "register": "literary",
-      "pragmatic_function": "Describes deliberate emotional or intellectual concealment — more subtle than 'lie', more specific than 'mislead'",
-      "separable": { "dissemble about": false, "dissemble in": false },
-      "transitivity": { "dissemble about": "intransitive", "dissemble in": "intransitive" },
-      "origin": "Latin 'dissimulare' — to pretend not to notice, altered by association with 'resemble'",
-      "frequency": 2,
-      "usage_note": "More literary and precise than 'lie' or 'mislead' — to dissemble is specifically to conceal through performance rather than explicit falsehood. Found primarily in literary criticism and formal political analysis.",
-      "token_key": "dissemble_about|dissemble_in"
-    },
-    {
-      "id": "pv_c2_008",
-      "base": "elide",
-      "variants": ["elide over", "be elided from"],
-      "definitions": {
-        "elide over": {
-          "en": "To pass over or omit something — especially a complexity or inconvenient truth — without adequate engagement",
-          "es": "Pasar por alto u omitir algo, especialmente una complejidad o verdad inconveniente, sin compromiso adecuado"
-        },
-        "be elided from": {
-          "en": "To be systematically excluded or omitted from a narrative, analysis, or account",
-          "es": "Ser sistemáticamente excluido u omitido de una narrativa, análisis o relato"
-        }
-      },
-      "examples": {
-        "elide over": "The official narrative elides over the role of external actors in destabilizing the region prior to the conflict.",
-        "be elided from": "The voices of those most affected by the policy are almost entirely elided from the final report."
-      },
-      "category": "concealment",
-      "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Used in critical discourse analysis to identify systematic omissions from texts or arguments",
-      "separable": { "elide over": false, "be elided from": false },
-      "transitivity": { "elide over": "transitive", "be elided from": "intransitive" },
-      "origin": "Latin 'elidere' — to strike out, from 'e-' + 'laedere' (to strike)",
-      "frequency": 3,
-      "usage_note": "At C2, this is a key analytical verb in critical theory and discourse analysis. To 'elide over' is to smooth past something deliberately; to 'be elided from' is to be structurally silenced.",
-      "token_key": "elide_over|be_elided_from"
-    },
-    {
-      "id": "pv_c2_009",
-      "base": "grapple",
-      "variants": ["grapple with", "grapple over"],
-      "definitions": {
-        "grapple with": {
-          "en": "To engage seriously and at length with a complex, difficult, or unresolved problem",
-          "es": "Enfrentarse seria y detenidamente a un problema complejo, difícil o sin resolver"
-        },
-        "grapple over": {
-          "en": "To contend with competing parties over a contested issue",
-          "es": "Contender con partes en competencia sobre un asunto disputado"
-        }
-      },
-      "examples": {
-        "grapple with": "The paper grapples seriously with the contradiction between democratic legitimacy and technocratic efficiency, without pretending it can be resolved.",
-        "grapple over": "Political parties have long grappled over the framing of immigration policy without addressing its structural drivers."
-      },
-      "category": "intellectual",
-      "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Signals sustained intellectual engagement with difficulty — distinguishes serious analysis from superficial treatment",
-      "separable": { "grapple with": false, "grapple over": false },
-      "transitivity": { "grapple with": "transitive", "grapple over": "transitive" },
-      "origin": "Old French 'grappil' — a small hook used in combat",
-      "frequency": 4,
-      "usage_note": "At C2, 'grapple with' signals that the writer or thinker is engaging with genuine difficulty, not offering easy answers. Its opposite in discourse is 'gloss over'.",
-      "token_key": "grapple_with|grapple_over"
-    },
-    {
-      "id": "pv_c2_010",
-      "base": "hinge",
-      "variants": ["hinge on", "hinge upon"],
-      "definitions": {
-        "hinge on": {
-          "en": "To depend entirely on a single critical factor, condition, or decision",
-          "es": "Depender completamente de un único factor, condición o decisión crítica"
-        }
-      },
-      "examples": {
-        "hinge on": "The entire constitutional argument hinges on whether the original intent of the framers can be determined with sufficient confidence.",
-        "hinge upon": "Whether the coalition holds together hinges upon one faction's willingness to accept a less favourable distribution of ministerial portfolios."
-      },
-      "category": "causation",
-      "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Identifies a single critical dependency point in an argument or situation — more precise and emphatic than 'depend on'",
-      "separable": { "hinge on": false, "hinge upon": false },
-      "transitivity": { "hinge on": "transitive", "hinge upon": "transitive" },
-      "origin": "From 'hinge' — the pivot point on which a door turns",
-      "frequency": 4,
-      "usage_note": "Stronger than 'depend on' — 'hinge on' implies a single pivot point rather than multiple dependencies. Used in legal, philosophical, and political argumentation to isolate the crux of a matter.",
-      "token_key": "hinge_on|hinge_upon"
-    },
-    {
-      "id": "pv_c2_011",
-      "base": "militate",
-      "variants": ["militate against", "militate in favour of"],
-      "definitions": {
-        "militate against": {
-          "en": "To be a strong, actively opposing force that works against the success or occurrence of something",
-          "es": "Ser una fuerza fuertemente opositora que actúa contra el éxito u ocurrencia de algo"
-        },
-        "militate in favour of": {
-          "en": "To constitute a strong argument or force in support of something",
-          "es": "Constituir un argumento o fuerza fuerte en apoyo de algo"
-        }
-      },
-      "examples": {
-        "militate against": "The structural fragmentation of oversight responsibilities militates strongly against the kind of coordinated response the crisis demands.",
-        "militate in favour of": "These convergent findings militate in favour of a fundamental reconsideration of the theoretical model."
-      },
-      "category": "argumentation",
-      "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Presents an impersonal force or factor as actively working for or against an outcome — more formal than 'work against'",
-      "separable": { "militate against": false, "militate in favour of": false },
-      "transitivity": { "militate against": "transitive", "militate in favour of": "transitive" },
-      "origin": "Latin 'militare' — to serve as a soldier",
-      "frequency": 3,
-      "usage_note": "Critical C2 distinction: 'mitigate' (to reduce severity) vs. 'militate against' (to actively oppose). A common confusion even among advanced writers. 'Militate' appears almost exclusively in formal academic and policy contexts.",
-      "token_key": "militate_against|militate_in_favour_of"
-    },
-    {
-      "id": "pv_c2_012",
-      "base": "paper",
-      "variants": ["paper over", "paper over the cracks"],
-      "definitions": {
-        "paper over": {
-          "en": "To conceal or mask fundamental problems with superficial remedies, without addressing the underlying cause",
-          "es": "Ocultar o enmascarar problemas fundamentales con remedios superficiales, sin abordar la causa subyacente"
-        },
-        "paper over the cracks": {
-          "en": "To hide or disguise serious underlying problems with temporary or cosmetic measures",
-          "es": "Ocultar o disimular problemas subyacentes graves con medidas temporales o cosméticas"
-        }
-      },
-      "examples": {
-        "paper over": "The compromise agreement papers over the fundamental disagreement about the scope of parliamentary sovereignty.",
-        "paper over the cracks": "The emergency relief package, while necessary, does nothing more than paper over the cracks in a system that requires structural overhaul."
-      },
-      "category": "concealment",
-      "level": "C2",
-      "register": "semi-formal",
-      "pragmatic_function": "Critical — exposes the inadequacy of surface-level responses to structural problems",
-      "separable": { "paper over": false, "paper over the cracks": false },
-      "transitivity": { "paper over": "transitive", "paper over the cracks": "transitive" },
-      "origin": "From the practice of covering damaged walls with wallpaper rather than repairing them",
-      "frequency": 4,
-      "usage_note": "One of the most rhetorically effective C2 phrasal verbs in political and policy analysis — it immediately signals that the speaker considers a proposed solution inadequate and cosmetic.",
-      "token_key": "paper_over|paper_over_the_cracks"
-    },
-    {
-      "id": "pv_c2_013",
-      "base": "play",
-      "variants": ["play out", "play into", "play off against", "play down"],
-      "definitions": {
-        "play out": {
-          "en": "To develop and reach its conclusion over time, especially in ways that reveal something about underlying dynamics",
-          "es": "Desarrollarse y llegar a su conclusión con el tiempo, especialmente revelando algo sobre las dinámicas subyacentes"
-        },
-        "play into": {
-          "en": "To inadvertently strengthen an opponent's argument, strategy, or narrative",
-          "es": "Fortalecer inadvertidamente el argumento, la estrategia o la narrativa de un oponente"
-        },
-        "play off against": {
-          "en": "To manipulate two parties by using each to exert pressure on the other",
-          "es": "Manipular a dos partes usando a cada una para ejercer presión sobre la otra"
-        },
-        "play down": {
-          "en": "To deliberately minimize the significance or seriousness of something",
-          "es": "Minimizar deliberadamente la importancia o gravedad de algo"
-        }
-      },
-      "examples": {
-        "play out": "How this tension plays out over the next electoral cycle will determine the structural direction of the party for a generation.",
-        "play into": "An overreaction at this stage would play directly into the hands of those who wish to discredit the reform agenda.",
-        "play off against": "The superpowers repeatedly played smaller states off against each other, preventing the formation of effective regional coalitions.",
-        "play down": "Officials consistently played down the scale of the contamination, creating a catastrophic delay in public health response."
-      },
-      "category": "power_dynamics",
-      "level": "C2",
-      "register": "semi-formal",
-      "pragmatic_function": "Strategic and narrative — used to describe how situations unfold and how actors manipulate dynamics",
-      "separable": { "play out": false, "play into": false, "play off against": true, "play down": true },
-      "transitivity": { "play out": "intransitive", "play into": "transitive", "play off against": "transitive", "play down": "transitive" },
-      "origin": "Old English 'plegan' — to exercise or occupy oneself",
+      "separable": false,
+      "transitivity": "transitive",
       "frequency": 5,
+      "token_key": "fail_to_account_for",
+      "family": "account",
+      "id": "pv_c2_001_02",
+      "origin": "Old French 'acompter' — to reckon",
+      "register": "formal",
+      "usage_note": "At C2, 'account for' is most powerful when used to identify what a framework or theory systematically excludes, not just what it describes.",
+      "pragmatic_function": "Signals analytical rigour or its absence; common in methodological critique"
+    },
+    {
+      "base": "bear out",
+      "variants": [
+        "bear out",
+        "bears out",
+        "bore out",
+        "borne out",
+        "bearing out"
+      ],
+      "definition": "To confirm or validate a hypothesis, claim, or prediction through evidence",
+      "definition_es": "Confirmar o validar una hipótesis, afirmación o predicción mediante evidencia",
+      "examples": [
+        "Longitudinal data across four decades bears out the hypothesis that early intervention produces compounding returns."
+      ],
+      "category": {
+        "primary": "argumentation",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "bear_out",
+      "family": "bear",
+      "id": "pv_c2_002_01",
+      "origin": "Old English 'beran' — to carry",
+      "register": "formal",
+      "usage_note": "'Bear the brunt of' and 'bear witness to' are semi-fixed idioms; 'bear upon' is primarily used in formal legal and academic contexts.",
+      "pragmatic_function": "Evidential and testimonial — used when marshalling or dismissing proof"
+    },
+    {
+      "base": "bear upon",
+      "variants": [
+        "bear upon",
+        "bears upon",
+        "bore upon",
+        "borne upon",
+        "bearing upon"
+      ],
+      "definition": "To have direct relevance or pressure on a question or situation",
+      "definition_es": "Tener relevancia directa o presión sobre una pregunta o situación",
+      "examples": [
+        "Several overlapping jurisdictional issues bear directly upon the court's authority to rule."
+      ],
+      "category": {
+        "primary": "argumentation",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "bear_upon",
+      "family": "bear",
+      "id": "pv_c2_002_02",
+      "origin": "Old English 'beran' — to carry",
+      "register": "formal",
+      "usage_note": "'Bear the brunt of' and 'bear witness to' are semi-fixed idioms; 'bear upon' is primarily used in formal legal and academic contexts.",
+      "pragmatic_function": "Evidential and testimonial — used when marshalling or dismissing proof"
+    },
+    {
+      "base": "bear the brunt of",
+      "variants": [
+        "bear the brunt of",
+        "bears the brunt of",
+        "bore the brunt of",
+        "borne the brunt of",
+        "bearing the brunt of"
+      ],
+      "definition": "To suffer the worst or largest part of something harmful or difficult",
+      "definition_es": "Sufrir la peor o mayor parte de algo perjudicial o difícil",
+      "examples": [
+        "As is historically consistent, it is the most economically marginal communities that bear the brunt of austerity."
+      ],
+      "category": {
+        "primary": "argumentation",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "bear_the_brunt_of",
+      "family": "bear",
+      "id": "pv_c2_002_03",
+      "origin": "Old English 'beran' — to carry",
+      "register": "formal",
+      "usage_note": "'Bear the brunt of' and 'bear witness to' are semi-fixed idioms; 'bear upon' is primarily used in formal legal and academic contexts.",
+      "pragmatic_function": "Evidential and testimonial — used when marshalling or dismissing proof"
+    },
+    {
+      "base": "bear witness to",
+      "variants": [
+        "bear witness to",
+        "bears witness to",
+        "bore witness to",
+        "borne witness to",
+        "bearing witness to"
+      ],
+      "definition": "To observe or give testimony to something; to serve as evidence of",
+      "definition_es": "Observar o dar testimonio de algo; servir como evidencia de",
+      "examples": [
+        "The archive bears witness to a period of institutional failure that has never been adequately acknowledged."
+      ],
+      "category": {
+        "primary": "argumentation",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "bear_witness_to",
+      "family": "bear",
+      "id": "pv_c2_002_04",
+      "origin": "Old English 'beran' — to carry",
+      "register": "formal",
+      "usage_note": "'Bear the brunt of' and 'bear witness to' are semi-fixed idioms; 'bear upon' is primarily used in formal legal and academic contexts.",
+      "pragmatic_function": "Evidential and testimonial — used when marshalling or dismissing proof"
+    },
+    {
+      "base": "boil down to",
+      "variants": [
+        "boil down to",
+        "boils down to",
+        "boiled down to",
+        "boiling down to"
+      ],
+      "definition": "To be reducible, at the most fundamental level, to a single essential point or factor",
+      "definition_es": "Reducirse, en el nivel más fundamental, a un solo punto o factor esencial",
+      "examples": [
+        "When the ideological framing is stripped away, the argument boils down to a dispute over who controls allocation of scarce resources."
+      ],
+      "category": {
+        "primary": "reduction",
+        "secondary": [
+          "escalation"
+        ]
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "boil_down_to",
+      "family": "boil",
+      "id": "pv_c2_003_01",
+      "origin": "Old English 'byligan' — to boil",
+      "register": "semi-formal",
+      "usage_note": "'Boil down to' is one of the most useful C2 analytical phrases — it signals that the speaker is cutting through complexity to reveal a fundamental truth.",
+      "pragmatic_function": "Analytical reduction — used to strip complexity to its core; or to describe uncontrolled escalation"
+    },
+    {
+      "base": "boil over",
+      "variants": [
+        "boil over",
+        "boils over",
+        "boiled over",
+        "boiling over"
+      ],
+      "definition": "To reach a point of uncontrolled release, especially of suppressed tension or conflict",
+      "definition_es": "Llegar a un punto de liberación descontrolada, especialmente de tensión o conflicto reprimido",
+      "examples": [
+        "Decades of structural grievances finally boiled over into the sustained protests of that year."
+      ],
+      "category": {
+        "primary": "reduction",
+        "secondary": [
+          "escalation"
+        ]
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "boil_over",
+      "family": "boil",
+      "id": "pv_c2_003_02",
+      "origin": "Old English 'byligan' — to boil",
+      "register": "semi-formal",
+      "usage_note": "'Boil down to' is one of the most useful C2 analytical phrases — it signals that the speaker is cutting through complexity to reveal a fundamental truth.",
+      "pragmatic_function": "Analytical reduction — used to strip complexity to its core; or to describe uncontrolled escalation"
+    },
+    {
+      "base": "boil away",
+      "variants": [
+        "boil away",
+        "boils away",
+        "boiled away",
+        "boiling away"
+      ],
+      "definition": "To be eliminated through prolonged analysis until only the essential remains",
+      "definition_es": "Ser eliminado mediante un análisis prolongado hasta que solo queda lo esencial",
+      "examples": [
+        "Once the rhetorical excess is allowed to boil away, what remains is a surprisingly conventional policy position."
+      ],
+      "category": {
+        "primary": "reduction",
+        "secondary": [
+          "escalation"
+        ]
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "boil_away",
+      "family": "boil",
+      "id": "pv_c2_003_03",
+      "origin": "Old English 'byligan' — to boil",
+      "register": "semi-formal",
+      "usage_note": "'Boil down to' is one of the most useful C2 analytical phrases — it signals that the speaker is cutting through complexity to reveal a fundamental truth.",
+      "pragmatic_function": "Analytical reduction — used to strip complexity to its core; or to describe uncontrolled escalation"
+    },
+    {
+      "base": "brook no",
+      "variants": [
+        "brook no",
+        "brooks no",
+        "brooked no",
+        "brooking no",
+        "will brook no"
+      ],
+      "definition": "To refuse to tolerate or accept any opposition, compromise, or deviation whatsoever",
+      "definition_es": "Negarse a tolerar o aceptar ninguna oposición, compromiso o desviación en absoluto",
+      "examples": [
+        "The committee's founding charter brooks no interference from external bodies in its appointment process.",
+        "She made clear that she will brook no deviation from the agreed methodology."
+      ],
+      "category": {
+        "primary": "power_dynamics",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 2,
+      "token_key": "brook_no",
+      "family": "brook",
+      "id": "pv_c2_004_01",
+      "origin": "Old English 'brucan' — to make use of; meaning evolved to 'to put up with'",
+      "register": "formal",
+      "usage_note": "Almost exclusively appears in the fixed frame 'brook no [noun]' — 'brook no interference', 'brook no dissent', 'brook no compromise'. Its rarity makes it rhetorically emphatic when used.",
+      "pragmatic_function": "Asserts absolute authority or intolerance; strongly rhetorical"
+    },
+    {
+      "base": "collude with",
+      "variants": [
+        "collude with",
+        "colludes with",
+        "colluded with",
+        "colluding with",
+        "be seen to collude"
+      ],
+      "definition": "To cooperate secretly with another party for a deceptive or illegal purpose",
+      "definition_es": "Cooperar secretamente con otra parte con un propósito engañoso o ilegal",
+      "examples": [
+        "Evidence emerged that several senior officials had colluded with the contractors to manipulate the tender process."
+      ],
+      "category": {
+        "primary": "concealment",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "collude_with",
+      "family": "collude",
+      "id": "pv_c2_005_01",
+      "origin": "Latin 'colludere' — to play together, from 'com-' + 'ludere' (to play)",
+      "register": "formal",
+      "usage_note": "A serious charge in legal and political discourse. 'Collude in' implies complicity through inaction or passive enablement, making it subtler and often more devastating analytically.",
+      "pragmatic_function": "Accusatory — attributes deliberate, covert wrongdoing through collaboration"
+    },
+    {
+      "base": "collude in",
+      "variants": [
+        "collude in",
+        "colludes in",
+        "colluded in",
+        "colluding in"
+      ],
+      "definition": "To be complicit in a deceptive scheme through active or passive participation",
+      "definition_es": "Ser cómplice en un esquema engañoso mediante participación activa o pasiva",
+      "examples": [
+        "By remaining silent, the regulatory body effectively colluded in a cover-up that persisted for years."
+      ],
+      "category": {
+        "primary": "concealment",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "collude_in",
+      "family": "collude",
+      "id": "pv_c2_005_02",
+      "origin": "Latin 'colludere' — to play together, from 'com-' + 'ludere' (to play)",
+      "register": "formal",
+      "usage_note": "A serious charge in legal and political discourse. 'Collude in' implies complicity through inaction or passive enablement, making it subtler and often more devastating analytically.",
+      "pragmatic_function": "Accusatory — attributes deliberate, covert wrongdoing through collaboration"
+    },
+    {
+      "base": "contend with",
+      "variants": [
+        "contend with",
+        "contends with",
+        "contended with",
+        "contending with",
+        "have to contend with"
+      ],
+      "definition": "To struggle against a serious difficulty, opponent, or set of circumstances",
+      "definition_es": "Luchar contra una dificultad, oponente o conjunto de circunstancias serios",
+      "examples": [
+        "The administration had to contend with simultaneous crises across four distinct policy domains, each demanding immediate attention."
+      ],
+      "category": {
+        "primary": "power_dynamics",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "contend_with",
+      "family": "contend",
+      "id": "pv_c2_006_01",
+      "origin": "Latin 'contendere' — to stretch, compete",
+      "register": "formal",
+      "usage_note": "At C2, 'contend with' is particularly powerful when describing structural or systemic obstacles rather than personal ones. Compare with 'grapple with' — both are C2, but 'contend with' is more formal.",
+      "pragmatic_function": "Frames an agent as facing formidable external resistance — implies struggle and persistence"
+    },
+    {
+      "base": "contend against",
+      "variants": [
+        "contend against",
+        "contends against",
+        "contended against",
+        "contending against"
+      ],
+      "definition": "To oppose or compete against a formidable force or argument",
+      "definition_es": "Oponerse o competir contra una fuerza o argumento formidable",
+      "examples": [
+        "It is difficult for any reform agenda to contend against the combined inertia of institutional self-interest and public apathy."
+      ],
+      "category": {
+        "primary": "power_dynamics",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "contend_against",
+      "family": "contend",
+      "id": "pv_c2_006_02",
+      "origin": "Latin 'contendere' — to stretch, compete",
+      "register": "formal",
+      "usage_note": "At C2, 'contend with' is particularly powerful when describing structural or systemic obstacles rather than personal ones. Compare with 'grapple with' — both are C2, but 'contend with' is more formal.",
+      "pragmatic_function": "Frames an agent as facing formidable external resistance — implies struggle and persistence"
+    },
+    {
+      "base": "dissemble about",
+      "variants": [
+        "dissemble about",
+        "dissembles about",
+        "dissembled about",
+        "dissembling about",
+        "dissemble in"
+      ],
+      "definition": "To conceal one's true feelings, intentions, or knowledge behind a false appearance",
+      "definition_es": "Ocultar los verdaderos sentimientos, intenciones o conocimiento tras una apariencia falsa",
+      "examples": [
+        "The diplomat dissembled expertly about the government's true position, maintaining plausible deniability throughout.",
+        "Politicians who dissemble in public while acknowledging reality in private corrode the foundations of democratic accountability."
+      ],
+      "category": {
+        "primary": "concealment",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 2,
+      "token_key": "dissemble_about",
+      "family": "dissemble",
+      "id": "pv_c2_007_01",
+      "origin": "Latin 'dissimulare' — to pretend not to notice, altered by association with 'resemble'",
+      "register": "literary",
+      "usage_note": "More literary and precise than 'lie' or 'mislead' — to dissemble is specifically to conceal through performance rather than explicit falsehood. Found primarily in literary criticism and formal political analysis.",
+      "pragmatic_function": "Describes deliberate emotional or intellectual concealment — more subtle than 'lie', more specific than 'mislead'"
+    },
+    {
+      "base": "elide over",
+      "variants": [
+        "elide over",
+        "elides over",
+        "elided over",
+        "eliding over"
+      ],
+      "definition": "To pass over or omit something — especially a complexity or inconvenient truth — without adequate engagement",
+      "definition_es": "Pasar por alto u omitir algo, especialmente una complejidad o verdad inconveniente, sin compromiso adecuado",
+      "examples": [
+        "The official narrative elides over the role of external actors in destabilizing the region prior to the conflict."
+      ],
+      "category": {
+        "primary": "concealment",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "elide_over",
+      "family": "elide",
+      "id": "pv_c2_008_01",
+      "origin": "Latin 'elidere' — to strike out, from 'e-' + 'laedere' (to strike)",
+      "register": "formal",
+      "usage_note": "At C2, this is a key analytical verb in critical theory and discourse analysis. To 'elide over' is to smooth past something deliberately; to 'be elided from' is to be structurally silenced.",
+      "pragmatic_function": "Used in critical discourse analysis to identify systematic omissions from texts or arguments"
+    },
+    {
+      "base": "be elided from",
+      "variants": [
+        "be elided from"
+      ],
+      "definition": "To be systematically excluded or omitted from a narrative, analysis, or account",
+      "definition_es": "Ser sistemáticamente excluido u omitido de una narrativa, análisis o relato",
+      "examples": [
+        "The voices of those most affected by the policy are almost entirely elided from the final report."
+      ],
+      "category": {
+        "primary": "concealment",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "be_elided_from",
+      "family": "elide",
+      "id": "pv_c2_008_02",
+      "origin": "Latin 'elidere' — to strike out, from 'e-' + 'laedere' (to strike)",
+      "register": "formal",
+      "usage_note": "At C2, this is a key analytical verb in critical theory and discourse analysis. To 'elide over' is to smooth past something deliberately; to 'be elided from' is to be structurally silenced.",
+      "pragmatic_function": "Used in critical discourse analysis to identify systematic omissions from texts or arguments"
+    },
+    {
+      "base": "grapple with",
+      "variants": [
+        "grapple with",
+        "grapples with",
+        "grappled with",
+        "grappling with"
+      ],
+      "definition": "To engage seriously and at length with a complex, difficult, or unresolved problem",
+      "definition_es": "Enfrentarse seria y detenidamente a un problema complejo, difícil o sin resolver",
+      "examples": [
+        "The paper grapples seriously with the contradiction between democratic legitimacy and technocratic efficiency, without pretending it can be resolved."
+      ],
+      "category": {
+        "primary": "intellectual",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "grapple_with",
+      "family": "grapple",
+      "id": "pv_c2_009_01",
+      "origin": "Old French 'grappil' — a small hook used in combat",
+      "register": "formal",
+      "usage_note": "At C2, 'grapple with' signals that the writer or thinker is engaging with genuine difficulty, not offering easy answers. Its opposite in discourse is 'gloss over'.",
+      "pragmatic_function": "Signals sustained intellectual engagement with difficulty — distinguishes serious analysis from superficial treatment"
+    },
+    {
+      "base": "grapple over",
+      "variants": [
+        "grapple over",
+        "grapples over",
+        "grappled over",
+        "grappling over"
+      ],
+      "definition": "To contend with competing parties over a contested issue",
+      "definition_es": "Contender con partes en competencia sobre un asunto disputado",
+      "examples": [
+        "Political parties have long grappled over the framing of immigration policy without addressing its structural drivers."
+      ],
+      "category": {
+        "primary": "intellectual",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "grapple_over",
+      "family": "grapple",
+      "id": "pv_c2_009_02",
+      "origin": "Old French 'grappil' — a small hook used in combat",
+      "register": "formal",
+      "usage_note": "At C2, 'grapple with' signals that the writer or thinker is engaging with genuine difficulty, not offering easy answers. Its opposite in discourse is 'gloss over'.",
+      "pragmatic_function": "Signals sustained intellectual engagement with difficulty — distinguishes serious analysis from superficial treatment"
+    },
+    {
+      "base": "hinge on",
+      "variants": [
+        "hinge on",
+        "hinges on",
+        "hinged on",
+        "hinging on",
+        "hinge upon"
+      ],
+      "definition": "To depend entirely on a single critical factor, condition, or decision",
+      "definition_es": "Depender completamente de un único factor, condición o decisión crítica",
+      "examples": [
+        "The entire constitutional argument hinges on whether the original intent of the framers can be determined with sufficient confidence.",
+        "Whether the coalition holds together hinges upon one faction's willingness to accept a less favourable distribution of ministerial portfolios."
+      ],
+      "category": {
+        "primary": "causation",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "hinge_on",
+      "family": "hinge",
+      "id": "pv_c2_010_01",
+      "origin": "From 'hinge' — the pivot point on which a door turns",
+      "register": "formal",
+      "usage_note": "Stronger than 'depend on' — 'hinge on' implies a single pivot point rather than multiple dependencies. Used in legal, philosophical, and political argumentation to isolate the crux of a matter.",
+      "pragmatic_function": "Identifies a single critical dependency point in an argument or situation — more precise and emphatic than 'depend on'"
+    },
+    {
+      "base": "militate against",
+      "variants": [
+        "militate against",
+        "militates against",
+        "militated against",
+        "militating against"
+      ],
+      "definition": "To be a strong, actively opposing force that works against the success or occurrence of something",
+      "definition_es": "Ser una fuerza fuertemente opositora que actúa contra el éxito u ocurrencia de algo",
+      "examples": [
+        "The structural fragmentation of oversight responsibilities militates strongly against the kind of coordinated response the crisis demands."
+      ],
+      "category": {
+        "primary": "argumentation",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "militate_against",
+      "family": "militate",
+      "id": "pv_c2_011_01",
+      "origin": "Latin 'militare' — to serve as a soldier",
+      "register": "formal",
+      "usage_note": "Critical C2 distinction: 'mitigate' (to reduce severity) vs. 'militate against' (to actively oppose). A common confusion even among advanced writers. 'Militate' appears almost exclusively in formal academic and policy contexts.",
+      "pragmatic_function": "Presents an impersonal force or factor as actively working for or against an outcome — more formal than 'work against'"
+    },
+    {
+      "base": "militate in favour of",
+      "variants": [
+        "militate in favour of",
+        "militates in favour of",
+        "militated in favour of",
+        "militating in favour of"
+      ],
+      "definition": "To constitute a strong argument or force in support of something",
+      "definition_es": "Constituir un argumento o fuerza fuerte en apoyo de algo",
+      "examples": [
+        "These convergent findings militate in favour of a fundamental reconsideration of the theoretical model."
+      ],
+      "category": {
+        "primary": "argumentation",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "militate_in_favour_of",
+      "family": "militate",
+      "id": "pv_c2_011_02",
+      "origin": "Latin 'militare' — to serve as a soldier",
+      "register": "formal",
+      "usage_note": "Critical C2 distinction: 'mitigate' (to reduce severity) vs. 'militate against' (to actively oppose). A common confusion even among advanced writers. 'Militate' appears almost exclusively in formal academic and policy contexts.",
+      "pragmatic_function": "Presents an impersonal force or factor as actively working for or against an outcome — more formal than 'work against'"
+    },
+    {
+      "base": "paper over",
+      "variants": [
+        "paper over",
+        "papers over",
+        "papered over",
+        "papering over"
+      ],
+      "definition": "To conceal or mask fundamental problems with superficial remedies, without addressing the underlying cause",
+      "definition_es": "Ocultar o enmascarar problemas fundamentales con remedios superficiales, sin abordar la causa subyacente",
+      "examples": [
+        "The compromise agreement papers over the fundamental disagreement about the scope of parliamentary sovereignty."
+      ],
+      "category": {
+        "primary": "concealment",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "paper_over",
+      "family": "paper",
+      "id": "pv_c2_012_01",
+      "origin": "From the practice of covering damaged walls with wallpaper rather than repairing them",
+      "register": "semi-formal",
+      "usage_note": "One of the most rhetorically effective C2 phrasal verbs in political and policy analysis — it immediately signals that the speaker considers a proposed solution inadequate and cosmetic.",
+      "pragmatic_function": "Critical — exposes the inadequacy of surface-level responses to structural problems"
+    },
+    {
+      "base": "paper over the cracks",
+      "variants": [
+        "paper over the cracks",
+        "papers over the cracks",
+        "papered over the cracks",
+        "papering over the cracks"
+      ],
+      "definition": "To hide or disguise serious underlying problems with temporary or cosmetic measures",
+      "definition_es": "Ocultar o disimular problemas subyacentes graves con medidas temporales o cosméticas",
+      "examples": [
+        "The emergency relief package, while necessary, does nothing more than paper over the cracks in a system that requires structural overhaul."
+      ],
+      "category": {
+        "primary": "concealment",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "paper_over_the_cracks",
+      "family": "paper",
+      "id": "pv_c2_012_02",
+      "origin": "From the practice of covering damaged walls with wallpaper rather than repairing them",
+      "register": "semi-formal",
+      "usage_note": "One of the most rhetorically effective C2 phrasal verbs in political and policy analysis — it immediately signals that the speaker considers a proposed solution inadequate and cosmetic.",
+      "pragmatic_function": "Critical — exposes the inadequacy of surface-level responses to structural problems"
+    },
+    {
+      "base": "play out",
+      "variants": [
+        "play out",
+        "plays out",
+        "played out",
+        "playing out"
+      ],
+      "definition": "To develop and reach its conclusion over time, especially in ways that reveal something about underlying dynamics",
+      "definition_es": "Desarrollarse y llegar a su conclusión con el tiempo, especialmente revelando algo sobre las dinámicas subyacentes",
+      "examples": [
+        "How this tension plays out over the next electoral cycle will determine the structural direction of the party for a generation."
+      ],
+      "category": {
+        "primary": "power_dynamics",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 5,
+      "token_key": "play_out",
+      "family": "play",
+      "id": "pv_c2_013_01",
+      "origin": "Old English 'plegan' — to exercise or occupy oneself",
+      "register": "semi-formal",
       "usage_note": "'Play into the hands of' is a semi-fixed idiom meaning to inadvertently benefit an adversary. 'Play off against' implies deliberate manipulation. Both are essential in political analysis.",
-      "token_key": "play_out|play_into|play_off_against|play_down"
+      "pragmatic_function": "Strategic and narrative — used to describe how situations unfold and how actors manipulate dynamics"
     },
     {
-      "id": "pv_c2_014",
-      "base": "prey",
-      "variants": ["prey on", "prey upon"],
-      "definitions": {
-        "prey on": {
-          "en": "To exploit or take advantage of someone's vulnerability or weakness in a systematic or deliberate way",
-          "es": "Explotar o aprovecharse de la vulnerabilidad o debilidad de alguien de manera sistemática o deliberada"
-        },
-        "prey upon": {
-          "en": "To cause persistent psychological harm through anxiety, guilt, or obsession",
-          "es": "Causar daño psicológico persistente a través de la ansiedad, culpa u obsesión"
-        }
+      "base": "play into",
+      "variants": [
+        "play into",
+        "plays into",
+        "played into",
+        "playing into"
+      ],
+      "definition": "To inadvertently strengthen an opponent's argument, strategy, or narrative",
+      "definition_es": "Fortalecer inadvertidamente el argumento, la estrategia o la narrativa de un oponente",
+      "examples": [
+        "An overreaction at this stage would play directly into the hands of those who wish to discredit the reform agenda."
+      ],
+      "category": {
+        "primary": "power_dynamics",
+        "secondary": []
       },
-      "examples": {
-        "prey on": "Predatory lending practices systematically prey on individuals with limited financial literacy and few alternative options.",
-        "prey upon": "The knowledge of what he had allowed to happen preyed upon him throughout the years he remained in office."
-      },
-      "category": "power_dynamics",
       "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Describes systematic exploitation or obsessive psychological burden — both uses carry strong moral weight",
-      "separable": { "prey on": false, "prey upon": false },
-      "transitivity": { "prey on": "transitive", "prey upon": "transitive" },
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "play_into",
+      "family": "play",
+      "id": "pv_c2_013_02",
+      "origin": "Old English 'plegan' — to exercise or occupy oneself",
+      "register": "semi-formal",
+      "usage_note": "'Play into the hands of' is a semi-fixed idiom meaning to inadvertently benefit an adversary. 'Play off against' implies deliberate manipulation. Both are essential in political analysis.",
+      "pragmatic_function": "Strategic and narrative — used to describe how situations unfold and how actors manipulate dynamics"
+    },
+    {
+      "base": "play off against",
+      "variants": [
+        "play off against",
+        "plays off against",
+        "played off against",
+        "playing off against"
+      ],
+      "definition": "To manipulate two parties by using each to exert pressure on the other",
+      "definition_es": "Manipular a dos partes usando a cada una para ejercer presión sobre la otra",
+      "examples": [
+        "The superpowers repeatedly played smaller states off against each other, preventing the formation of effective regional coalitions."
+      ],
+      "category": {
+        "primary": "power_dynamics",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "play_off_against",
+      "family": "play",
+      "id": "pv_c2_013_03",
+      "origin": "Old English 'plegan' — to exercise or occupy oneself",
+      "register": "semi-formal",
+      "usage_note": "'Play into the hands of' is a semi-fixed idiom meaning to inadvertently benefit an adversary. 'Play off against' implies deliberate manipulation. Both are essential in political analysis.",
+      "pragmatic_function": "Strategic and narrative — used to describe how situations unfold and how actors manipulate dynamics"
+    },
+    {
+      "base": "play down",
+      "variants": [
+        "play down",
+        "plays down",
+        "played down",
+        "playing down"
+      ],
+      "definition": "To deliberately minimize the significance or seriousness of something",
+      "definition_es": "Minimizar deliberadamente la importancia o gravedad de algo",
+      "examples": [
+        "Officials consistently played down the scale of the contamination, creating a catastrophic delay in public health response."
+      ],
+      "category": {
+        "primary": "power_dynamics",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 5,
+      "token_key": "play_down",
+      "family": "play",
+      "id": "pv_c2_013_04",
+      "origin": "Old English 'plegan' — to exercise or occupy oneself",
+      "register": "semi-formal",
+      "usage_note": "'Play into the hands of' is a semi-fixed idiom meaning to inadvertently benefit an adversary. 'Play off against' implies deliberate manipulation. Both are essential in political analysis.",
+      "pragmatic_function": "Strategic and narrative — used to describe how situations unfold and how actors manipulate dynamics"
+    },
+    {
+      "base": "prey on",
+      "variants": [
+        "prey on",
+        "preys on",
+        "preyed on",
+        "preying on"
+      ],
+      "definition": "To exploit or take advantage of someone's vulnerability or weakness in a systematic or deliberate way",
+      "definition_es": "Explotar o aprovecharse de la vulnerabilidad o debilidad de alguien de manera sistemática o deliberada",
+      "examples": [
+        "Predatory lending practices systematically prey on individuals with limited financial literacy and few alternative options."
+      ],
+      "category": {
+        "primary": "power_dynamics",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "prey_on",
+      "family": "prey",
+      "id": "pv_c2_014_01",
       "origin": "Old French 'preie' — plunder, booty",
-      "frequency": 3,
+      "register": "formal",
       "usage_note": "The psychological use ('prey upon his mind') is literary and formal; the exploitation use ('prey on the vulnerable') is analytical and socially critical. Both are C2 in their register demands.",
-      "token_key": "prey_on|prey_upon"
+      "pragmatic_function": "Describes systematic exploitation or obsessive psychological burden — both uses carry strong moral weight"
     },
     {
-      "id": "pv_c2_015",
-      "base": "reckon",
-      "variants": ["reckon with", "fail to reckon with", "be reckoned with"],
-      "definitions": {
-        "reckon with": {
-          "en": "To take seriously into account as a significant factor, force, or consequence",
-          "es": "Tomar en serio como factor, fuerza o consecuencia significativa"
-        },
-        "be reckoned with": {
-          "en": "To represent a significant force, power, or challenge that cannot be ignored",
-          "es": "Representar una fuerza, poder o desafío significativo que no puede ser ignorado"
-        }
+      "base": "prey upon",
+      "variants": [
+        "prey upon",
+        "preys upon",
+        "preyed upon",
+        "preying upon"
+      ],
+      "definition": "To cause persistent psychological harm through anxiety, guilt, or obsession",
+      "definition_es": "Causar daño psicológico persistente a través de la ansiedad, culpa u obsesión",
+      "examples": [
+        "The knowledge of what he had allowed to happen preyed upon him throughout the years he remained in office."
+      ],
+      "category": {
+        "primary": "power_dynamics",
+        "secondary": []
       },
-      "examples": {
-        "reckon with": "Any serious analysis of the period must reckon with the role that demographic change played in reshaping electoral alignments.",
-        "fail to reckon with": "The planners failed to reckon with the depth of community attachment to the existing urban fabric.",
-        "be reckoned with": "Within a decade, the regional bloc had become a force to be reckoned with in international trade negotiations."
-      },
-      "category": "argumentation",
       "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "prey_upon",
+      "family": "prey",
+      "id": "pv_c2_014_02",
+      "origin": "Old French 'preie' — plunder, booty",
       "register": "formal",
-      "pragmatic_function": "Signals that a factor, agent, or consequence has been (or should be) taken seriously — often introduces what a flawed analysis has ignored",
-      "separable": { "reckon with": false, "be reckoned with": false },
-      "transitivity": { "reckon with": "transitive", "be reckoned with": "intransitive" },
+      "usage_note": "The psychological use ('prey upon his mind') is literary and formal; the exploitation use ('prey on the vulnerable') is analytical and socially critical. Both are C2 in their register demands.",
+      "pragmatic_function": "Describes systematic exploitation or obsessive psychological burden — both uses carry strong moral weight"
+    },
+    {
+      "base": "reckon with",
+      "variants": [
+        "reckon with",
+        "reckons with",
+        "reckoned with",
+        "reckoning with",
+        "fail to reckon with"
+      ],
+      "definition": "To take seriously into account as a significant factor, force, or consequence",
+      "definition_es": "Tomar en serio como factor, fuerza o consecuencia significativa",
+      "examples": [
+        "Any serious analysis of the period must reckon with the role that demographic change played in reshaping electoral alignments.",
+        "The planners failed to reckon with the depth of community attachment to the existing urban fabric."
+      ],
+      "category": {
+        "primary": "argumentation",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "reckon_with",
+      "family": "reckon",
+      "id": "pv_c2_015_01",
       "origin": "Old English 'gerecenian' — to explain; later to calculate or account for",
-      "frequency": 4,
+      "register": "formal",
       "usage_note": "'A force to be reckoned with' is a near-fixed idiom. 'Fail to reckon with' is one of the most powerful tools for identifying critical omissions in an argument.",
-      "token_key": "reckon_with|fail_to_reckon_with|be_reckoned_with"
+      "pragmatic_function": "Signals that a factor, agent, or consequence has been (or should be) taken seriously — often introduces what a flawed analysis has ignored"
     },
     {
-      "id": "pv_c2_016",
-      "base": "skim",
-      "variants": ["skim over", "skim past", "skim off"],
-      "definitions": {
-        "skim over": {
-          "en": "To deal with something superficially, without engaging with its substance or complexity",
-          "es": "Tratar algo superficialmente, sin comprometerse con su sustancia o complejidad"
-        },
-        "skim off": {
-          "en": "To take the best or most valuable part of something, often in a way that depletes the remainder",
-          "es": "Tomar la mejor o más valiosa parte de algo, a menudo de manera que agota el resto"
-        }
+      "base": "be reckoned with",
+      "variants": [
+        "be reckoned with"
+      ],
+      "definition": "To represent a significant force, power, or challenge that cannot be ignored",
+      "definition_es": "Representar una fuerza, poder o desafío significativo que no puede ser ignorado",
+      "examples": [
+        "Within a decade, the regional bloc had become a force to be reckoned with in international trade negotiations."
+      ],
+      "category": {
+        "primary": "argumentation",
+        "secondary": []
       },
-      "examples": {
-        "skim over": "The review skims over the methodological problems raised in the literature, treating as settled what remains genuinely contested.",
-        "skim off": "Elite institutions are accused of skimming off the most academically prepared students, leaving under-resourced schools further behind."
-      },
-      "category": "critical_discourse",
       "level": "C2",
-      "register": "semi-formal",
-      "pragmatic_function": "Critical — identifies superficial treatment or selective extraction; often used to expose inadequacy",
-      "separable": { "skim over": false, "skim off": true },
-      "transitivity": { "skim over": "transitive", "skim off": "transitive" },
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "be_reckoned_with",
+      "family": "reckon",
+      "id": "pv_c2_015_02",
+      "origin": "Old English 'gerecenian' — to explain; later to calculate or account for",
+      "register": "formal",
+      "usage_note": "'A force to be reckoned with' is a near-fixed idiom. 'Fail to reckon with' is one of the most powerful tools for identifying critical omissions in an argument.",
+      "pragmatic_function": "Signals that a factor, agent, or consequence has been (or should be) taken seriously — often introduces what a flawed analysis has ignored"
+    },
+    {
+      "base": "skim over",
+      "variants": [
+        "skim over",
+        "skims over",
+        "skimmed over",
+        "skimming over",
+        "skim past"
+      ],
+      "definition": "To deal with something superficially, without engaging with its substance or complexity",
+      "definition_es": "Tratar algo superficialmente, sin comprometerse con su sustancia o complejidad",
+      "examples": [
+        "The review skims over the methodological problems raised in the literature, treating as settled what remains genuinely contested."
+      ],
+      "category": {
+        "primary": "critical_discourse",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "skim_over",
+      "family": "skim",
+      "id": "pv_c2_016_01",
       "origin": "Old French 'escumer' — to remove foam from the surface",
-      "frequency": 3,
+      "register": "semi-formal",
       "usage_note": "At C2, 'skim over' is a key critical discourse verb — it identifies inadequate engagement. 'Skim off' carries an economic or distributive critique of selective benefit.",
-      "token_key": "skim_over|skim_past|skim_off"
+      "pragmatic_function": "Critical — identifies superficial treatment or selective extraction; often used to expose inadequacy"
     },
     {
-      "id": "pv_c2_017",
-      "base": "tease",
-      "variants": ["tease out", "tease apart"],
-      "definitions": {
-        "tease out": {
-          "en": "To extract with care and patience the precise meaning, implication, or component from something complex",
-          "es": "Extraer con cuidado y paciencia el significado, implicación o componente preciso de algo complejo"
-        },
-        "tease apart": {
-          "en": "To carefully distinguish between elements that are entangled or conflated",
-          "es": "Distinguir cuidadosamente entre elementos que están entrelazados o confundidos"
-        }
+      "base": "skim off",
+      "variants": [
+        "skim off",
+        "skims off",
+        "skimmed off",
+        "skimming off"
+      ],
+      "definition": "To take the best or most valuable part of something, often in a way that depletes the remainder",
+      "definition_es": "Tomar la mejor o más valiosa parte de algo, a menudo de manera que agota el resto",
+      "examples": [
+        "Elite institutions are accused of skimming off the most academically prepared students, leaving under-resourced schools further behind."
+      ],
+      "category": {
+        "primary": "critical_discourse",
+        "secondary": []
       },
-      "examples": {
-        "tease out": "The analysis attempts to tease out the distinct contributions of genetic and environmental factors to the observed variance.",
-        "tease apart": "It is methodologically difficult to tease apart the effects of poverty from those of social isolation, as they so rarely occur independently."
-      },
-      "category": "intellectual",
       "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Signals careful intellectual disaggregation — one of the hallmark verbs of rigorous academic analysis",
-      "separable": { "tease out": true, "tease apart": true },
-      "transitivity": { "tease out": "transitive", "tease apart": "transitive" },
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "skim_off",
+      "family": "skim",
+      "id": "pv_c2_016_02",
+      "origin": "Old French 'escumer' — to remove foam from the surface",
+      "register": "semi-formal",
+      "usage_note": "At C2, 'skim over' is a key critical discourse verb — it identifies inadequate engagement. 'Skim off' carries an economic or distributive critique of selective benefit.",
+      "pragmatic_function": "Critical — identifies superficial treatment or selective extraction; often used to expose inadequacy"
+    },
+    {
+      "base": "tease out",
+      "variants": [
+        "tease out",
+        "teases out",
+        "teased out",
+        "teasing out"
+      ],
+      "definition": "To extract with care and patience the precise meaning, implication, or component from something complex",
+      "definition_es": "Extraer con cuidado y paciencia el significado, implicación o componente preciso de algo complejo",
+      "examples": [
+        "The analysis attempts to tease out the distinct contributions of genetic and environmental factors to the observed variance."
+      ],
+      "category": {
+        "primary": "intellectual",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "tease_out",
+      "family": "tease",
+      "id": "pv_c2_017_01",
       "origin": "Old English 'tæsan' — to pull apart fibres",
-      "frequency": 4,
+      "register": "formal",
       "usage_note": "Quintessential C2 academic verb. 'Tease out' and 'tease apart' both signal analytical precision. They imply that the meaning or distinction is not on the surface but requires deliberate intellectual work to extract.",
-      "token_key": "tease_out|tease_apart"
+      "pragmatic_function": "Signals careful intellectual disaggregation — one of the hallmark verbs of rigorous academic analysis"
     },
     {
-      "id": "pv_c2_018",
-      "base": "unpack",
-      "variants": ["unpack", "unpack the implications of"],
-      "definitions": {
-        "unpack": {
-          "en": "To examine and explain the full complexity, assumptions, and implications of a concept, text, or argument",
-          "es": "Examinar y explicar la plena complejidad, supuestos e implicaciones de un concepto, texto o argumento"
-        }
+      "base": "tease apart",
+      "variants": [
+        "tease apart",
+        "teases apart",
+        "teased apart",
+        "teasing apart"
+      ],
+      "definition": "To carefully distinguish between elements that are entangled or conflated",
+      "definition_es": "Distinguir cuidadosamente entre elementos que están entrelazados o confundidos",
+      "examples": [
+        "It is methodologically difficult to tease apart the effects of poverty from those of social isolation, as they so rarely occur independently."
+      ],
+      "category": {
+        "primary": "intellectual",
+        "secondary": []
       },
-      "examples": {
-        "unpack": "The seminar is structured to unpack the ontological commitments that are embedded but rarely stated in mainstream economic theory.",
-        "unpack the implications of": "Before acting, we need to unpack the implications of this ruling for the wider regulatory framework."
-      },
-      "category": "intellectual",
       "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Academic analytical marker — signals deep engagement with hidden assumptions, structure, or implications",
-      "separable": { "unpack": true },
-      "transitivity": { "unpack": "transitive" },
-      "origin": "From the literal sense of removing things packed tightly into a container",
+      "separable": true,
+      "transitivity": "transitive",
       "frequency": 4,
+      "token_key": "tease_apart",
+      "family": "tease",
+      "id": "pv_c2_017_02",
+      "origin": "Old English 'tæsan' — to pull apart fibres",
+      "register": "formal",
+      "usage_note": "Quintessential C2 academic verb. 'Tease out' and 'tease apart' both signal analytical precision. They imply that the meaning or distinction is not on the surface but requires deliberate intellectual work to extract.",
+      "pragmatic_function": "Signals careful intellectual disaggregation — one of the hallmark verbs of rigorous academic analysis"
+    },
+    {
+      "base": "unpack",
+      "variants": [
+        "unpack",
+        "unpacks",
+        "unpacked",
+        "unpacking",
+        "unpack the implications of"
+      ],
+      "definition": "To examine and explain the full complexity, assumptions, and implications of a concept, text, or argument",
+      "definition_es": "Examinar y explicar la plena complejidad, supuestos e implicaciones de un concepto, texto o argumento",
+      "examples": [
+        "The seminar is structured to unpack the ontological commitments that are embedded but rarely stated in mainstream economic theory.",
+        "Before acting, we need to unpack the implications of this ruling for the wider regulatory framework."
+      ],
+      "category": {
+        "primary": "intellectual",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "unpack",
+      "family": "unpack",
+      "id": "pv_c2_018_01",
+      "origin": "From the literal sense of removing things packed tightly into a container",
+      "register": "formal",
       "usage_note": "Now a standard C2 academic verb, particularly in humanities and social sciences. To 'unpack' something is to reveal what is inside it — its hidden structure, assumptions, or implications.",
-      "token_key": "unpack|unpack_the_implications_of"
+      "pragmatic_function": "Academic analytical marker — signals deep engagement with hidden assumptions, structure, or implications"
     },
     {
-      "id": "pv_c2_019",
-      "base": "wade",
-      "variants": ["wade into", "wade through", "wade in"],
-      "definitions": {
-        "wade into": {
-          "en": "To engage energetically and directly with a controversy or complex body of material",
-          "es": "Involucrarse enérgica y directamente en una controversia o un cuerpo de material complejo"
-        },
-        "wade through": {
-          "en": "To read or process a large amount of dense, difficult, or tedious material with determined effort",
-          "es": "Leer o procesar una gran cantidad de material denso, difícil o tedioso con esfuerzo determinado"
-        },
-        "wade in": {
-          "en": "To intervene forcefully and without hesitation in a dispute or difficult situation",
-          "es": "Intervenir con fuerza y sin vacilación en una disputa o situación difícil"
-        }
+      "base": "wade into",
+      "variants": [
+        "wade into",
+        "wades into",
+        "waded into",
+        "wading into"
+      ],
+      "definition": "To engage energetically and directly with a controversy or complex body of material",
+      "definition_es": "Involucrarse enérgica y directamente en una controversia o un cuerpo de material complejo",
+      "examples": [
+        "The author wades into the fraught territory of colonial memory without offering easy resolutions."
+      ],
+      "category": {
+        "primary": "engagement",
+        "secondary": []
       },
-      "examples": {
-        "wade into": "The author wades into the fraught territory of colonial memory without offering easy resolutions.",
-        "wade through": "The commission had to wade through seventeen thousand pages of testimony before arriving at its preliminary findings.",
-        "wade in": "The mediator waded in when the exchange became unproductive, reframing the core issue."
-      },
-      "category": "engagement",
       "level": "C2",
-      "register": "semi-formal",
-      "pragmatic_function": "Conveys determined, energetic, or even reckless engagement — often implies that the territory is difficult or controversial",
-      "separable": { "wade into": false, "wade through": false, "wade in": false },
-      "transitivity": { "wade into": "transitive", "wade through": "transitive", "wade in": "intransitive" },
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "wade_into",
+      "family": "wade",
+      "id": "pv_c2_019_01",
       "origin": "Old English 'wadan' — to go, to ford a river",
-      "frequency": 3,
-      "usage_note": "'Wade into' signals willingness to engage with contested material without evasion. 'Wade through' suggests laborious but necessary analytical work. Both are hallmarks of engaged, honest scholarship.",
-      "token_key": "wade_into|wade_through|wade_in"
-    },
-    {
-      "id": "pv_c2_020",
-      "base": "whittle",
-      "variants": ["whittle down", "whittle away at"],
-      "definitions": {
-        "whittle down": {
-          "en": "To reduce something gradually and systematically until it reaches a much smaller or more manageable size",
-          "es": "Reducir algo gradual y sistemáticamente hasta que alcanza un tamaño mucho menor o más manejable"
-        },
-        "whittle away at": {
-          "en": "To erode something incrementally through repeated small reductions, until it is substantially diminished",
-          "es": "Erosionar algo de manera incremental mediante reducciones pequeñas repetidas, hasta que queda sustancialmente disminuido"
-        }
-      },
-      "examples": {
-        "whittle down": "Through successive rounds of review, the list of viable candidates was whittled down from forty-seven to six.",
-        "whittle away at": "Successive amendments whittled away at the original protections until what remained was largely symbolic."
-      },
-      "category": "reduction",
-      "level": "C2",
       "register": "semi-formal",
-      "pragmatic_function": "Describes progressive, systematic reduction — often implying that the process is deliberate and the end result significantly diminished",
-      "separable": { "whittle down": true, "whittle away at": false },
-      "transitivity": { "whittle down": "transitive", "whittle away at": "transitive" },
+      "usage_note": "'Wade into' signals willingness to engage with contested material without evasion. 'Wade through' suggests laborious but necessary analytical work. Both are hallmarks of engaged, honest scholarship.",
+      "pragmatic_function": "Conveys determined, energetic, or even reckless engagement — often implies that the territory is difficult or controversial"
+    },
+    {
+      "base": "wade through",
+      "variants": [
+        "wade through",
+        "wades through",
+        "waded through",
+        "wading through"
+      ],
+      "definition": "To read or process a large amount of dense, difficult, or tedious material with determined effort",
+      "definition_es": "Leer o procesar una gran cantidad de material denso, difícil o tedioso con esfuerzo determinado",
+      "examples": [
+        "The commission had to wade through seventeen thousand pages of testimony before arriving at its preliminary findings."
+      ],
+      "category": {
+        "primary": "engagement",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "wade_through",
+      "family": "wade",
+      "id": "pv_c2_019_02",
+      "origin": "Old English 'wadan' — to go, to ford a river",
+      "register": "semi-formal",
+      "usage_note": "'Wade into' signals willingness to engage with contested material without evasion. 'Wade through' suggests laborious but necessary analytical work. Both are hallmarks of engaged, honest scholarship.",
+      "pragmatic_function": "Conveys determined, energetic, or even reckless engagement — often implies that the territory is difficult or controversial"
+    },
+    {
+      "base": "wade in",
+      "variants": [
+        "wade in",
+        "wades in",
+        "waded in",
+        "wading in"
+      ],
+      "definition": "To intervene forcefully and without hesitation in a dispute or difficult situation",
+      "definition_es": "Intervenir con fuerza y sin vacilación en una disputa o situación difícil",
+      "examples": [
+        "The mediator waded in when the exchange became unproductive, reframing the core issue."
+      ],
+      "category": {
+        "primary": "engagement",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "wade_in",
+      "family": "wade",
+      "id": "pv_c2_019_03",
+      "origin": "Old English 'wadan' — to go, to ford a river",
+      "register": "semi-formal",
+      "usage_note": "'Wade into' signals willingness to engage with contested material without evasion. 'Wade through' suggests laborious but necessary analytical work. Both are hallmarks of engaged, honest scholarship.",
+      "pragmatic_function": "Conveys determined, energetic, or even reckless engagement — often implies that the territory is difficult or controversial"
+    },
+    {
+      "base": "whittle down",
+      "variants": [
+        "whittle down",
+        "whittles down",
+        "whittled down",
+        "whittling down"
+      ],
+      "definition": "To reduce something gradually and systematically until it reaches a much smaller or more manageable size",
+      "definition_es": "Reducir algo gradual y sistemáticamente hasta que alcanza un tamaño mucho menor o más manejable",
+      "examples": [
+        "Through successive rounds of review, the list of viable candidates was whittled down from forty-seven to six."
+      ],
+      "category": {
+        "primary": "reduction",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "whittle_down",
+      "family": "whittle",
+      "id": "pv_c2_020_01",
       "origin": "Old English 'thwitan' — to cut with a knife",
-      "frequency": 3,
+      "register": "semi-formal",
       "usage_note": "'Whittle away at' carries a more critical tone than 'whittle down' — it implies erosion of something that should not be reduced, such as rights, protections, or standards.",
-      "token_key": "whittle_down|whittle_away_at"
+      "pragmatic_function": "Describes progressive, systematic reduction — often implying that the process is deliberate and the end result significantly diminished"
     },
     {
-      "id": "pv_c2_021",
-      "base": "wrestle",
-      "variants": ["wrestle with", "wrestle from", "wrestle over"],
-      "definitions": {
-        "wrestle with": {
-          "en": "To engage in sustained and difficult intellectual or moral struggle with a complex question",
-          "es": "Involucrarse en una lucha intelectual o moral sostenida y difícil con una pregunta compleja"
-        },
-        "wrestle from": {
-          "en": "To obtain something through great effort, often against determined resistance",
-          "es": "Obtener algo con gran esfuerzo, a menudo contra una resistencia decidida"
-        }
+      "base": "whittle away at",
+      "variants": [
+        "whittle away at",
+        "whittles away at",
+        "whittled away at",
+        "whittling away at"
+      ],
+      "definition": "To erode something incrementally through repeated small reductions, until it is substantially diminished",
+      "definition_es": "Erosionar algo de manera incremental mediante reducciones pequeñas repetidas, hasta que queda sustancialmente disminuido",
+      "examples": [
+        "Successive amendments whittled away at the original protections until what remained was largely symbolic."
+      ],
+      "category": {
+        "primary": "reduction",
+        "secondary": []
       },
-      "examples": {
-        "wrestle with": "The committee wrestled publicly with the ethical implications of their decision, which some interpreted as strength and others as indecision.",
-        "wrestle from": "It took a generation of sustained advocacy to wrestle meaningful accountability provisions from a legislature hostile to reform."
-      },
-      "category": "intellectual",
       "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Signals serious, effortful engagement — implies the problem genuinely resists resolution",
-      "separable": { "wrestle with": false, "wrestle from": false },
-      "transitivity": { "wrestle with": "transitive", "wrestle from": "transitive" },
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "whittle_away_at",
+      "family": "whittle",
+      "id": "pv_c2_020_02",
+      "origin": "Old English 'thwitan' — to cut with a knife",
+      "register": "semi-formal",
+      "usage_note": "'Whittle away at' carries a more critical tone than 'whittle down' — it implies erosion of something that should not be reduced, such as rights, protections, or standards.",
+      "pragmatic_function": "Describes progressive, systematic reduction — often implying that the process is deliberate and the end result significantly diminished"
+    },
+    {
+      "base": "wrestle with",
+      "variants": [
+        "wrestle with",
+        "wrestles with",
+        "wrestled with",
+        "wrestling with",
+        "wrestle over"
+      ],
+      "definition": "To engage in sustained and difficult intellectual or moral struggle with a complex question",
+      "definition_es": "Involucrarse en una lucha intelectual o moral sostenida y difícil con una pregunta compleja",
+      "examples": [
+        "The committee wrestled publicly with the ethical implications of their decision, which some interpreted as strength and others as indecision."
+      ],
+      "category": {
+        "primary": "intellectual",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "wrestle_with",
+      "family": "wrestle",
+      "id": "pv_c2_021_01",
       "origin": "Old English 'wrǣstlian' — to wrestle",
-      "frequency": 3,
+      "register": "formal",
       "usage_note": "At C2, 'wrestle with' signals intellectual honesty — the writer acknowledges genuine difficulty rather than presenting false resolution. It is subtly stronger than 'grapple with' in implying sustained moral or emotional struggle.",
-      "token_key": "wrestle_with|wrestle_from|wrestle_over"
+      "pragmatic_function": "Signals serious, effortful engagement — implies the problem genuinely resists resolution"
     },
     {
-      "id": "pv_c2_022",
-      "base": "yield",
-      "variants": ["yield to", "yield up", "yield ground"],
-      "definitions": {
-        "yield to": {
-          "en": "To give way to pressure, argument, or force after initial resistance",
-          "es": "Ceder ante la presión, argumento o fuerza tras una resistencia inicial"
-        },
-        "yield up": {
-          "en": "To reveal, surrender, or give forth something previously held or concealed",
-          "es": "Revelar, entregar o dar a conocer algo previamente retenido u ocultado"
-        },
-        "yield ground": {
-          "en": "To make concessions on a position, especially in negotiation or intellectual debate",
-          "es": "Hacer concesiones en una posición, especialmente en una negociación o debate intelectual"
-        }
+      "base": "wrestle from",
+      "variants": [
+        "wrestle from",
+        "wrestles from",
+        "wrestled from",
+        "wrestling from"
+      ],
+      "definition": "To obtain something through great effort, often against determined resistance",
+      "definition_es": "Obtener algo con gran esfuerzo, a menudo contra una resistencia decidida",
+      "examples": [
+        "It took a generation of sustained advocacy to wrestle meaningful accountability provisions from a legislature hostile to reform."
+      ],
+      "category": {
+        "primary": "intellectual",
+        "secondary": []
       },
-      "examples": {
-        "yield to": "The institution ultimately yielded to the pressure of sustained public scrutiny and agreed to an independent review.",
-        "yield up": "Only under sustained forensic examination did the archive yield up the evidence of systematic document destruction.",
-        "yield ground": "Neither party was willing to yield ground on the core constitutional question, making compromise structurally impossible."
-      },
-      "category": "resolution",
       "level": "C2",
-      "register": "formal",
-      "pragmatic_function": "Describes capitulation, revelation, or concession — all forms of giving way under sustained force",
-      "separable": { "yield to": false, "yield up": true, "yield ground": false },
-      "transitivity": { "yield to": "intransitive", "yield up": "transitive", "yield ground": "intransitive" },
-      "origin": "Old English 'gieldan' — to pay, to give",
+      "separable": false,
+      "transitivity": "transitive",
       "frequency": 3,
+      "token_key": "wrestle_from",
+      "family": "wrestle",
+      "id": "pv_c2_021_02",
+      "origin": "Old English 'wrǣstlian' — to wrestle",
+      "register": "formal",
+      "usage_note": "At C2, 'wrestle with' signals intellectual honesty — the writer acknowledges genuine difficulty rather than presenting false resolution. It is subtly stronger than 'grapple with' in implying sustained moral or emotional struggle.",
+      "pragmatic_function": "Signals serious, effortful engagement — implies the problem genuinely resists resolution"
+    },
+    {
+      "base": "yield to",
+      "variants": [
+        "yield to",
+        "yields to",
+        "yielded to",
+        "yielding to"
+      ],
+      "definition": "To give way to pressure, argument, or force after initial resistance",
+      "definition_es": "Ceder ante la presión, argumento o fuerza tras una resistencia inicial",
+      "examples": [
+        "The institution ultimately yielded to the pressure of sustained public scrutiny and agreed to an independent review."
+      ],
+      "category": {
+        "primary": "resolution",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "yield_to",
+      "family": "yield",
+      "id": "pv_c2_022_01",
+      "origin": "Old English 'gieldan' — to pay, to give",
+      "register": "formal",
       "usage_note": "'Yield ground' is a military metaphor applied to intellectual and political debate — it suggests a tactical concession in a continuing struggle. 'Yield up' is literary and implies that something has been forced to surrender a secret.",
-      "token_key": "yield_to|yield_up|yield_ground"
+      "pragmatic_function": "Describes capitulation, revelation, or concession — all forms of giving way under sustained force"
+    },
+    {
+      "base": "yield up",
+      "variants": [
+        "yield up",
+        "yields up",
+        "yielded up",
+        "yielding up"
+      ],
+      "definition": "To reveal, surrender, or give forth something previously held or concealed",
+      "definition_es": "Revelar, entregar o dar a conocer algo previamente retenido u ocultado",
+      "examples": [
+        "Only under sustained forensic examination did the archive yield up the evidence of systematic document destruction."
+      ],
+      "category": {
+        "primary": "resolution",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "yield_up",
+      "family": "yield",
+      "id": "pv_c2_022_02",
+      "origin": "Old English 'gieldan' — to pay, to give",
+      "register": "formal",
+      "usage_note": "'Yield ground' is a military metaphor applied to intellectual and political debate — it suggests a tactical concession in a continuing struggle. 'Yield up' is literary and implies that something has been forced to surrender a secret.",
+      "pragmatic_function": "Describes capitulation, revelation, or concession — all forms of giving way under sustained force"
+    },
+    {
+      "base": "yield ground",
+      "variants": [
+        "yield ground",
+        "yields ground",
+        "yielded ground",
+        "yielding ground"
+      ],
+      "definition": "To make concessions on a position, especially in negotiation or intellectual debate",
+      "definition_es": "Hacer concesiones en una posición, especialmente en una negociación o debate intelectual",
+      "examples": [
+        "Neither party was willing to yield ground on the core constitutional question, making compromise structurally impossible."
+      ],
+      "category": {
+        "primary": "resolution",
+        "secondary": []
+      },
+      "level": "C2",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 3,
+      "token_key": "yield_ground",
+      "family": "yield",
+      "id": "pv_c2_022_03",
+      "origin": "Old English 'gieldan' — to pay, to give",
+      "register": "formal",
+      "usage_note": "'Yield ground' is a military metaphor applied to intellectual and political debate — it suggests a tactical concession in a continuing struggle. 'Yield up' is literary and implies that something has been forced to surrender a secret.",
+      "pragmatic_function": "Describes capitulation, revelation, or concession — all forms of giving way under sustained force"
     }
   ]
 }

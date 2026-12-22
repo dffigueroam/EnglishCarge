@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-B2",
-    "total_entries": 42,
+    "total_entries": 44,
     "structure": "Professional scalable architecture",
     "optimized_for": [
       "Web tokenization",
@@ -11,7 +11,8 @@
     "level": "B2",
     "enriched": true,
     "last_update": "2026-03-05T00:00:00.000Z",
-    "changelog": "v2.1: Full rebuild. Original file contained 421 fabricated entries with identical generic definitions and grammatically wrong examples ('They ask down the task yesterday.'). Replaced with 42 real high-frequency B2 phrasal verbs covering nuanced communication, professional contexts, critical thinking, hypothesis, persuasion, and complex social dynamics."
+    "changelog": "v2.1: Full rebuild. Original file contained 421 fabricated entries with identical generic definitions and grammatically wrong examples ('They ask down the task yesterday.'). Replaced with 42 real high-frequency B2 phrasal verbs covering nuanced communication, professional contexts, critical thinking, hypothesis, persuasion, and complex social dynamics.",
+    "schema": "chargelearn-phrasal/1"
   },
   "taxonomy": {
     "categories": [

@@ -11,7 +11,8 @@
     "level": "A2",
     "enriched": true,
     "last_update": "2026-03-13T00:00:00.000Z",
-    "changelog": "v2.4: Added 7 high-utility A2 phrasal verbs (pick up, drop off, log in, log out, run out of, put away, come back). Updated total_entries and metadata consistency."
+    "changelog": "v2.4: Added 7 high-utility A2 phrasal verbs (pick up, drop off, log in, log out, run out of, put away, come back). Updated total_entries and metadata consistency.",
+    "schema": "chargelearn-phrasal/1"
   },
   "taxonomy": {
     "categories": [
