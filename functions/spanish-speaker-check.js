@@ -31,6 +31,10 @@ function spanishSpeakerCheckRuntime(root) {
         });
       },
       example: 'I had my hair cut at the barbershop. / She gets her nails done at the salon.' },
+    { id: 'although-end', re: /,\s*although(?=\s*[.!?]|\s*$)/gi,
+      msg: 'Al final de la frase se usa "though", no "although".',
+      fix: function (m) { return m.replace(/although/i, 'though'); },
+      example: 'The movie was long. I liked it, though.' },
     { id: 'am-agree', re: /\b(?:am|is|are|was|were|'m|'re|'s) (?:agree|disagree)\b/gi,
       msg: '"Agree" ya es un verbo: no lleva "to be".', fix: function (m) { return m.replace(/^(?:am|is|are|was|were|'m|'re|'s) /i, ''); }, example: 'I agree with you.' },
     { id: 'people-is', re: /\b(?:the )?people (?:is|was|has|does)\b/gi,

@@ -210,6 +210,7 @@ Después de editarlo, corre `npm run validar-roadmap` para revisar IDs, rangos, 
 6. Para `Common mistakes for Spanish speakers` (ID 74): los ejemplos deben mostrar el error frecuente y la corrección lado a lado.
 7. Para `Thinking in English` (ID 112): los ejemplos de gramática deben incluir estrategias de paráfrasis y circunlocución.
 8. Para el complemento PV (Phrasal Verbs Mastery, IDs 222–245): los phrasal verbs son el centro del delivery. Explica la lógica de la partícula (qué aporta UP, OUT, OFF…), marca si es separable y su registro (informal, neutro o formal), y da un equivalente de una sola palabra cuando exista (put off → postpone). Puede usar phrasal verbs de niveles anteriores si enseña un uso o un matiz nuevo. Prefiere usos del inglés americano.
+9. Para `Connecting ideas: although, though, however, despite` (ID 104): incluye *though* en sus dos usos, al inicio como *although* ("Though it was late, we went out.") y al final de la frase, informal y muy común en EE. UU. ("I liked it, though."). Explica que *although* no puede ir al final.
 
 ---
 *ChargeLearn English Mastery Roadmap — Plantilla v4.0 | RoadMap v5 | 245 deliveries | $6.987.000 COP*
