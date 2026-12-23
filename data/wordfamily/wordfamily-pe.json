@@ -1,0 +1,198 @@
+[
+  {
+    "root": "act",
+    "noun": "action",
+    "verb": "act",
+    "adj": "active",
+    "adv": "actively"
+  },
+  {
+    "root": "believe",
+    "noun": "belief",
+    "verb": "believe",
+    "adj": "believable",
+    "adv": "believably"
+  },
+  {
+    "root": "comfort",
+    "noun": "comfort",
+    "verb": "comfort",
+    "adj": "comfortable",
+    "adv": "comfortably"
+  },
+  {
+    "root": "depend",
+    "noun": "dependence",
+    "verb": "depend",
+    "adj": "dependent",
+    "adv": "null"
+  },
+  {
+    "root": "enjoy",
+    "noun": "enjoyment",
+    "verb": "enjoy",
+    "adj": "enjoyable",
+    "adv": "enjoyably"
+  },
+  {
+    "root": "excite",
+    "noun": "excitement",
+    "verb": "excite",
+    "adj": "exciting",
+    "adv": "excitingly"
+  },
+  {
+    "root": "finance",
+    "noun": "finance",
+    "verb": "finance",
+    "adj": "financial",
+    "adv": "financially"
+  },
+  {
+    "root": "identify",
+    "noun": "identity",
+    "verb": "identify",
+    "adj": "identifiable",
+    "adv": "identifiably"
+  },
+  {
+    "root": "imagine",
+    "noun": "imagination",
+    "verb": "imagine",
+    "adj": "imaginative",
+    "adv": "imaginatively"
+  },
+  {
+    "root": "knowledge",
+    "noun": "knowledge",
+    "verb": "know",
+    "adj": "knowledgeable",
+    "adv": "knowledgeably"
+  },
+  {
+    "root": "origin",
+    "noun": "origin",
+    "verb": "originate",
+    "adj": "original",
+    "adv": "originally"
+  },
+  {
+    "root": "perfect",
+    "noun": "perfection",
+    "verb": "perfect",
+    "adj": "perfect",
+    "adv": "perfectly"
+  },
+  {
+    "root": "produce",
+    "noun": "production",
+    "verb": "produce",
+    "adj": "productive",
+    "adv": "productively"
+  },
+  {
+    "root": "reason",
+    "noun": "reason",
+    "verb": "reason",
+    "adj": "reasonable",
+    "adv": "reasonably"
+  },
+  {
+    "root": "reliability",
+    "noun": "reliability",
+    "verb": "rely",
+    "adj": "reliable",
+    "adv": "reliably"
+  },
+  {
+    "root": "responsibility",
+    "noun": "responsibility",
+    "verb": "be responsible",
+    "adj": "responsible",
+    "adv": "responsibly"
+  },
+  {
+    "root": "simple",
+    "noun": "simplicity",
+    "verb": "simplify",
+    "adj": "simple",
+    "adv": "simply"
+  },
+  {
+    "root": "strength",
+    "noun": "strength",
+    "verb": "strengthen",
+    "adj": "strong",
+    "adv": "strongly"
+  },
+  {
+    "root": "analysis",
+    "noun": "analysis",
+    "verb": "analyze",
+    "adj": "analytical",
+    "adv": "analytically"
+  },
+  {
+    "root": "appreciation",
+    "noun": "appreciation",
+    "verb": "appreciate",
+    "adj": "appreciative",
+    "adv": "appreciatively"
+  },
+  {
+    "root": "assumption",
+    "noun": "assumption",
+    "verb": "assume",
+    "adj": "assumable",
+    "adv": "null"
+  },
+  {
+    "root": "benefit",
+    "noun": "benefit",
+    "verb": "benefit",
+    "adj": "beneficial",
+    "adv": "beneficially"
+  },
+  {
+    "root": "challenge",
+    "noun": "challenge",
+    "verb": "challenge",
+    "adj": "challenging",
+    "adv": "null"
+  },
+  {
+    "root": "conclusion",
+    "noun": "conclusion",
+    "verb": "conclude",
+    "adj": "conclusive",
+    "adv": "conclusively"
+  },
+  {
+    "root": "contribution",
+    "noun": "contribution",
+    "verb": "contribute",
+    "adj": "contributive",
+    "adv": "contributively"
+  },
+  {
+    "root": "creation",
+    "noun": "creation",
+    "verb": "create",
+    "adj": "creative",
+    "adv": "creatively"
+  },
+  {
+    "root": "decision",
+    "noun": "decision",
+    "verb": "decide",
+    "adj": "decisive",
+    "adv": "decisively"
+  },
+  {
+    "root": "description",
+    "noun": "description",
+    "verb": "describe",
+    "adj": "descriptive",
+    "adv": "descriptively"
+  }
+]

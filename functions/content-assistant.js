@@ -38,6 +38,19 @@
   // Palabras y phrasal verbs de cada nivel según data/*.json: nivel → { vocab: Set, phrasal: Map(forma → base) }
   const levelData = {};
   let levelDataPromise = null;
+  // Comparaciones del complemento "Palabras exactas" (PE): delivery_id → grupos
+  let palabrasExactas = null;
+  function loadPalabrasExactas() {
+    if (palabrasExactas) return Promise.resolve(palabrasExactas);
+    return fetch('data/palabras-exactas.json').then((x) => (x.ok ? x.json() : null)).catch(() => null).then((j) => {
+      palabrasExactas = new Map();
+      ((j && j.groups) || []).forEach((g) => {
+        if (!palabrasExactas.has(g.delivery_id)) palabrasExactas.set(g.delivery_id, []);
+        palabrasExactas.get(g.delivery_id).push(g);
+      });
+      return palabrasExactas;
+    });
+  }
   let parsedResponse = null;
   let lastReview = null;
 
@@ -106,7 +119,8 @@
     const data = [
       'delivery_id          : ' + d.delivery_id,
       'level                : ' + d.level + (d.level === 'C3' ? ' (ruta profesional de especialización, requiere C1+)' : '') +
-        (d.level === 'PV' ? ' (complemento Phrasal Verbs Mastery, requiere B1+; puede usar phrasal verbs de cualquier nivel si enseña usos, matices o contextos nuevos)' : ''),
+        (d.level === 'PV' ? ' (complemento Phrasal Verbs Mastery, requiere B1+; puede usar phrasal verbs de cualquier nivel si enseña usos, matices o contextos nuevos)' : '') +
+        (d.level === 'PE' ? ' (complemento Palabras exactas, requiere A2+: una palabra en español y las palabras inglesas que la traducen según el uso)' : ''),
       'thematic_scope       : ' + d.thematic_scope,
       'thematic_scope_es    : ' + (d.thematic_scope_es || ''),
       'delivery_type        : ' + d.delivery_type,
@@ -138,6 +152,15 @@
     }
     if (used.phrasal.length) {
       text += '\n## Phrasal verbs ya usados en otros deliveries de ' + d.level + ' (no los repitas)\n' + used.phrasal.join(', ') + '\n';
+    }
+    const comparaciones = d.level === 'PE' && palabrasExactas ? (palabrasExactas.get(d.delivery_id) || []) : [];
+    if (comparaciones.length) {
+      text += '\n\n## Comparaciones de esta lección (úsalas todas)\n' +
+        'Cada línea es una palabra en español y las palabras inglesas que la traducen según el uso. ' +
+        'Pon cada palabra inglesa en vocabulary (con su uso en meanings) y usa los ejemplos como base de grammar y conversation, cambiándolos si hace falta.\n';
+      comparaciones.forEach((g) => {
+        text += '- ' + g.es + ': ' + g.options.map((o) => o.en + ' = ' + o.use_es + ' («' + o.example_en + '»)').join(' | ') + '\n';
+      });
     }
     const before = taughtBefore(d.level);
     if (before.phrasalBases.length) {
@@ -740,7 +763,7 @@
       roadmap = r;
       promptTemplate = p;
       // Cuando termine de cargar, el prompt del delivery abierto incluye lo de niveles anteriores
-      loadLevelData().then(() => { const d = currentDelivery(); if (d) $('caPrompt').value = buildPrompt(d); });
+      Promise.all([loadLevelData(), loadPalabrasExactas()]).then(() => { const d = currentDelivery(); if (d) $('caPrompt').value = buildPrompt(d); });
     } catch (err) {
       $('caInfo').innerHTML = '<span class="ca-err">❌ No pude leer ' + esc(err.message) + '. Abre index.html desde el servidor local (npm run dev).</span>';
       return;

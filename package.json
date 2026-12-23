@@ -10,7 +10,8 @@
     "normalizar-phrasal": "node scripts/normalize-phrasal-data.js",
     "validar-phrasal": "node scripts/validate-phrasal-data.js",
     "validar-vocabulario": "node scripts/validate-vocabulary-data.js",
-    "generar-complemento": "node scripts/build-complement-data.js"
+    "generar-complemento": "node scripts/build-complement-data.js",
+    "validar-palabras": "node scripts/validate-palabras-exactas.js"
   },
   "devDependencies": {
     "http-server": "^14.1.1"
