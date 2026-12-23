@@ -1,0 +1,3463 @@
+{
+  "metadata": {
+    "schema": "chargelearn-palabras-exactas/1",
+    "title": "Palabras exactas: una palabra en español, varias en inglés",
+    "level": "PE",
+    "total_groups": 100,
+    "description": "Cada grupo es una palabra en español con las palabras inglesas que la traducen según el uso. lesson = número de lección (1–10) y delivery_id = delivery del roadmap."
+  },
+  "lessons": [
+    {
+      "lesson": 1,
+      "delivery_id": 246,
+      "title_en": "Throwing, moving and falling",
+      "title_es": "Lanzar, mover y caer"
+    },
+    {
+      "lesson": 2,
+      "delivery_id": 247,
+      "title_en": "Saying, telling and talking",
+      "title_es": "Decir, contar y hablar"
+    },
+    {
+      "lesson": 3,
+      "delivery_id": 248,
+      "title_en": "Seeing, hearing and finding",
+      "title_es": "Ver, oír y encontrar"
+    },
+    {
+      "lesson": 4,
+      "delivery_id": 249,
+      "title_en": "Making, breaking and fixing",
+      "title_es": "Hacer, romper y arreglar"
+    },
+    {
+      "lesson": 5,
+      "delivery_id": 250,
+      "title_en": "Time and everyday actions",
+      "title_es": "El tiempo y las acciones diarias"
+    },
+    {
+      "lesson": 6,
+      "delivery_id": 251,
+      "title_en": "People and relationships",
+      "title_es": "Las personas y las relaciones"
+    },
+    {
+      "lesson": 7,
+      "delivery_id": 252,
+      "title_en": "Confusing nouns",
+      "title_es": "Sustantivos que confunden"
+    },
+    {
+      "lesson": 8,
+      "delivery_id": 253,
+      "title_en": "Describing things and people",
+      "title_es": "Describir cosas y personas"
+    },
+    {
+      "lesson": 9,
+      "delivery_id": 254,
+      "title_en": "Thinking and feeling",
+      "title_es": "Pensar y sentir"
+    },
+    {
+      "lesson": 10,
+      "delivery_id": 255,
+      "title_en": "Work, money and business",
+      "title_es": "Trabajo, dinero y negocios"
+    }
+  ],
+  "groups": [
+    {
+      "id": "pe_001",
+      "es": "lanzar",
+      "lesson": 1,
+      "tip_es": "Todas son \"lanzar\", pero cambian la fuerza y la intención.",
+      "options": [
+        {
+          "en": "throw",
+          "use_es": "lanzar con fuerza, lo más general",
+          "example_en": "Don't throw things at me.",
+          "example_es": "No me tires cosas."
+        },
+        {
+          "en": "toss",
+          "use_es": "lanzar suave y sin cuidado",
+          "example_en": "She tossed a coin into the fountain.",
+          "example_es": "Ella lanzó una moneda a la fuente."
+        },
+        {
+          "en": "fling",
+          "use_es": "lanzar con fuerza y de golpe, a veces por reacción",
+          "example_en": "When she saw the spider, she flung it away.",
+          "example_es": "Cuando vio la araña, la lanzó lejos."
+        },
+        {
+          "en": "launch",
+          "use_es": "lanzar un producto, un proyecto o un cohete",
+          "example_en": "The company launched a new product.",
+          "example_es": "La empresa lanzó un producto nuevo."
+        },
+        {
+          "en": "cast",
+          "use_es": "lanzar el anzuelo o la red; también \"proyectar\" una sombra",
+          "example_en": "He cast his fishing line into the lake.",
+          "example_es": "Lanzó el anzuelo al lago."
+        }
+      ],
+      "delivery_id": 246
+    },
+    {
+      "id": "pe_002",
+      "es": "tirar",
+      "lesson": 1,
+      "tip_es": "En español \"tirar\" sirve para lanzar, botar y halar; en inglés son verbos distintos.",
+      "options": [
+        {
+          "en": "throw",
+          "use_es": "tirar algo por el aire",
+          "example_en": "Throw me the ball.",
+          "example_es": "Tírame la pelota."
+        },
+        {
+          "en": "throw away",
+          "use_es": "tirar a la basura (en EE. UU. también \"throw out\")",
+          "example_en": "Throw away that old milk.",
+          "example_es": "Bota esa leche vieja."
+        },
+        {
+          "en": "pull",
+          "use_es": "tirar hacia ti, halar",
+          "example_en": "Pull the door, don't push it.",
+          "example_es": "Hala la puerta, no la empujes."
+        },
+        {
+          "en": "drop",
+          "use_es": "dejar caer sin querer",
+          "example_en": "I dropped my phone.",
+          "example_es": "Se me cayó el celular."
+        }
+      ],
+      "delivery_id": 246
+    },
+    {
+      "id": "pe_003",
+      "es": "caer",
+      "lesson": 1,
+      "tip_es": "Depende de quién cae y cómo.",
+      "options": [
+        {
+          "en": "fall",
+          "use_es": "caer, lo general",
+          "example_en": "Be careful, you might fall.",
+          "example_es": "Cuidado, te puedes caer."
+        },
+        {
+          "en": "drop",
+          "use_es": "caer de golpe o bajar mucho (precios, temperatura)",
+          "example_en": "Prices dropped last month.",
+          "example_es": "Los precios cayeron el mes pasado."
+        },
+        {
+          "en": "trip",
+          "use_es": "tropezar y caer con algo",
+          "example_en": "I tripped over the cable.",
+          "example_es": "Me tropecé con el cable."
+        },
+        {
+          "en": "slip",
+          "use_es": "resbalar",
+          "example_en": "She slipped on the wet floor.",
+          "example_es": "Se resbaló en el piso mojado."
+        }
+      ],
+      "delivery_id": 246
+    },
+    {
+      "id": "pe_004",
+      "es": "mover",
+      "lesson": 1,
+      "tip_es": "Mover el cuerpo, un objeto o cambiar de casa.",
+      "options": [
+        {
+          "en": "move",
+          "use_es": "mover, lo general; también mudarse",
+          "example_en": "Can you move your car?",
+          "example_es": "¿Puedes mover tu carro?"
+        },
+        {
+          "en": "shake",
+          "use_es": "agitar, sacudir",
+          "example_en": "Shake the bottle before you open it.",
+          "example_es": "Agita la botella antes de abrirla."
+        },
+        {
+          "en": "stir",
+          "use_es": "revolver un líquido",
+          "example_en": "Stir the coffee with a spoon.",
+          "example_es": "Revuelve el café con una cuchara."
+        },
+        {
+          "en": "shift",
+          "use_es": "mover un poco, cambiar de posición o de turno",
+          "example_en": "He shifted in his chair.",
+          "example_es": "Se acomodó en la silla."
+        }
+      ],
+      "delivery_id": 246
+    },
+    {
+      "id": "pe_005",
+      "es": "empujar",
+      "lesson": 1,
+      "tip_es": "Desde un empujón suave hasta presionar a alguien.",
+      "options": [
+        {
+          "en": "push",
+          "use_es": "empujar, lo general",
+          "example_en": "Push the button to start.",
+          "example_es": "Oprime el botón para empezar."
+        },
+        {
+          "en": "press",
+          "use_es": "presionar, oprimir con el dedo",
+          "example_en": "Press Enter to continue.",
+          "example_es": "Presiona Enter para continuar."
+        },
+        {
+          "en": "shove",
+          "use_es": "empujar con fuerza y sin cuidado",
+          "example_en": "Don't shove people in line.",
+          "example_es": "No empujes a la gente en la fila."
+        },
+        {
+          "en": "pressure",
+          "use_es": "presionar a alguien para que haga algo",
+          "example_en": "My boss pressured me to work late.",
+          "example_es": "Mi jefe me presionó para quedarme hasta tarde."
+        }
+      ],
+      "delivery_id": 246
+    },
+    {
+      "id": "pe_006",
+      "es": "levantar",
+      "lesson": 1,
+      "tip_es": "Levantar algo, levantarse o levantar la voz.",
+      "options": [
+        {
+          "en": "lift",
+          "use_es": "levantar algo pesado",
+          "example_en": "Help me lift this box.",
+          "example_es": "Ayúdame a levantar esta caja."
+        },
+        {
+          "en": "raise",
+          "use_es": "levantar o subir algo (la mano, los precios, la voz)",
+          "example_en": "Raise your hand if you have a question.",
+          "example_es": "Levanta la mano si tienes una pregunta."
+        },
+        {
+          "en": "pick up",
+          "use_es": "recoger o levantar algo del piso",
+          "example_en": "Pick up your toys.",
+          "example_es": "Recoge tus juguetes."
+        },
+        {
+          "en": "get up",
+          "use_es": "levantarse de la cama o de la silla",
+          "example_en": "I get up at six.",
+          "example_es": "Me levanto a las seis."
+        }
+      ],
+      "delivery_id": 246
+    },
+    {
+      "id": "pe_007",
+      "es": "poner",
+      "lesson": 1,
+      "tip_es": "\"Poner\" es de los verbos con más traducciones.",
+      "options": [
+        {
+          "en": "put",
+          "use_es": "poner algo en un lugar",
+          "example_en": "Put the keys on the table.",
+          "example_es": "Pon las llaves en la mesa."
+        },
+        {
+          "en": "place",
+          "use_es": "colocar con cuidado; más formal",
+          "example_en": "Place the glass carefully.",
+          "example_es": "Coloca el vaso con cuidado."
+        },
+        {
+          "en": "set",
+          "use_es": "poner o programar (la mesa, una alarma)",
+          "example_en": "Set the alarm for seven.",
+          "example_es": "Pon la alarma a las siete."
+        },
+        {
+          "en": "turn on",
+          "use_es": "poner o prender un aparato",
+          "example_en": "Turn on the TV.",
+          "example_es": "Prende el televisor."
+        },
+        {
+          "en": "get",
+          "use_es": "ponerse de un estado de ánimo (get angry, get nervous)",
+          "example_en": "I get nervous before exams.",
+          "example_es": "Me pongo nervioso antes de los exámenes."
+        }
+      ],
+      "delivery_id": 246
+    },
+    {
+      "id": "pe_008",
+      "es": "meter",
+      "lesson": 1,
+      "tip_es": "Meter algo dentro de otra cosa.",
+      "options": [
+        {
+          "en": "put in",
+          "use_es": "meter, lo general",
+          "example_en": "Put the milk in the fridge.",
+          "example_es": "Mete la leche en la nevera."
+        },
+        {
+          "en": "insert",
+          "use_es": "introducir, más formal o técnico",
+          "example_en": "Insert your card.",
+          "example_es": "Introduzca su tarjeta."
+        },
+        {
+          "en": "stick",
+          "use_es": "meter o clavar algo puntudo; también pegar",
+          "example_en": "He stuck his hand in his pocket.",
+          "example_es": "Metió la mano en el bolsillo."
+        },
+        {
+          "en": "score",
+          "use_es": "meter un gol o anotar",
+          "example_en": "She scored two goals.",
+          "example_es": "Ella metió dos goles."
+        }
+      ],
+      "delivery_id": 246
+    },
+    {
+      "id": "pe_009",
+      "es": "saltar",
+      "lesson": 1,
+      "tip_es": "Saltar con el cuerpo o saltarse algo.",
+      "options": [
+        {
+          "en": "jump",
+          "use_es": "saltar, lo general",
+          "example_en": "The kids jumped into the pool.",
+          "example_es": "Los niños saltaron a la piscina."
+        },
+        {
+          "en": "hop",
+          "use_es": "saltar en un pie o dar saltitos",
+          "example_en": "The bird hopped across the grass.",
+          "example_es": "El pájaro dio saltitos por el pasto."
+        },
+        {
+          "en": "skip",
+          "use_es": "saltarse algo (una comida, una clase)",
+          "example_en": "Don't skip breakfast.",
+          "example_es": "No te saltes el desayuno."
+        },
+        {
+          "en": "leap",
+          "use_es": "saltar muy alto o muy lejos",
+          "example_en": "The cat leaped onto the roof.",
+          "example_es": "El gato saltó al techo."
+        }
+      ],
+      "delivery_id": 246
+    },
+    {
+      "id": "pe_010",
+      "es": "colgar",
+      "lesson": 1,
+      "tip_es": "Colgar ropa, una llamada o algo en la pared.",
+      "options": [
+        {
+          "en": "hang",
+          "use_es": "colgar algo",
+          "example_en": "Hang your coat here.",
+          "example_es": "Cuelga tu abrigo aquí."
+        },
+        {
+          "en": "hang up",
+          "use_es": "colgar el teléfono",
+          "example_en": "Don't hang up!",
+          "example_es": "¡No cuelgues!"
+        },
+        {
+          "en": "put up",
+          "use_es": "colgar o poner en la pared (un cuadro, un aviso)",
+          "example_en": "We put up the Christmas lights.",
+          "example_es": "Colgamos las luces de Navidad."
+        },
+        {
+          "en": "post",
+          "use_es": "colgar o publicar en internet",
+          "example_en": "She posted a photo on Instagram.",
+          "example_es": "Ella colgó una foto en Instagram."
+        }
+      ],
+      "delivery_id": 246
+    },
+    {
+      "id": "pe_011",
+      "es": "decir",
+      "lesson": 2,
+      "tip_es": "El error más común: \"say\" y \"tell\" no son iguales.",
+      "options": [
+        {
+          "en": "say",
+          "use_es": "decir algo (sin decir a quién)",
+          "example_en": "She said she was tired.",
+          "example_es": "Ella dijo que estaba cansada."
+        },
+        {
+          "en": "tell",
+          "use_es": "decirle algo a alguien",
+          "example_en": "She told me she was tired.",
+          "example_es": "Ella me dijo que estaba cansada."
+        },
+        {
+          "en": "mention",
+          "use_es": "mencionar de pasada",
+          "example_en": "He didn't mention the price.",
+          "example_es": "No mencionó el precio."
+        },
+        {
+          "en": "state",
+          "use_es": "afirmar formalmente",
+          "example_en": "The report states that sales fell.",
+          "example_es": "El informe afirma que las ventas bajaron."
+        }
+      ],
+      "delivery_id": 247
+    },
+    {
+      "id": "pe_012",
+      "es": "hablar",
+      "lesson": 2,
+      "tip_es": "Hablar un idioma, con alguien o en público.",
+      "options": [
+        {
+          "en": "speak",
+          "use_es": "hablar un idioma; más formal",
+          "example_en": "Do you speak English?",
+          "example_es": "¿Hablas inglés?"
+        },
+        {
+          "en": "talk",
+          "use_es": "hablar con alguien, conversar",
+          "example_en": "We talked for hours.",
+          "example_es": "Hablamos durante horas."
+        },
+        {
+          "en": "chat",
+          "use_es": "charlar de forma informal o por mensajes",
+          "example_en": "Let's chat later.",
+          "example_es": "Hablamos más tarde."
+        },
+        {
+          "en": "give a speech",
+          "use_es": "dar un discurso",
+          "example_en": "He gave a speech at the wedding.",
+          "example_es": "Dio un discurso en la boda."
+        }
+      ],
+      "delivery_id": 247
+    },
+    {
+      "id": "pe_013",
+      "es": "contar",
+      "lesson": 2,
+      "tip_es": "Contar números o contar una historia.",
+      "options": [
+        {
+          "en": "count",
+          "use_es": "contar números",
+          "example_en": "Count to ten.",
+          "example_es": "Cuenta hasta diez."
+        },
+        {
+          "en": "tell",
+          "use_es": "contar una historia o un chiste",
+          "example_en": "Tell me a story.",
+          "example_es": "Cuéntame una historia."
+        },
+        {
+          "en": "count on",
+          "use_es": "contar con alguien",
+          "example_en": "You can count on me.",
+          "example_es": "Puedes contar conmigo."
+        },
+        {
+          "en": "matter",
+          "use_es": "contar, importar",
+          "example_en": "Every vote matters.",
+          "example_es": "Cada voto cuenta."
+        }
+      ],
+      "delivery_id": 247
+    },
+    {
+      "id": "pe_014",
+      "es": "preguntar",
+      "lesson": 2,
+      "tip_es": "Preguntar, pedir o averiguar.",
+      "options": [
+        {
+          "en": "ask",
+          "use_es": "preguntar",
+          "example_en": "Can I ask you something?",
+          "example_es": "¿Te puedo preguntar algo?"
+        },
+        {
+          "en": "ask for",
+          "use_es": "pedir algo",
+          "example_en": "He asked for the check.",
+          "example_es": "Pidió la cuenta."
+        },
+        {
+          "en": "wonder",
+          "use_es": "preguntarse a uno mismo",
+          "example_en": "I wonder if she's okay.",
+          "example_es": "Me pregunto si ella está bien."
+        },
+        {
+          "en": "inquire",
+          "use_es": "averiguar, preguntar formalmente",
+          "example_en": "I'm calling to inquire about the job.",
+          "example_es": "Llamo para preguntar por el puesto."
+        }
+      ],
+      "delivery_id": 247
+    },
+    {
+      "id": "pe_015",
+      "es": "discutir",
+      "lesson": 2,
+      "tip_es": "En inglés \"discuss\" NO es pelear.",
+      "options": [
+        {
+          "en": "discuss",
+          "use_es": "hablar de un tema, analizarlo",
+          "example_en": "Let's discuss the project.",
+          "example_es": "Hablemos del proyecto."
+        },
+        {
+          "en": "argue",
+          "use_es": "discutir, pelear con palabras",
+          "example_en": "They argue about money.",
+          "example_es": "Discuten por dinero."
+        },
+        {
+          "en": "debate",
+          "use_es": "debatir formalmente",
+          "example_en": "Congress debated the law.",
+          "example_es": "El Congreso debatió la ley."
+        },
+        {
+          "en": "fight",
+          "use_es": "pelear (también con palabras, informal)",
+          "example_en": "My parents never fight.",
+          "example_es": "Mis papás nunca pelean."
+        }
+      ],
+      "delivery_id": 247
+    },
+    {
+      "id": "pe_016",
+      "es": "gritar",
+      "lesson": 2,
+      "tip_es": "Desde llamar fuerte hasta gritar de miedo.",
+      "options": [
+        {
+          "en": "shout",
+          "use_es": "gritar para que te oigan",
+          "example_en": "He shouted my name across the street.",
+          "example_es": "Gritó mi nombre desde el otro lado de la calle."
+        },
+        {
+          "en": "yell",
+          "use_es": "gritar, a menudo con rabia",
+          "example_en": "Don't yell at me!",
+          "example_es": "¡No me grites!"
+        },
+        {
+          "en": "scream",
+          "use_es": "gritar de miedo o de dolor, agudo",
+          "example_en": "She screamed when she saw the snake.",
+          "example_es": "Gritó cuando vio la culebra."
+        },
+        {
+          "en": "cheer",
+          "use_es": "gritar para animar",
+          "example_en": "The fans cheered for their team.",
+          "example_es": "Los hinchas gritaron por su equipo."
+        }
+      ],
+      "delivery_id": 247
+    },
+    {
+      "id": "pe_017",
+      "es": "llamar",
+      "lesson": 2,
+      "tip_es": "Llamar por teléfono, llamar a alguien o llamarse.",
+      "options": [
+        {
+          "en": "call",
+          "use_es": "llamar por teléfono o llamar a alguien",
+          "example_en": "Call me tomorrow.",
+          "example_es": "Llámame mañana."
+        },
+        {
+          "en": "name",
+          "use_es": "ponerle nombre a alguien",
+          "example_en": "They named the baby Emma.",
+          "example_es": "Al bebé lo llamaron Emma."
+        },
+        {
+          "en": "knock",
+          "use_es": "llamar a la puerta, tocar",
+          "example_en": "Someone is knocking at the door.",
+          "example_es": "Alguien está tocando la puerta."
+        },
+        {
+          "en": "be called",
+          "use_es": "llamarse (una cosa)",
+          "example_en": "The movie is called \"Up\".",
+          "example_es": "La película se llama \"Up\"."
+        }
+      ],
+      "delivery_id": 247
+    },
+    {
+      "id": "pe_018",
+      "es": "avisar",
+      "lesson": 2,
+      "tip_es": "Avisar de un peligro o avisar algo.",
+      "options": [
+        {
+          "en": "let know",
+          "use_es": "avisarle algo a alguien, informal",
+          "example_en": "Let me know when you arrive.",
+          "example_es": "Avísame cuando llegues."
+        },
+        {
+          "en": "warn",
+          "use_es": "advertir de un peligro",
+          "example_en": "They warned us about the storm.",
+          "example_es": "Nos avisaron de la tormenta."
+        },
+        {
+          "en": "notify",
+          "use_es": "notificar, formal",
+          "example_en": "We will notify you by email.",
+          "example_es": "Le avisaremos por correo."
+        },
+        {
+          "en": "tell",
+          "use_es": "decirle algo a alguien",
+          "example_en": "Tell me if you need help.",
+          "example_es": "Avísame si necesitas ayuda."
+        }
+      ],
+      "delivery_id": 247
+    },
+    {
+      "id": "pe_019",
+      "es": "explicar",
+      "lesson": 2,
+      "tip_es": "Explicar, aclarar o mostrar cómo.",
+      "options": [
+        {
+          "en": "explain",
+          "use_es": "explicar",
+          "example_en": "Can you explain this word?",
+          "example_es": "¿Me explicas esta palabra?"
+        },
+        {
+          "en": "clarify",
+          "use_es": "aclarar algo confuso",
+          "example_en": "Let me clarify one point.",
+          "example_es": "Déjame aclarar un punto."
+        },
+        {
+          "en": "show",
+          "use_es": "mostrar cómo se hace",
+          "example_en": "Show me how it works.",
+          "example_es": "Muéstrame cómo funciona."
+        },
+        {
+          "en": "walk through",
+          "use_es": "explicar paso a paso",
+          "example_en": "I'll walk you through the process.",
+          "example_es": "Te explico el proceso paso a paso."
+        }
+      ],
+      "delivery_id": 247
+    },
+    {
+      "id": "pe_020",
+      "es": "quejarse",
+      "lesson": 2,
+      "tip_es": "Quejarse, reclamar o protestar.",
+      "options": [
+        {
+          "en": "complain",
+          "use_es": "quejarse",
+          "example_en": "He always complains about the food.",
+          "example_es": "Siempre se queja de la comida."
+        },
+        {
+          "en": "whine",
+          "use_es": "quejarse como niño, lloriquear",
+          "example_en": "Stop whining!",
+          "example_es": "¡Deja de quejarte!"
+        },
+        {
+          "en": "protest",
+          "use_es": "protestar públicamente",
+          "example_en": "Students protested the new fees.",
+          "example_es": "Los estudiantes protestaron por los cobros nuevos."
+        },
+        {
+          "en": "file a complaint",
+          "use_es": "presentar una queja formal",
+          "example_en": "I filed a complaint with the bank.",
+          "example_es": "Puse una queja en el banco."
+        }
+      ],
+      "delivery_id": 247
+    },
+    {
+      "id": "pe_021",
+      "es": "ver",
+      "lesson": 3,
+      "tip_es": "Ver, mirar con atención o mirar algo en movimiento.",
+      "options": [
+        {
+          "en": "see",
+          "use_es": "ver, sin esfuerzo",
+          "example_en": "I can't see anything.",
+          "example_es": "No veo nada."
+        },
+        {
+          "en": "watch",
+          "use_es": "ver algo en movimiento (TV, un partido)",
+          "example_en": "We watched a movie.",
+          "example_es": "Vimos una película."
+        },
+        {
+          "en": "look at",
+          "use_es": "mirar algo a propósito",
+          "example_en": "Look at this picture.",
+          "example_es": "Mira esta foto."
+        },
+        {
+          "en": "check",
+          "use_es": "revisar, mirar para confirmar",
+          "example_en": "Can you check my homework?",
+          "example_es": "¿Me revisas la tarea?"
+        }
+      ],
+      "delivery_id": 248
+    },
+    {
+      "id": "pe_022",
+      "es": "mirar",
+      "lesson": 3,
+      "tip_es": "Diferentes maneras de mirar.",
+      "options": [
+        {
+          "en": "look",
+          "use_es": "mirar, lo general",
+          "example_en": "Look! It's snowing.",
+          "example_es": "¡Mira! Está nevando."
+        },
+        {
+          "en": "stare",
+          "use_es": "mirar fijo, quedarse mirando",
+          "example_en": "It's rude to stare at people.",
+          "example_es": "Es de mala educación quedarse mirando a la gente."
+        },
+        {
+          "en": "glance",
+          "use_es": "echar un vistazo rápido",
+          "example_en": "She glanced at her watch.",
+          "example_es": "Miró rápido su reloj."
+        },
+        {
+          "en": "gaze",
+          "use_es": "mirar largo rato, con admiración o pensando",
+          "example_en": "He gazed at the ocean.",
+          "example_es": "Se quedó mirando el mar."
+        }
+      ],
+      "delivery_id": 248
+    },
+    {
+      "id": "pe_023",
+      "es": "oír",
+      "lesson": 3,
+      "tip_es": "Oír sin querer o escuchar con atención.",
+      "options": [
+        {
+          "en": "hear",
+          "use_es": "oír",
+          "example_en": "Did you hear that noise?",
+          "example_es": "¿Oíste ese ruido?"
+        },
+        {
+          "en": "listen",
+          "use_es": "escuchar con atención",
+          "example_en": "Listen to me, please.",
+          "example_es": "Escúchame, por favor."
+        },
+        {
+          "en": "overhear",
+          "use_es": "oír sin querer una conversación",
+          "example_en": "I overheard them talking about you.",
+          "example_es": "Los oí sin querer hablando de ti."
+        },
+        {
+          "en": "hear about",
+          "use_es": "enterarse de algo",
+          "example_en": "Did you hear about the accident?",
+          "example_es": "¿Te enteraste del accidente?"
+        }
+      ],
+      "delivery_id": 248
+    },
+    {
+      "id": "pe_024",
+      "es": "notar",
+      "lesson": 3,
+      "tip_es": "Darse cuenta de algo.",
+      "options": [
+        {
+          "en": "notice",
+          "use_es": "notar algo que se ve o se siente",
+          "example_en": "I noticed she was sad.",
+          "example_es": "Noté que estaba triste."
+        },
+        {
+          "en": "realize",
+          "use_es": "darse cuenta, entender de repente",
+          "example_en": "I realized I was wrong.",
+          "example_es": "Me di cuenta de que estaba equivocado."
+        },
+        {
+          "en": "note",
+          "use_es": "anotar o señalar algo, formal",
+          "example_en": "Please note the new address.",
+          "example_es": "Tenga en cuenta la nueva dirección."
+        },
+        {
+          "en": "tell",
+          "use_es": "notar una diferencia (can tell)",
+          "example_en": "I can tell you're tired.",
+          "example_es": "Se nota que estás cansado."
+        }
+      ],
+      "delivery_id": 248
+    },
+    {
+      "id": "pe_025",
+      "es": "sentir",
+      "lesson": 3,
+      "tip_es": "Sentir en el cuerpo, en el ánimo o lamentar.",
+      "options": [
+        {
+          "en": "feel",
+          "use_es": "sentir algo en el cuerpo o en el ánimo",
+          "example_en": "I feel tired.",
+          "example_es": "Me siento cansado."
+        },
+        {
+          "en": "sense",
+          "use_es": "intuir, percibir",
+          "example_en": "I sensed something was wrong.",
+          "example_es": "Sentí que algo estaba mal."
+        },
+        {
+          "en": "be sorry",
+          "use_es": "lamentar, sentirlo",
+          "example_en": "I'm sorry for your loss.",
+          "example_es": "Siento mucho tu pérdida."
+        },
+        {
+          "en": "regret",
+          "use_es": "arrepentirse de algo",
+          "example_en": "I regret saying that.",
+          "example_es": "Me arrepiento de haber dicho eso."
+        }
+      ],
+      "delivery_id": 248
+    },
+    {
+      "id": "pe_026",
+      "es": "probar",
+      "lesson": 3,
+      "tip_es": "Probar comida, probar ropa, intentar o demostrar.",
+      "options": [
+        {
+          "en": "try",
+          "use_es": "probar, intentar",
+          "example_en": "Try this cake.",
+          "example_es": "Prueba esta torta."
+        },
+        {
+          "en": "taste",
+          "use_es": "probar el sabor; también \"saber a\"",
+          "example_en": "It tastes like chicken.",
+          "example_es": "Sabe a pollo."
+        },
+        {
+          "en": "try on",
+          "use_es": "probarse ropa",
+          "example_en": "Can I try on these shoes?",
+          "example_es": "¿Me puedo probar estos zapatos?"
+        },
+        {
+          "en": "test",
+          "use_es": "poner a prueba, examinar",
+          "example_en": "They tested the new app.",
+          "example_es": "Probaron la nueva app."
+        },
+        {
+          "en": "prove",
+          "use_es": "demostrar con pruebas",
+          "example_en": "Can you prove it?",
+          "example_es": "¿Lo puedes demostrar?"
+        }
+      ],
+      "delivery_id": 248
+    },
+    {
+      "id": "pe_027",
+      "es": "buscar",
+      "lesson": 3,
+      "tip_es": "Buscar algo perdido, en internet o recoger a alguien.",
+      "options": [
+        {
+          "en": "look for",
+          "use_es": "buscar",
+          "example_en": "I'm looking for my keys.",
+          "example_es": "Estoy buscando mis llaves."
+        },
+        {
+          "en": "search",
+          "use_es": "buscar a fondo o en internet",
+          "example_en": "Search the house.",
+          "example_es": "Busca en toda la casa."
+        },
+        {
+          "en": "look up",
+          "use_es": "buscar información (en el diccionario, en Google)",
+          "example_en": "Look up the word online.",
+          "example_es": "Busca la palabra en internet."
+        },
+        {
+          "en": "pick up",
+          "use_es": "buscar o recoger a alguien",
+          "example_en": "I'll pick you up at eight.",
+          "example_es": "Te recojo a las ocho."
+        }
+      ],
+      "delivery_id": 248
+    },
+    {
+      "id": "pe_028",
+      "es": "encontrar",
+      "lesson": 3,
+      "tip_es": "Encontrar algo o encontrarse con alguien.",
+      "options": [
+        {
+          "en": "find",
+          "use_es": "encontrar algo",
+          "example_en": "I found my wallet.",
+          "example_es": "Encontré mi billetera."
+        },
+        {
+          "en": "meet",
+          "use_es": "encontrarse con alguien, conocer",
+          "example_en": "Let's meet at the café.",
+          "example_es": "Encontrémonos en el café."
+        },
+        {
+          "en": "run into",
+          "use_es": "encontrarse a alguien por casualidad",
+          "example_en": "I ran into my teacher at the mall.",
+          "example_es": "Me encontré a mi profesor en el centro comercial."
+        },
+        {
+          "en": "come across",
+          "use_es": "encontrar algo por casualidad",
+          "example_en": "I came across an old photo.",
+          "example_es": "Me encontré una foto vieja."
+        }
+      ],
+      "delivery_id": 248
+    },
+    {
+      "id": "pe_029",
+      "es": "reconocer",
+      "lesson": 3,
+      "tip_es": "Reconocer a alguien o admitir algo.",
+      "options": [
+        {
+          "en": "recognize",
+          "use_es": "reconocer a alguien o algo",
+          "example_en": "I didn't recognize you!",
+          "example_es": "¡No te reconocí!"
+        },
+        {
+          "en": "admit",
+          "use_es": "admitir, aceptar que es verdad",
+          "example_en": "He admitted his mistake.",
+          "example_es": "Reconoció su error."
+        },
+        {
+          "en": "acknowledge",
+          "use_es": "reconocer formalmente",
+          "example_en": "The company acknowledged the problem.",
+          "example_es": "La empresa reconoció el problema."
+        },
+        {
+          "en": "give credit",
+          "use_es": "reconocer el mérito de alguien",
+          "example_en": "Give her credit for the idea.",
+          "example_es": "Reconócele el mérito de la idea."
+        }
+      ],
+      "delivery_id": 248
+    },
+    {
+      "id": "pe_030",
+      "es": "parecer",
+      "lesson": 3,
+      "tip_es": "Parecer por cómo se ve, cómo suena o cómo es.",
+      "options": [
+        {
+          "en": "seem",
+          "use_es": "parecer (opinión general)",
+          "example_en": "He seems nice.",
+          "example_es": "Parece amable."
+        },
+        {
+          "en": "look",
+          "use_es": "parecer por cómo se ve",
+          "example_en": "You look tired.",
+          "example_es": "Te ves cansado."
+        },
+        {
+          "en": "sound",
+          "use_es": "parecer por cómo suena",
+          "example_en": "That sounds great!",
+          "example_es": "¡Suena genial!"
+        },
+        {
+          "en": "look like",
+          "use_es": "parecerse a alguien",
+          "example_en": "She looks like her mom.",
+          "example_es": "Se parece a su mamá."
+        }
+      ],
+      "delivery_id": 248
+    },
+    {
+      "id": "pe_031",
+      "es": "hacer",
+      "lesson": 4,
+      "tip_es": "El clásico: \"make\" y \"do\".",
+      "options": [
+        {
+          "en": "make",
+          "use_es": "hacer, crear o fabricar algo",
+          "example_en": "I made a cake.",
+          "example_es": "Hice una torta."
+        },
+        {
+          "en": "do",
+          "use_es": "hacer una actividad o una tarea",
+          "example_en": "I did my homework.",
+          "example_es": "Hice la tarea."
+        },
+        {
+          "en": "take",
+          "use_es": "hacer en expresiones fijas (take a photo, take a test)",
+          "example_en": "Let's take a photo.",
+          "example_es": "Tomémonos una foto."
+        },
+        {
+          "en": "have",
+          "use_es": "hacer en expresiones fijas (have a party)",
+          "example_en": "We're having a party on Friday.",
+          "example_es": "Vamos a hacer una fiesta el viernes."
+        }
+      ],
+      "delivery_id": 249
+    },
+    {
+      "id": "pe_032",
+      "es": "construir",
+      "lesson": 4,
+      "tip_es": "Construir edificios, cosas o relaciones.",
+      "options": [
+        {
+          "en": "build",
+          "use_es": "construir, lo general",
+          "example_en": "They're building a new mall.",
+          "example_es": "Están construyendo un centro comercial nuevo."
+        },
+        {
+          "en": "construct",
+          "use_es": "construir, más técnico o formal",
+          "example_en": "The bridge was constructed in 1990.",
+          "example_es": "El puente se construyó en 1990."
+        },
+        {
+          "en": "put together",
+          "use_es": "armar algo con piezas",
+          "example_en": "I put together the furniture myself.",
+          "example_es": "Armé los muebles yo mismo."
+        },
+        {
+          "en": "set up",
+          "use_es": "montar o instalar algo",
+          "example_en": "We set up the tent.",
+          "example_es": "Montamos la carpa."
+        }
+      ],
+      "delivery_id": 249
+    },
+    {
+      "id": "pe_033",
+      "es": "arreglar",
+      "lesson": 4,
+      "tip_es": "Arreglar algo dañado, ordenar o arreglarse.",
+      "options": [
+        {
+          "en": "fix",
+          "use_es": "arreglar algo dañado",
+          "example_en": "Can you fix my bike?",
+          "example_es": "¿Me arreglas la bicicleta?"
+        },
+        {
+          "en": "repair",
+          "use_es": "reparar, más formal",
+          "example_en": "The mechanic repaired the engine.",
+          "example_es": "El mecánico reparó el motor."
+        },
+        {
+          "en": "tidy up",
+          "use_es": "arreglar, ordenar un espacio",
+          "example_en": "Tidy up your room.",
+          "example_es": "Arregla tu cuarto."
+        },
+        {
+          "en": "get ready",
+          "use_es": "arreglarse para salir",
+          "example_en": "I need ten minutes to get ready.",
+          "example_es": "Necesito diez minutos para arreglarme."
+        },
+        {
+          "en": "arrange",
+          "use_es": "organizar, acordar",
+          "example_en": "We arranged a meeting.",
+          "example_es": "Organizamos una reunión."
+        }
+      ],
+      "delivery_id": 249
+    },
+    {
+      "id": "pe_034",
+      "es": "preparar",
+      "lesson": 4,
+      "tip_es": "Preparar comida, prepararse o entrenar.",
+      "options": [
+        {
+          "en": "prepare",
+          "use_es": "preparar, lo general",
+          "example_en": "Prepare your documents.",
+          "example_es": "Prepara tus documentos."
+        },
+        {
+          "en": "cook",
+          "use_es": "preparar comida en el fuego",
+          "example_en": "She cooks dinner every night.",
+          "example_es": "Ella prepara la cena todas las noches."
+        },
+        {
+          "en": "get ready",
+          "use_es": "prepararse",
+          "example_en": "Get ready for the test.",
+          "example_es": "Prepárate para el examen."
+        },
+        {
+          "en": "train",
+          "use_es": "entrenar o prepararse para un deporte",
+          "example_en": "He's training for a marathon.",
+          "example_es": "Está entrenando para una maratón."
+        }
+      ],
+      "delivery_id": 249
+    },
+    {
+      "id": "pe_035",
+      "es": "romper",
+      "lesson": 4,
+      "tip_es": "Diferentes maneras de romper.",
+      "options": [
+        {
+          "en": "break",
+          "use_es": "romper, lo general",
+          "example_en": "I broke a glass.",
+          "example_es": "Rompí un vaso."
+        },
+        {
+          "en": "tear",
+          "use_es": "rasgar papel o tela",
+          "example_en": "Don't tear the paper.",
+          "example_es": "No rompas el papel."
+        },
+        {
+          "en": "crack",
+          "use_es": "agrietar, rajar",
+          "example_en": "The screen cracked.",
+          "example_es": "Se rajó la pantalla."
+        },
+        {
+          "en": "smash",
+          "use_es": "romper en pedazos con fuerza",
+          "example_en": "He smashed the window.",
+          "example_es": "Rompió la ventana en pedazos."
+        },
+        {
+          "en": "break up",
+          "use_es": "terminar una relación",
+          "example_en": "They broke up last year.",
+          "example_es": "Terminaron el año pasado."
+        }
+      ],
+      "delivery_id": 249
+    },
+    {
+      "id": "pe_036",
+      "es": "cortar",
+      "lesson": 4,
+      "tip_es": "Cortar con cuchillo, el pelo o el servicio.",
+      "options": [
+        {
+          "en": "cut",
+          "use_es": "cortar, lo general",
+          "example_en": "Cut the paper in half.",
+          "example_es": "Corta el papel por la mitad."
+        },
+        {
+          "en": "chop",
+          "use_es": "picar en trozos",
+          "example_en": "Chop the onions.",
+          "example_es": "Pica las cebollas."
+        },
+        {
+          "en": "slice",
+          "use_es": "cortar en tajadas",
+          "example_en": "Slice the bread.",
+          "example_es": "Corta el pan en tajadas."
+        },
+        {
+          "en": "trim",
+          "use_es": "recortar un poco",
+          "example_en": "Just trim my hair, please.",
+          "example_es": "Solo despúntame el pelo, por favor."
+        },
+        {
+          "en": "cut off",
+          "use_es": "cortar un servicio o una llamada",
+          "example_en": "They cut off the electricity.",
+          "example_es": "Cortaron la luz."
+        }
+      ],
+      "delivery_id": 249
+    },
+    {
+      "id": "pe_037",
+      "es": "cambiar",
+      "lesson": 4,
+      "tip_es": "Cambiar algo, cambiar dinero o cambiarse.",
+      "options": [
+        {
+          "en": "change",
+          "use_es": "cambiar, lo general",
+          "example_en": "I changed my mind.",
+          "example_es": "Cambié de opinión."
+        },
+        {
+          "en": "exchange",
+          "use_es": "cambiar en una tienda o cambiar dinero",
+          "example_en": "Can I exchange this shirt?",
+          "example_es": "¿Puedo cambiar esta camisa?"
+        },
+        {
+          "en": "switch",
+          "use_es": "cambiar de una cosa a otra",
+          "example_en": "I switched to a new phone plan.",
+          "example_es": "Me cambié a otro plan de celular."
+        },
+        {
+          "en": "swap",
+          "use_es": "intercambiar, informal",
+          "example_en": "Let's swap seats.",
+          "example_es": "Cambiemos de puesto."
+        },
+        {
+          "en": "get changed",
+          "use_es": "cambiarse de ropa",
+          "example_en": "I need to get changed.",
+          "example_es": "Me tengo que cambiar."
+        }
+      ],
+      "delivery_id": 249
+    },
+    {
+      "id": "pe_038",
+      "es": "usar",
+      "lesson": 4,
+      "tip_es": "Usar algo, usar ropa o gastar.",
+      "options": [
+        {
+          "en": "use",
+          "use_es": "usar, utilizar",
+          "example_en": "Can I use your phone?",
+          "example_es": "¿Puedo usar tu celular?"
+        },
+        {
+          "en": "wear",
+          "use_es": "usar o llevar puesta ropa",
+          "example_en": "She wears glasses.",
+          "example_es": "Ella usa gafas."
+        },
+        {
+          "en": "take",
+          "use_es": "tomar o usar una medicina o un transporte",
+          "example_en": "I take the bus to work.",
+          "example_es": "Uso el bus para ir al trabajo."
+        },
+        {
+          "en": "use up",
+          "use_es": "gastarse todo",
+          "example_en": "We used up all the milk.",
+          "example_es": "Se nos acabó toda la leche."
+        }
+      ],
+      "delivery_id": 249
+    },
+    {
+      "id": "pe_039",
+      "es": "quitar",
+      "lesson": 4,
+      "tip_es": "Quitar algo, quitarse ropa o quitar a alguien.",
+      "options": [
+        {
+          "en": "remove",
+          "use_es": "quitar, formal",
+          "example_en": "Remove the battery.",
+          "example_es": "Quite la batería."
+        },
+        {
+          "en": "take off",
+          "use_es": "quitarse ropa",
+          "example_en": "Take off your shoes.",
+          "example_es": "Quítate los zapatos."
+        },
+        {
+          "en": "take away",
+          "use_es": "quitarle algo a alguien",
+          "example_en": "They took away his license.",
+          "example_es": "Le quitaron la licencia."
+        },
+        {
+          "en": "clear",
+          "use_es": "quitar todo de una superficie",
+          "example_en": "Clear the table, please.",
+          "example_es": "Recoge la mesa, por favor."
+        }
+      ],
+      "delivery_id": 249
+    },
+    {
+      "id": "pe_040",
+      "es": "limpiar",
+      "lesson": 4,
+      "tip_es": "Limpiar con trapo, barrer o lavar.",
+      "options": [
+        {
+          "en": "clean",
+          "use_es": "limpiar, lo general",
+          "example_en": "Clean the kitchen.",
+          "example_es": "Limpia la cocina."
+        },
+        {
+          "en": "wipe",
+          "use_es": "limpiar con un trapo",
+          "example_en": "Wipe the table.",
+          "example_es": "Limpia la mesa con el trapo."
+        },
+        {
+          "en": "sweep",
+          "use_es": "barrer",
+          "example_en": "Sweep the floor.",
+          "example_es": "Barre el piso."
+        },
+        {
+          "en": "wash",
+          "use_es": "lavar con agua",
+          "example_en": "Wash your hands.",
+          "example_es": "Lávate las manos."
+        }
+      ],
+      "delivery_id": 249
+    },
+    {
+      "id": "pe_041",
+      "es": "tiempo",
+      "lesson": 5,
+      "tip_es": "En español una palabra; en inglés tres muy distintas.",
+      "options": [
+        {
+          "en": "time",
+          "use_es": "tiempo del reloj",
+          "example_en": "I don't have time.",
+          "example_es": "No tengo tiempo."
+        },
+        {
+          "en": "weather",
+          "use_es": "el clima",
+          "example_en": "The weather is nice today.",
+          "example_es": "Hoy hace buen tiempo."
+        },
+        {
+          "en": "tense",
+          "use_es": "tiempo verbal",
+          "example_en": "The past tense of \"go\" is \"went\".",
+          "example_es": "El pasado de \"go\" es \"went\"."
+        },
+        {
+          "en": "while",
+          "use_es": "un rato",
+          "example_en": "I'll be back in a while.",
+          "example_es": "Vuelvo en un rato."
+        }
+      ],
+      "delivery_id": 250
+    },
+    {
+      "id": "pe_042",
+      "es": "esperar",
+      "lesson": 5,
+      "tip_es": "Esperar a alguien, tener esperanza o creer que algo va a pasar.",
+      "options": [
+        {
+          "en": "wait",
+          "use_es": "esperar a alguien o algo",
+          "example_en": "Wait for me!",
+          "example_es": "¡Espérame!"
+        },
+        {
+          "en": "hope",
+          "use_es": "esperar con deseo, tener esperanza",
+          "example_en": "I hope you feel better.",
+          "example_es": "Espero que te mejores."
+        },
+        {
+          "en": "expect",
+          "use_es": "esperar porque crees que va a pasar",
+          "example_en": "I expect a call from the bank.",
+          "example_es": "Espero una llamada del banco."
+        },
+        {
+          "en": "look forward to",
+          "use_es": "esperar con ilusión",
+          "example_en": "I'm looking forward to the trip.",
+          "example_es": "Espero el viaje con muchas ganas."
+        }
+      ],
+      "delivery_id": 250
+    },
+    {
+      "id": "pe_043",
+      "es": "pasar",
+      "lesson": 5,
+      "tip_es": "Pasar tiempo, pasar algo o que algo suceda.",
+      "options": [
+        {
+          "en": "happen",
+          "use_es": "pasar, suceder",
+          "example_en": "What happened?",
+          "example_es": "¿Qué pasó?"
+        },
+        {
+          "en": "spend",
+          "use_es": "pasar tiempo",
+          "example_en": "We spent the weekend at the beach.",
+          "example_es": "Pasamos el fin de semana en la playa."
+        },
+        {
+          "en": "pass",
+          "use_es": "pasar algo a alguien; aprobar un examen",
+          "example_en": "Pass me the salt.",
+          "example_es": "Pásame la sal."
+        },
+        {
+          "en": "go by",
+          "use_es": "pasar (el tiempo)",
+          "example_en": "Time goes by so fast.",
+          "example_es": "El tiempo pasa muy rápido."
+        },
+        {
+          "en": "come over",
+          "use_es": "pasar por la casa de alguien",
+          "example_en": "Come over tonight.",
+          "example_es": "Pásate esta noche."
+        }
+      ],
+      "delivery_id": 250
+    },
+    {
+      "id": "pe_044",
+      "es": "quedar",
+      "lesson": 5,
+      "tip_es": "Quedarse, quedar con alguien o quedar bien.",
+      "options": [
+        {
+          "en": "stay",
+          "use_es": "quedarse en un lugar",
+          "example_en": "Stay here.",
+          "example_es": "Quédate aquí."
+        },
+        {
+          "en": "be left",
+          "use_es": "quedar, sobrar",
+          "example_en": "There's no coffee left.",
+          "example_es": "No queda café."
+        },
+        {
+          "en": "fit",
+          "use_es": "quedar de talla",
+          "example_en": "These pants don't fit me.",
+          "example_es": "Estos pantalones no me quedan."
+        },
+        {
+          "en": "meet up",
+          "use_es": "quedar en verse",
+          "example_en": "Let's meet up on Saturday.",
+          "example_es": "Quedemos el sábado."
+        },
+        {
+          "en": "look good on",
+          "use_es": "quedar bien (ropa)",
+          "example_en": "That color looks good on you.",
+          "example_es": "Ese color te queda bien."
+        }
+      ],
+      "delivery_id": 250
+    },
+    {
+      "id": "pe_045",
+      "es": "llevar",
+      "lesson": 5,
+      "tip_es": "Llevar algo, llevar a alguien o llevar puesto.",
+      "options": [
+        {
+          "en": "take",
+          "use_es": "llevar algo o a alguien a otro lugar",
+          "example_en": "Take an umbrella.",
+          "example_es": "Lleva un paraguas."
+        },
+        {
+          "en": "bring",
+          "use_es": "traer o llevar hacia donde está quien habla",
+          "example_en": "Bring your laptop to the meeting.",
+          "example_es": "Trae tu portátil a la reunión."
+        },
+        {
+          "en": "carry",
+          "use_es": "cargar, llevar en las manos",
+          "example_en": "I'll carry your bag.",
+          "example_es": "Yo te llevo la maleta."
+        },
+        {
+          "en": "wear",
+          "use_es": "llevar puesto",
+          "example_en": "She's wearing a red dress.",
+          "example_es": "Lleva un vestido rojo."
+        },
+        {
+          "en": "get along",
+          "use_es": "llevarse bien",
+          "example_en": "I get along with my sister.",
+          "example_es": "Me llevo bien con mi hermana."
+        }
+      ],
+      "delivery_id": 250
+    },
+    {
+      "id": "pe_046",
+      "es": "tomar",
+      "lesson": 5,
+      "tip_es": "Tomar algo, tomar una bebida o tomar una decisión.",
+      "options": [
+        {
+          "en": "take",
+          "use_es": "tomar, agarrar",
+          "example_en": "Take a seat.",
+          "example_es": "Toma asiento."
+        },
+        {
+          "en": "drink",
+          "use_es": "tomar una bebida",
+          "example_en": "Do you want something to drink?",
+          "example_es": "¿Quieres tomar algo?"
+        },
+        {
+          "en": "have",
+          "use_es": "tomar en comidas y bebidas (have coffee)",
+          "example_en": "Let's have a coffee.",
+          "example_es": "Tomémonos un café."
+        },
+        {
+          "en": "make",
+          "use_es": "tomar una decisión (make a decision)",
+          "example_en": "I need to make a decision.",
+          "example_es": "Tengo que tomar una decisión."
+        }
+      ],
+      "delivery_id": 250
+    },
+    {
+      "id": "pe_047",
+      "es": "dejar",
+      "lesson": 5,
+      "tip_es": "Dejar algo, dejar hacer o dejar de hacer.",
+      "options": [
+        {
+          "en": "leave",
+          "use_es": "dejar algo en un lugar",
+          "example_en": "I left my keys at home.",
+          "example_es": "Dejé las llaves en la casa."
+        },
+        {
+          "en": "let",
+          "use_es": "dejar, permitir",
+          "example_en": "Let me help you.",
+          "example_es": "Déjame ayudarte."
+        },
+        {
+          "en": "quit",
+          "use_es": "dejar un hábito o un trabajo",
+          "example_en": "He quit smoking.",
+          "example_es": "Dejó de fumar."
+        },
+        {
+          "en": "stop",
+          "use_es": "dejar de hacer algo",
+          "example_en": "Stop talking.",
+          "example_es": "Deja de hablar."
+        },
+        {
+          "en": "drop off",
+          "use_es": "dejar a alguien o algo en un lugar",
+          "example_en": "Drop me off at the corner.",
+          "example_es": "Déjame en la esquina."
+        }
+      ],
+      "delivery_id": 250
+    },
+    {
+      "id": "pe_048",
+      "es": "volver",
+      "lesson": 5,
+      "tip_es": "Volver a un lugar o volver a hacer algo.",
+      "options": [
+        {
+          "en": "come back",
+          "use_es": "volver adonde está quien habla",
+          "example_en": "Come back soon!",
+          "example_es": "¡Vuelve pronto!"
+        },
+        {
+          "en": "go back",
+          "use_es": "volver a otro lugar",
+          "example_en": "I want to go back to Mexico.",
+          "example_es": "Quiero volver a México."
+        },
+        {
+          "en": "return",
+          "use_es": "volver o devolver, más formal",
+          "example_en": "She returned from her trip.",
+          "example_es": "Volvió de su viaje."
+        },
+        {
+          "en": "again",
+          "use_es": "volver a hacer algo (verbo + again)",
+          "example_en": "Call me again later.",
+          "example_es": "Vuelve a llamarme más tarde."
+        }
+      ],
+      "delivery_id": 250
+    },
+    {
+      "id": "pe_049",
+      "es": "acabar",
+      "lesson": 5,
+      "tip_es": "Terminar algo, acabarse algo o acabar de hacerlo.",
+      "options": [
+        {
+          "en": "finish",
+          "use_es": "terminar una tarea",
+          "example_en": "Did you finish the report?",
+          "example_es": "¿Terminaste el informe?"
+        },
+        {
+          "en": "end",
+          "use_es": "terminar, llegar a su fin",
+          "example_en": "The movie ends at ten.",
+          "example_es": "La película termina a las diez."
+        },
+        {
+          "en": "run out of",
+          "use_es": "acabarse algo",
+          "example_en": "We ran out of gas.",
+          "example_es": "Se nos acabó la gasolina."
+        },
+        {
+          "en": "just",
+          "use_es": "acabar de hacer algo (have just + participio)",
+          "example_en": "I've just arrived.",
+          "example_es": "Acabo de llegar."
+        }
+      ],
+      "delivery_id": 250
+    },
+    {
+      "id": "pe_050",
+      "es": "empezar",
+      "lesson": 5,
+      "tip_es": "Empezar algo, arrancar o comenzar formalmente.",
+      "options": [
+        {
+          "en": "start",
+          "use_es": "empezar, lo más común",
+          "example_en": "The class starts at nine.",
+          "example_es": "La clase empieza a las nueve."
+        },
+        {
+          "en": "begin",
+          "use_es": "comenzar, un poco más formal",
+          "example_en": "Let's begin.",
+          "example_es": "Comencemos."
+        },
+        {
+          "en": "kick off",
+          "use_es": "arrancar un evento, informal",
+          "example_en": "The festival kicks off on Friday.",
+          "example_es": "El festival arranca el viernes."
+        },
+        {
+          "en": "take up",
+          "use_es": "empezar un pasatiempo",
+          "example_en": "I took up yoga.",
+          "example_es": "Empecé a hacer yoga."
+        }
+      ],
+      "delivery_id": 250
+    },
+    {
+      "id": "pe_051",
+      "es": "conocer",
+      "lesson": 6,
+      "tip_es": "Conocer a alguien por primera vez o saber cómo es.",
+      "options": [
+        {
+          "en": "meet",
+          "use_es": "conocer a alguien por primera vez",
+          "example_en": "I met my wife in college.",
+          "example_es": "Conocí a mi esposa en la universidad."
+        },
+        {
+          "en": "know",
+          "use_es": "conocer, ya saber quién es",
+          "example_en": "Do you know Ana?",
+          "example_es": "¿Conoces a Ana?"
+        },
+        {
+          "en": "get to know",
+          "use_es": "llegar a conocer a alguien mejor",
+          "example_en": "I want to get to know you better.",
+          "example_es": "Quiero conocerte mejor."
+        },
+        {
+          "en": "visit",
+          "use_es": "conocer un lugar, visitarlo",
+          "example_en": "I'd love to visit New York.",
+          "example_es": "Me encantaría conocer Nueva York."
+        }
+      ],
+      "delivery_id": 251
+    },
+    {
+      "id": "pe_052",
+      "es": "querer",
+      "lesson": 6,
+      "tip_es": "Querer algo, querer a alguien o querer decir.",
+      "options": [
+        {
+          "en": "want",
+          "use_es": "querer algo",
+          "example_en": "I want a coffee.",
+          "example_es": "Quiero un café."
+        },
+        {
+          "en": "love",
+          "use_es": "querer, amar a alguien",
+          "example_en": "I love you, Mom.",
+          "example_es": "Te quiero, mamá."
+        },
+        {
+          "en": "care about",
+          "use_es": "querer, preocuparse por alguien",
+          "example_en": "I really care about you.",
+          "example_es": "Te quiero mucho."
+        },
+        {
+          "en": "mean",
+          "use_es": "querer decir",
+          "example_en": "What do you mean?",
+          "example_es": "¿Qué quieres decir?"
+        }
+      ],
+      "delivery_id": 251
+    },
+    {
+      "id": "pe_053",
+      "es": "extrañar",
+      "lesson": 6,
+      "tip_es": "Extrañar a alguien o perderse algo.",
+      "options": [
+        {
+          "en": "miss",
+          "use_es": "extrañar a alguien",
+          "example_en": "I miss you.",
+          "example_es": "Te extraño."
+        },
+        {
+          "en": "miss",
+          "use_es": "perder un bus o una clase; perderse algo",
+          "example_en": "I missed the bus.",
+          "example_es": "Perdí el bus."
+        },
+        {
+          "en": "be homesick",
+          "use_es": "extrañar la casa o el país",
+          "example_en": "I'm homesick for Colombia.",
+          "example_es": "Extraño Colombia."
+        },
+        {
+          "en": "surprise",
+          "use_es": "extrañar en el sentido de sorprender",
+          "example_en": "It surprised me that he came.",
+          "example_es": "Me extrañó que viniera."
+        }
+      ],
+      "delivery_id": 251
+    },
+    {
+      "id": "pe_054",
+      "es": "cuidar",
+      "lesson": 6,
+      "tip_es": "Cuidar a alguien, cuidar algo o cuidarse.",
+      "options": [
+        {
+          "en": "take care of",
+          "use_es": "cuidar a alguien o algo",
+          "example_en": "She takes care of her grandma.",
+          "example_es": "Ella cuida a su abuela."
+        },
+        {
+          "en": "look after",
+          "use_es": "cuidar, encargarse",
+          "example_en": "Can you look after my dog?",
+          "example_es": "¿Me cuidas el perro?"
+        },
+        {
+          "en": "babysit",
+          "use_es": "cuidar niños",
+          "example_en": "I babysit on weekends.",
+          "example_es": "Cuido niños los fines de semana."
+        },
+        {
+          "en": "take care",
+          "use_es": "cuidarse",
+          "example_en": "Take care!",
+          "example_es": "¡Cuídate!"
+        }
+      ],
+      "delivery_id": 251
+    },
+    {
+      "id": "pe_055",
+      "es": "ganar",
+      "lesson": 6,
+      "tip_es": "Ganar un partido, ganar dinero o ganarle a alguien.",
+      "options": [
+        {
+          "en": "win",
+          "use_es": "ganar un partido o un premio",
+          "example_en": "We won the game.",
+          "example_es": "Ganamos el partido."
+        },
+        {
+          "en": "earn",
+          "use_es": "ganar dinero trabajando",
+          "example_en": "She earns a good salary.",
+          "example_es": "Ella gana un buen sueldo."
+        },
+        {
+          "en": "beat",
+          "use_es": "ganarle a alguien",
+          "example_en": "We beat them 3–1.",
+          "example_es": "Les ganamos 3 a 1."
+        },
+        {
+          "en": "gain",
+          "use_es": "ganar peso o experiencia",
+          "example_en": "I gained five pounds.",
+          "example_es": "Gané cinco libras."
+        }
+      ],
+      "delivery_id": 251
+    },
+    {
+      "id": "pe_056",
+      "es": "perder",
+      "lesson": 6,
+      "tip_es": "Perder algo, perder un partido o perder el tiempo.",
+      "options": [
+        {
+          "en": "lose",
+          "use_es": "perder algo o perder un partido",
+          "example_en": "I lost my keys.",
+          "example_es": "Perdí las llaves."
+        },
+        {
+          "en": "miss",
+          "use_es": "perder un bus, un vuelo o una oportunidad",
+          "example_en": "Don't miss the flight.",
+          "example_es": "No pierdas el vuelo."
+        },
+        {
+          "en": "waste",
+          "use_es": "perder el tiempo o malgastar",
+          "example_en": "Stop wasting time.",
+          "example_es": "Deja de perder el tiempo."
+        },
+        {
+          "en": "get lost",
+          "use_es": "perderse en un lugar",
+          "example_en": "We got lost in the city.",
+          "example_es": "Nos perdimos en la ciudad."
+        }
+      ],
+      "delivery_id": 251
+    },
+    {
+      "id": "pe_057",
+      "es": "salir",
+      "lesson": 6,
+      "tip_es": "Salir de un lugar, salir con alguien o salir bien.",
+      "options": [
+        {
+          "en": "go out",
+          "use_es": "salir a divertirse",
+          "example_en": "Let's go out tonight.",
+          "example_es": "Salgamos esta noche."
+        },
+        {
+          "en": "leave",
+          "use_es": "salir de un lugar, irse",
+          "example_en": "The train leaves at five.",
+          "example_es": "El tren sale a las cinco."
+        },
+        {
+          "en": "date",
+          "use_es": "salir con alguien como pareja",
+          "example_en": "They've been dating for a year.",
+          "example_es": "Llevan un año saliendo."
+        },
+        {
+          "en": "turn out",
+          "use_es": "salir, resultar",
+          "example_en": "Everything turned out fine.",
+          "example_es": "Todo salió bien."
+        },
+        {
+          "en": "come out",
+          "use_es": "salir algo nuevo (una película, un libro)",
+          "example_en": "The new album comes out tomorrow.",
+          "example_es": "El nuevo álbum sale mañana."
+        }
+      ],
+      "delivery_id": 251
+    },
+    {
+      "id": "pe_058",
+      "es": "sacar",
+      "lesson": 6,
+      "tip_es": "Sacar algo, sacar una nota o sacar una foto.",
+      "options": [
+        {
+          "en": "take out",
+          "use_es": "sacar algo de un lugar",
+          "example_en": "Take out the trash.",
+          "example_es": "Saca la basura."
+        },
+        {
+          "en": "get",
+          "use_es": "sacar una nota o un documento",
+          "example_en": "I got an A on the test.",
+          "example_es": "Saqué A en el examen."
+        },
+        {
+          "en": "take",
+          "use_es": "sacar una foto",
+          "example_en": "Can you take a picture of us?",
+          "example_es": "¿Nos sacas una foto?"
+        },
+        {
+          "en": "withdraw",
+          "use_es": "sacar dinero del banco",
+          "example_en": "I need to withdraw some cash.",
+          "example_es": "Tengo que sacar efectivo."
+        }
+      ],
+      "delivery_id": 251
+    },
+    {
+      "id": "pe_059",
+      "es": "pedir",
+      "lesson": 6,
+      "tip_es": "Pedir un favor, pedir comida o pedir prestado.",
+      "options": [
+        {
+          "en": "ask for",
+          "use_es": "pedir algo",
+          "example_en": "He asked for help.",
+          "example_es": "Pidió ayuda."
+        },
+        {
+          "en": "order",
+          "use_es": "pedir comida o un producto",
+          "example_en": "Are you ready to order?",
+          "example_es": "¿Ya van a pedir?"
+        },
+        {
+          "en": "borrow",
+          "use_es": "pedir prestado",
+          "example_en": "Can I borrow your pen?",
+          "example_es": "¿Me prestas tu esfero?"
+        },
+        {
+          "en": "request",
+          "use_es": "solicitar, formal",
+          "example_en": "You can request a refund.",
+          "example_es": "Puede solicitar un reembolso."
+        }
+      ],
+      "delivery_id": 251
+    },
+    {
+      "id": "pe_060",
+      "es": "ayudar",
+      "lesson": 6,
+      "tip_es": "Ayudar, apoyar o atender.",
+      "options": [
+        {
+          "en": "help",
+          "use_es": "ayudar",
+          "example_en": "Can you help me?",
+          "example_es": "¿Me ayudas?"
+        },
+        {
+          "en": "assist",
+          "use_es": "asistir, ayudar de forma formal",
+          "example_en": "How can I assist you?",
+          "example_es": "¿En qué le puedo ayudar?"
+        },
+        {
+          "en": "support",
+          "use_es": "apoyar",
+          "example_en": "My family always supports me.",
+          "example_es": "Mi familia siempre me apoya."
+        },
+        {
+          "en": "give a hand",
+          "use_es": "echar una mano, informal",
+          "example_en": "Give me a hand with these boxes.",
+          "example_es": "Échame una mano con estas cajas."
+        }
+      ],
+      "delivery_id": 251
+    },
+    {
+      "id": "pe_061",
+      "es": "viaje",
+      "lesson": 7,
+      "tip_es": "Viajes cortos, largos o el hecho de viajar.",
+      "options": [
+        {
+          "en": "trip",
+          "use_es": "viaje corto o de ida y vuelta",
+          "example_en": "We took a trip to the coast.",
+          "example_es": "Hicimos un viaje a la costa."
+        },
+        {
+          "en": "travel",
+          "use_es": "viajar en general (casi siempre sin \"a\")",
+          "example_en": "Travel is expensive.",
+          "example_es": "Viajar es caro."
+        },
+        {
+          "en": "journey",
+          "use_es": "viaje largo o difícil; también figurado",
+          "example_en": "It was a long journey.",
+          "example_es": "Fue un viaje largo."
+        },
+        {
+          "en": "flight",
+          "use_es": "viaje en avión",
+          "example_en": "How was your flight?",
+          "example_es": "¿Qué tal el vuelo?"
+        },
+        {
+          "en": "commute",
+          "use_es": "trayecto diario al trabajo",
+          "example_en": "My commute is an hour long.",
+          "example_es": "Me demoro una hora en llegar al trabajo."
+        }
+      ],
+      "delivery_id": 252
+    },
+    {
+      "id": "pe_062",
+      "es": "trabajo",
+      "lesson": 7,
+      "tip_es": "El trabajo que tienes, el que haces o una tarea.",
+      "options": [
+        {
+          "en": "job",
+          "use_es": "trabajo, empleo (contable: a job)",
+          "example_en": "I got a new job.",
+          "example_es": "Conseguí un trabajo nuevo."
+        },
+        {
+          "en": "work",
+          "use_es": "trabajo en general (incontable)",
+          "example_en": "I have a lot of work.",
+          "example_es": "Tengo mucho trabajo."
+        },
+        {
+          "en": "task",
+          "use_es": "tarea concreta",
+          "example_en": "My first task is to answer emails.",
+          "example_es": "Mi primera tarea es responder correos."
+        },
+        {
+          "en": "assignment",
+          "use_es": "trabajo asignado, tarea escolar",
+          "example_en": "The assignment is due Monday.",
+          "example_es": "El trabajo se entrega el lunes."
+        }
+      ],
+      "delivery_id": 252
+    },
+    {
+      "id": "pe_063",
+      "es": "dinero",
+      "lesson": 7,
+      "tip_es": "Dinero en general, efectivo o vueltas.",
+      "options": [
+        {
+          "en": "money",
+          "use_es": "dinero en general",
+          "example_en": "I don't have much money.",
+          "example_es": "No tengo mucho dinero."
+        },
+        {
+          "en": "cash",
+          "use_es": "efectivo",
+          "example_en": "Do you accept cash?",
+          "example_es": "¿Aceptan efectivo?"
+        },
+        {
+          "en": "change",
+          "use_es": "las vueltas, monedas",
+          "example_en": "Keep the change.",
+          "example_es": "Quédese con las vueltas."
+        },
+        {
+          "en": "funds",
+          "use_es": "fondos, formal",
+          "example_en": "The project ran out of funds.",
+          "example_es": "El proyecto se quedó sin fondos."
+        }
+      ],
+      "delivery_id": 252
+    },
+    {
+      "id": "pe_064",
+      "es": "cuenta",
+      "lesson": 7,
+      "tip_es": "La cuenta del restaurante, del banco o de una red social.",
+      "options": [
+        {
+          "en": "check",
+          "use_es": "la cuenta del restaurante (en EE. UU.)",
+          "example_en": "Can we have the check?",
+          "example_es": "¿Nos trae la cuenta?"
+        },
+        {
+          "en": "bill",
+          "use_es": "factura de servicios",
+          "example_en": "I paid the electric bill.",
+          "example_es": "Pagué la factura de la luz."
+        },
+        {
+          "en": "account",
+          "use_es": "cuenta bancaria o de usuario",
+          "example_en": "I opened a bank account.",
+          "example_es": "Abrí una cuenta bancaria."
+        },
+        {
+          "en": "realize",
+          "use_es": "darse cuenta",
+          "example_en": "I didn't realize it was late.",
+          "example_es": "No me di cuenta de que era tarde."
+        }
+      ],
+      "delivery_id": 252
+    },
+    {
+      "id": "pe_065",
+      "es": "carrera",
+      "lesson": 7,
+      "tip_es": "La profesión, lo que estudias o una carrera deportiva.",
+      "options": [
+        {
+          "en": "career",
+          "use_es": "carrera profesional, la vida laboral",
+          "example_en": "She has a great career in law.",
+          "example_es": "Tiene una gran carrera como abogada."
+        },
+        {
+          "en": "major",
+          "use_es": "carrera que estudias en la universidad (EE. UU.)",
+          "example_en": "My major is engineering.",
+          "example_es": "Estudio ingeniería."
+        },
+        {
+          "en": "degree",
+          "use_es": "título universitario",
+          "example_en": "He has a degree in economics.",
+          "example_es": "Tiene un título en economía."
+        },
+        {
+          "en": "race",
+          "use_es": "carrera para competir",
+          "example_en": "She won the race.",
+          "example_es": "Ganó la carrera."
+        }
+      ],
+      "delivery_id": 252
+    },
+    {
+      "id": "pe_066",
+      "es": "camino",
+      "lesson": 7,
+      "tip_es": "El camino, la manera o la calle.",
+      "options": [
+        {
+          "en": "way",
+          "use_es": "camino, manera de llegar o de hacer algo",
+          "example_en": "Is this the way to the station?",
+          "example_es": "¿Este es el camino a la estación?"
+        },
+        {
+          "en": "road",
+          "use_es": "carretera, vía para carros",
+          "example_en": "The road was closed.",
+          "example_es": "La vía estaba cerrada."
+        },
+        {
+          "en": "path",
+          "use_es": "sendero, camino para caminar",
+          "example_en": "Follow the path to the lake.",
+          "example_es": "Sigue el sendero hasta el lago."
+        },
+        {
+          "en": "street",
+          "use_es": "calle en la ciudad",
+          "example_en": "I live on this street.",
+          "example_es": "Vivo en esta calle."
+        }
+      ],
+      "delivery_id": 252
+    },
+    {
+      "id": "pe_067",
+      "es": "cuarto",
+      "lesson": 7,
+      "tip_es": "Un cuarto de la casa, un cuarto de hora o el cuarto lugar.",
+      "options": [
+        {
+          "en": "room",
+          "use_es": "habitación, cuarto",
+          "example_en": "My room is small.",
+          "example_es": "Mi cuarto es pequeño."
+        },
+        {
+          "en": "bedroom",
+          "use_es": "dormitorio",
+          "example_en": "The apartment has two bedrooms.",
+          "example_es": "El apartamento tiene dos habitaciones."
+        },
+        {
+          "en": "quarter",
+          "use_es": "un cuarto, 1/4",
+          "example_en": "It's a quarter past five.",
+          "example_es": "Son las cinco y cuarto."
+        },
+        {
+          "en": "fourth",
+          "use_es": "cuarto en orden",
+          "example_en": "She finished fourth.",
+          "example_es": "Ella quedó de cuarta."
+        }
+      ],
+      "delivery_id": 252
+    },
+    {
+      "id": "pe_068",
+      "es": "sueño",
+      "lesson": 7,
+      "tip_es": "Lo que sueñas o las ganas de dormir.",
+      "options": [
+        {
+          "en": "dream",
+          "use_es": "sueño mientras duermes o un deseo",
+          "example_en": "I had a strange dream.",
+          "example_es": "Tuve un sueño raro."
+        },
+        {
+          "en": "sleep",
+          "use_es": "sueño, el acto de dormir",
+          "example_en": "I need more sleep.",
+          "example_es": "Necesito dormir más."
+        },
+        {
+          "en": "sleepy",
+          "use_es": "tener sueño",
+          "example_en": "I'm so sleepy.",
+          "example_es": "Tengo mucho sueño."
+        },
+        {
+          "en": "goal",
+          "use_es": "sueño como meta",
+          "example_en": "My goal is to live abroad.",
+          "example_es": "Mi sueño es vivir en el exterior."
+        }
+      ],
+      "delivery_id": 252
+    },
+    {
+      "id": "pe_069",
+      "es": "recuerdo",
+      "lesson": 7,
+      "tip_es": "Un recuerdo en la memoria o un objeto de un viaje.",
+      "options": [
+        {
+          "en": "memory",
+          "use_es": "recuerdo en la mente",
+          "example_en": "I have good memories of that summer.",
+          "example_es": "Tengo buenos recuerdos de ese verano."
+        },
+        {
+          "en": "souvenir",
+          "use_es": "recuerdo de un viaje",
+          "example_en": "I bought a souvenir in Paris.",
+          "example_es": "Compré un recuerdo en París."
+        },
+        {
+          "en": "reminder",
+          "use_es": "recordatorio",
+          "example_en": "I set a reminder on my phone.",
+          "example_es": "Puse un recordatorio en el celular."
+        },
+        {
+          "en": "regards",
+          "use_es": "recuerdos, saludos",
+          "example_en": "Give my regards to your family.",
+          "example_es": "Dale recuerdos a tu familia."
+        }
+      ],
+      "delivery_id": 252
+    },
+    {
+      "id": "pe_070",
+      "es": "tienda",
+      "lesson": 7,
+      "tip_es": "Tiendas grandes, pequeñas o de campaña.",
+      "options": [
+        {
+          "en": "store",
+          "use_es": "tienda (EE. UU.)",
+          "example_en": "The store closes at nine.",
+          "example_es": "La tienda cierra a las nueve."
+        },
+        {
+          "en": "shop",
+          "use_es": "tienda pequeña o especializada",
+          "example_en": "There's a coffee shop on the corner.",
+          "example_es": "Hay una cafetería en la esquina."
+        },
+        {
+          "en": "tent",
+          "use_es": "tienda de campaña, carpa",
+          "example_en": "We slept in a tent.",
+          "example_es": "Dormimos en una carpa."
+        },
+        {
+          "en": "mall",
+          "use_es": "centro comercial",
+          "example_en": "Let's go to the mall.",
+          "example_es": "Vamos al centro comercial."
+        }
+      ],
+      "delivery_id": 252
+    },
+    {
+      "id": "pe_071",
+      "es": "grande",
+      "lesson": 8,
+      "tip_es": "Grande de tamaño, de importancia o enorme.",
+      "options": [
+        {
+          "en": "big",
+          "use_es": "grande, lo más común",
+          "example_en": "They have a big house.",
+          "example_es": "Tienen una casa grande."
+        },
+        {
+          "en": "large",
+          "use_es": "grande, más formal (tallas, cantidades)",
+          "example_en": "A large coffee, please.",
+          "example_es": "Un café grande, por favor."
+        },
+        {
+          "en": "great",
+          "use_es": "grande en importancia, genial",
+          "example_en": "He was a great leader.",
+          "example_es": "Fue un gran líder."
+        },
+        {
+          "en": "huge",
+          "use_es": "enorme",
+          "example_en": "The stadium is huge.",
+          "example_es": "El estadio es enorme."
+        }
+      ],
+      "delivery_id": 253
+    },
+    {
+      "id": "pe_072",
+      "es": "pequeño",
+      "lesson": 8,
+      "tip_es": "Pequeño de tamaño, de edad o diminuto.",
+      "options": [
+        {
+          "en": "small",
+          "use_es": "pequeño, lo general",
+          "example_en": "It's a small town.",
+          "example_es": "Es un pueblo pequeño."
+        },
+        {
+          "en": "little",
+          "use_es": "pequeño, con cariño o de edad",
+          "example_en": "My little sister is five.",
+          "example_es": "Mi hermanita tiene cinco años."
+        },
+        {
+          "en": "tiny",
+          "use_es": "diminuto",
+          "example_en": "The apartment is tiny.",
+          "example_es": "El apartamento es diminuto."
+        },
+        {
+          "en": "short",
+          "use_es": "corto o bajo de estatura",
+          "example_en": "The meeting was short.",
+          "example_es": "La reunión fue corta."
+        }
+      ],
+      "delivery_id": 253
+    },
+    {
+      "id": "pe_073",
+      "es": "bonito",
+      "lesson": 8,
+      "tip_es": "Bonito para personas, cosas o lugares.",
+      "options": [
+        {
+          "en": "pretty",
+          "use_es": "bonita (sobre todo mujeres y cosas delicadas)",
+          "example_en": "What a pretty dress!",
+          "example_es": "¡Qué vestido tan bonito!"
+        },
+        {
+          "en": "beautiful",
+          "use_es": "hermoso, muy bonito",
+          "example_en": "The view is beautiful.",
+          "example_es": "La vista es hermosa."
+        },
+        {
+          "en": "handsome",
+          "use_es": "guapo (sobre todo hombres)",
+          "example_en": "Her husband is very handsome.",
+          "example_es": "Su esposo es muy guapo."
+        },
+        {
+          "en": "cute",
+          "use_es": "lindo, tierno",
+          "example_en": "What a cute puppy!",
+          "example_es": "¡Qué perrito tan lindo!"
+        },
+        {
+          "en": "nice",
+          "use_es": "bonito, agradable",
+          "example_en": "It's a nice place.",
+          "example_es": "Es un lugar bonito."
+        }
+      ],
+      "delivery_id": 253
+    },
+    {
+      "id": "pe_074",
+      "es": "raro",
+      "lesson": 8,
+      "tip_es": "Raro porque es extraño o porque casi no se ve.",
+      "options": [
+        {
+          "en": "weird",
+          "use_es": "raro, extraño (informal)",
+          "example_en": "That's weird.",
+          "example_es": "Qué raro."
+        },
+        {
+          "en": "strange",
+          "use_es": "extraño, desconocido",
+          "example_en": "I heard a strange noise.",
+          "example_es": "Oí un ruido extraño."
+        },
+        {
+          "en": "rare",
+          "use_es": "poco común, escaso",
+          "example_en": "It's a rare bird.",
+          "example_es": "Es un pájaro raro."
+        },
+        {
+          "en": "odd",
+          "use_es": "raro, poco usual",
+          "example_en": "It's odd that he didn't call.",
+          "example_es": "Es raro que no haya llamado."
+        }
+      ],
+      "delivery_id": 253
+    },
+    {
+      "id": "pe_075",
+      "es": "cansado",
+      "lesson": 8,
+      "tip_es": "Cansado, agotado o aburrido de algo.",
+      "options": [
+        {
+          "en": "tired",
+          "use_es": "cansado",
+          "example_en": "I'm tired after work.",
+          "example_es": "Estoy cansado después del trabajo."
+        },
+        {
+          "en": "exhausted",
+          "use_es": "agotado",
+          "example_en": "I'm exhausted after the trip.",
+          "example_es": "Estoy agotado después del viaje."
+        },
+        {
+          "en": "tired of",
+          "use_es": "cansado de, harto",
+          "example_en": "I'm tired of waiting.",
+          "example_es": "Estoy cansado de esperar."
+        },
+        {
+          "en": "tiring",
+          "use_es": "cansón, que cansa",
+          "example_en": "The trip was tiring.",
+          "example_es": "El viaje fue cansón."
+        }
+      ],
+      "delivery_id": 253
+    },
+    {
+      "id": "pe_076",
+      "es": "feliz",
+      "lesson": 8,
+      "tip_es": "Feliz, contento o alegre.",
+      "options": [
+        {
+          "en": "happy",
+          "use_es": "feliz",
+          "example_en": "I'm happy for you.",
+          "example_es": "Me alegro por ti."
+        },
+        {
+          "en": "glad",
+          "use_es": "contento, me alegra",
+          "example_en": "I'm glad you came.",
+          "example_es": "Me alegra que hayas venido."
+        },
+        {
+          "en": "cheerful",
+          "use_es": "alegre de carácter",
+          "example_en": "She's always cheerful.",
+          "example_es": "Ella siempre es alegre."
+        },
+        {
+          "en": "thrilled",
+          "use_es": "feliz, emocionadísimo",
+          "example_en": "We're thrilled with the news.",
+          "example_es": "Estamos felices con la noticia."
+        }
+      ],
+      "delivery_id": 253
+    },
+    {
+      "id": "pe_077",
+      "es": "enojado",
+      "lesson": 8,
+      "tip_es": "Enojado, molesto o bravo.",
+      "options": [
+        {
+          "en": "angry",
+          "use_es": "enojado",
+          "example_en": "He was angry with me.",
+          "example_es": "Estaba enojado conmigo."
+        },
+        {
+          "en": "mad",
+          "use_es": "bravo (informal en EE. UU.)",
+          "example_en": "Are you mad at me?",
+          "example_es": "¿Estás bravo conmigo?"
+        },
+        {
+          "en": "upset",
+          "use_es": "molesto, disgustado",
+          "example_en": "She's upset about the test.",
+          "example_es": "Está disgustada por el examen."
+        },
+        {
+          "en": "annoyed",
+          "use_es": "fastidiado",
+          "example_en": "I'm annoyed by the noise.",
+          "example_es": "Me fastidia el ruido."
+        }
+      ],
+      "delivery_id": 253
+    },
+    {
+      "id": "pe_078",
+      "es": "viejo",
+      "lesson": 8,
+      "tip_es": "Viejo para cosas, personas o algo que ya no es.",
+      "options": [
+        {
+          "en": "old",
+          "use_es": "viejo, antiguo",
+          "example_en": "This car is old.",
+          "example_es": "Este carro es viejo."
+        },
+        {
+          "en": "elderly",
+          "use_es": "anciano, de forma respetuosa",
+          "example_en": "We help elderly people.",
+          "example_es": "Ayudamos a personas mayores."
+        },
+        {
+          "en": "ancient",
+          "use_es": "antiquísimo, de la antigüedad",
+          "example_en": "Ancient Rome was huge.",
+          "example_es": "La antigua Roma era enorme."
+        },
+        {
+          "en": "former",
+          "use_es": "antiguo, ex",
+          "example_en": "My former boss called me.",
+          "example_es": "Me llamó mi antiguo jefe."
+        }
+      ],
+      "delivery_id": 253
+    },
+    {
+      "id": "pe_079",
+      "es": "rico",
+      "lesson": 8,
+      "tip_es": "Rico de dinero o rico de sabor.",
+      "options": [
+        {
+          "en": "rich",
+          "use_es": "rico, con mucho dinero",
+          "example_en": "He's a rich businessman.",
+          "example_es": "Es un empresario rico."
+        },
+        {
+          "en": "wealthy",
+          "use_es": "adinerado, formal",
+          "example_en": "They live in a wealthy area.",
+          "example_es": "Viven en una zona adinerada."
+        },
+        {
+          "en": "delicious",
+          "use_es": "delicioso",
+          "example_en": "The soup is delicious.",
+          "example_es": "La sopa está deliciosa."
+        },
+        {
+          "en": "tasty",
+          "use_es": "sabroso",
+          "example_en": "These cookies are tasty.",
+          "example_es": "Estas galletas están ricas."
+        }
+      ],
+      "delivery_id": 253
+    },
+    {
+      "id": "pe_080",
+      "es": "largo",
+      "lesson": 8,
+      "tip_es": "Largo de tamaño o de tiempo.",
+      "options": [
+        {
+          "en": "long",
+          "use_es": "largo",
+          "example_en": "She has long hair.",
+          "example_es": "Tiene el pelo largo."
+        },
+        {
+          "en": "lengthy",
+          "use_es": "largo y pesado (texto, reunión)",
+          "example_en": "It was a lengthy report.",
+          "example_es": "Fue un informe muy largo."
+        },
+        {
+          "en": "tall",
+          "use_es": "alto (personas, edificios)",
+          "example_en": "He's very tall.",
+          "example_es": "Es muy alto."
+        },
+        {
+          "en": "long-term",
+          "use_es": "a largo plazo",
+          "example_en": "It's a long-term plan.",
+          "example_es": "Es un plan a largo plazo."
+        }
+      ],
+      "delivery_id": 253
+    },
+    {
+      "id": "pe_081",
+      "es": "pensar",
+      "lesson": 9,
+      "tip_es": "Pensar, opinar o considerar.",
+      "options": [
+        {
+          "en": "think",
+          "use_es": "pensar, opinar",
+          "example_en": "I think it's a good idea.",
+          "example_es": "Pienso que es buena idea."
+        },
+        {
+          "en": "believe",
+          "use_es": "creer firmemente",
+          "example_en": "I believe in you.",
+          "example_es": "Creo en ti."
+        },
+        {
+          "en": "consider",
+          "use_es": "considerar, pensarlo bien",
+          "example_en": "I'm considering a new job.",
+          "example_es": "Estoy pensando en un trabajo nuevo."
+        },
+        {
+          "en": "plan",
+          "use_es": "pensar hacer algo, planear",
+          "example_en": "I plan to travel next year.",
+          "example_es": "Pienso viajar el próximo año."
+        }
+      ],
+      "delivery_id": 254
+    },
+    {
+      "id": "pe_082",
+      "es": "creer",
+      "lesson": 9,
+      "tip_es": "Creer, suponer o confiar.",
+      "options": [
+        {
+          "en": "believe",
+          "use_es": "creer que algo es verdad",
+          "example_en": "I don't believe you.",
+          "example_es": "No te creo."
+        },
+        {
+          "en": "think",
+          "use_es": "creer, opinar",
+          "example_en": "I think it will rain.",
+          "example_es": "Creo que va a llover."
+        },
+        {
+          "en": "guess",
+          "use_es": "creer, suponer (muy americano)",
+          "example_en": "I guess you're right.",
+          "example_es": "Supongo que tienes razón."
+        },
+        {
+          "en": "trust",
+          "use_es": "confiar en alguien",
+          "example_en": "I trust my doctor.",
+          "example_es": "Confío en mi médico."
+        }
+      ],
+      "delivery_id": 254
+    },
+    {
+      "id": "pe_083",
+      "es": "saber",
+      "lesson": 9,
+      "tip_es": "Saber algo, enterarse o saber a algo.",
+      "options": [
+        {
+          "en": "know",
+          "use_es": "saber, conocer un dato",
+          "example_en": "I don't know the answer.",
+          "example_es": "No sé la respuesta."
+        },
+        {
+          "en": "find out",
+          "use_es": "averiguar, enterarse",
+          "example_en": "I found out the truth.",
+          "example_es": "Me enteré de la verdad."
+        },
+        {
+          "en": "taste",
+          "use_es": "saber a (sabor)",
+          "example_en": "It tastes sweet.",
+          "example_es": "Sabe dulce."
+        },
+        {
+          "en": "know how to",
+          "use_es": "saber hacer algo",
+          "example_en": "Do you know how to swim?",
+          "example_es": "¿Sabes nadar?"
+        }
+      ],
+      "delivery_id": 254
+    },
+    {
+      "id": "pe_084",
+      "es": "entender",
+      "lesson": 9,
+      "tip_es": "Entender, captar o darse cuenta.",
+      "options": [
+        {
+          "en": "understand",
+          "use_es": "entender",
+          "example_en": "I don't understand the question.",
+          "example_es": "No entiendo la pregunta."
+        },
+        {
+          "en": "get",
+          "use_es": "entender, captar (informal)",
+          "example_en": "I don't get the joke.",
+          "example_es": "No entiendo el chiste."
+        },
+        {
+          "en": "figure out",
+          "use_es": "entender después de pensar",
+          "example_en": "I figured out the problem.",
+          "example_es": "Entendí cuál era el problema."
+        },
+        {
+          "en": "make sense",
+          "use_es": "tener sentido, entenderse",
+          "example_en": "That doesn't make sense.",
+          "example_es": "Eso no tiene sentido."
+        }
+      ],
+      "delivery_id": 254
+    },
+    {
+      "id": "pe_085",
+      "es": "recordar",
+      "lesson": 9,
+      "tip_es": "Recordar, recordarle a alguien o acordarse.",
+      "options": [
+        {
+          "en": "remember",
+          "use_es": "recordar, acordarse",
+          "example_en": "I remember your face.",
+          "example_es": "Recuerdo tu cara."
+        },
+        {
+          "en": "remind",
+          "use_es": "recordarle algo a alguien",
+          "example_en": "Remind me to call her.",
+          "example_es": "Recuérdame llamarla."
+        },
+        {
+          "en": "recall",
+          "use_es": "recordar, formal",
+          "example_en": "I can't recall his name.",
+          "example_es": "No recuerdo su nombre."
+        },
+        {
+          "en": "remind of",
+          "use_es": "recordar a, hacer pensar en",
+          "example_en": "You remind me of my brother.",
+          "example_es": "Me recuerdas a mi hermano."
+        }
+      ],
+      "delivery_id": 254
+    },
+    {
+      "id": "pe_086",
+      "es": "olvidar",
+      "lesson": 9,
+      "tip_es": "Olvidar algo o dejar algo olvidado.",
+      "options": [
+        {
+          "en": "forget",
+          "use_es": "olvidar",
+          "example_en": "Don't forget your passport.",
+          "example_es": "No olvides el pasaporte."
+        },
+        {
+          "en": "leave",
+          "use_es": "olvidar algo en un lugar: con el lugar se usa leave, no forget",
+          "example_en": "I left my phone at the office.",
+          "example_es": "Se me quedó el celular en la oficina."
+        },
+        {
+          "en": "slip one's mind",
+          "use_es": "olvidarse por completo",
+          "example_en": "Sorry, it slipped my mind.",
+          "example_es": "Perdón, se me olvidó por completo."
+        },
+        {
+          "en": "get over",
+          "use_es": "olvidar a alguien, superar",
+          "example_en": "She got over him quickly.",
+          "example_es": "Lo olvidó rápido."
+        }
+      ],
+      "delivery_id": 254
+    },
+    {
+      "id": "pe_087",
+      "es": "preocuparse",
+      "lesson": 9,
+      "tip_es": "Preocuparse, importarle o inquietar.",
+      "options": [
+        {
+          "en": "worry",
+          "use_es": "preocuparse",
+          "example_en": "Don't worry about it.",
+          "example_es": "No te preocupes."
+        },
+        {
+          "en": "care",
+          "use_es": "importarle a alguien",
+          "example_en": "I don't care what they think.",
+          "example_es": "No me importa lo que piensen."
+        },
+        {
+          "en": "concern",
+          "use_es": "preocupar, formal",
+          "example_en": "The results concern us.",
+          "example_es": "Los resultados nos preocupan."
+        },
+        {
+          "en": "be anxious",
+          "use_es": "estar ansioso, inquieto",
+          "example_en": "I'm anxious about the interview.",
+          "example_es": "Estoy ansioso por la entrevista."
+        }
+      ],
+      "delivery_id": 254
+    },
+    {
+      "id": "pe_088",
+      "es": "miedo",
+      "lesson": 9,
+      "tip_es": "Tener miedo, susto o temor.",
+      "options": [
+        {
+          "en": "afraid",
+          "use_es": "tener miedo (be afraid of)",
+          "example_en": "I'm afraid of dogs.",
+          "example_es": "Les tengo miedo a los perros."
+        },
+        {
+          "en": "scared",
+          "use_es": "asustado, informal",
+          "example_en": "I was scared during the movie.",
+          "example_es": "Me dio miedo la película."
+        },
+        {
+          "en": "fear",
+          "use_es": "miedo, temor (sustantivo)",
+          "example_en": "Fear is normal.",
+          "example_es": "El miedo es normal."
+        },
+        {
+          "en": "terrified",
+          "use_es": "aterrado",
+          "example_en": "She's terrified of flying.",
+          "example_es": "Le aterra volar."
+        }
+      ],
+      "delivery_id": 254
+    },
+    {
+      "id": "pe_089",
+      "es": "elegir",
+      "lesson": 9,
+      "tip_es": "Elegir, escoger o elegir por votación.",
+      "options": [
+        {
+          "en": "choose",
+          "use_es": "elegir, lo general",
+          "example_en": "Choose a color.",
+          "example_es": "Elige un color."
+        },
+        {
+          "en": "pick",
+          "use_es": "escoger, informal",
+          "example_en": "Pick a card.",
+          "example_es": "Escoge una carta."
+        },
+        {
+          "en": "select",
+          "use_es": "seleccionar, formal o en pantalla",
+          "example_en": "Select your language.",
+          "example_es": "Seleccione su idioma."
+        },
+        {
+          "en": "elect",
+          "use_es": "elegir por votación",
+          "example_en": "They elected a new mayor.",
+          "example_es": "Eligieron un nuevo alcalde."
+        }
+      ],
+      "delivery_id": 254
+    },
+    {
+      "id": "pe_090",
+      "es": "gustar",
+      "lesson": 9,
+      "tip_es": "\"Gustar\" funciona al revés en inglés.",
+      "options": [
+        {
+          "en": "like",
+          "use_es": "gustar (yo like algo)",
+          "example_en": "I like pizza.",
+          "example_es": "Me gusta la pizza."
+        },
+        {
+          "en": "love",
+          "use_es": "encantar",
+          "example_en": "I love this song.",
+          "example_es": "Me encanta esta canción."
+        },
+        {
+          "en": "be into",
+          "use_es": "gustar mucho, ser fan (informal)",
+          "example_en": "He's into video games.",
+          "example_es": "Le gustan mucho los videojuegos."
+        },
+        {
+          "en": "enjoy",
+          "use_es": "disfrutar",
+          "example_en": "I enjoyed the movie.",
+          "example_es": "Me gustó mucho la película."
+        }
+      ],
+      "delivery_id": 254
+    },
+    {
+      "id": "pe_091",
+      "es": "cobrar",
+      "lesson": 10,
+      "tip_es": "Cobrar por un servicio, cobrar un cheque o cobrar el sueldo.",
+      "options": [
+        {
+          "en": "charge",
+          "use_es": "cobrar un precio",
+          "example_en": "How much do you charge?",
+          "example_es": "¿Cuánto cobras?"
+        },
+        {
+          "en": "collect",
+          "use_es": "cobrar una deuda, recaudar",
+          "example_en": "They collect the rent every month.",
+          "example_es": "Cobran el arriendo cada mes."
+        },
+        {
+          "en": "cash",
+          "use_es": "cobrar un cheque",
+          "example_en": "I need to cash this check.",
+          "example_es": "Tengo que cobrar este cheque."
+        },
+        {
+          "en": "get paid",
+          "use_es": "recibir el pago",
+          "example_en": "I get paid on Fridays.",
+          "example_es": "Me pagan los viernes."
+        }
+      ],
+      "delivery_id": 255
+    },
+    {
+      "id": "pe_092",
+      "es": "gastar",
+      "lesson": 10,
+      "tip_es": "Gastar dinero, desperdiciarlo o gastarse algo.",
+      "options": [
+        {
+          "en": "spend",
+          "use_es": "gastar dinero o tiempo",
+          "example_en": "I spent too much this month.",
+          "example_es": "Gasté demasiado este mes."
+        },
+        {
+          "en": "waste",
+          "use_es": "malgastar, desperdiciar",
+          "example_en": "Don't waste water.",
+          "example_es": "No desperdicies el agua."
+        },
+        {
+          "en": "wear out",
+          "use_es": "gastarse por el uso",
+          "example_en": "My shoes are worn out.",
+          "example_es": "Mis zapatos están gastados."
+        },
+        {
+          "en": "use",
+          "use_es": "gastar, consumir",
+          "example_en": "This car uses a lot of gas.",
+          "example_es": "Este carro gasta mucha gasolina."
+        }
+      ],
+      "delivery_id": 255
+    },
+    {
+      "id": "pe_093",
+      "es": "ahorrar",
+      "lesson": 10,
+      "tip_es": "Ahorrar dinero, tiempo o evitarse algo.",
+      "options": [
+        {
+          "en": "save",
+          "use_es": "ahorrar dinero o tiempo",
+          "example_en": "I'm saving for a car.",
+          "example_es": "Estoy ahorrando para un carro."
+        },
+        {
+          "en": "save up",
+          "use_es": "ahorrar durante un tiempo para algo",
+          "example_en": "We saved up for the trip.",
+          "example_es": "Ahorramos para el viaje."
+        },
+        {
+          "en": "spare",
+          "use_es": "ahorrarle algo a alguien, evitar",
+          "example_en": "Spare me the details.",
+          "example_es": "Ahórrame los detalles."
+        },
+        {
+          "en": "cut back",
+          "use_es": "ahorrar recortando gastos",
+          "example_en": "We need to cut back on spending.",
+          "example_es": "Tenemos que recortar gastos."
+        }
+      ],
+      "delivery_id": 255
+    },
+    {
+      "id": "pe_094",
+      "es": "sueldo",
+      "lesson": 10,
+      "tip_es": "Sueldo mensual, pago por hora o el pago en general.",
+      "options": [
+        {
+          "en": "salary",
+          "use_es": "sueldo fijo, mensual o anual",
+          "example_en": "Her salary is very good.",
+          "example_es": "Su sueldo es muy bueno."
+        },
+        {
+          "en": "wage",
+          "use_es": "pago por hora",
+          "example_en": "The minimum wage went up.",
+          "example_es": "Subió el salario mínimo."
+        },
+        {
+          "en": "pay",
+          "use_es": "pago en general",
+          "example_en": "The pay is low, but I like the job.",
+          "example_es": "Pagan poco, pero me gusta el trabajo."
+        },
+        {
+          "en": "paycheck",
+          "use_es": "el cheque o pago del sueldo",
+          "example_en": "I'm waiting for my paycheck.",
+          "example_es": "Estoy esperando el pago."
+        }
+      ],
+      "delivery_id": 255
+    },
+    {
+      "id": "pe_095",
+      "es": "despedir",
+      "lesson": 10,
+      "tip_es": "Despedir a un empleado o despedirse de alguien.",
+      "options": [
+        {
+          "en": "fire",
+          "use_es": "despedir a un empleado por su culpa",
+          "example_en": "He was fired for being late.",
+          "example_es": "Lo despidieron por llegar tarde."
+        },
+        {
+          "en": "lay off",
+          "use_es": "despedir por recorte de personal",
+          "example_en": "The company laid off 200 people.",
+          "example_es": "La empresa despidió a 200 personas."
+        },
+        {
+          "en": "say goodbye",
+          "use_es": "despedirse",
+          "example_en": "I didn't say goodbye to her.",
+          "example_es": "No me despedí de ella."
+        },
+        {
+          "en": "see off",
+          "use_es": "despedir a alguien en el aeropuerto o la estación",
+          "example_en": "We saw him off at the airport.",
+          "example_es": "Lo despedimos en el aeropuerto."
+        }
+      ],
+      "delivery_id": 255
+    },
+    {
+      "id": "pe_096",
+      "es": "renunciar",
+      "lesson": 10,
+      "tip_es": "Renunciar a un trabajo o a algo.",
+      "options": [
+        {
+          "en": "quit",
+          "use_es": "renunciar, informal",
+          "example_en": "I quit my job.",
+          "example_es": "Renuncié a mi trabajo."
+        },
+        {
+          "en": "resign",
+          "use_es": "renunciar, formal",
+          "example_en": "The minister resigned yesterday.",
+          "example_es": "El ministro renunció ayer."
+        },
+        {
+          "en": "give up",
+          "use_es": "renunciar a algo, rendirse",
+          "example_en": "Don't give up your dreams.",
+          "example_es": "No renuncies a tus sueños."
+        },
+        {
+          "en": "waive",
+          "use_es": "renunciar a un derecho o a un cobro",
+          "example_en": "The bank waived the fee.",
+          "example_es": "El banco no cobró la comisión."
+        }
+      ],
+      "delivery_id": 255
+    },
+    {
+      "id": "pe_097",
+      "es": "contratar",
+      "lesson": 10,
+      "tip_es": "Contratar personas o contratar un servicio.",
+      "options": [
+        {
+          "en": "hire",
+          "use_es": "contratar a una persona",
+          "example_en": "We hired a new designer.",
+          "example_es": "Contratamos un diseñador nuevo."
+        },
+        {
+          "en": "employ",
+          "use_es": "emplear, formal",
+          "example_en": "The factory employs 500 people.",
+          "example_es": "La fábrica emplea a 500 personas."
+        },
+        {
+          "en": "sign up for",
+          "use_es": "contratar un servicio, suscribirse",
+          "example_en": "I signed up for a phone plan.",
+          "example_es": "Contraté un plan de celular."
+        },
+        {
+          "en": "outsource",
+          "use_es": "contratar a otra empresa para un trabajo",
+          "example_en": "They outsource customer service.",
+          "example_es": "Contratan el servicio al cliente por fuera."
+        }
+      ],
+      "delivery_id": 255
+    },
+    {
+      "id": "pe_098",
+      "es": "subir",
+      "lesson": 10,
+      "tip_es": "Subir precios, subir escaleras o subir a un carro.",
+      "options": [
+        {
+          "en": "go up",
+          "use_es": "subir (precios, escaleras)",
+          "example_en": "Prices went up again.",
+          "example_es": "Los precios subieron otra vez."
+        },
+        {
+          "en": "raise",
+          "use_es": "subir algo (precios, sueldo)",
+          "example_en": "They raised my salary.",
+          "example_es": "Me subieron el sueldo."
+        },
+        {
+          "en": "get on",
+          "use_es": "subirse al bus, avión o tren",
+          "example_en": "Get on the bus.",
+          "example_es": "Súbete al bus."
+        },
+        {
+          "en": "get in",
+          "use_es": "subirse a un carro",
+          "example_en": "Get in the car.",
+          "example_es": "Súbete al carro."
+        },
+        {
+          "en": "upload",
+          "use_es": "subir un archivo",
+          "example_en": "I uploaded the photos.",
+          "example_es": "Subí las fotos."
+        }
+      ],
+      "delivery_id": 255
+    },
+    {
+      "id": "pe_099",
+      "es": "bajar",
+      "lesson": 10,
+      "tip_es": "Bajar precios, bajar escaleras o bajar un archivo.",
+      "options": [
+        {
+          "en": "go down",
+          "use_es": "bajar",
+          "example_en": "Prices went down.",
+          "example_es": "Los precios bajaron."
+        },
+        {
+          "en": "lower",
+          "use_es": "bajar algo (precios, la voz)",
+          "example_en": "Please lower your voice.",
+          "example_es": "Por favor, baja la voz."
+        },
+        {
+          "en": "get off",
+          "use_es": "bajarse del bus, avión o tren",
+          "example_en": "Get off at the next stop.",
+          "example_es": "Bájate en la próxima parada."
+        },
+        {
+          "en": "download",
+          "use_es": "bajar, descargar un archivo",
+          "example_en": "Download the app.",
+          "example_es": "Descarga la app."
+        }
+      ],
+      "delivery_id": 255
+    },
+    {
+      "id": "pe_100",
+      "es": "manejar",
+      "lesson": 10,
+      "tip_es": "Manejar un carro, manejar una situación o un negocio.",
+      "options": [
+        {
+          "en": "drive",
+          "use_es": "manejar un carro",
+          "example_en": "Can you drive?",
+          "example_es": "¿Sabes manejar?"
+        },
+        {
+          "en": "handle",
+          "use_es": "manejar una situación",
+          "example_en": "She handled the problem well.",
+          "example_es": "Manejó bien el problema."
+        },
+        {
+          "en": "manage",
+          "use_es": "manejar, dirigir un negocio o un equipo",
+          "example_en": "He manages a team of ten.",
+          "example_es": "Maneja un equipo de diez personas."
+        },
+        {
+          "en": "run",
+          "use_es": "manejar, dirigir un negocio",
+          "example_en": "She runs a small bakery.",
+          "example_es": "Ella maneja una panadería pequeña."
+        }
+      ],
+      "delivery_id": 255
+    }
+  ]
+}

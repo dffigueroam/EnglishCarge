@@ -3,7 +3,7 @@
   "version": 5,
   "currency": "COP",
   "bundle_discount_percentage": 20,
-  "total_deliveries": 245,
+  "total_deliveries": 255,
   "levels": {
     "A1": {
       "label": "A1 – Principiante",
@@ -68,6 +68,14 @@
       "deliveries": 24,
       "price_cop": 38000,
       "track": "complement"
+    },
+    "PE": {
+      "label": "Complemento: Palabras exactas, una palabra en español y varias en inglés (requiere A2+)",
+      "first_id": 246,
+      "last_id": 255,
+      "deliveries": 10,
+      "price_cop": 20000,
+      "track": "complement"
     }
   },
   "count_rules": {
@@ -104,6 +112,10 @@
       "PV": {
         "vocab": 16,
         "phrasal": 6
+      },
+      "PE": {
+        "vocab": 32,
+        "phrasal": 3
       }
     },
     "multiplier_by_type": {
@@ -4792,6 +4804,196 @@
         "year": 1951,
         "author_or_director": "J. D. Salinger",
         "justification": "A colloquial American narrator who speaks almost entirely in phrasal verbs."
+      }
+    },
+    {
+      "delivery_id": 246,
+      "level": "PE",
+      "track": "complement",
+      "price_cop": 20000,
+      "thematic_scope": "One Spanish word, many English words: throwing, moving and falling",
+      "thematic_scope_es": "Una palabra en español, varias en inglés: lanzar, mover y caer",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 42,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "The Sandlot",
+        "year": 1993,
+        "author_or_director": "David Mickey Evans",
+        "justification": "Kids throwing, tossing and catching baseballs all summer."
+      }
+    },
+    {
+      "delivery_id": 247,
+      "level": "PE",
+      "track": "complement",
+      "price_cop": 20000,
+      "thematic_scope": "One Spanish word, many English words: saying, telling and talking",
+      "thematic_scope_es": "Una palabra en español, varias en inglés: decir, contar y hablar",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 42,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Arrival",
+        "year": 2016,
+        "author_or_director": "Denis Villeneuve",
+        "justification": "A linguist learning how to say, ask and explain across languages."
+      }
+    },
+    {
+      "delivery_id": 248,
+      "level": "PE",
+      "track": "complement",
+      "price_cop": 20000,
+      "thematic_scope": "One Spanish word, many English words: seeing, hearing and finding",
+      "thematic_scope_es": "Una palabra en español, varias en inglés: ver, oír y encontrar",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 42,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Rear Window",
+        "year": 1954,
+        "author_or_director": "Alfred Hitchcock",
+        "justification": "A man who watches, stares and notices everything from his window."
+      }
+    },
+    {
+      "delivery_id": 249,
+      "level": "PE",
+      "track": "complement",
+      "price_cop": 20000,
+      "thematic_scope": "One Spanish word, many English words: making, breaking and fixing",
+      "thematic_scope_es": "Una palabra en español, varias en inglés: hacer, romper y arreglar",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 42,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Burnt",
+        "year": 2015,
+        "author_or_director": "John Wells",
+        "justification": "A chef who chops, slices, breaks and fixes everything in his kitchen."
+      }
+    },
+    {
+      "delivery_id": 250,
+      "level": "PE",
+      "track": "complement",
+      "price_cop": 20000,
+      "thematic_scope": "One Spanish word, many English words: time and everyday actions",
+      "thematic_scope_es": "Una palabra en español, varias en inglés: el tiempo y las acciones diarias",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 42,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "The Curious Case of Benjamin Button",
+        "year": 2008,
+        "author_or_director": "David Fincher",
+        "justification": "A life where time passes, people wait and nothing stays."
+      }
+    },
+    {
+      "delivery_id": 251,
+      "level": "PE",
+      "track": "complement",
+      "price_cop": 20000,
+      "thematic_scope": "One Spanish word, many English words: people and relationships",
+      "thematic_scope_es": "Una palabra en español, varias en inglés: las personas y las relaciones",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 42,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Crazy, Stupid, Love",
+        "year": 2011,
+        "author_or_director": "Glenn Ficarra and John Requa",
+        "justification": "People meeting, missing, winning and losing each other."
+      }
+    },
+    {
+      "delivery_id": 252,
+      "level": "PE",
+      "track": "complement",
+      "price_cop": 20000,
+      "thematic_scope": "One Spanish word, many English words: confusing nouns",
+      "thematic_scope_es": "Una palabra en español, varias en inglés: sustantivos que confunden",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 42,
+      "phrasal_count": 3,
+      "source": {
+        "type": "book",
+        "title": "Eat Pray Love",
+        "year": 2006,
+        "author_or_director": "Elizabeth Gilbert",
+        "justification": "A memoir of trips, journeys, jobs and memories."
+      }
+    },
+    {
+      "delivery_id": 253,
+      "level": "PE",
+      "track": "complement",
+      "price_cop": 20000,
+      "thematic_scope": "One Spanish word, many English words: describing things and people",
+      "thematic_scope_es": "Una palabra en español, varias en inglés: describir cosas y personas",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 42,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Honey, I Shrunk the Kids",
+        "year": 1989,
+        "author_or_director": "Joe Johnston",
+        "justification": "Everything is suddenly huge, tiny, weird and strange."
+      }
+    },
+    {
+      "delivery_id": 254,
+      "level": "PE",
+      "track": "complement",
+      "price_cop": 20000,
+      "thematic_scope": "One Spanish word, many English words: thinking and feeling",
+      "thematic_scope_es": "Una palabra en español, varias en inglés: pensar y sentir",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 42,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "A Beautiful Mind",
+        "year": 2001,
+        "author_or_director": "Ron Howard",
+        "justification": "A mind that thinks, believes, remembers and figures things out."
+      }
+    },
+    {
+      "delivery_id": 255,
+      "level": "PE",
+      "track": "complement",
+      "price_cop": 20000,
+      "thematic_scope": "One Spanish word, many English words: work, money and business",
+      "thematic_scope_es": "Una palabra en español, varias en inglés: trabajo, dinero y negocios",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 42,
+      "phrasal_count": 3,
+      "source": {
+        "type": "movie",
+        "title": "Joy",
+        "year": 2015,
+        "author_or_director": "David O. Russell",
+        "justification": "An inventor who hires, charges, saves and runs her own business."
       }
     }
   ]

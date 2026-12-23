@@ -31,7 +31,7 @@ Responde **solo en el formato JSON** indicado al final. Sin texto adicional fuer
 
 ```
 delivery_id          : [NÚMERO]
-level                : [NIVEL]       ← A1 | A2 | B1 | B2 | C1 | C2 | C3 | PV (C3 = ruta profesional, requiere C1+; PV = complemento Phrasal Verbs Mastery, requiere B1+)
+level                : [NIVEL]       ← A1 | A2 | B1 | B2 | C1 | C2 | C3 | PV | PE (C3 = ruta profesional, requiere C1+; PV = complemento Phrasal Verbs Mastery, requiere B1+; PE = complemento Palabras exactas, requiere A2+)
 thematic_scope       : [TEMA]
 delivery_type        : [TIPO]        ← grammar | vocabulary | standard | expressions | integration | project | pronunciation
 vocab_count          : [NÚMERO]      ← del RoadMapContents.json
@@ -173,6 +173,7 @@ Las cantidades ya vienen calculadas en `RoadMapContents.json`; esta tabla solo e
 | C2    | 32         | 8            |
 | C3    | 35         | 8            |
 | PV    | 16         | 6            |
+| PE    | 32         | 3            |
 
 | Tipo | Vocab | Phrasal |
 |------|:-----:|:-------:|
@@ -192,7 +193,7 @@ Las cantidades ya vienen calculadas en `RoadMapContents.json`; esta tabla solo e
 ## 🗂️ ROADMAP
 ## ════════════════════════════════════════════════
 
-El roadmap completo (245 deliveries: A1–C2, la ruta profesional C3 y el complemento PV de phrasal verbs) está en
+El roadmap completo (255 deliveries: A1–C2, la ruta profesional C3, el complemento PV de phrasal verbs y el complemento PE de palabras exactas) está en
 `Contents/Planning/RoadMapContents.json`. Es la única fuente de verdad: no copies aquí la tabla.
 Después de editarlo, corre `npm run validar-roadmap` para revisar IDs, rangos, cantidades y fuentes.
 
@@ -211,6 +212,7 @@ Después de editarlo, corre `npm run validar-roadmap` para revisar IDs, rangos, 
 7. Para `Thinking in English` (ID 112): los ejemplos de gramática deben incluir estrategias de paráfrasis y circunlocución.
 8. Para el complemento PV (Phrasal Verbs Mastery, IDs 222–245): los phrasal verbs son el centro del delivery. Explica la lógica de la partícula (qué aporta UP, OUT, OFF…), marca si es separable y su registro (informal, neutro o formal), y da un equivalente de una sola palabra cuando exista (put off → postpone). Puede usar phrasal verbs de niveles anteriores si enseña un uso o un matiz nuevo. Prefiere usos del inglés americano.
 9. Para `Connecting ideas: although, though, however, despite` (ID 104): incluye *though* en sus dos usos, al inicio como *although* ("Though it was late, we went out.") y al final de la frase, informal y muy común en EE. UU. ("I liked it, though."). Explica que *although* no puede ir al final.
+10. Para el complemento PE (Palabras exactas, IDs 246–255): el Asistente agrega al prompt las comparaciones de la lección. Cada palabra inglesa va en `vocabulary` con su uso. En `grammar` y `conversation` contrasta las palabras de un mismo grupo en situaciones donde solo una es correcta ("I *watched* a movie" frente a "I *saw* her at the mall"), y explica en español por qué.
 
 ---
-*ChargeLearn English Mastery Roadmap — Plantilla v4.0 | RoadMap v5 | 245 deliveries | $6.987.000 COP*
+*ChargeLearn English Mastery Roadmap — Plantilla v4.0 | RoadMap v5 | 255 deliveries | $7.187.000 COP*
