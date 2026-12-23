@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "PV",
-    "total_words": 593,
+    "total_words": 594,
     "generated_by": "scripts/build-complement-data.js",
     "description": "Complemento Phrasal Verbs Mastery: vocabulario de B1 a C2. No editar a mano; se regenera."
   },
@@ -2150,6 +2150,27 @@
         }
       ],
       "variety": "US",
+      "source_level": "B1"
+    },
+    {
+      "word": "though",
+      "pos": "Conjunction / Adverb",
+      "level": "PV",
+      "origin": "Old Norse 'thó' (though)",
+      "meanings": [
+        {
+          "context": "conjunction (at the start)",
+          "definition_en": "Used like 'although' to introduce a contrast; a little less formal. Example: 'Though it was raining, we went to the beach.'",
+          "definition_es": "Aunque (al inicio de la idea, como 'although'). Ejemplo: 'Aunque estaba lloviendo, fuimos a la playa.'"
+        },
+        {
+          "context": "adverb (at the end, informal)",
+          "definition_en": "At the end of a sentence, adds a contrast with what was said before; very common in spoken American English. Example: 'The movie was long. I liked it, though.'",
+          "definition_es": "Al final de la frase: 'igual', 'de todas formas', 'aunque'. Muy común en el inglés hablado de EE. UU. Ejemplo: 'La película fue larga. Igual me gustó.'"
+        }
+      ],
+      "variety": "US",
+      "usage_note": "Al final de la frase va después de una coma: 'I liked it, though.' No se puede usar 'although' en esa posición.",
       "source_level": "B1"
     },
     {

@@ -7,6 +7,7 @@ const pos = [
   ['I cut my hair at the barbershop yesterday.', 'causative', 'had my hair cut'],
   ['She cuts her hair at the salon every month.', 'causative', 'gets her hair cut'],
   ['We fixed our car at the mechanic.', 'causative', 'had our car fixed'],
+  ['I liked it, although.', 'although-end', 'though'],
   ['I have 20 years.', 'age-have', 'I am 20 years old'], ['They have 30 years', 'age-have', 'They are 30 years old'], ['My sister has 25 years', 'age-have', 'My sister is 25 years old'],
   ['My sister has twenty-five years', 'age-have'],
   ["I am agree with you.", 'am-agree', 'agree'],
@@ -42,6 +43,9 @@ const pos = [
   ['She is very sensible.', 'sensible'],
 ];
 const neg = [
+  'I liked it, though.',
+  'Although it was late, we went out.',
+  'It was late, although we were not tired.',
   'I had my hair cut at the barbershop.',
   'She gets her nails done at the salon.',
   'I cut my hair at home.',
