@@ -75,7 +75,7 @@ price_cop            : [PRECIO]
 
 ---
 
-### 4️⃣ Gramática (`grammar`) — 4 a 6 estructuras
+### 4️⃣ Gramática (`grammar`) — 6 a 8 estructuras
 - `title`: subtítulo descriptivo del punto gramatical
 - `sentence`: oración de ejemplo completa en inglés
 - `explanation`: explicación en español
@@ -87,14 +87,14 @@ price_cop            : [PRECIO]
 
 ### 5️⃣ Fragmento Literario (`paragraph`) — inspirado en el `source`
 - `title`: título descriptivo del fragmento
-- `text`: párrafo de 5–8 oraciones en inglés, nivel apropiado
+- `text`: párrafo de 8–12 oraciones en inglés, nivel apropiado
   - Si es película → escena dialogada **original**, ambientada en el mundo de la película
   - Si es libro → fragmento narrativo **original**, en el estilo del libro
   - Nunca copies ni parafrasees de cerca el texto real de la obra
 
 ---
 
-### 6️⃣ Verbos Modales (`modal_verbs`) — 3 a 5 modales
+### 6️⃣ Verbos Modales (`modal_verbs`) — 5 a 7 modales
 - `modal`: el verbo modal
 - `example`: oración en contexto del tema
 - `meaning`: significado en este contexto (español)
@@ -102,7 +102,7 @@ price_cop            : [PRECIO]
 
 ---
 
-### 7️⃣ Tiempos Verbales (`verb_tenses`) — 5 a 8 verbos
+### 7️⃣ Tiempos Verbales (`verb_tenses`) — 8 a 12 verbos
 - `present`: forma base
 - `past`: pasado simple
 - `participle`: participio pasado
@@ -111,7 +111,7 @@ price_cop            : [PRECIO]
 
 ### 8️⃣ Referencia Cultural — Películas & Canciones (`conversation`)
 - `title`: título de la escena o pasaje
-- `text`: diálogo **original** de 4–6 líneas inspirado en una situación del `source`, con etiquetas de hablante si aplica
+- `text`: diálogo **original** de 8–12 líneas inspirado en una situación del `source`, una línea por turno con el formato `Personaje: texto`
 - No copies líneas de la película, letras de canciones ni pasajes del libro
 
 ---
@@ -160,20 +160,20 @@ price_cop            : [PRECIO]
 ## ════════════════════════════════════════════════
 
 Las cantidades ya vienen calculadas en `RoadMapContents.json`; esta tabla solo explica la regla.
-`vocab_count` = base del nivel × multiplicador del tipo (redondeado, mínimo 8).
+`vocab_count` = base del nivel × multiplicador del tipo (redondeado, mínimo 8). Las bases subieron un 50 % el 24 dic 2026.
 `phrasal_count` = base del nivel × multiplicador del tipo (mínimo 2). Los deliveries con `phrasal_focus: true` usan ×2.5.
 
 | Nivel | Base vocab | Base phrasal |
 |-------|:----------:|:------------:|
-| A1    | 18         | 3            |
-| A2    | 20         | 4            |
-| B1    | 24         | 5            |
-| B2    | 28         | 6            |
-| C1    | 30         | 7            |
-| C2    | 32         | 8            |
-| C3    | 35         | 8            |
-| PV    | 16         | 6            |
-| PE    | 32         | 3            |
+| A1    | 27         | 5            |
+| A2    | 30         | 6            |
+| B1    | 36         | 8            |
+| B2    | 42         | 9            |
+| C1    | 45         | 11           |
+| C2    | 48         | 12           |
+| C3    | 53         | 12           |
+| PV    | 24         | 9            |
+| PE    | 37         | 5            |
 
 | Tipo | Vocab | Phrasal |
 |------|:-----:|:-------:|
