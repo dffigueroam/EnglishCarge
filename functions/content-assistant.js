@@ -29,8 +29,12 @@
     modal_verbs: { label: 'Verbos modales', fields: ['modal', 'example', 'meaning', 'context'], min: 5, max: 7 },
     verb_tenses: { label: 'Tiempos verbales', fields: ['present', 'past', 'participle'], min: 8, max: 12 },
     conversation: { label: 'Conversación', fields: ['title', 'text'], min: 1, max: 2 },
-    word_family: { label: 'Word family', fields: ['root', 'noun', 'verb', 'adjective', 'adverb', 'example'], min: 3, max: 4 }
+    word_family: { label: 'Word family', fields: ['root', 'noun', 'verb', 'adjective', 'adverb', 'example'], min: 3, max: 4 },
+    roots: { label: 'Raíces y afijos', fields: ['root', 'meaning_es', 'words'], min: 2, max: 4 }
   };
+  // Raíces por nivel: [raíces, palabras por raíz] (functions/roots-section.js)
+  const ROOTS_BY_LEVEL = (window.RootsSection && window.RootsSection.LEVEL_COUNTS) ||
+    { A1: [2, 3], A2: [2, 4], B1: [3, 4], B2: [3, 5], C1: [4, 5], C2: [4, 6], C3: [4, 6], PV: [2, 4], PE: [2, 4] };
 
   let roadmap = null;
   let promptTemplate = '';
@@ -281,6 +285,12 @@
     Object.entries(SECTIONS).forEach(([key, spec]) => {
       const list = json[key];
       if (!Array.isArray(list)) {
+        if (key === 'roots') {
+          // Sección nueva (dic 2026): las respuestas anteriores no la traen
+          warnings.push('Falta la sección <b>' + spec.label + '</b> (<code>roots</code>).');
+          fixes.push('Falta la sección "roots" (raíces y afijos).');
+          return;
+        }
         errors.push('Falta la sección <b>' + spec.label + '</b> (<code>' + key + '</code>).');
         fixes.push('Falta la sección "' + key + '".');
         return;
@@ -288,6 +298,7 @@
       let min = spec.min, max = spec.max;
       if (key === 'vocabulary') { min = d.vocab_count - 1; max = d.vocab_count + 1; }
       if (key === 'phrasal_verbs') { min = Math.max(d.phrasal_count - 1, 0); max = d.phrasal_count + 1; }
+      if (key === 'roots') { const rc = ROOTS_BY_LEVEL[d.level] || [3, 4]; min = rc[0]; max = rc[0] + 1; }
       const n = list.length;
       const target = key === 'vocabulary' ? d.vocab_count : key === 'phrasal_verbs' ? d.phrasal_count : (min + '–' + max);
       if (n < min || n > max) {
@@ -307,6 +318,23 @@
           const name = item && (item.word || item.phrase || item.modal || item.present || item.root || item.title) || ('#' + (i + 1));
           warnings.push(spec.label + ' «' + esc(name) + '»: falta ' + missing.join(', ') + '.');
           fixes.push('En "' + key + '", el elemento "' + name + '" no tiene: ' + missing.join(', ') + '.');
+        }
+      });
+    });
+
+    // Palabras por raíz
+    (Array.isArray(json.roots) ? json.roots : []).forEach((r) => {
+      const need = (ROOTS_BY_LEVEL[d.level] || [3, 4])[1];
+      const n = Array.isArray(r && r.words) ? r.words.length : 0;
+      if (n < need - 1) {
+        warnings.push('Raíz «' + esc(r && r.root) + '»: trae ' + n + ' palabras, se piden ' + need + '.');
+        fixes.push('La raíz "' + (r && r.root) + '" debe tener ' + need + ' palabras y tiene ' + n + '.');
+      }
+      (Array.isArray(r && r.words) ? r.words : []).forEach((w) => {
+        const miss = ['word', 'parts', 'meaning_es', 'example'].filter((f) => !String((w && w[f]) || '').trim());
+        if (miss.length) {
+          warnings.push('Raíz «' + esc(r.root) + '», palabra «' + esc(w && w.word) + '»: falta ' + miss.join(', ') + '.');
+          fixes.push('En "roots", la palabra "' + ((w && w.word) || '') + '" de la raíz "' + r.root + '" no tiene: ' + miss.join(', ') + '.');
         }
       });
     });
@@ -432,7 +460,7 @@
     return false;
   }
   function formHasContent() {
-    return ['vocabList', 'phraseList', 'grammarList', 'paragraphList', 'modalList', 'tenseList', 'conversationList', 'wfList']
+    return ['vocabList', 'phraseList', 'grammarList', 'paragraphList', 'modalList', 'tenseList', 'conversationList', 'wfList', 'rootsList']
       .some((id) => $(id) && $(id).querySelector('.item'));
   }
   const asText = (v) => Array.isArray(v) ? v.join('\n') : (v == null ? '' : String(v));
@@ -451,7 +479,7 @@
     setVal('deliveryNumber', d.delivery_id);
 
     // Vaciar las listas del formulario
-    ['vocabList', 'phraseList', 'grammarList', 'paragraphList', 'modalList', 'tenseList', 'conversationList', 'wfList']
+    ['vocabList', 'phraseList', 'grammarList', 'paragraphList', 'modalList', 'tenseList', 'conversationList', 'wfList', 'rootsList']
       .forEach((id) => { if ($(id)) $(id).innerHTML = ''; });
     window.vocabItems = [];
     window.phrases = [];
@@ -514,12 +542,14 @@
       setVal('wf_example', w.example);
       press('btnAddWF');
     });
+    // 9b. Raíces y afijos
+    if (window.RootsSection) window.RootsSection.setItems(json.roots || []);
 
     const count = (id) => ($(id) ? $(id).querySelectorAll('.item').length : 0);
     return {
       vocab: count('vocabList'), phrasal: count('phraseList'), grammar: count('grammarList'),
       paragraph: count('paragraphList'), modal: count('modalList'), tenses: count('tenseList'),
-      conversation: count('conversationList'), wf: count('wfList')
+      conversation: count('conversationList'), wf: count('wfList'), roots: count('rootsList')
     };
   }
 
@@ -682,7 +712,7 @@
         refreshAll();
         $('caReview').insertAdjacentHTML('beforeend', '<p class="ca-loaded">⬇ Cargado al formulario: ' + c.vocab + ' palabras, ' + c.phrasal +
           ' phrasal verbs, ' + c.grammar + ' de gramática, ' + c.paragraph + ' fragmento(s), ' + c.modal + ' modales, ' + c.tenses +
-          ' tiempos verbales, ' + c.conversation + ' conversación(es), ' + c.wf + ' word families. Revisa las secciones de abajo.</p>');
+          ' tiempos verbales, ' + c.conversation + ' conversación(es), ' + c.wf + ' word families, ' + c.roots + ' raíces. Revisa las secciones de abajo.</p>');
       } catch (err) {
         console.error(err);
         alert('No se pudo cargar al formulario: ' + err.message);

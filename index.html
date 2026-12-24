@@ -304,6 +304,20 @@ document.addEventListener('DOMContentLoaded', function() {
         <button type="button" id="btnAddWF" disabled="false">Agregar</button>
         <div id="wfList"></div>
       </div>
+      <!-- 9b. Raíces y afijos (functions/roots-section.js) -->
+      <div class="section">
+        <h2>🌱 Raíces y afijos</h2>
+        <p style="font-size:0.95rem;color:var(--text-secondary);margin:0 0 10px 0;">Una raíz y las palabras que se forman con prefijos y sufijos. Ej.: <b>port</b> (llevar) → transport, import, export, portable.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px 12px;margin-bottom:8px;">
+          <input id="rt_root" placeholder="Raíz (ej: port)">
+          <input id="rt_meaning" placeholder="Significado (ej: llevar)">
+          <input id="rt_origin" placeholder="Origen (ej: latín portare)">
+        </div>
+        <textarea id="rt_words" placeholder="Una palabra por línea: palabra | partes | significado | ejemplo&#10;transport | trans + port | transportar, llevar de un lugar a otro | Trucks transport food to the city." style="margin-bottom:8px;min-height:84px;"></textarea>
+        <button type="button" id="btnAddRoot">Agregar</button>
+        <div id="rtStatus" style="min-height:20px;font-size:.95em;color:#d93025;margin-top:4px;"></div>
+        <div id="rootsList"></div>
+      </div>
       <!-- 10. Resumen Automático -->
       <div class="section">
         <h2>🔟 Resumen Analítico del Contenido</h2>
@@ -442,6 +456,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <script src="exporter.js"></script>
 <script src="functions/content-assistant.js"></script>
 <script src="functions/certificates.js"></script>
+<script src="functions/roots-section.js"></script>
 
 <script>
 
@@ -1458,6 +1473,8 @@ document.addEventListener('DOMContentLoaded', function() {
         className: el.className,
         text: el.textContent.trim()
       })),
+
+      roots: window.RootsSection ? window.RootsSection.getItems() : [],
       
       paragraph: Array.from(document.querySelectorAll('#paragraphList .item')).map(el => ({
         html: el.innerHTML,
@@ -1615,7 +1632,7 @@ document.addEventListener('DOMContentLoaded', function() {
       // Grammar
       if (draft.pendingInputs.grammar) {
         document.getElementById('g_title').value = draft.pendingInputs.grammar.title || '';
-        document.getElementById('grammarInput').value = draft.pendingInputs.grammar.input || '';
+        { const el = document.getElementById('grammarInput'); if (el) el.value = draft.pendingInputs.grammar.input || ''; }
       }
       // Paragraph
       if (draft.pendingInputs.paragraph) {
@@ -1634,8 +1651,8 @@ document.addEventListener('DOMContentLoaded', function() {
         document.getElementById('t_present').value = draft.pendingInputs.tense.present || '';
         document.getElementById('t_past').value = draft.pendingInputs.tense.past || '';
         document.getElementById('t_participle').value = draft.pendingInputs.tense.participle || '';
-        document.getElementById('t_example').value = draft.pendingInputs.tense.example || '';
-        document.getElementById('t_meaning').value = draft.pendingInputs.tense.meaning || '';
+        { const el = document.getElementById('t_example'); if (el) el.value = draft.pendingInputs.tense.example || ''; }
+        { const el = document.getElementById('t_meaning'); if (el) el.value = draft.pendingInputs.tense.meaning || ''; }
       }
       // Conversation
       if (draft.pendingInputs.conversation) {
@@ -1716,6 +1733,7 @@ document.addEventListener('DOMContentLoaded', function() {
     loadItems('tenseList', draft.verb_tenses || []);
     loadItems('grammarList', draft.grammar || []);
     loadWordFamilyItems(draft.word_family || []);
+    if (window.RootsSection) window.RootsSection.setItems(draft.roots || []);
     loadItems('paragraphList', draft.paragraph || []);
     loadItems('conversationList', draft.conversation || []);
 
@@ -1833,6 +1851,7 @@ document.addEventListener('DOMContentLoaded', function() {
           verb_tenses: Array.isArray(source.verb_tenses) ? source.verb_tenses : [],
           grammar: Array.isArray(source.grammar) ? source.grammar : [],
           word_family: Array.isArray(source.word_family) ? source.word_family : [],
+          roots: Array.isArray(source.roots) ? source.roots : [],
           paragraph: Array.isArray(source.paragraph) ? source.paragraph : [],
           conversation: Array.isArray(source.conversation) ? source.conversation : []
         };
@@ -1986,6 +2005,7 @@ document.addEventListener('DOMContentLoaded', function() {
         loadItems('tenseList', draftData.verb_tenses || []);
         loadItems('grammarList', draftData.grammar || []);
         loadWordFamilyItems(draftData.word_family || []);
+        if (window.RootsSection) window.RootsSection.setItems(draftData.roots || []);
         loadItems('paragraphList', draftData.paragraph || []);
         loadItems('conversationList', draftData.conversation || []);
 
