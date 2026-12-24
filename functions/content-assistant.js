@@ -119,6 +119,11 @@
   // ------------------------------------------------------------
   // Prompt
   // ------------------------------------------------------------
+  // Palabras que el roadmap exige en un delivery (campo opcional key_vocabulary)
+  function keyVocabulary(d) {
+    return Array.isArray(d && d.key_vocabulary) ? d.key_vocabulary.map((w) => String(w || '').trim()).filter(Boolean) : [];
+  }
+
   function buildPrompt(d) {
     const data = [
       'delivery_id          : ' + d.delivery_id,
@@ -156,6 +161,10 @@
     }
     if (used.phrasal.length) {
       text += '\n## Phrasal verbs ya usados en otros deliveries de ' + d.level + ' (no los repitas)\n' + used.phrasal.join(', ') + '\n';
+    }
+    const key = keyVocabulary(d);
+    if (key.length) {
+      text += '\n\n## Palabras obligatorias de esta lección (inclúyelas en vocabulary y úsalas en el fragmento o la conversación)\n' + key.join(', ') + '\n';
     }
     const comparaciones = d.level === 'PE' && palabrasExactas ? (palabrasExactas.get(d.delivery_id) || []) : [];
     if (comparaciones.length) {
@@ -395,6 +404,17 @@
       fixes.push('Cambia estos phrasal verbs porque ya se usaron: ' + repP.join(', ') + '.');
     }
     if (!repV.length && !repP.length) oks.push('Sin palabras repetidas de otros deliveries de ' + d.level);
+
+    // Palabras obligatorias del roadmap
+    const key = keyVocabulary(d);
+    if (key.length) {
+      const have = new Set((json.vocabulary || []).map((v) => norm(v && v.word)));
+      const missingKey = key.filter((w) => !have.has(norm(w)));
+      if (missingKey.length) {
+        warnings.push('Faltan palabras obligatorias de este delivery: ' + missingKey.map(esc).join(', ') + '.');
+        fixes.push('Agrega a vocabulary estas palabras obligatorias y úsalas en el fragmento o la conversación: ' + missingKey.join(', ') + '.');
+      } else oks.push('Incluye las palabras obligatorias: ' + key.map(esc).join(', '));
+    }
 
     // Ya enseñadas en niveles anteriores (aviso: se puede cargar igual)
     const before = taughtBefore(d.level);

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "PV",
-    "total_words": 594,
+    "total_words": 595,
     "generated_by": "scripts/build-complement-data.js",
     "description": "Complemento Phrasal Verbs Mastery: vocabulario de B1 a C2. No editar a mano; se regenera."
   },
@@ -4479,6 +4479,42 @@
         }
       ],
       "variety": "US",
+      "source_level": "B2"
+    },
+    {
+      "word": "rapport",
+      "pos": "Noun",
+      "level": "PV",
+      "origin": "French 'rapport' (relationship, connection), from 'rapporter' (to bring back). In English since the 17th century.",
+      "meanings": [
+        {
+          "context": "social",
+          "definition_en": "A friendly relationship in which people understand each other and communicate well. Example: 'She quickly built rapport with her new neighbors.'",
+          "definition_es": "Sintonía, buena relación: conexión en la que las personas se entienden y se comunican bien. Ejemplo: 'Ella creó sintonía rápidamente con sus nuevos vecinos.'"
+        },
+        {
+          "context": "professional",
+          "definition_en": "Trust and good communication with clients, colleagues or an audience, especially in networking and sales. Example: 'Good salespeople establish rapport before they talk about prices.'",
+          "definition_es": "Confianza y buena comunicación con clientes, colegas o un público, sobre todo en networking y ventas. Ejemplo: 'Los buenos vendedores generan confianza antes de hablar de precios.'"
+        }
+      ],
+      "examples": [
+        "Small talk is a simple way to build rapport at a networking event.",
+        "The two managers have a great rapport, so meetings go smoothly."
+      ],
+      "examples_es": [
+        "La conversación casual es una forma sencilla de crear sintonía en un evento de networking.",
+        "Los dos gerentes tienen muy buena relación, así que las reuniones fluyen."
+      ],
+      "collocations": [
+        "build rapport",
+        "establish rapport",
+        "develop a rapport with someone",
+        "have a good rapport",
+        "lose rapport"
+      ],
+      "usage_note": "Pronounced /ræˈpɔːr/: the final 't' is silent. It is usually followed by 'with' (rapport with clients) or 'between' (rapport between the team).",
+      "common_error": "No es 'reporte' (report). 'Rapport' es la relación o sintonía con alguien; 'report' es un informe.",
       "source_level": "B2"
     },
     {

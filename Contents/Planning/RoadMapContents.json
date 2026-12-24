@@ -3031,6 +3031,9 @@
       "phrasal_focus": false,
       "vocab_count": 42,
       "phrasal_count": 14,
+      "key_vocabulary": [
+        "rapport"
+      ],
       "source": {
         "type": "book",
         "title": "How to Win Friends and Influence People",

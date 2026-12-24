@@ -28,6 +28,9 @@ deliveries.forEach((d, i) => {
   for (const k of ['level', 'track', 'price_cop', 'thematic_scope', 'thematic_scope_es', 'delivery_type', 'vocab_count', 'phrasal_count', 'source']) {
     if (d[k] === undefined || d[k] === '') err(id, `falta el campo "${k}"`);
   }
+  if (d.key_vocabulary !== undefined && (!Array.isArray(d.key_vocabulary) || !d.key_vocabulary.every((w) => typeof w === 'string' && w.trim()))) {
+    err(id, 'key_vocabulary debe ser una lista de palabras');
+  }
   if (!TYPES.includes(d.delivery_type)) err(id, `delivery_type inválido: ${d.delivery_type}`);
 
   const lv = levels[d.level];
