@@ -24,10 +24,10 @@
   const SECTIONS = {
     vocabulary: { label: 'Vocabulario', fields: ['word', 'type', 'meaning', 'origin', 'examples'] },
     phrasal_verbs: { label: 'Phrasal verbs', fields: ['phrase', 'example', 'meaning', 'context'] },
-    grammar: { label: 'Gramática', fields: ['title', 'sentence', 'explanation'], min: 4, max: 6 },
+    grammar: { label: 'Gramática', fields: ['title', 'sentence', 'explanation'], min: 6, max: 8 },
     paragraph: { label: 'Fragmento', fields: ['title', 'text'], min: 1, max: 2 },
-    modal_verbs: { label: 'Verbos modales', fields: ['modal', 'example', 'meaning', 'context'], min: 3, max: 5 },
-    verb_tenses: { label: 'Tiempos verbales', fields: ['present', 'past', 'participle'], min: 5, max: 8 },
+    modal_verbs: { label: 'Verbos modales', fields: ['modal', 'example', 'meaning', 'context'], min: 5, max: 7 },
+    verb_tenses: { label: 'Tiempos verbales', fields: ['present', 'past', 'participle'], min: 8, max: 12 },
     conversation: { label: 'Conversación', fields: ['title', 'text'], min: 1, max: 2 },
     word_family: { label: 'Word family', fields: ['root', 'noun', 'verb', 'adjective', 'adverb', 'example'], min: 3, max: 4 }
   };
@@ -309,6 +309,26 @@
           fixes.push('En "' + key + '", el elemento "' + name + '" no tiene: ' + missing.join(', ') + '.');
         }
       });
+    });
+
+    // Largo del fragmento (8–12 oraciones) y de la conversación (8–12 líneas)
+    (Array.isArray(json.paragraph) ? json.paragraph : []).forEach((p) => {
+      const text = String((p && p.text) || '').trim();
+      if (!text) return;
+      const sentences = (text.match(/[^.!?]+[.!?]+/g) || [text]).filter((s) => s.trim().length > 1).length;
+      if (sentences < 8 || sentences > 12) {
+        warnings.push('Fragmento «' + esc(p.title || '') + '»: tiene ' + sentences + ' oraciones, se piden 8 a 12.');
+        fixes.push('El fragmento "' + (p.title || '') + '" debe tener 8 a 12 oraciones y tiene ' + sentences + '.');
+      }
+    });
+    (Array.isArray(json.conversation) ? json.conversation : []).forEach((c) => {
+      const text = String((c && c.text) || '').trim();
+      if (!text) return;
+      const lines = text.split(/\n+/).filter((l) => l.trim()).length;
+      if (lines < 8 || lines > 12) {
+        warnings.push('Conversación «' + esc(c.title || '') + '»: tiene ' + lines + ' líneas, se piden 8 a 12 (una por turno).');
+        fixes.push('La conversación "' + (c.title || '') + '" debe tener 8 a 12 líneas, una por turno, y tiene ' + lines + '.');
+      }
     });
 
     // Tipos de vocabulario y ejemplos
