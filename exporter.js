@@ -594,6 +594,15 @@ if (typeof require !== 'undefined') {
 
     // Recopilar contenido desde index
     let content = getContentFromIndex();
+
+    // Fichas detalladas de Vocabulario y Phrasal verbs (functions/detail-cards.js)
+    if (window.DetailCards) {
+      try {
+        await window.DetailCards.prepare(level);
+        window.DetailCards.enrich(content.vocabulary, 'v');
+        window.DetailCards.enrich(content.phrasal_verbs, 'p');
+      } catch (e) { console.warn('No se pudieron preparar las fichas detalladas:', e); }
+    }
     console.log("📋 Contenido recopilado. Resumen longitud:", content.summary ? content.summary.length : 0);
 
     // Eliminar traducción del resumen
@@ -4359,9 +4368,10 @@ if (typeof require !== 'undefined') {
         </div>
         ${content.vocabulary && content.vocabulary.length > 0 ? `
           ${content.vocabulary.map((item, idx) => `
-            <div class="item" data-section="vocabulary" data-index="${idx}">
+            <div class="item" data-section="vocabulary" data-index="${idx}"${item.card && window.DetailCards ? ` data-card="${window.DetailCards.attr(item.card)}"` : ''}>
               <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
               ${item.html || escapeHtml(item.text || item)}
+              ${item.card && window.DetailCards ? `<div><button type="button" class="dc-open-btn" title="Ver la ficha completa">📖 Ficha completa</button></div>` : ''}
             </div>
           `).join('')}
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
@@ -4372,13 +4382,16 @@ if (typeof require !== 'undefined') {
         <h2>🔗 Phrasal Verbs</h2>
         ${content.phrasal_verbs && content.phrasal_verbs.length > 0 ? `
           ${content.phrasal_verbs.map((item, idx) => `
-            <div class="item" data-section="phrasal_verbs" data-index="${idx}">
+            <div class="item" data-section="phrasal_verbs" data-index="${idx}"${item.card && window.DetailCards ? ` data-card="${window.DetailCards.attr(item.card)}"` : ''}>
               <button class="item-close-btn" onclick="closeItem(this)" title="Cerrar">✕</button>
               ${item.html || escapeHtml(item.text || item)}
+              ${item.card && window.DetailCards ? `<div><button type="button" class="dc-open-btn" title="Ver la ficha completa">📖 Ficha completa</button></div>` : ''}
             </div>
           `).join('')}
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
+
+      ${window.DetailCards ? window.DetailCards.buildExportHtml() : ''}
 
       <!-- VERBOS MODALES -->
       <div class="section">
@@ -5364,6 +5377,8 @@ if (typeof require !== 'undefined') {
       // Pronunciar
       window.speechSynthesis.speak(utterance);
     }
+    // Disponible para las fichas detalladas y la sección de raíces
+    window.speakText = speakText;
 
     // Click en botón de detener
     if (stopBtn) {
