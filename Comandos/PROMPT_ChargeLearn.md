@@ -126,6 +126,32 @@ price_cop            : [PRECIO]
 
 ---
 
+### 🌱 Raíces y afijos (`roots`) — según el nivel
+Una raíz (latina, griega o inglesa) y las palabras que se forman con prefijos y sufijos, para que el estudiante deduzca palabras nuevas.
+Elige raíces relacionadas con el tema y distintas de las de `word_family`.
+
+| Nivel | Raíces | Palabras por raíz |
+|-------|:------:|:-----------------:|
+| A1    | 2      | 3                 |
+| A2    | 2      | 4                 |
+| B1    | 3      | 4                 |
+| B2    | 3      | 5                 |
+| C1    | 4      | 5                 |
+| C2 · C3 | 4    | 6                 |
+| PV · PE | 2    | 4                 |
+
+- `root`: la raíz (ej: `"port"`)
+- `meaning_es`: qué significa la raíz en español (ej: `"llevar"`)
+- `origin`: de dónde viene, solo si es seguro (ej: `"latín portare"`); si no, `""`
+- `words`: array de palabras formadas con la raíz, cada una con:
+  - `word`: la palabra en inglés (ej: `"transport"`)
+  - `parts`: sus partes separadas con `+` (ej: `"trans + port"`; `"port + able"`)
+  - `meaning_es`: significado en español y qué aporta cada parte (ej: `"transportar; trans- = a través, de un lado a otro"`)
+  - `example`: oración en inglés, nivel apropiado
+- En A1 y A2 usa raíces sencillas y palabras compuestas o con sufijos comunes (`-er`, `-ful`, `-less`, `un-`, `re-`).
+
+---
+
 ## ════════════════════════════════════════════════
 ## 📦 FORMATO JSON DE SALIDA
 ## ════════════════════════════════════════════════
@@ -149,7 +175,15 @@ price_cop            : [PRECIO]
   "modal_verbs": [],
   "verb_tenses": [],
   "conversation": [],
-  "word_family": []
+  "word_family": [],
+  "roots": [
+    {
+      "root": "",
+      "meaning_es": "",
+      "origin": "",
+      "words": [{ "word": "", "parts": "", "meaning_es": "", "example": "" }]
+    }
+  ]
 }
 ```
 

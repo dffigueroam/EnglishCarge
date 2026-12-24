@@ -837,6 +837,7 @@ if (typeof require !== 'undefined') {
       color_guide: getColorGuideState(),
       grammar: content.grammar,
       word_family: content.word_family,
+      roots: content.roots || [],
       section_titles: content.section_titles || {},
       paragraph: content.paragraph,
       conversation: content.conversation,
@@ -909,6 +910,7 @@ if (typeof require !== 'undefined') {
       verb_tenses: extractListItems("tenseList"),
       grammar: extractListItems("grammarList"),
       word_family: extractWordFamilyItems(),
+      roots: window.RootsSection ? window.RootsSection.getItems() : [],
       section_titles: {
         grammar: (document.getElementById("g_title")?.value || "").trim(),
         paragraph: (document.getElementById("paragraph_title")?.value || "").trim(),
@@ -4436,6 +4438,9 @@ if (typeof require !== 'undefined') {
           `).join('')}
         ` : `<div class="item" style="color:#999;font-style:italic;">Sin contenido agregado</div>`}
       </div>
+
+      <!-- RAÍCES Y AFIJOS (functions/roots-section.js) -->
+      ${window.RootsSection ? window.RootsSection.buildExportHtml(content.roots) : ''}
 
       <!-- PÁRRAFO -->
       <div class="section">
