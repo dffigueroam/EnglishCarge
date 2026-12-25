@@ -1758,6 +1758,9 @@
       "phrasal_focus": false,
       "vocab_count": 47,
       "phrasal_count": 8,
+      "key_vocabulary": [
+        "bond"
+      ],
       "source": {
         "type": "movie",
         "title": "Inside Out",
@@ -1948,6 +1951,9 @@
       "phrasal_focus": false,
       "vocab_count": 47,
       "phrasal_count": 8,
+      "key_vocabulary": [
+        "blurry"
+      ],
       "source": {
         "type": "movie",
         "title": "Singin' in the Rain",
@@ -2841,6 +2847,9 @@
       "phrasal_focus": false,
       "vocab_count": 42,
       "phrasal_count": 14,
+      "key_vocabulary": [
+        "depot"
+      ],
       "source": {
         "type": "movie",
         "title": "Little Miss Sunshine",
@@ -3376,6 +3385,9 @@
       "phrasal_focus": false,
       "vocab_count": 45,
       "phrasal_count": 18,
+      "key_vocabulary": [
+        "crappy"
+      ],
       "source": {
         "type": "movie",
         "title": "Gosford Park",

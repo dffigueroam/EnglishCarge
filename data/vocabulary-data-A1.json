@@ -6690,6 +6690,11 @@
           "context": "not_following",
           "definition_en": "Did not follow a rule, promise, or routine. Example: 'He broke the classroom rule and used his phone during the test'",
           "definition_es": "No siguió una regla, promesa o rutina. Ejemplo: 'Rompió la regla del salón y usó su teléfono durante el examen'"
+        },
+        {
+          "context": "money",
+          "definition_en": "(Adjective, informal) Having no money. Example: 'I can't go out tonight, I'm broke.'",
+          "definition_es": "(Adjetivo, informal) Sin plata, pelado. Ejemplo: 'No puedo salir esta noche, estoy sin plata.'"
         }
       ]
     },

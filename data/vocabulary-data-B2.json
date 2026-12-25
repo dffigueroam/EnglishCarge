@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "B2",
-    "total_words": 150,
+    "total_words": 151,
     "language": "English",
     "definitions": [
       "English",
@@ -2218,6 +2218,42 @@
       ],
       "usage_note": "Pronounced /ræˈpɔːr/: the final 't' is silent. It is usually followed by 'with' (rapport with clients) or 'between' (rapport between the team).",
       "common_error": "No es 'reporte' (report). 'Rapport' es la relación o sintonía con alguien; 'report' es un informe."
+    },
+    {
+      "word": "depot",
+      "pos": "Noun",
+      "level": "B2",
+      "variety": "US",
+      "origin": "French 'dépôt' (deposit, storehouse), from Latin 'depositum'. In English since the 18th century.",
+      "meanings": [
+        {
+          "context": "transportation",
+          "definition_en": "(US) A bus or train station, especially a small or main terminal in a town. Example: 'The bus leaves from the downtown depot at 7.'",
+          "definition_es": "(EE. UU.) Terminal o estación de buses o de tren. Ejemplo: 'El bus sale de la terminal del centro a las 7.'"
+        },
+        {
+          "context": "storage",
+          "definition_en": "A place where goods, vehicles or supplies are stored. Example: 'The trucks return to the depot every night.'",
+          "definition_es": "Bodega, depósito o patio donde se guardan mercancías o vehículos. Ejemplo: 'Los camiones vuelven al patio cada noche.'"
+        }
+      ],
+      "examples": [
+        "Excuse me, how do I get to the Greyhound bus depot?",
+        "The company opened a new distribution depot near the airport."
+      ],
+      "examples_es": [
+        "Disculpe, ¿cómo llego a la terminal de buses Greyhound?",
+        "La empresa abrió un nuevo centro de distribución cerca del aeropuerto."
+      ],
+      "collocations": [
+        "bus depot",
+        "train depot",
+        "supply depot",
+        "distribution depot"
+      ],
+      "usage_note": "Pronounced /ˈdiːpoʊ/ in the US (DEE-poh) and /ˈdepəʊ/ in the UK; the final 't' is silent.",
+      "uk_equivalent": "bus station (UK) / depot (storage, both)",
+      "common_error": "Aunque viene de 'depósito', en EE. UU. 'depot' suele ser una terminal de buses o tren; un depósito de dinero es 'deposit'."
     }
   ]
 }

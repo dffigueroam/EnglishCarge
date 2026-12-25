@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "PV",
-    "total_words": 595,
+    "total_words": 599,
     "generated_by": "scripts/build-complement-data.js",
     "description": "Complemento Phrasal Verbs Mastery: vocabulario de B1 a C2. No editar a mano; se regenera."
   },
@@ -2171,6 +2171,105 @@
       ],
       "variety": "US",
       "usage_note": "Al final de la frase va después de una coma: 'I liked it, though.' No se puede usar 'although' en esa posición.",
+      "source_level": "B1"
+    },
+    {
+      "word": "blurry",
+      "pos": "Adjective",
+      "level": "PV",
+      "origin": "From 'blur' (to make unclear), probably related to Middle English 'blearen' (to make the eyes dim). 16th century.",
+      "meanings": [
+        {
+          "context": "images",
+          "definition_en": "Not clear or sharp, so you cannot see the details well. Example: 'The photo is blurry because my hand moved.'",
+          "definition_es": "Borroso, poco nítido: no se ven bien los detalles. Ejemplo: 'La foto está borrosa porque se me movió la mano.'"
+        },
+        {
+          "context": "vision",
+          "definition_en": "Describes eyesight that is not clear, for example when you are tired or need glasses. Example: 'My vision gets blurry when I read at night.'",
+          "definition_es": "Visión borrosa: cuando no se ve bien, por ejemplo por cansancio o por necesitar gafas. Ejemplo: 'Se me nubla la vista cuando leo de noche.'"
+        },
+        {
+          "context": "memory",
+          "definition_en": "Not remembered clearly. Example: 'My memories of that trip are a bit blurry.'",
+          "definition_es": "Recuerdo vago o confuso. Ejemplo: 'Mis recuerdos de ese viaje son un poco vagos.'"
+        }
+      ],
+      "examples": [
+        "The video was too blurry to read the license plate.",
+        "Clean your camera lens if your pictures look blurry."
+      ],
+      "examples_es": [
+        "El video estaba demasiado borroso para leer la placa.",
+        "Limpia el lente de la cámara si tus fotos se ven borrosas."
+      ],
+      "collocations": [
+        "a blurry photo",
+        "blurry vision",
+        "go blurry",
+        "slightly blurry"
+      ],
+      "variants": [
+        "blurry",
+        "blurrier",
+        "blurriest",
+        "blur",
+        "blurred"
+      ],
+      "common_error": "'Blurry' es lo que se ve (a blurry photo). Para 'confuso' en el sentido de 'no entiendo', se dice 'confusing' o 'unclear', no 'blurry'.",
+      "source_level": "B1"
+    },
+    {
+      "word": "bond",
+      "pos": "Noun",
+      "level": "PV",
+      "origin": "Middle English 'band/bond' (something that ties), from Old Norse 'band'. The financial meaning appears in the 16th century.",
+      "meanings": [
+        {
+          "context": "relationships",
+          "definition_en": "A close connection or feeling of friendship and love between people. Example: 'There is a strong bond between the two sisters.'",
+          "definition_es": "Vínculo, lazo afectivo entre personas. Ejemplo: 'Hay un vínculo fuerte entre las dos hermanas.'"
+        },
+        {
+          "context": "verb",
+          "definition_en": "(verb) To develop a close relationship with someone, often by spending time together. Example: 'The team bonded during the trip.'",
+          "definition_es": "(verbo) Crear un vínculo o conexión con alguien, a menudo compartiendo tiempo. Ejemplo: 'El equipo se unió mucho durante el viaje.'"
+        },
+        {
+          "context": "finance",
+          "definition_en": "A document from a government or company that promises to pay back money with interest. Example: 'My parents invested in government bonds.'",
+          "definition_es": "Bono: título de deuda de un gobierno o empresa que devuelve el dinero con intereses. Ejemplo: 'Mis papás invirtieron en bonos del gobierno.'"
+        },
+        {
+          "context": "physical",
+          "definition_en": "(verb) To stick two things together firmly. Example: 'This glue bonds wood and metal.'",
+          "definition_es": "(verbo) Pegar o unir firmemente dos cosas. Ejemplo: 'Este pegante une madera y metal.'"
+        }
+      ],
+      "examples": [
+        "Playing soccer together helped the father and son bond.",
+        "Shared experiences create a strong bond."
+      ],
+      "examples_es": [
+        "Jugar fútbol juntos ayudó a que padre e hijo se unieran.",
+        "Las experiencias compartidas crean un vínculo fuerte."
+      ],
+      "collocations": [
+        "a strong bond",
+        "form a bond",
+        "bond with someone",
+        "family bond",
+        "government bonds",
+        "bail bond"
+      ],
+      "variants": [
+        "bond",
+        "bonds",
+        "bonded",
+        "bonding"
+      ],
+      "usage_note": "'Bonding' as a noun is common in American English: 'team bonding', 'a bonding experience'.",
+      "common_error": "No se dice 'I bonded to her'; se dice 'I bonded WITH her'.",
       "source_level": "B1"
     },
     {
@@ -4515,6 +4614,43 @@
       ],
       "usage_note": "Pronounced /ræˈpɔːr/: the final 't' is silent. It is usually followed by 'with' (rapport with clients) or 'between' (rapport between the team).",
       "common_error": "No es 'reporte' (report). 'Rapport' es la relación o sintonía con alguien; 'report' es un informe.",
+      "source_level": "B2"
+    },
+    {
+      "word": "depot",
+      "pos": "Noun",
+      "level": "PV",
+      "variety": "US",
+      "origin": "French 'dépôt' (deposit, storehouse), from Latin 'depositum'. In English since the 18th century.",
+      "meanings": [
+        {
+          "context": "transportation",
+          "definition_en": "(US) A bus or train station, especially a small or main terminal in a town. Example: 'The bus leaves from the downtown depot at 7.'",
+          "definition_es": "(EE. UU.) Terminal o estación de buses o de tren. Ejemplo: 'El bus sale de la terminal del centro a las 7.'"
+        },
+        {
+          "context": "storage",
+          "definition_en": "A place where goods, vehicles or supplies are stored. Example: 'The trucks return to the depot every night.'",
+          "definition_es": "Bodega, depósito o patio donde se guardan mercancías o vehículos. Ejemplo: 'Los camiones vuelven al patio cada noche.'"
+        }
+      ],
+      "examples": [
+        "Excuse me, how do I get to the Greyhound bus depot?",
+        "The company opened a new distribution depot near the airport."
+      ],
+      "examples_es": [
+        "Disculpe, ¿cómo llego a la terminal de buses Greyhound?",
+        "La empresa abrió un nuevo centro de distribución cerca del aeropuerto."
+      ],
+      "collocations": [
+        "bus depot",
+        "train depot",
+        "supply depot",
+        "distribution depot"
+      ],
+      "usage_note": "Pronounced /ˈdiːpoʊ/ in the US (DEE-poh) and /ˈdepəʊ/ in the UK; the final 't' is silent.",
+      "uk_equivalent": "bus station (UK) / depot (storage, both)",
+      "common_error": "Aunque viene de 'depósito', en EE. UU. 'depot' suele ser una terminal de buses o tren; un depósito de dinero es 'deposit'.",
       "source_level": "B2"
     },
     {
@@ -8738,6 +8874,49 @@
         "La empresa se convirtió en un gigante imparable del comercio."
       ],
       "variety": "US",
+      "source_level": "C1"
+    },
+    {
+      "id": "v_c1_crappy",
+      "word": "crappy",
+      "pos": "adjective",
+      "register": "informal",
+      "level": "PV",
+      "variety": "US",
+      "origin": "From 'crap' (rubbish, nonsense), originally Middle English 'crappe' (chaff, leftovers). '-y' adjective from the 1840s.",
+      "meanings": [
+        {
+          "context": "colloquial",
+          "definition_en": "(Very informal, slightly vulgar) Of very bad quality. Example: 'This crappy phone charger stopped working after a week.'",
+          "definition_es": "(Muy informal, algo vulgar) Malísimo, de pésima calidad, chimbo. Ejemplo: 'Este cargador tan malo dejó de funcionar a la semana.'"
+        },
+        {
+          "context": "colloquial",
+          "definition_en": "(Very informal) Unpleasant or unfair; also feeling bad. Example: 'I had a crappy day at work.'",
+          "definition_es": "(Muy informal) Desagradable o injusto; también sentirse mal. Ejemplo: 'Tuve un día horrible en el trabajo.'"
+        }
+      ],
+      "frequency": 3,
+      "categories": [
+        "register",
+        "colloquial"
+      ],
+      "collocations": [
+        "a crappy job",
+        "a crappy day",
+        "feel crappy",
+        "crappy weather"
+      ],
+      "examples": [
+        "Sorry for the crappy audio, my mic is broken.",
+        "He felt crappy after eating all that junk food."
+      ],
+      "examples_es": [
+        "Perdón por el audio tan malo, mi micrófono está dañado.",
+        "Se sintió fatal después de comer toda esa comida chatarra."
+      ],
+      "usage_note": "Use it only with friends. In formal or work contexts say 'poor', 'low-quality' or 'terrible'. Milder than swear words, but still rude to some people.",
+      "common_error": "No usarlo en correos de trabajo ni con clientes; en registro formal: 'poor quality'.",
       "source_level": "C1"
     },
     {
