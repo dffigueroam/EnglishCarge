@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "B2",
-    "total_words": 151,
+    "total_words": 152,
     "language": "English",
     "definitions": [
       "English",
@@ -2254,6 +2254,58 @@
       "usage_note": "Pronounced /ˈdiːpoʊ/ in the US (DEE-poh) and /ˈdepəʊ/ in the UK; the final 't' is silent.",
       "uk_equivalent": "bus station (UK) / depot (storage, both)",
       "common_error": "Aunque viene de 'depósito', en EE. UU. 'depot' suele ser una terminal de buses o tren; un depósito de dinero es 'deposit'."
+    },
+    {
+      "word": "fling",
+      "pos": "Verb",
+      "level": "B2",
+      "origin": "Middle English 'flingen', probably from Old Norse 'flengja' (to whip).",
+      "meanings": [
+        {
+          "context": "throwing",
+          "definition_en": "To throw something with force, suddenly or carelessly. Example: 'He flung his keys on the table.'",
+          "definition_es": "Lanzar o tirar algo con fuerza, de golpe o sin cuidado. Ejemplo: 'Tiró las llaves sobre la mesa de un golpe.'"
+        },
+        {
+          "context": "movement",
+          "definition_en": "To move your body or part of it suddenly and with energy. Example: 'She flung her arms around him.' / 'He flung the door open.'",
+          "definition_es": "Mover el cuerpo o una parte de golpe y con energía. Ejemplo: 'Ella lo abrazó de golpe.' / 'Abrió la puerta de un tirón.'"
+        },
+        {
+          "context": "figurative",
+          "definition_en": "To send someone or something suddenly to a place or situation; 'flung into space' = thrown into space. 'Flung out of space' is used, often humorously, for someone or something so strange it seems to come from another planet. Example: 'The satellite was flung into space by the explosion.'",
+          "definition_es": "Mandar algo o a alguien de repente a un lugar o situación; 'flung into space' = lanzado al espacio. 'Flung out of space' se usa, a menudo en broma, para alguien o algo tan raro que parece de otro planeta. Ejemplo: 'La explosión lanzó el satélite al espacio.'"
+        },
+        {
+          "context": "noun",
+          "definition_en": "(noun, informal) A short romantic relationship that is not serious. Example: 'It was just a summer fling.'",
+          "definition_es": "(sustantivo, informal) Aventura amorosa corta y sin compromiso. Ejemplo: 'Fue solo un romance de verano.'"
+        }
+      ],
+      "examples": [
+        "She flung her bag on the sofa and went to sleep.",
+        "The wind flung the papers across the street."
+      ],
+      "examples_es": [
+        "Tiró la mochila al sofá y se fue a dormir.",
+        "El viento lanzó los papeles al otro lado de la calle."
+      ],
+      "collocations": [
+        "fling something open",
+        "fling your arms around someone",
+        "be flung into prison",
+        "flung into space",
+        "a summer fling",
+        "far-flung"
+      ],
+      "variants": [
+        "fling",
+        "flings",
+        "flung",
+        "flinging"
+      ],
+      "usage_note": "Irregular: fling – flung – flung. Stronger and more careless than 'throw'. 'Far-flung' means very distant (far-flung places).",
+      "common_error": "El pasado no es 'flinged': es 'flung'. Y 'out of space' (sin espacio) no es lo mismo que 'into space' (al espacio)."
     }
   ]
 }

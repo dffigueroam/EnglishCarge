@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "A2",
-    "total_words": 167,
+    "total_words": 168,
     "language": "English",
     "definitions": [
       "English",
@@ -2256,6 +2256,38 @@
         }
       ],
       "variety": "US"
+    },
+    {
+      "word": "outer space",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "'Outer' (more outside) + 'space'. Common since the mid-20th century space race.",
+      "meanings": [
+        {
+          "context": "universe",
+          "definition_en": "The area beyond the Earth's atmosphere, where the planets and stars are. Example: 'Do you think there is life in outer space?'",
+          "definition_es": "El espacio exterior, más allá de la atmósfera de la Tierra. Ejemplo: '¿Crees que hay vida en el espacio exterior?'"
+        },
+        {
+          "context": "figurative",
+          "definition_en": "(informal) Used to say that something or someone seems very strange or far away. Example: 'His ideas sound like they come from outer space.'",
+          "definition_es": "(informal) Para decir que algo o alguien parece muy raro o de otro mundo. Ejemplo: 'Sus ideas parecen venir de otro planeta.'"
+        }
+      ],
+      "examples": [
+        "In the future, people will travel to outer space on vacation.",
+        "The movie is about a creature from outer space."
+      ],
+      "examples_es": [
+        "En el futuro, la gente viajará al espacio exterior de vacaciones.",
+        "La película trata de una criatura del espacio exterior."
+      ],
+      "collocations": [
+        "from outer space",
+        "in outer space",
+        "explore outer space"
+      ],
+      "common_error": "'From outer space' = del espacio exterior. 'Out of space' = sin espacio (por ejemplo, el celular)."
     }
   ]
 }

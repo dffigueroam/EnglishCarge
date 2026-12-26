@@ -409,6 +409,9 @@
       "phrasal_focus": false,
       "vocab_count": 19,
       "phrasal_count": 3,
+      "key_vocabulary": [
+        "space"
+      ],
       "source": {
         "type": "book",
         "title": "The Cat in the Hat",
@@ -1207,6 +1210,9 @@
       "phrasal_focus": false,
       "vocab_count": 21,
       "phrasal_count": 4,
+      "key_vocabulary": [
+        "outer space"
+      ],
       "source": {
         "type": "book",
         "title": "Wonder",
@@ -3081,6 +3087,9 @@
       "phrasal_focus": false,
       "vocab_count": 55,
       "phrasal_count": 9,
+      "key_vocabulary": [
+        "fling"
+      ],
       "source": {
         "type": "book",
         "title": "Emma",

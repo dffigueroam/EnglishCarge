@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "A1",
-    "total_words": 871,
+    "total_words": 872,
     "language": "English",
     "definitions": [
       "English",
@@ -12994,6 +12994,50 @@
         }
       ],
       "variety": "US"
+    },
+    {
+      "word": "space",
+      "pos": "Noun",
+      "level": "A1",
+      "origin": "Old French 'espace', from Latin 'spatium' (room, distance).",
+      "meanings": [
+        {
+          "context": "room",
+          "definition_en": "An empty area that you can use or fill. Example: 'There is space for two more chairs.'",
+          "definition_es": "Espacio, lugar libre para usar o llenar. Ejemplo: 'Hay espacio para dos sillas más.'"
+        },
+        {
+          "context": "universe",
+          "definition_en": "The area outside the Earth where the planets and stars are. Example: 'Astronauts travel into space.'",
+          "definition_es": "El espacio: lo que está fuera de la Tierra, donde están los planetas y las estrellas. Ejemplo: 'Los astronautas viajan al espacio.'"
+        },
+        {
+          "context": "devices",
+          "definition_en": "Room for files on a phone or computer. 'Out of space' means it is full. Example: 'My phone is out of space.'",
+          "definition_es": "Espacio de almacenamiento en un celular o computador. 'Out of space' = sin espacio, lleno. Ejemplo: 'Mi celular no tiene espacio.'"
+        }
+      ],
+      "examples": [
+        "Is there space in the car for me?",
+        "I need to delete photos; my phone is out of space."
+      ],
+      "examples_es": [
+        "¿Hay espacio en el carro para mí?",
+        "Tengo que borrar fotos; mi celular no tiene espacio."
+      ],
+      "collocations": [
+        "free space",
+        "parking space",
+        "into space",
+        "out of space",
+        "make space for"
+      ],
+      "variants": [
+        "space",
+        "spaces"
+      ],
+      "usage_note": "Without 'the': 'travel into space' (not 'into the space'). 'Out of space' usually means 'no room left', not 'from outer space'.",
+      "common_error": "No se dice 'the space' para el espacio exterior: 'They went to space', no 'to the space'."
     }
   ]
 }
