@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "B1",
-    "total_words": 150,
+    "total_words": 151,
     "language": "English",
     "definitions": [
       "English",
@@ -2274,6 +2274,50 @@
         "pomegranates"
       ],
       "common_error": "No confundir con 'grenade' (granada de guerra): la fruta es 'pomegranate'."
+    },
+    {
+      "word": "ivy",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "Old English 'ifig'.",
+      "meanings": [
+        {
+          "context": "nature",
+          "definition_en": "A climbing plant with dark green leaves that grows up walls and trees. Example: 'Ivy covered the old house.'",
+          "definition_es": "Hiedra, planta trepadora de hojas verdes que sube por muros y árboles. Ejemplo: 'La hiedra cubría la casa vieja.'"
+        },
+        {
+          "context": "US",
+          "definition_en": "(poison ivy) A plant common in the US that causes an itchy rash if you touch it. Example: 'Don't touch that plant, it's poison ivy.'",
+          "definition_es": "(poison ivy) Hiedra venenosa, planta común en EE. UU. que produce rasquiña y ronchas. Ejemplo: 'No toques esa planta, es hiedra venenosa.'"
+        },
+        {
+          "context": "education",
+          "definition_en": "(Ivy League) A group of eight old and famous universities in the northeast of the US, like Harvard and Yale. Example: 'She wants to study at an Ivy League school.'",
+          "definition_es": "(Ivy League) Grupo de ocho universidades antiguas y prestigiosas del noreste de EE. UU., como Harvard y Yale. Ejemplo: 'Ella quiere estudiar en una universidad de la Ivy League.'"
+        }
+      ],
+      "examples": [
+        "The walls of the university are covered in ivy.",
+        "I got poison ivy on my arm while hiking."
+      ],
+      "examples_es": [
+        "Las paredes de la universidad están cubiertas de hiedra.",
+        "Me dio hiedra venenosa en el brazo mientras caminaba por el monte."
+      ],
+      "collocations": [
+        "covered in ivy",
+        "poison ivy",
+        "Ivy League",
+        "climbing ivy"
+      ],
+      "variants": [
+        "ivy",
+        "ivies"
+      ],
+      "variety": "US",
+      "usage_note": "The name 'Ivy League' comes from the ivy that grows on the old buildings of these universities.",
+      "common_error": "'Poison ivy' no es veneno para comer: es una planta que irrita la piel al tocarla."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "A2",
-    "total_words": 170,
+    "total_words": 171,
     "language": "English",
     "definitions": [
       "English",
@@ -2368,6 +2368,51 @@
       ],
       "usage_note": "Irregular: steal – stole – stolen.",
       "common_error": "'Steal' es la cosa robada (steal a phone); a la persona se le dice 'rob': 'They robbed me', no 'they stole me'."
+    },
+    {
+      "word": "blister",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "Middle English 'blister', probably from Old French 'blestre' (swelling).",
+      "meanings": [
+        {
+          "context": "body",
+          "definition_en": "A small bubble on the skin, full of liquid, caused by rubbing or burning. Example: 'My new shoes gave me a blister.'",
+          "definition_es": "Ampolla en la piel, por roce o quemadura. Ejemplo: 'Los zapatos nuevos me sacaron una ampolla.'"
+        },
+        {
+          "context": "verb",
+          "definition_en": "(verb) To get blisters, or to make blisters appear. Example: 'My hands blistered after the work.'",
+          "definition_es": "(verbo) Ampollarse o sacar ampollas. Ejemplo: 'Se me ampollaron las manos después del trabajo.'"
+        },
+        {
+          "context": "packaging",
+          "definition_en": "(blister pack) A plastic and foil package for pills or small products. Example: 'Take one pill from the blister pack.'",
+          "definition_es": "(blister pack) Empaque de plástico y aluminio para pastillas. Ejemplo: 'Saca una pastilla del blíster.'"
+        }
+      ],
+      "examples": [
+        "Don't pop the blister; cover it with a bandage.",
+        "I walked so much that I got blisters on my feet."
+      ],
+      "examples_es": [
+        "No revientes la ampolla; cúbrela con una curita.",
+        "Caminé tanto que me salieron ampollas en los pies."
+      ],
+      "collocations": [
+        "get a blister",
+        "pop a blister",
+        "blister pack",
+        "blistering heat"
+      ],
+      "variants": [
+        "blister",
+        "blisters",
+        "blistered",
+        "blistering"
+      ],
+      "usage_note": "'Blistering' (adjective) also means extremely hot or very fast/strong: 'blistering heat', 'a blistering pace'.",
+      "common_error": "En Colombia el empaque se dice 'blíster', igual que en inglés; pero en inglés 'blister' sola es primero la ampolla de la piel."
     }
   ]
 }
