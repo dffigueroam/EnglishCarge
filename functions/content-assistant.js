@@ -164,7 +164,7 @@
     }
     const key = keyVocabulary(d);
     if (key.length) {
-      text += '\n\n## Palabras obligatorias de esta lección (inclúyelas en vocabulary y úsalas en el fragmento o la conversación)\n' + key.join(', ') + '\n';
+      text += '\n\n## Palabras obligatorias de esta lección (inclúyelas en vocabulary, o en phrasal_verbs si son phrasal verbs, y úsalas en el fragmento o la conversación)\n' + key.join(', ') + '\n';
     }
     const comparaciones = d.level === 'PE' && palabrasExactas ? (palabrasExactas.get(d.delivery_id) || []) : [];
     if (comparaciones.length) {
@@ -408,11 +408,12 @@
     // Palabras obligatorias del roadmap
     const key = keyVocabulary(d);
     if (key.length) {
-      const have = new Set((json.vocabulary || []).map((v) => norm(v && v.word)));
+      const have = new Set((json.vocabulary || []).map((v) => norm(v && v.word))
+        .concat((json.phrasal_verbs || []).map((v) => norm(v && (v.phrase || v.phrasal || v.word || v.base)))));
       const missingKey = key.filter((w) => !have.has(norm(w)));
       if (missingKey.length) {
         warnings.push('Faltan palabras obligatorias de este delivery: ' + missingKey.map(esc).join(', ') + '.');
-        fixes.push('Agrega a vocabulary estas palabras obligatorias y úsalas en el fragmento o la conversación: ' + missingKey.join(', ') + '.');
+        fixes.push('Agrega estas palabras obligatorias (en vocabulary, o en phrasal_verbs si son phrasal verbs) y úsalas en el fragmento o la conversación: ' + missingKey.join(', ') + '.');
       } else oks.push('Incluye las palabras obligatorias: ' + key.map(esc).join(', '));
     }
 

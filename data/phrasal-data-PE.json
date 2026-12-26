@@ -2,7 +2,7 @@
   "metadata": {
     "level": "PE",
     "schema": "chargelearn-phrasal/1",
-    "total_entries": 237,
+    "total_entries": 238,
     "generated_by": "scripts/build-complement-data.js",
     "description": "Complemento Palabras exactas: phrasal verbs de A1 a B2. No editar a mano; se regenera."
   },
@@ -3789,15 +3789,27 @@
       "variants": [
         "put off",
         "puts off",
-        "put off",
-        "putting off"
+        "putting off",
+        "put it off",
+        "put them off",
+        "put something off",
+        "put someone off",
+        "puts it off",
+        "putting it off",
+        "put me off",
+        "put you off",
+        "be put off by",
+        "was put off by",
+        "off-putting"
       ],
       "examples": [
         "Stop putting off your homework and do it now.",
         "The meeting was put off until next week.",
-        "She keeps putting off making a decision."
+        "She keeps putting off making a decision.",
+        "The smell of the food put me off.",
+        "Don't let one bad review put you off."
       ],
-      "definition": "To delay or postpone something; or to cause someone to feel discouraged.",
+      "definition": "To delay or postpone something; or to make someone dislike something or not want to do it.",
       "category": {
         "primary": "planning",
         "secondary": [
@@ -3810,7 +3822,10 @@
       "frequency": 5,
       "token_key": "put_off",
       "origin": "Old English 'putian' + 'off'. To postpone or deter from action.",
-      "definition_es": "Posponer o aplazar algo. Ejemplo: 'Deja de postergar tu tarea y hazla ahora.'",
+      "definition_es": "Posponer o aplazar algo; o quitarle a alguien las ganas, desanimar o producir rechazo. Ejemplo: 'Deja de postergar tu tarea y hazla ahora.'",
+      "grammar_note": "Separable: 'put off the meeting' or 'put the meeting off'. With a pronoun it goes in the middle: 'put it off', never 'put off it'. Followed by -ing: 'put off doing something'.",
+      "common_error": "'Put off' + verbo va con -ing: 'I put off calling him', no 'put off to call'. Y con pronombre: 'put it off', no 'put off it'.",
+      "usage_note": "'Off-putting' (adjective) = unpleasant, that makes you not want something: 'an off-putting smell'.",
       "source_level": "B1"
     },
     {
@@ -6890,6 +6905,47 @@
       "frequency": 3,
       "token_key": "luck_out",
       "variety": "US",
+      "source_level": "B2"
+    },
+    {
+      "base": "string along",
+      "variants": [
+        "string along",
+        "strings along",
+        "strung along",
+        "stringing along",
+        "string someone along",
+        "string me along",
+        "string her along",
+        "string him along",
+        "string them along",
+        "string you along",
+        "strung me along",
+        "stringing me along"
+      ],
+      "definition": "(informal) To make someone believe for a long time that you will do something, or that you love them, when you have no real intention. Also: to go somewhere with someone (string along with).",
+      "definition_es": "(informal) Dar falsas esperanzas, tener a alguien engañado o 'enredado' durante un tiempo; también acompañar a alguien (string along with). Ej: 'Me tuvo enredada durante meses con promesas.'",
+      "examples": [
+        "He strung me along for months, saying he'd call.",
+        "Stop stringing her along and tell her the truth.",
+        "Can I string along with you to the store?"
+      ],
+      "category": {
+        "primary": "social",
+        "secondary": [
+          "relationships",
+          "deception"
+        ]
+      },
+      "level": "PE",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "string_along",
+      "origin": "From the image of leading someone on a string, like a puppet or an animal on a lead. 19th century.",
+      "register": "informal",
+      "grammar_note": "Separable and usually split: 'string someone along' (string me along, string her along). Often with 'for' + time: 'He strung me along for two years.'",
+      "common_error": "Casi siempre va con la persona en medio: 'he strung me along', no 'he strung along me'. Y el pasado es 'strung', no 'stringed'.",
       "source_level": "B2"
     }
   ]

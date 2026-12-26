@@ -549,15 +549,27 @@
       "variants": [
         "put off",
         "puts off",
-        "put off",
-        "putting off"
+        "putting off",
+        "put it off",
+        "put them off",
+        "put something off",
+        "put someone off",
+        "puts it off",
+        "putting it off",
+        "put me off",
+        "put you off",
+        "be put off by",
+        "was put off by",
+        "off-putting"
       ],
       "examples": [
         "Stop putting off your homework and do it now.",
         "The meeting was put off until next week.",
-        "She keeps putting off making a decision."
+        "She keeps putting off making a decision.",
+        "The smell of the food put me off.",
+        "Don't let one bad review put you off."
       ],
-      "definition": "To delay or postpone something; or to cause someone to feel discouraged.",
+      "definition": "To delay or postpone something; or to make someone dislike something or not want to do it.",
       "category": {
         "primary": "planning",
         "secondary": [
@@ -570,7 +582,10 @@
       "frequency": 5,
       "token_key": "put_off",
       "origin": "Old English 'putian' + 'off'. To postpone or deter from action.",
-      "definition_es": "Posponer o aplazar algo. Ejemplo: 'Deja de postergar tu tarea y hazla ahora.'"
+      "definition_es": "Posponer o aplazar algo; o quitarle a alguien las ganas, desanimar o producir rechazo. Ejemplo: 'Deja de postergar tu tarea y hazla ahora.'",
+      "grammar_note": "Separable: 'put off the meeting' or 'put the meeting off'. With a pronoun it goes in the middle: 'put it off', never 'put off it'. Followed by -ing: 'put off doing something'.",
+      "common_error": "'Put off' + verbo va con -ing: 'I put off calling him', no 'put off to call'. Y con pronombre: 'put it off', no 'put off it'.",
+      "usage_note": "'Off-putting' (adjective) = unpleasant, that makes you not want something: 'an off-putting smell'."
     },
     {
       "base": "put up with",

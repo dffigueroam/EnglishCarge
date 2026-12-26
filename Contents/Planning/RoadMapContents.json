@@ -2035,6 +2035,9 @@
       "phrasal_focus": true,
       "vocab_count": 36,
       "phrasal_count": 20,
+      "key_vocabulary": [
+        "put off"
+      ],
       "source": {
         "type": "movie",
         "title": "Cast Away",
@@ -2852,6 +2855,9 @@
       "phrasal_focus": true,
       "vocab_count": 42,
       "phrasal_count": 23,
+      "key_vocabulary": [
+        "string along"
+      ],
       "source": {
         "type": "movie",
         "title": "Ferris Bueller's Day Off",

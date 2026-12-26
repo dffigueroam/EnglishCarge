@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-B2",
-    "total_entries": 64,
+    "total_entries": 65,
     "structure": "Professional scalable architecture",
     "optimized_for": [
       "Web tokenization",
@@ -1891,6 +1891,46 @@
       "frequency": 3,
       "token_key": "luck_out",
       "variety": "US"
+    },
+    {
+      "base": "string along",
+      "variants": [
+        "string along",
+        "strings along",
+        "strung along",
+        "stringing along",
+        "string someone along",
+        "string me along",
+        "string her along",
+        "string him along",
+        "string them along",
+        "string you along",
+        "strung me along",
+        "stringing me along"
+      ],
+      "definition": "(informal) To make someone believe for a long time that you will do something, or that you love them, when you have no real intention. Also: to go somewhere with someone (string along with).",
+      "definition_es": "(informal) Dar falsas esperanzas, tener a alguien engañado o 'enredado' durante un tiempo; también acompañar a alguien (string along with). Ej: 'Me tuvo enredada durante meses con promesas.'",
+      "examples": [
+        "He strung me along for months, saying he'd call.",
+        "Stop stringing her along and tell her the truth.",
+        "Can I string along with you to the store?"
+      ],
+      "category": {
+        "primary": "social",
+        "secondary": [
+          "relationships",
+          "deception"
+        ]
+      },
+      "level": "B2",
+      "separable": true,
+      "transitivity": "transitive",
+      "frequency": 3,
+      "token_key": "string_along",
+      "origin": "From the image of leading someone on a string, like a puppet or an animal on a lead. 19th century.",
+      "register": "informal",
+      "grammar_note": "Separable and usually split: 'string someone along' (string me along, string her along). Often with 'for' + time: 'He strung me along for two years.'",
+      "common_error": "Casi siempre va con la persona en medio: 'he strung me along', no 'he strung along me'. Y el pasado es 'strung', no 'stringed'."
     }
   ]
 }
