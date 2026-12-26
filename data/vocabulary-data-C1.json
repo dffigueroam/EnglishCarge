@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-C1",
-    "total_words": 150,
+    "total_words": 151,
     "language": "English",
     "definitions": [
       "English",
@@ -4328,6 +4328,48 @@
         "La empresa se convirtió en un gigante imparable del comercio."
       ],
       "variety": "US"
+    },
+    {
+      "id": "v_c1_crappy",
+      "word": "crappy",
+      "pos": "adjective",
+      "register": "informal",
+      "level": "C1",
+      "variety": "US",
+      "origin": "From 'crap' (rubbish, nonsense), originally Middle English 'crappe' (chaff, leftovers). '-y' adjective from the 1840s.",
+      "meanings": [
+        {
+          "context": "colloquial",
+          "definition_en": "(Very informal, slightly vulgar) Of very bad quality. Example: 'This crappy phone charger stopped working after a week.'",
+          "definition_es": "(Muy informal, algo vulgar) Malísimo, de pésima calidad, chimbo. Ejemplo: 'Este cargador tan malo dejó de funcionar a la semana.'"
+        },
+        {
+          "context": "colloquial",
+          "definition_en": "(Very informal) Unpleasant or unfair; also feeling bad. Example: 'I had a crappy day at work.'",
+          "definition_es": "(Muy informal) Desagradable o injusto; también sentirse mal. Ejemplo: 'Tuve un día horrible en el trabajo.'"
+        }
+      ],
+      "frequency": 3,
+      "categories": [
+        "register",
+        "colloquial"
+      ],
+      "collocations": [
+        "a crappy job",
+        "a crappy day",
+        "feel crappy",
+        "crappy weather"
+      ],
+      "examples": [
+        "Sorry for the crappy audio, my mic is broken.",
+        "He felt crappy after eating all that junk food."
+      ],
+      "examples_es": [
+        "Perdón por el audio tan malo, mi micrófono está dañado.",
+        "Se sintió fatal después de comer toda esa comida chatarra."
+      ],
+      "usage_note": "Use it only with friends. In formal or work contexts say 'poor', 'low-quality' or 'terrible'. Milder than swear words, but still rude to some people.",
+      "common_error": "No usarlo en correos de trabajo ni con clientes; en registro formal: 'poor quality'."
     }
   ]
 }
