@@ -1280,7 +1280,8 @@
       "vocab_count": 39,
       "phrasal_count": 6,
       "key_vocabulary": [
-        "hurt"
+        "hurt",
+        "blister"
       ],
       "source": {
         "type": "movie",
@@ -1802,7 +1803,8 @@
         "seedling",
         "trowel",
         "stake",
-        "pomegranate"
+        "pomegranate",
+        "ivy"
       ],
       "source": {
         "type": "book",
@@ -3119,7 +3121,8 @@
       "vocab_count": 55,
       "phrasal_count": 9,
       "key_vocabulary": [
-        "fling"
+        "fling",
+        "naked"
       ],
       "source": {
         "type": "book",

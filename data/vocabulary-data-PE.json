@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "PE",
-    "total_words": 812,
+    "total_words": 815,
     "from_comparisons": 377,
     "generated_by": "scripts/build-complement-data.js",
     "description": "Complemento Palabras exactas: palabras de data/palabras-exactas.json más vocabulario de A2 a B2. No editar a mano; se regenera."
@@ -7698,6 +7698,52 @@
       "source_level": "A2"
     },
     {
+      "word": "blister",
+      "pos": "Noun",
+      "level": "PE",
+      "origin": "Middle English 'blister', probably from Old French 'blestre' (swelling).",
+      "meanings": [
+        {
+          "context": "body",
+          "definition_en": "A small bubble on the skin, full of liquid, caused by rubbing or burning. Example: 'My new shoes gave me a blister.'",
+          "definition_es": "Ampolla en la piel, por roce o quemadura. Ejemplo: 'Los zapatos nuevos me sacaron una ampolla.'"
+        },
+        {
+          "context": "verb",
+          "definition_en": "(verb) To get blisters, or to make blisters appear. Example: 'My hands blistered after the work.'",
+          "definition_es": "(verbo) Ampollarse o sacar ampollas. Ejemplo: 'Se me ampollaron las manos después del trabajo.'"
+        },
+        {
+          "context": "packaging",
+          "definition_en": "(blister pack) A plastic and foil package for pills or small products. Example: 'Take one pill from the blister pack.'",
+          "definition_es": "(blister pack) Empaque de plástico y aluminio para pastillas. Ejemplo: 'Saca una pastilla del blíster.'"
+        }
+      ],
+      "examples": [
+        "Don't pop the blister; cover it with a bandage.",
+        "I walked so much that I got blisters on my feet."
+      ],
+      "examples_es": [
+        "No revientes la ampolla; cúbrela con una curita.",
+        "Caminé tanto que me salieron ampollas en los pies."
+      ],
+      "collocations": [
+        "get a blister",
+        "pop a blister",
+        "blister pack",
+        "blistering heat"
+      ],
+      "variants": [
+        "blister",
+        "blisters",
+        "blistered",
+        "blistering"
+      ],
+      "usage_note": "'Blistering' (adjective) also means extremely hot or very fast/strong: 'blistering heat', 'a blistering pace'.",
+      "common_error": "En Colombia el empaque se dice 'blíster', igual que en inglés; pero en inglés 'blister' sola es primero la ampolla de la piel.",
+      "source_level": "A2"
+    },
+    {
       "word": "announce",
       "pos": "Verb",
       "level": "PE",
@@ -9888,6 +9934,51 @@
         "pomegranates"
       ],
       "common_error": "No confundir con 'grenade' (granada de guerra): la fruta es 'pomegranate'.",
+      "source_level": "B1"
+    },
+    {
+      "word": "ivy",
+      "pos": "Noun",
+      "level": "PE",
+      "origin": "Old English 'ifig'.",
+      "meanings": [
+        {
+          "context": "nature",
+          "definition_en": "A climbing plant with dark green leaves that grows up walls and trees. Example: 'Ivy covered the old house.'",
+          "definition_es": "Hiedra, planta trepadora de hojas verdes que sube por muros y árboles. Ejemplo: 'La hiedra cubría la casa vieja.'"
+        },
+        {
+          "context": "US",
+          "definition_en": "(poison ivy) A plant common in the US that causes an itchy rash if you touch it. Example: 'Don't touch that plant, it's poison ivy.'",
+          "definition_es": "(poison ivy) Hiedra venenosa, planta común en EE. UU. que produce rasquiña y ronchas. Ejemplo: 'No toques esa planta, es hiedra venenosa.'"
+        },
+        {
+          "context": "education",
+          "definition_en": "(Ivy League) A group of eight old and famous universities in the northeast of the US, like Harvard and Yale. Example: 'She wants to study at an Ivy League school.'",
+          "definition_es": "(Ivy League) Grupo de ocho universidades antiguas y prestigiosas del noreste de EE. UU., como Harvard y Yale. Ejemplo: 'Ella quiere estudiar en una universidad de la Ivy League.'"
+        }
+      ],
+      "examples": [
+        "The walls of the university are covered in ivy.",
+        "I got poison ivy on my arm while hiking."
+      ],
+      "examples_es": [
+        "Las paredes de la universidad están cubiertas de hiedra.",
+        "Me dio hiedra venenosa en el brazo mientras caminaba por el monte."
+      ],
+      "collocations": [
+        "covered in ivy",
+        "poison ivy",
+        "Ivy League",
+        "climbing ivy"
+      ],
+      "variants": [
+        "ivy",
+        "ivies"
+      ],
+      "variety": "US",
+      "usage_note": "The name 'Ivy League' comes from the ivy that grows on the old buildings of these universities.",
+      "common_error": "'Poison ivy' no es veneno para comer: es una planta que irrita la piel al tocarla.",
       "source_level": "B1"
     },
     {
@@ -12351,6 +12442,51 @@
         "nurturing"
       ],
       "common_error": "Sí se traduce como 'nutrir' en sentido figurado (nutrir una relación, el talento) y viene del mismo latín 'nutrire'. Pero para alimentar en sentido físico (comida, nutrientes) se usa 'nourish' o 'feed': 'Good food nourishes the body', no 'nurtures'.",
+      "source_level": "B2"
+    },
+    {
+      "word": "naked",
+      "pos": "Adjective",
+      "level": "PE",
+      "origin": "Old English 'nacod' (unclothed).",
+      "meanings": [
+        {
+          "context": "body",
+          "definition_en": "Not wearing any clothes. Example: 'The baby was naked in the bath.'",
+          "definition_es": "Desnudo, sin ropa. Ejemplo: 'El bebé estaba desnudo en la bañera.'"
+        },
+        {
+          "context": "vision",
+          "definition_en": "(the naked eye) Without a telescope, microscope or glasses. Example: 'You can see Venus with the naked eye.'",
+          "definition_es": "(the naked eye) A simple vista, sin telescopio ni lentes. Ejemplo: 'Se puede ver Venus a simple vista.'"
+        },
+        {
+          "context": "figurative",
+          "definition_en": "Not hidden; shown clearly and without any decoration. Example: 'That was naked ambition.'",
+          "definition_es": "Sin disimulo, al descubierto, sin adornos. Ejemplo: 'Eso fue pura ambición, sin disimulo.'"
+        }
+      ],
+      "examples": [
+        "He felt naked without his phone.",
+        "The naked truth is that we lost money."
+      ],
+      "examples_es": [
+        "Se sentía desnudo sin su celular.",
+        "La verdad, sin adornos, es que perdimos plata."
+      ],
+      "collocations": [
+        "the naked eye",
+        "stark naked",
+        "half-naked",
+        "naked truth",
+        "naked flame"
+      ],
+      "variants": [
+        "naked",
+        "nakedness"
+      ],
+      "usage_note": "'Naked' = no clothes at all (neutral, everyday). 'Nude' = mostly in art or photography (a nude painting) and the color 'nude'. 'Bare' = a part of the body or an object without cover: bare feet, bare walls, bare hands.",
+      "common_error": "Se dice 'bare feet' (descalzo) y 'bare hands' (a mano limpia), no 'naked feet' ni 'naked hands'. Y se pronuncia /ˈneɪkɪd/: dos sílabas, NAY-kid.",
       "source_level": "B2"
     }
   ]
