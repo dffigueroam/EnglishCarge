@@ -4804,7 +4804,7 @@
         {
           "context": "development",
           "definition_en": "To help a relationship, idea or talent develop over time. Example: 'Good managers nurture talent.'",
-          "definition_es": "Fomentar o cultivar una relación, una idea o un talento con el tiempo. Ejemplo: 'Los buenos jefes cultivan el talento.'"
+          "definition_es": "Fomentar, cultivar o nutrir (en sentido figurado) una relación, una idea o un talento con el tiempo. Ejemplo: 'Los buenos jefes cultivan el talento.'"
         },
         {
           "context": "noun",
@@ -4832,7 +4832,7 @@
         "nurtured",
         "nurturing"
       ],
-      "common_error": "No es 'nutrir' en el sentido de alimentar (eso es 'nourish'): 'nurture' es cuidar para que algo crezca.",
+      "common_error": "Sí se traduce como 'nutrir' en sentido figurado (nutrir una relación, el talento) y viene del mismo latín 'nutrire'. Pero para alimentar en sentido físico (comida, nutrientes) se usa 'nourish' o 'feed': 'Good food nourishes the body', no 'nurtures'.",
       "source_level": "B2"
     },
     {
