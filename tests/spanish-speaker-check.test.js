@@ -41,6 +41,20 @@ const pos = [
   ['I assist to English classes.', 'assist', 'attend English classes'],
   ["I'm boring at home.", 'bored'],
   ['She is very sensible.', 'sensible'],
+  ['I payed the bill.', 'irregular-ed', 'I paid the bill'],
+  ['She leaved early.', 'irregular-ed', 'She left early'],
+  ['We keeped the change.', 'irregular-ed', 'kept'],
+  ['He brough his laptop.', 'irregular-ed', 'brought'],
+  ['They buyed a car.', 'irregular-ed', 'bought'],
+  ['I have came here before.', 'have-past', 'have come'],
+  ['She has drank too much coffee.', 'have-past', 'has drunk'],
+  ['I have knew her for years.', 'have-past', 'have known'],
+  ["She's never wore that dress.", 'have-past'],
+  ['We had already ate.', 'have-past', 'had already eaten'],
+  ['I though that it was easy.', 'though-thought', 'I thought that'],
+  ['She though about it.', 'though-thought', 'thought about'],
+  ['I heart a noise.', 'heart-heard', 'I heard a noise'],
+  ['I loss my keys.', 'loss-lost', 'I lost my keys'],
 ];
 const neg = [
   'I liked it, though.',
@@ -62,6 +76,10 @@ const neg = [
   'What is your name?', 'My name is Ana and I am from Colombia.', 'How do you spell that word?', 'Paddington arrives at a small hotel.',
   'The clerk asks for his name.', 'He spells it slowly.', 'She lives in London and works every day.', 'It is raining.',
   'They have three children.', 'We have twenty minutes.', 'He made me laugh.', 'I saw her dance.',
+  'I paid the bill.', 'She left early.', 'I have come here before.', 'She has drunk too much.', 'I have known her for years.',
+  'I thought that it was easy.', 'I liked it, though it was long.', 'Even though it rained, we went out.', 'I heard a noise.',
+  'My heart is beating fast.', 'The loss was big.', 'I lost my keys.', 'He is broke.', "He's broke.", "She's gone.", 'I went home.', 'She came yesterday.',
+  'They had a car.', 'I have a heart of gold.', 'We have a loss this year.',
 ];
 let fail = 0;
 for (const [t, id, fix] of pos) {
