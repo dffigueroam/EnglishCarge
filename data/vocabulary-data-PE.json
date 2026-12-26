@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "PE",
-    "total_words": 806,
+    "total_words": 812,
     "from_comparisons": 377,
     "generated_by": "scripts/build-complement-data.js",
     "description": "Complemento Palabras exactas: palabras de data/palabras-exactas.json más vocabulario de A2 a B2. No editar a mano; se regenera."
@@ -7616,6 +7616,88 @@
       "source_level": "A2"
     },
     {
+      "word": "hurt",
+      "pos": "Verb",
+      "level": "PE",
+      "origin": "Old French 'hurter' (to strike, to knock).",
+      "meanings": [
+        {
+          "context": "body",
+          "definition_en": "To feel pain, or to cause pain or injury. Example: 'My back hurts.'",
+          "definition_es": "Doler, o hacer daño o lastimar. Ejemplo: 'Me duele la espalda.'"
+        },
+        {
+          "context": "feelings",
+          "definition_en": "To make someone feel sad or upset. Example: 'His words hurt her.'",
+          "definition_es": "Herir los sentimientos de alguien. Ejemplo: 'Sus palabras la hirieron.'"
+        }
+      ],
+      "examples": [
+        "I hurt my knee playing soccer.",
+        "It hurts when I walk."
+      ],
+      "examples_es": [
+        "Me lastimé la rodilla jugando fútbol.",
+        "Me duele cuando camino."
+      ],
+      "collocations": [
+        "hurt yourself",
+        "get hurt",
+        "hurt someone's feelings",
+        "it hurts"
+      ],
+      "variants": [
+        "hurt",
+        "hurts",
+        "hurting"
+      ],
+      "usage_note": "Irregular: hurt – hurt – hurt. 'My head hurts' (no 'is hurting me' needed).",
+      "common_error": "Para 'me duele' se dice 'my head hurts', no 'me hurts the head'.",
+      "source_level": "A2"
+    },
+    {
+      "word": "steal",
+      "pos": "Verb",
+      "level": "PE",
+      "origin": "Old English 'stelan' (to steal).",
+      "meanings": [
+        {
+          "context": "crime",
+          "definition_en": "To take something that belongs to someone else without permission. Example: 'Someone stole my phone.'",
+          "definition_es": "Robar, tomar algo ajeno sin permiso. Ejemplo: 'Alguien me robó el celular.'"
+        },
+        {
+          "context": "figurative",
+          "definition_en": "To take attention or a moment for yourself. Example: 'The puppy stole the show.'",
+          "definition_es": "Llevarse la atención o un momento. Ejemplo: 'El perrito se robó el show.'"
+        }
+      ],
+      "examples": [
+        "My bike was stolen last night.",
+        "He stole a quick look at the answers."
+      ],
+      "examples_es": [
+        "Anoche me robaron la bicicleta.",
+        "Le echó un vistazo rápido a las respuestas."
+      ],
+      "collocations": [
+        "steal money",
+        "get stolen",
+        "steal the show",
+        "steal a glance"
+      ],
+      "variants": [
+        "steal",
+        "steals",
+        "stole",
+        "stolen",
+        "stealing"
+      ],
+      "usage_note": "Irregular: steal – stole – stolen.",
+      "common_error": "'Steal' es la cosa robada (steal a phone); a la persona se le dice 'rob': 'They robbed me', no 'they stole me'.",
+      "source_level": "A2"
+    },
+    {
       "word": "announce",
       "pos": "Verb",
       "level": "PE",
@@ -9671,6 +9753,141 @@
       ],
       "usage_note": "'Bonding' as a noun is common in American English: 'team bonding', 'a bonding experience'.",
       "common_error": "No se dice 'I bonded to her'; se dice 'I bonded WITH her'.",
+      "source_level": "B1"
+    },
+    {
+      "word": "seedling",
+      "pos": "Noun",
+      "level": "PE",
+      "origin": "'Seed' + '-ling' (small or young one).",
+      "meanings": [
+        {
+          "context": "garden",
+          "definition_en": "A very young plant that has grown from a seed. Example: 'Water the seedlings every morning.'",
+          "definition_es": "Plántula, planta muy joven que acaba de nacer de una semilla. Ejemplo: 'Riega las plántulas cada mañana.'"
+        }
+      ],
+      "examples": [
+        "The tomato seedlings are ready to plant outside.",
+        "She protected the seedlings from the cold."
+      ],
+      "examples_es": [
+        "Las plántulas de tomate están listas para sembrarse afuera.",
+        "Ella protegió las plántulas del frío."
+      ],
+      "collocations": [
+        "tomato seedlings",
+        "plant seedlings",
+        "young seedlings"
+      ],
+      "variants": [
+        "seedling",
+        "seedlings"
+      ],
+      "source_level": "B1"
+    },
+    {
+      "word": "trowel",
+      "pos": "Noun",
+      "level": "PE",
+      "origin": "Old French 'truelle', from Latin 'trulla' (small ladle).",
+      "meanings": [
+        {
+          "context": "garden",
+          "definition_en": "A small garden tool with a curved blade, used for digging small holes. Example: 'She dug a hole with her trowel.'",
+          "definition_es": "Palita de jardinería. Ejemplo: 'Hizo un hueco con la palita.'"
+        },
+        {
+          "context": "building",
+          "definition_en": "A flat tool used to spread cement or plaster. Example: 'The builder smoothed the cement with a trowel.'",
+          "definition_es": "Llana o palustre de albañil. Ejemplo: 'El albañil alisó el cemento con la llana.'"
+        }
+      ],
+      "examples": [
+        "I need a trowel to plant these flowers.",
+        "Leave the trowel in the shed."
+      ],
+      "examples_es": [
+        "Necesito una palita para sembrar estas flores.",
+        "Deja la palita en el cobertizo."
+      ],
+      "collocations": [
+        "garden trowel",
+        "dig with a trowel"
+      ],
+      "variants": [
+        "trowel",
+        "trowels"
+      ],
+      "source_level": "B1"
+    },
+    {
+      "word": "stake",
+      "pos": "Noun",
+      "level": "PE",
+      "origin": "Old English 'staca' (pointed stick).",
+      "meanings": [
+        {
+          "context": "garden",
+          "definition_en": "A pointed stick put into the ground to support a plant or mark a place. Example: 'Tie the tomato plant to a stake.'",
+          "definition_es": "Estaca para sostener una planta o marcar un lugar. Ejemplo: 'Amarra la mata de tomate a una estaca.'"
+        },
+        {
+          "context": "risk",
+          "definition_en": "(stakes) What you can win or lose; 'at stake' = at risk. Example: 'Your job is at stake.'",
+          "definition_es": "(stakes) Lo que está en juego; 'at stake' = en juego, en riesgo. Ejemplo: 'Tu trabajo está en juego.'"
+        }
+      ],
+      "examples": [
+        "We put wooden stakes along the path.",
+        "The stakes are high in this election."
+      ],
+      "examples_es": [
+        "Pusimos estacas de madera a lo largo del camino.",
+        "Hay mucho en juego en estas elecciones."
+      ],
+      "collocations": [
+        "wooden stake",
+        "at stake",
+        "high stakes"
+      ],
+      "variants": [
+        "stake",
+        "stakes",
+        "staked"
+      ],
+      "source_level": "B1"
+    },
+    {
+      "word": "pomegranate",
+      "pos": "Noun",
+      "level": "PE",
+      "origin": "Old French 'pome grenate' (apple with many seeds), from Latin 'pomum' + 'granatum'.",
+      "meanings": [
+        {
+          "context": "food",
+          "definition_en": "A round red fruit with many small juicy seeds inside. Example: 'She opened a pomegranate for breakfast.'",
+          "definition_es": "Granada, la fruta roja con muchas semillas jugosas. Ejemplo: 'Abrió una granada para el desayuno.'"
+        }
+      ],
+      "examples": [
+        "Pomegranate juice is sweet and a little sour.",
+        "There is a pomegranate tree in the garden."
+      ],
+      "examples_es": [
+        "El jugo de granada es dulce y un poco ácido.",
+        "Hay un árbol de granada en el jardín."
+      ],
+      "collocations": [
+        "pomegranate seeds",
+        "pomegranate juice",
+        "pomegranate tree"
+      ],
+      "variants": [
+        "pomegranate",
+        "pomegranates"
+      ],
+      "common_error": "No confundir con 'grenade' (granada de guerra): la fruta es 'pomegranate'.",
       "source_level": "B1"
     },
     {

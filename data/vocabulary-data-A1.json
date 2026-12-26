@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "A1",
-    "total_words": 872,
+    "total_words": 874,
     "language": "English",
     "definitions": [
       "English",
@@ -13038,6 +13038,86 @@
       ],
       "usage_note": "Without 'the': 'travel into space' (not 'into the space'). 'Out of space' usually means 'no room left', not 'from outer space'.",
       "common_error": "No se dice 'the space' para el espacio exterior: 'They went to space', no 'to the space'."
+    },
+    {
+      "word": "cost",
+      "pos": "Verb",
+      "level": "A1",
+      "origin": "Old French 'coster', from Latin 'constare' (to stand firm, to cost).",
+      "meanings": [
+        {
+          "context": "money",
+          "definition_en": "To have a price. Example: 'How much does this shirt cost?'",
+          "definition_es": "Costar, tener un precio. Ejemplo: '¿Cuánto cuesta esta camisa?'"
+        },
+        {
+          "context": "noun",
+          "definition_en": "(noun) The amount of money needed for something. Example: 'The cost of living is high.'",
+          "definition_es": "(sustantivo) El costo o precio de algo. Ejemplo: 'El costo de vida es alto.'"
+        }
+      ],
+      "examples": [
+        "The tickets cost twenty dollars.",
+        "It cost me a lot of money to fix my car."
+      ],
+      "examples_es": [
+        "Las entradas cuestan veinte dólares.",
+        "Me costó mucha plata arreglar el carro."
+      ],
+      "collocations": [
+        "cost a lot",
+        "cost money",
+        "the cost of living",
+        "at all costs"
+      ],
+      "variants": [
+        "cost",
+        "costs",
+        "costing"
+      ],
+      "usage_note": "Irregular: cost – cost – cost.",
+      "common_error": "No es 'costed': el pasado es 'cost'."
+    },
+    {
+      "word": "wear",
+      "pos": "Verb",
+      "level": "A1",
+      "origin": "Old English 'werian' (to clothe, to put on).",
+      "meanings": [
+        {
+          "context": "clothes",
+          "definition_en": "To have clothes, shoes, glasses or jewelry on your body. Example: 'She wears glasses.'",
+          "definition_es": "Llevar puesto, usar ropa, zapatos, gafas o joyas. Ejemplo: 'Ella usa gafas.'"
+        },
+        {
+          "context": "damage",
+          "definition_en": "(wear out) To become old or damaged from use. Example: 'My shoes are worn out.'",
+          "definition_es": "(wear out) Desgastarse por el uso. Ejemplo: 'Mis zapatos están gastados.'"
+        }
+      ],
+      "examples": [
+        "I wear a uniform to work.",
+        "What are you wearing to the party?"
+      ],
+      "examples_es": [
+        "Uso uniforme para ir al trabajo.",
+        "¿Qué te vas a poner para la fiesta?"
+      ],
+      "collocations": [
+        "wear a jacket",
+        "wear glasses",
+        "wear makeup",
+        "wear out"
+      ],
+      "variants": [
+        "wear",
+        "wears",
+        "wore",
+        "worn",
+        "wearing"
+      ],
+      "usage_note": "Irregular: wear – wore – worn. 'Wear' = tener puesto; 'put on' = ponérselo (la acción).",
+      "common_error": "Para 'usar' una herramienta o el celular se dice 'use', no 'wear': 'wear' es solo para lo que llevas puesto."
     }
   ]
 }
