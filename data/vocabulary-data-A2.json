@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "A2",
-    "total_words": 168,
+    "total_words": 170,
     "language": "English",
     "definitions": [
       "English",
@@ -2288,6 +2288,86 @@
         "explore outer space"
       ],
       "common_error": "'From outer space' = del espacio exterior. 'Out of space' = sin espacio (por ejemplo, el celular)."
+    },
+    {
+      "word": "hurt",
+      "pos": "Verb",
+      "level": "A2",
+      "origin": "Old French 'hurter' (to strike, to knock).",
+      "meanings": [
+        {
+          "context": "body",
+          "definition_en": "To feel pain, or to cause pain or injury. Example: 'My back hurts.'",
+          "definition_es": "Doler, o hacer daño o lastimar. Ejemplo: 'Me duele la espalda.'"
+        },
+        {
+          "context": "feelings",
+          "definition_en": "To make someone feel sad or upset. Example: 'His words hurt her.'",
+          "definition_es": "Herir los sentimientos de alguien. Ejemplo: 'Sus palabras la hirieron.'"
+        }
+      ],
+      "examples": [
+        "I hurt my knee playing soccer.",
+        "It hurts when I walk."
+      ],
+      "examples_es": [
+        "Me lastimé la rodilla jugando fútbol.",
+        "Me duele cuando camino."
+      ],
+      "collocations": [
+        "hurt yourself",
+        "get hurt",
+        "hurt someone's feelings",
+        "it hurts"
+      ],
+      "variants": [
+        "hurt",
+        "hurts",
+        "hurting"
+      ],
+      "usage_note": "Irregular: hurt – hurt – hurt. 'My head hurts' (no 'is hurting me' needed).",
+      "common_error": "Para 'me duele' se dice 'my head hurts', no 'me hurts the head'."
+    },
+    {
+      "word": "steal",
+      "pos": "Verb",
+      "level": "A2",
+      "origin": "Old English 'stelan' (to steal).",
+      "meanings": [
+        {
+          "context": "crime",
+          "definition_en": "To take something that belongs to someone else without permission. Example: 'Someone stole my phone.'",
+          "definition_es": "Robar, tomar algo ajeno sin permiso. Ejemplo: 'Alguien me robó el celular.'"
+        },
+        {
+          "context": "figurative",
+          "definition_en": "To take attention or a moment for yourself. Example: 'The puppy stole the show.'",
+          "definition_es": "Llevarse la atención o un momento. Ejemplo: 'El perrito se robó el show.'"
+        }
+      ],
+      "examples": [
+        "My bike was stolen last night.",
+        "He stole a quick look at the answers."
+      ],
+      "examples_es": [
+        "Anoche me robaron la bicicleta.",
+        "Le echó un vistazo rápido a las respuestas."
+      ],
+      "collocations": [
+        "steal money",
+        "get stolen",
+        "steal the show",
+        "steal a glance"
+      ],
+      "variants": [
+        "steal",
+        "steals",
+        "stole",
+        "stolen",
+        "stealing"
+      ],
+      "usage_note": "Irregular: steal – stole – stolen.",
+      "common_error": "'Steal' es la cosa robada (steal a phone); a la persona se le dice 'rob': 'They robbed me', no 'they stole me'."
     }
   ]
 }

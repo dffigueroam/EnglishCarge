@@ -2,7 +2,7 @@
   "metadata": {
     "version": "2.0-Expanded-Official",
     "description": "Verbos regulares e irregulares para autocompletar item 7 por nivel",
-    "total_entries": 80
+    "total_entries": 91
   },
   "verbs": [
     {
@@ -1130,6 +1130,165 @@
       "participle": "watched",
       "type": "regular",
       "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "become",
+      "past": "became",
+      "participle": "become",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "catch",
+      "past": "caught",
+      "participle": "caught",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "cost",
+      "past": "cost",
+      "participle": "cost",
+      "type": "irregular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "cut",
+      "past": "cut",
+      "participle": "cut",
+      "type": "irregular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "hit",
+      "past": "hit",
+      "participle": "hit",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "hold",
+      "past": "held",
+      "participle": "held",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "hurt",
+      "past": "hurt",
+      "participle": "hurt",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "learn",
+      "past": "learned/learnt",
+      "participle": "learned/learnt",
+      "type": "irregular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "let",
+      "past": "let",
+      "participle": "let",
+      "type": "irregular",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "steal",
+      "past": "stole",
+      "participle": "stolen",
+      "type": "irregular",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "present": "wear",
+      "past": "wore",
+      "participle": "worn",
+      "type": "irregular",
+      "levels": [
+        "A1",
         "A2",
         "B1",
         "B2",

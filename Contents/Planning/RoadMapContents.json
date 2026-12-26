@@ -887,6 +887,9 @@
       "phrasal_focus": false,
       "vocab_count": 21,
       "phrasal_count": 4,
+      "key_vocabulary": [
+        "steal"
+      ],
       "source": {
         "type": "book",
         "title": "Harry Potter and the Philosopher's Stone",
@@ -1096,6 +1099,9 @@
       "phrasal_focus": false,
       "vocab_count": 39,
       "phrasal_count": 6,
+      "key_vocabulary": [
+        "cost"
+      ],
       "source": {
         "type": "movie",
         "title": "Confessions of a Shopaholic",
@@ -1115,6 +1121,9 @@
       "phrasal_focus": false,
       "vocab_count": 39,
       "phrasal_count": 6,
+      "key_vocabulary": [
+        "wear"
+      ],
       "source": {
         "type": "movie",
         "title": "The Devil Wears Prada",
@@ -1270,6 +1279,9 @@
       "phrasal_focus": false,
       "vocab_count": 39,
       "phrasal_count": 6,
+      "key_vocabulary": [
+        "hurt"
+      ],
       "source": {
         "type": "movie",
         "title": "Patch Adams",
@@ -1786,6 +1798,12 @@
       "phrasal_focus": false,
       "vocab_count": 47,
       "phrasal_count": 8,
+      "key_vocabulary": [
+        "seedling",
+        "trowel",
+        "stake",
+        "pomegranate"
+      ],
       "source": {
         "type": "book",
         "title": "Silent Spring",
@@ -3382,6 +3400,9 @@
       "phrasal_focus": false,
       "vocab_count": 45,
       "phrasal_count": 18,
+      "key_vocabulary": [
+        "at any rate"
+      ],
       "source": {
         "type": "book",
         "title": "A Room of One's Own",
@@ -3423,6 +3444,11 @@
       "phrasal_focus": false,
       "vocab_count": 59,
       "phrasal_count": 11,
+      "key_vocabulary": [
+        "cutting edge",
+        "dull",
+        "discontent"
+      ],
       "source": {
         "type": "book",
         "title": "The Old Man and the Sea",
@@ -3565,6 +3591,16 @@
       "phrasal_focus": false,
       "vocab_count": 45,
       "phrasal_count": 11,
+      "key_vocabulary": [
+        "lopsided",
+        "careen",
+        "idle",
+        "stray",
+        "doubtless",
+        "heart turns over",
+        "sink back on your heels",
+        "left to itself"
+      ],
       "source": {
         "type": "book",
         "title": "Frankenstein",

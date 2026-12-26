@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "B1",
-    "total_words": 146,
+    "total_words": 150,
     "language": "English",
     "definitions": [
       "English",
@@ -2143,6 +2143,137 @@
       ],
       "usage_note": "'Bonding' as a noun is common in American English: 'team bonding', 'a bonding experience'.",
       "common_error": "No se dice 'I bonded to her'; se dice 'I bonded WITH her'."
+    },
+    {
+      "word": "seedling",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "'Seed' + '-ling' (small or young one).",
+      "meanings": [
+        {
+          "context": "garden",
+          "definition_en": "A very young plant that has grown from a seed. Example: 'Water the seedlings every morning.'",
+          "definition_es": "Plántula, planta muy joven que acaba de nacer de una semilla. Ejemplo: 'Riega las plántulas cada mañana.'"
+        }
+      ],
+      "examples": [
+        "The tomato seedlings are ready to plant outside.",
+        "She protected the seedlings from the cold."
+      ],
+      "examples_es": [
+        "Las plántulas de tomate están listas para sembrarse afuera.",
+        "Ella protegió las plántulas del frío."
+      ],
+      "collocations": [
+        "tomato seedlings",
+        "plant seedlings",
+        "young seedlings"
+      ],
+      "variants": [
+        "seedling",
+        "seedlings"
+      ]
+    },
+    {
+      "word": "trowel",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "Old French 'truelle', from Latin 'trulla' (small ladle).",
+      "meanings": [
+        {
+          "context": "garden",
+          "definition_en": "A small garden tool with a curved blade, used for digging small holes. Example: 'She dug a hole with her trowel.'",
+          "definition_es": "Palita de jardinería. Ejemplo: 'Hizo un hueco con la palita.'"
+        },
+        {
+          "context": "building",
+          "definition_en": "A flat tool used to spread cement or plaster. Example: 'The builder smoothed the cement with a trowel.'",
+          "definition_es": "Llana o palustre de albañil. Ejemplo: 'El albañil alisó el cemento con la llana.'"
+        }
+      ],
+      "examples": [
+        "I need a trowel to plant these flowers.",
+        "Leave the trowel in the shed."
+      ],
+      "examples_es": [
+        "Necesito una palita para sembrar estas flores.",
+        "Deja la palita en el cobertizo."
+      ],
+      "collocations": [
+        "garden trowel",
+        "dig with a trowel"
+      ],
+      "variants": [
+        "trowel",
+        "trowels"
+      ]
+    },
+    {
+      "word": "stake",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "Old English 'staca' (pointed stick).",
+      "meanings": [
+        {
+          "context": "garden",
+          "definition_en": "A pointed stick put into the ground to support a plant or mark a place. Example: 'Tie the tomato plant to a stake.'",
+          "definition_es": "Estaca para sostener una planta o marcar un lugar. Ejemplo: 'Amarra la mata de tomate a una estaca.'"
+        },
+        {
+          "context": "risk",
+          "definition_en": "(stakes) What you can win or lose; 'at stake' = at risk. Example: 'Your job is at stake.'",
+          "definition_es": "(stakes) Lo que está en juego; 'at stake' = en juego, en riesgo. Ejemplo: 'Tu trabajo está en juego.'"
+        }
+      ],
+      "examples": [
+        "We put wooden stakes along the path.",
+        "The stakes are high in this election."
+      ],
+      "examples_es": [
+        "Pusimos estacas de madera a lo largo del camino.",
+        "Hay mucho en juego en estas elecciones."
+      ],
+      "collocations": [
+        "wooden stake",
+        "at stake",
+        "high stakes"
+      ],
+      "variants": [
+        "stake",
+        "stakes",
+        "staked"
+      ]
+    },
+    {
+      "word": "pomegranate",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "Old French 'pome grenate' (apple with many seeds), from Latin 'pomum' + 'granatum'.",
+      "meanings": [
+        {
+          "context": "food",
+          "definition_en": "A round red fruit with many small juicy seeds inside. Example: 'She opened a pomegranate for breakfast.'",
+          "definition_es": "Granada, la fruta roja con muchas semillas jugosas. Ejemplo: 'Abrió una granada para el desayuno.'"
+        }
+      ],
+      "examples": [
+        "Pomegranate juice is sweet and a little sour.",
+        "There is a pomegranate tree in the garden."
+      ],
+      "examples_es": [
+        "El jugo de granada es dulce y un poco ácido.",
+        "Hay un árbol de granada en el jardín."
+      ],
+      "collocations": [
+        "pomegranate seeds",
+        "pomegranate juice",
+        "pomegranate tree"
+      ],
+      "variants": [
+        "pomegranate",
+        "pomegranates"
+      ],
+      "common_error": "No confundir con 'grenade' (granada de guerra): la fruta es 'pomegranate'."
     }
   ]
 }

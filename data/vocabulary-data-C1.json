@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-C1",
-    "total_words": 156,
+    "total_words": 168,
     "language": "English",
     "definitions": [
       "English",
@@ -4614,6 +4614,473 @@
       ],
       "usage_note": "Close to 'mitigate' and 'relieve'; 'alleviate' is mostly for pain, suffering or problems people feel.",
       "common_error": "Va directo con el problema: 'alleviate the pain', no 'alleviate from the pain'."
+    },
+    {
+      "id": "v_c1_lopsided",
+      "word": "lopsided",
+      "pos": "adjective",
+      "register": "literary",
+      "origin": "'Lop' (to hang loosely) + 'sided'. 18th century, from sailing.",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Uneven, with one side lower or bigger than the other. Example: 'He gave her a lopsided smile.'",
+          "definition_es": "Torcido, chueco, con un lado más bajo o grande que el otro. Ejemplo: 'Le dio una sonrisa torcida.'"
+        },
+        {
+          "context": "figurative",
+          "definition_en": "Unequal or unbalanced, as a result or a relationship. Example: 'It was a lopsided game: 10 to 0.'",
+          "definition_es": "Desigual o desequilibrado. Ejemplo: 'Fue un partido muy desigual: 10 a 0.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "description"
+      ],
+      "examples": [
+        "The old fence was lopsided after the storm.",
+        "A lopsided relationship rarely lasts."
+      ],
+      "examples_es": [
+        "La cerca vieja quedó torcida después de la tormenta.",
+        "Una relación desequilibrada rara vez dura."
+      ],
+      "collocations": [
+        "a lopsided smile",
+        "lopsided victory",
+        "slightly lopsided"
+      ],
+      "variants": [
+        "lopsided"
+      ]
+    },
+    {
+      "id": "v_c1_careen",
+      "word": "careen",
+      "pos": "verb",
+      "register": "literary",
+      "origin": "French 'carène' (keel of a ship): to tilt a ship on its side.",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "(US) To move fast and out of control, swaying from side to side. Example: 'The car careened down the hill.'",
+          "definition_es": "Avanzar a toda velocidad y sin control, tambaleándose. Ejemplo: 'El carro bajó la colina dando bandazos.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "movement"
+      ],
+      "examples": [
+        "The bike careened into the bushes.",
+        "Her thoughts careened from one worry to the next."
+      ],
+      "examples_es": [
+        "La bicicleta se fue sin control contra los arbustos.",
+        "Sus pensamientos saltaban sin control de una preocupación a otra."
+      ],
+      "collocations": [
+        "careen down",
+        "careen out of control",
+        "careen into"
+      ],
+      "variants": [
+        "careen",
+        "careens",
+        "careened",
+        "careening"
+      ],
+      "usage_note": "Common in American English; British English often uses 'career' with this meaning."
+    },
+    {
+      "id": "v_c1_idle",
+      "word": "idle",
+      "pos": "adjective",
+      "register": "literary",
+      "origin": "Old English 'idel' (empty, useless).",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Not working or not active; doing nothing. Example: 'Her hands were never idle.'",
+          "definition_es": "Ocioso, inactivo, sin hacer nada. Ejemplo: 'Sus manos nunca estaban quietas.'"
+        },
+        {
+          "context": "meaningless",
+          "definition_en": "Without real purpose or basis. Example: 'It was just idle talk.'",
+          "definition_es": "Sin fundamento o sin propósito. Ejemplo: 'Eran solo habladurías.'"
+        },
+        {
+          "context": "verb",
+          "definition_en": "(verb) To run slowly without moving, as an engine. Example: 'The car was idling outside.'",
+          "definition_es": "(verbo) Estar en marcha mínima, como un motor. Ejemplo: 'El carro estaba encendido afuera.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "literary"
+      ],
+      "examples": [
+        "The machines stood idle during the strike.",
+        "She made idle conversation while she waited."
+      ],
+      "examples_es": [
+        "Las máquinas quedaron paradas durante la huelga.",
+        "Ella hablaba de cualquier cosa mientras esperaba."
+      ],
+      "collocations": [
+        "idle hands",
+        "idle talk",
+        "stand idle",
+        "idle curiosity"
+      ],
+      "variants": [
+        "idle",
+        "idly",
+        "idling",
+        "idled"
+      ],
+      "common_error": "No es 'ídolo' (idol): 'idle' es ocioso o inactivo."
+    },
+    {
+      "id": "v_c1_stray",
+      "word": "stray",
+      "pos": "verb",
+      "register": "literary",
+      "origin": "Old French 'estraier' (to wander).",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "To move away from the place or subject where you should be. Example: 'Her eyes strayed to the window.'",
+          "definition_es": "Desviarse, alejarse de donde se debería estar o del tema. Ejemplo: 'Su mirada se desvió hacia la ventana.'"
+        },
+        {
+          "context": "adjective",
+          "definition_en": "(adjective) Lost or without a home, as an animal; or found apart from the rest. Example: 'They adopted a stray dog.'",
+          "definition_es": "(adjetivo) Callejero o perdido; o suelto, aislado. Ejemplo: 'Adoptaron un perro callejero.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "movement"
+      ],
+      "examples": [
+        "Don't stray from the path.",
+        "A stray bullet broke the window."
+      ],
+      "examples_es": [
+        "No te salgas del camino.",
+        "Una bala perdida rompió la ventana."
+      ],
+      "collocations": [
+        "stray from the topic",
+        "stray dog",
+        "stray cat",
+        "a stray thought"
+      ],
+      "variants": [
+        "stray",
+        "strays",
+        "strayed",
+        "straying"
+      ]
+    },
+    {
+      "id": "v_c1_doubtless",
+      "word": "doubtless",
+      "pos": "adverb",
+      "register": "literary",
+      "origin": "'Doubt' + '-less'. Middle English.",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Almost certainly; without doubt. Example: 'She was doubtless tired after the trip.'",
+          "definition_es": "Sin duda, seguramente. Ejemplo: 'Sin duda estaba cansada después del viaje.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "stance"
+      ],
+      "examples": [
+        "Doubtless he will arrive late again.",
+        "The garden would doubtless recover by spring."
+      ],
+      "examples_es": [
+        "Sin duda volverá a llegar tarde.",
+        "El jardín seguramente se recuperaría para la primavera."
+      ],
+      "variants": [
+        "doubtless",
+        "undoubtedly"
+      ],
+      "usage_note": "Formal or literary; in conversation use 'probably' or 'no doubt'."
+    },
+    {
+      "id": "v_c1_heart_turns_over",
+      "word": "heart turns over",
+      "pos": "expression",
+      "register": "literary",
+      "origin": "Figurative expression: the heart 'turning over' like something flipped by surprise or emotion.",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "To feel a sudden strong emotion, such as fear, love or surprise. Example: 'When she saw the letter, her heart turned over.'",
+          "definition_es": "Darle a alguien un vuelco el corazón. Ejemplo: 'Cuando vio la carta, le dio un vuelco el corazón.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "emotion"
+      ],
+      "examples": [
+        "My heart turned over when the phone rang at 3 a.m.",
+        "His heart turned over at the sight of her."
+      ],
+      "examples_es": [
+        "Me dio un vuelco el corazón cuando sonó el teléfono a las 3 a. m.",
+        "Le dio un vuelco el corazón al verla."
+      ],
+      "variants": [
+        "her heart turned over",
+        "his heart turned over",
+        "my heart turned over",
+        "heart turned over"
+      ]
+    },
+    {
+      "id": "v_c1_sink_back_on_your_heels",
+      "word": "sink back on your heels",
+      "pos": "expression",
+      "register": "literary",
+      "origin": "From kneeling: lowering the body until you sit on your heels.",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "While kneeling, to lower your body and sit on your heels, often to rest or think. Example: 'She sank back on her heels and looked at the garden.'",
+          "definition_es": "Sentarse sobre los talones estando de rodillas, a menudo para descansar o pensar. Ejemplo: 'Se sentó sobre los talones y miró el jardín.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "body"
+      ],
+      "examples": [
+        "He sank back on his heels, tired after an hour of weeding.",
+        "Sink back on your heels and breathe deeply."
+      ],
+      "examples_es": [
+        "Se sentó sobre los talones, cansado después de una hora quitando maleza.",
+        "Siéntate sobre los talones y respira profundo."
+      ],
+      "variants": [
+        "sink back on her heels",
+        "sank back on her heels",
+        "sink back on his heels",
+        "sank back on his heels",
+        "sit back on your heels"
+      ]
+    },
+    {
+      "id": "v_c1_left_to_itself",
+      "word": "left to itself",
+      "pos": "expression",
+      "register": "literary",
+      "origin": "Past participle of 'leave' + reflexive: left alone without help or control.",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Without anyone controlling or helping it; on its own. Example: 'Left to itself, the garden would turn into a jungle.'",
+          "definition_es": "Por sí solo, sin que nadie intervenga. Ejemplo: 'Si se deja solo, el jardín se convertiría en una selva.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "literary"
+      ],
+      "examples": [
+        "Left to itself, the problem will only get worse.",
+        "The child, left to himself, read for hours."
+      ],
+      "examples_es": [
+        "Si se deja solo, el problema solo empeorará.",
+        "El niño, solo, leyó durante horas."
+      ],
+      "variants": [
+        "left to itself",
+        "left to himself",
+        "left to herself",
+        "left to themselves",
+        "leave it to itself"
+      ]
+    },
+    {
+      "id": "v_c1_at_any_rate",
+      "word": "at any rate",
+      "pos": "expression",
+      "register": "literary",
+      "origin": "'Rate' in the old sense of 'manner, way'.",
+      "meanings": [
+        {
+          "context": "discourse",
+          "definition_en": "Used to correct or limit what you just said, or to return to the main point. Example: 'He's coming tomorrow, at any rate that's what he said.'",
+          "definition_es": "En todo caso, de todos modos. Ejemplo: 'Viene mañana; en todo caso, eso fue lo que dijo.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "discourse"
+      ],
+      "examples": [
+        "It was a great party, at any rate for the kids.",
+        "At any rate, we need to decide today."
+      ],
+      "examples_es": [
+        "Fue una gran fiesta, al menos para los niños.",
+        "En todo caso, tenemos que decidir hoy."
+      ],
+      "variants": [
+        "at any rate"
+      ],
+      "usage_note": "Similar to 'anyway' and 'in any case', but more formal."
+    },
+    {
+      "id": "v_c1_cutting_edge",
+      "word": "cutting edge",
+      "pos": "noun",
+      "register": "literary",
+      "origin": "The sharp edge of a blade; figurative use from the 20th century.",
+      "meanings": [
+        {
+          "context": "literal",
+          "definition_en": "The sharp edge of a knife or tool. Example: 'The trowel had lost its cutting edge.'",
+          "definition_es": "El filo de un cuchillo o herramienta. Ejemplo: 'La palita había perdido su filo.'"
+        },
+        {
+          "context": "figurative",
+          "definition_en": "The most modern stage of something; 'lose its cutting edge' = lose its intensity or force. Example: 'Her anger had lost its cutting edge.'",
+          "definition_es": "Lo más avanzado de algo; 'lose its cutting edge' = perder su filo, su intensidad. Ejemplo: 'Su rabia había perdido intensidad.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "figurative"
+      ],
+      "examples": [
+        "This lab works at the cutting edge of medicine.",
+        "With time, the pain lost its cutting edge."
+      ],
+      "examples_es": [
+        "Este laboratorio trabaja en la vanguardia de la medicina.",
+        "Con el tiempo, el dolor perdió intensidad."
+      ],
+      "collocations": [
+        "at the cutting edge",
+        "cutting-edge technology",
+        "lose its cutting edge"
+      ],
+      "variants": [
+        "cutting edge",
+        "cutting-edge",
+        "lose its cutting edge"
+      ]
+    },
+    {
+      "id": "v_c1_dull",
+      "word": "dull",
+      "pos": "adjective",
+      "register": "literary",
+      "origin": "Old English 'dol' (foolish).",
+      "meanings": [
+        {
+          "context": "literal",
+          "definition_en": "Not sharp, or not bright. Example: 'This knife is dull.'",
+          "definition_es": "Sin filo, o sin brillo (opaco). Ejemplo: 'Este cuchillo no tiene filo.'"
+        },
+        {
+          "context": "figurative",
+          "definition_en": "Boring; or a pain or feeling that is not strong but continuous. Example: 'I felt a dull pain in my back.'",
+          "definition_es": "Aburrido; o un dolor o sentimiento sordo y constante. Ejemplo: 'Sentía un dolor sordo en la espalda.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "description",
+        "figurative"
+      ],
+      "examples": [
+        "The meeting was long and dull.",
+        "The colors looked dull in the rain."
+      ],
+      "examples_es": [
+        "La reunión fue larga y aburrida.",
+        "Los colores se veían apagados bajo la lluvia."
+      ],
+      "collocations": [
+        "a dull knife",
+        "a dull pain",
+        "dull colors",
+        "never a dull moment"
+      ],
+      "variants": [
+        "dull",
+        "duller",
+        "dullest",
+        "dulled"
+      ]
+    },
+    {
+      "id": "v_c1_discontent",
+      "word": "discontent",
+      "pos": "noun",
+      "register": "literary",
+      "origin": "'Dis-' (not) + 'content' (satisfied), from Latin 'contentus'.",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "A feeling of not being happy or satisfied with a situation. Example: 'There was growing discontent among the workers.'",
+          "definition_es": "Descontento, insatisfacción. Ejemplo: 'Había un descontento creciente entre los trabajadores.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "emotion",
+        "literary"
+      ],
+      "examples": [
+        "Her quiet discontent grew every year.",
+        "The new tax caused widespread discontent."
+      ],
+      "examples_es": [
+        "Su descontento silencioso crecía cada año.",
+        "El nuevo impuesto causó un descontento generalizado."
+      ],
+      "collocations": [
+        "growing discontent",
+        "public discontent",
+        "a sense of discontent"
+      ],
+      "variants": [
+        "discontent",
+        "discontented"
+      ]
     }
   ]
 }

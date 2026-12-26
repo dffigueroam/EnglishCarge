@@ -5,7 +5,7 @@
 //
 // Revisa, por nivel: vocabulario (palabra y sus formas), phrasal verbs (base y formas),
 // familias de palabras, Palabras exactas y las palabras obligatorias del roadmap
-// (key_vocabulary). Si la palabra no es una entrada pero aparece dentro de un
+// (key_vocabulary) y los tiempos verbales (data/verb-tenses.json). Si la palabra no es una entrada pero aparece dentro de un
 // ejemplo o definición en inglés, también lo avisa.
 'use strict';
 const fs = require('fs');
@@ -26,6 +26,7 @@ if (!words.length) {
 
 const roadmap = read('Contents/Planning/RoadMapContents.json') || { deliveries: [] };
 const exactas = read('data/palabras-exactas.json');
+const verbTenses = ((read('data/verb-tenses.json') || {}).verbs) || [];
 const data = LEVELS.map((lv) => ({
   lv,
   vocab: ((read('data/vocabulary-data-' + lv + '.json') || {}).vocabulary) || [],
@@ -59,6 +60,11 @@ words.forEach((w) => {
 
   ((exactas && exactas.groups) || []).forEach((g) => {
     if ((g.options || []).some((o) => norm(o.en) === w)) hits.push('🎯 Palabras exactas: «' + g.es + '» (lección ' + g.lesson + ')');
+  });
+
+  verbTenses.forEach((v) => {
+    const forms = [v.present].concat(String(v.past || '').split('/'), String(v.participle || '').split('/')).map(norm);
+    if (forms.includes(w)) hits.push('⏱️ Tiempos verbales: ' + v.present + ' – ' + v.past + ' – ' + v.participle + ' (' + (v.type === 'irregular' ? 'irregular' : 'regular') + ', ' + (v.levels || []).join(' ') + ')');
   });
 
   (roadmap.deliveries || []).forEach((d) => {
