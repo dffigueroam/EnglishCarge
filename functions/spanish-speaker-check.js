@@ -35,7 +35,7 @@ function spanishSpeakerCheckRuntime(root) {
   // Cada regla: patrón, explicación en español y cómo corregir.
   var RULES = [
     { id: 'irregular-ed', re: new RegExp('\\b(?:' + Object.keys(IRREG).join('|') + ')\\b', 'gi'),
-      msg: 'Es un verbo irregular: no lleva -ed. Revisa su pasado y su participio.',
+      msg: 'Es un verbo irregular y esta forma no existe (no lleva -ed). Revisa su pasado y su participio.',
       fix: function (m) { var f = IRREG[m.toLowerCase()]; return f ? f[0] : m; },
       example: 'I paid the bill. She left early. We kept the change.' },
     { id: 'have-past', re: new RegExp("(?:\\b(?:have|has|had|'ve|'d)(?: (?:already|just|never|ever|not|n't|always))?|'s (?:already|just|never|ever)) (?:" + PART_RE + ')\\b', 'gi'),
