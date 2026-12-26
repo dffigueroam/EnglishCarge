@@ -2135,6 +2135,9 @@
       "phrasal_focus": false,
       "vocab_count": 47,
       "phrasal_count": 8,
+      "key_vocabulary": [
+        "foreman"
+      ],
       "source": {
         "type": "movie",
         "title": "The Intern",
@@ -3219,6 +3222,9 @@
       "phrasal_focus": false,
       "vocab_count": 31,
       "phrasal_count": 7,
+      "key_vocabulary": [
+        "juvenile"
+      ],
       "source": {
         "type": "movie",
         "title": "The Post",
@@ -3477,6 +3483,9 @@
       "phrasal_focus": true,
       "vocab_count": 45,
       "phrasal_count": 28,
+      "key_vocabulary": [
+        "outlast"
+      ],
       "source": {
         "type": "movie",
         "title": "Jerry Maguire",
@@ -3608,7 +3617,8 @@
         "doubtless",
         "heart turns over",
         "sink back on your heels",
-        "left to itself"
+        "left to itself",
+        "chivalry"
       ],
       "source": {
         "type": "book",

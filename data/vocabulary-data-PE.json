@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "PE",
-    "total_words": 815,
+    "total_words": 816,
     "from_comparisons": 377,
     "generated_by": "scripts/build-complement-data.js",
     "description": "Complemento Palabras exactas: palabras de data/palabras-exactas.json más vocabulario de A2 a B2. No editar a mano; se regenera."
@@ -9979,6 +9979,48 @@
       "variety": "US",
       "usage_note": "The name 'Ivy League' comes from the ivy that grows on the old buildings of these universities.",
       "common_error": "'Poison ivy' no es veneno para comer: es una planta que irrita la piel al tocarla.",
+      "source_level": "B1"
+    },
+    {
+      "word": "foreman",
+      "pos": "Noun",
+      "level": "PE",
+      "variety": "US",
+      "origin": "'Fore' (in front) + 'man': the man who goes first or leads. Middle English.",
+      "meanings": [
+        {
+          "context": "work",
+          "definition_en": "The person in charge of a group of workers, especially in construction or a factory. Example: 'Ask the foreman what time we start.'",
+          "definition_es": "Capataz, jefe de obra o de cuadrilla en una construcción o fábrica. Ejemplo: 'Pregúntale al capataz a qué hora empezamos.'"
+        },
+        {
+          "context": "law",
+          "definition_en": "(jury foreman) The person who speaks for a jury and announces the decision. Example: 'The foreman read the verdict.'",
+          "definition_es": "(jury foreman) Presidente del jurado, quien anuncia el veredicto. Ejemplo: 'El presidente del jurado leyó el veredicto.'"
+        }
+      ],
+      "examples": [
+        "The foreman checks the work every afternoon.",
+        "My uncle worked as a foreman on a construction site."
+      ],
+      "examples_es": [
+        "El capataz revisa el trabajo cada tarde.",
+        "Mi tío trabajó como maestro de obra en una construcción."
+      ],
+      "collocations": [
+        "construction foreman",
+        "site foreman",
+        "jury foreman",
+        "work for a foreman"
+      ],
+      "variants": [
+        "foreman",
+        "foremen",
+        "forewoman",
+        "foreperson"
+      ],
+      "usage_note": "Plural 'foremen'. Gender-neutral forms: 'forewoman', 'foreperson', or 'supervisor'.",
+      "common_error": "El plural es 'foremen', no 'foremans'. Se pronuncia /ˈfɔːrmən/: FOR-man.",
       "source_level": "B1"
     },
     {

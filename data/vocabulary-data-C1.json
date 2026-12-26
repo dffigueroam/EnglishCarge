@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-C1",
-    "total_words": 168,
+    "total_words": 171,
     "language": "English",
     "definitions": [
       "English",
@@ -5081,6 +5081,151 @@
         "discontent",
         "discontented"
       ]
+    },
+    {
+      "id": "v_c1_outlast",
+      "word": "outlast",
+      "pos": "verb",
+      "register": "neutral",
+      "origin": "'Out-' (more than) + 'last' (to continue). 16th century.",
+      "meanings": [
+        {
+          "context": "time",
+          "definition_en": "To last or continue longer than something or someone. Example: 'These boots will outlast cheap ones.'",
+          "definition_es": "Durar más que algo o alguien. Ejemplo: 'Estas botas van a durar más que las baratas.'"
+        },
+        {
+          "context": "competition",
+          "definition_en": "To survive or keep going longer than a rival, especially in a difficult situation. Example: 'She outlasted all the other players and won.'",
+          "definition_es": "Aguantar más que un rival; resistir hasta el final. Ejemplo: 'Ella aguantó más que todos los demás jugadores y ganó.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "competition",
+        "sports",
+        "business"
+      ],
+      "collocations": [
+        "outlast rivals",
+        "outlast the competition",
+        "outlast a crisis"
+      ],
+      "examples": [
+        "The small shop outlasted the big chain stores.",
+        "In long matches, the fittest player usually outlasts the rest."
+      ],
+      "examples_es": [
+        "La tiendita sobrevivió a las grandes cadenas.",
+        "En los partidos largos, el jugador mejor preparado suele aguantar más que los demás."
+      ],
+      "variants": [
+        "outlast",
+        "outlasts",
+        "outlasted",
+        "outlasting"
+      ],
+      "usage_note": "Same family: outlive (vivir más que), outrun (correr más que), outperform (rendir más que).",
+      "common_error": "No lleva 'than': 'She outlasted them', no 'outlasted than them'."
+    },
+    {
+      "id": "v_c1_juvenile",
+      "word": "juvenile",
+      "pos": "adjective",
+      "register": "formal",
+      "origin": "Latin 'juvenilis', from 'juvenis' (young).",
+      "meanings": [
+        {
+          "context": "law",
+          "definition_en": "Related to young people below adult age, especially in the legal system. Example: 'He was sent to a juvenile court.'",
+          "definition_es": "Juvenil, de menores de edad, sobre todo en lo legal. Ejemplo: 'Lo enviaron a un tribunal de menores.'"
+        },
+        {
+          "context": "noun",
+          "definition_en": "(noun, juveniles) A young person who is not yet an adult, in legal or news language; also a young animal. Example: 'Two juveniles were arrested.'",
+          "definition_es": "(sustantivo, juveniles) Menor de edad, en lenguaje legal o de noticias; también un animal joven. Ejemplo: 'Arrestaron a dos menores de edad.'"
+        },
+        {
+          "context": "negative",
+          "definition_en": "Silly and childish; not mature. Example: 'His juvenile jokes annoyed everyone.'",
+          "definition_es": "Infantil, inmaduro (negativo). Ejemplo: 'Sus chistes infantiles molestaron a todos.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "news",
+        "law"
+      ],
+      "collocations": [
+        "juvenile court",
+        "juvenile crime",
+        "juvenile delinquent",
+        "juvenile detention",
+        "juvenile behavior"
+      ],
+      "examples": [
+        "The report shows a drop in juvenile crime.",
+        "Juveniles cannot be named in the news."
+      ],
+      "examples_es": [
+        "El informe muestra una baja en la delincuencia juvenil.",
+        "En las noticias no se puede revelar el nombre de los menores."
+      ],
+      "variants": [
+        "juvenile",
+        "juveniles"
+      ],
+      "usage_note": "In news and law, 'juveniles' = minors. In everyday English, for young people use 'teenagers' or 'young people'.",
+      "common_error": "No es lo mismo que 'juvenil' en ropa o música: 'youth fashion', 'young people's music'. Y como adjetivo para personas suele ser negativo (infantil)."
+    },
+    {
+      "id": "v_c1_chivalry",
+      "word": "chivalry",
+      "pos": "noun",
+      "register": "literary",
+      "origin": "Old French 'chevalerie' (knighthood), from 'cheval' (horse): the code of the knights on horseback.",
+      "meanings": [
+        {
+          "context": "history",
+          "definition_en": "The code of honor of medieval knights: courage, loyalty and protecting the weak. Example: 'Stories of chivalry were popular in the Middle Ages.'",
+          "definition_es": "Caballería: el código de honor de los caballeros medievales (valor, lealtad, proteger al débil). Ejemplo: 'Las historias de caballería eran populares en la Edad Media.'"
+        },
+        {
+          "context": "manners",
+          "definition_en": "Polite and generous behavior, especially of a man toward women. Example: 'He opened the door for her; chivalry isn't dead.'",
+          "definition_es": "Caballerosidad, cortesía y galantería. Ejemplo: 'Le abrió la puerta; la caballerosidad no ha muerto.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "history",
+        "values"
+      ],
+      "collocations": [
+        "an act of chivalry",
+        "chivalry is dead",
+        "code of chivalry",
+        "medieval chivalry"
+      ],
+      "examples": [
+        "Don Quixote makes fun of old books of chivalry.",
+        "Some people think chivalry is old-fashioned."
+      ],
+      "examples_es": [
+        "Don Quijote se burla de los viejos libros de caballería.",
+        "Algunos piensan que la caballerosidad está pasada de moda."
+      ],
+      "variants": [
+        "chivalry",
+        "chivalrous",
+        "chivalrously"
+      ],
+      "usage_note": "Adjective: 'chivalrous' (caballeroso). Pronounced /ˈʃɪvəlri/: SHIV-ul-ree, with 'sh'.",
+      "common_error": "Se escribe 'chivalry' (sin 'a' después de la l). Y empieza con sonido 'sh', no 'ch'."
     }
   ]
 }
