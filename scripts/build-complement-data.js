@@ -104,7 +104,16 @@ const peFromComparisons = peVocab.length;
 ['A2', 'B1', 'B2'].forEach((lv) => {
   read(path.join(DATA, `vocabulary-data-${lv}.json`)).vocabulary.forEach((e) => {
     const k = key(e && e.word);
-    if (!k || peIndex.has(k)) return;
+    if (!k) return;
+    const prev = peIndex.get(k);
+    if (prev) {
+      // Palabra de las comparaciones que también está en A2–B2: hereda sus formas y su origen
+      if (typeof prev === 'object') {
+        if (!prev.variants && Array.isArray(e.variants)) prev.variants = e.variants.slice();
+        if (!prev.origin && e.origin) prev.origin = e.origin;
+      }
+      return;
+    }
     peIndex.set(k, true);
     peVocab.push(Object.assign({}, e, { level: 'PE', source_level: lv }));
   });

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "PE",
-    "total_words": 802,
+    "total_words": 803,
     "from_comparisons": 377,
     "generated_by": "scripts/build-complement-data.js",
     "description": "Complemento Palabras exactas: palabras de data/palabras-exactas.json más vocabulario de A2 a B2. No editar a mano; se regenera."
@@ -52,7 +52,14 @@
         }
       ],
       "source_level": "PE",
-      "group": "pe_001"
+      "group": "pe_001",
+      "variants": [
+        "fling",
+        "flings",
+        "flung",
+        "flinging"
+      ],
+      "origin": "Middle English 'flingen', probably from Old Norse 'flengja' (to whip)."
     },
     {
       "word": "launch",
@@ -1653,7 +1660,8 @@
         }
       ],
       "source_level": "PE",
-      "group": "pe_029"
+      "group": "pe_029",
+      "origin": "Middle English 'knowlechen' (to know, recognise), combined with the prefix 'ac-'. The sense of 'to formally recognise' developed in the 16th century."
     },
     {
       "word": "give credit",
@@ -2375,7 +2383,8 @@
         }
       ],
       "source_level": "PE",
-      "group": "pe_041"
+      "group": "pe_041",
+      "origin": "Old English 'weder' (air, sky conditions)"
     },
     {
       "word": "tense",
@@ -3344,7 +3353,8 @@
         }
       ],
       "source_level": "PE",
-      "group": "pe_059"
+      "group": "pe_059",
+      "origin": "Old English 'borgian' (to pledge, take on loan)"
     },
     {
       "word": "request",
@@ -3442,7 +3452,8 @@
         }
       ],
       "source_level": "PE",
-      "group": "pe_061"
+      "group": "pe_061",
+      "origin": "Old French 'journée' (a day's travel or work), from Latin 'diurnum' (day)"
     },
     {
       "word": "flight",
@@ -3526,7 +3537,8 @@
         }
       ],
       "source_level": "PE",
-      "group": "pe_062"
+      "group": "pe_062",
+      "origin": "Old French 'assigner', from Latin 'assignare' (to mark out, allot)"
     },
     {
       "word": "money",
@@ -4189,7 +4201,8 @@
         }
       ],
       "source_level": "PE",
-      "group": "pe_075"
+      "group": "pe_075",
+      "origin": "Old English 'teorian' (to fail, weary)"
     },
     {
       "word": "exhausted",
@@ -4577,7 +4590,8 @@
         }
       ],
       "source_level": "PE",
-      "group": "pe_081"
+      "group": "pe_081",
+      "origin": "French 'plan' (flat surface, map, project)"
     },
     {
       "word": "guess",
@@ -4745,7 +4759,8 @@
         }
       ],
       "source_level": "PE",
-      "group": "pe_086"
+      "group": "pe_086",
+      "origin": "Old English 'forgietan' (to fail to retain in memory)"
     },
     {
       "word": "slip one's mind",
@@ -4983,7 +4998,8 @@
         }
       ],
       "source_level": "PE",
-      "group": "pe_090"
+      "group": "pe_090",
+      "origin": "Old French 'enjoir' (to give joy, delight in)"
     },
     {
       "word": "charge",
@@ -7564,6 +7580,39 @@
         }
       ],
       "variety": "US",
+      "source_level": "A2"
+    },
+    {
+      "word": "outer space",
+      "pos": "Noun",
+      "level": "PE",
+      "origin": "'Outer' (more outside) + 'space'. Common since the mid-20th century space race.",
+      "meanings": [
+        {
+          "context": "universe",
+          "definition_en": "The area beyond the Earth's atmosphere, where the planets and stars are. Example: 'Do you think there is life in outer space?'",
+          "definition_es": "El espacio exterior, más allá de la atmósfera de la Tierra. Ejemplo: '¿Crees que hay vida en el espacio exterior?'"
+        },
+        {
+          "context": "figurative",
+          "definition_en": "(informal) Used to say that something or someone seems very strange or far away. Example: 'His ideas sound like they come from outer space.'",
+          "definition_es": "(informal) Para decir que algo o alguien parece muy raro o de otro mundo. Ejemplo: 'Sus ideas parecen venir de otro planeta.'"
+        }
+      ],
+      "examples": [
+        "In the future, people will travel to outer space on vacation.",
+        "The movie is about a creature from outer space."
+      ],
+      "examples_es": [
+        "En el futuro, la gente viajará al espacio exterior de vacaciones.",
+        "La película trata de una criatura del espacio exterior."
+      ],
+      "collocations": [
+        "from outer space",
+        "in outer space",
+        "explore outer space"
+      ],
+      "common_error": "'From outer space' = del espacio exterior. 'Out of space' = sin espacio (por ejemplo, el celular).",
       "source_level": "A2"
     },
     {
