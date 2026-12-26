@@ -2913,6 +2913,9 @@
       "phrasal_focus": false,
       "vocab_count": 42,
       "phrasal_count": 14,
+      "key_vocabulary": [
+        "bolster"
+      ],
       "source": {
         "type": "book",
         "title": "Getting to Yes",
@@ -2932,6 +2935,9 @@
       "phrasal_focus": false,
       "vocab_count": 55,
       "phrasal_count": 9,
+      "key_vocabulary": [
+        "enhance"
+      ],
       "source": {
         "type": "book",
         "title": "A Brief History of Time",
@@ -3047,7 +3053,8 @@
       "vocab_count": 42,
       "phrasal_count": 14,
       "key_vocabulary": [
-        "rapport"
+        "rapport",
+        "nurture"
       ],
       "source": {
         "type": "book",
@@ -3473,6 +3480,9 @@
       "phrasal_focus": false,
       "vocab_count": 45,
       "phrasal_count": 11,
+      "key_vocabulary": [
+        "induce"
+      ],
       "source": {
         "type": "book",
         "title": "The Double Helix",
@@ -3511,6 +3521,9 @@
       "phrasal_focus": false,
       "vocab_count": 45,
       "phrasal_count": 11,
+      "key_vocabulary": [
+        "alleviate"
+      ],
       "source": {
         "type": "movie",
         "title": "October Sky",
@@ -3530,6 +3543,9 @@
       "phrasal_focus": false,
       "vocab_count": 45,
       "phrasal_count": 18,
+      "key_vocabulary": [
+        "rectify"
+      ],
       "source": {
         "type": "movie",
         "title": "Whiplash",
@@ -3587,6 +3603,9 @@
       "phrasal_focus": false,
       "vocab_count": 45,
       "phrasal_count": 11,
+      "key_vocabulary": [
+        "suppress"
+      ],
       "source": {
         "type": "book",
         "title": "On Liberty",
@@ -3663,6 +3682,9 @@
       "phrasal_focus": false,
       "vocab_count": 59,
       "phrasal_count": 11,
+      "key_vocabulary": [
+        "augment"
+      ],
       "source": {
         "type": "book",
         "title": "The Andromeda Strain",
