@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-C1",
-    "total_words": 151,
+    "total_words": 156,
     "language": "English",
     "definitions": [
       "English",
@@ -4370,6 +4370,250 @@
       ],
       "usage_note": "Use it only with friends. In formal or work contexts say 'poor', 'low-quality' or 'terrible'. Milder than swear words, but still rude to some people.",
       "common_error": "No usarlo en correos de trabajo ni con clientes; en registro formal: 'poor quality'."
+    },
+    {
+      "id": "v_c1_induce",
+      "word": "induce",
+      "pos": "verb",
+      "register": "formal",
+      "origin": "Latin 'inducere' (to lead in, persuade), from 'in-' + 'ducere' (to lead).",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To cause something to happen, especially a physical or chemical reaction. Example: 'Some medicines can induce sleep.'",
+          "definition_es": "Provocar o causar algo, sobre todo una reacción física o química. Ejemplo: 'Algunos medicamentos pueden inducir el sueño.'"
+        },
+        {
+          "context": "persuasion",
+          "definition_en": "To persuade someone to do something. Example: 'Nothing could induce me to move to that city.'",
+          "definition_es": "Inducir o convencer a alguien de hacer algo. Ejemplo: 'Nada me convencería de mudarme a esa ciudad.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "cause",
+        "academic"
+      ],
+      "collocations": [
+        "induce sleep",
+        "induce labour",
+        "stress-induced",
+        "induce someone to do something"
+      ],
+      "examples": [
+        "The study found that the drug induced a strong immune response.",
+        "Low prices induced many customers to switch providers."
+      ],
+      "examples_es": [
+        "El estudio encontró que el medicamento provocó una fuerte respuesta inmune.",
+        "Los precios bajos llevaron a muchos clientes a cambiar de proveedor."
+      ],
+      "variants": [
+        "induce",
+        "induces",
+        "induced",
+        "inducing"
+      ],
+      "usage_note": "'-induced' forms adjectives: stress-induced, drug-induced.",
+      "common_error": "Con persona va 'induce someone TO do': no 'induce someone doing'."
+    },
+    {
+      "id": "v_c1_suppress",
+      "word": "suppress",
+      "pos": "verb",
+      "register": "formal",
+      "origin": "Latin 'suppressus', from 'sub-' (under) + 'premere' (to press).",
+      "meanings": [
+        {
+          "context": "control",
+          "definition_en": "To stop something by force, such as a protest or information. Example: 'The government tried to suppress the news.'",
+          "definition_es": "Reprimir o sofocar algo por la fuerza, como una protesta, o censurar información. Ejemplo: 'El gobierno intentó ocultar la noticia.'"
+        },
+        {
+          "context": "emotion",
+          "definition_en": "To stop yourself from showing a feeling or reaction. Example: 'She suppressed a smile.'",
+          "definition_es": "Contener o reprimir un sentimiento o una reacción. Ejemplo: 'Ella contuvo una sonrisa.'"
+        },
+        {
+          "context": "medical",
+          "definition_en": "To reduce or stop a biological process. Example: 'This medicine suppresses the appetite.'",
+          "definition_es": "Inhibir o reducir un proceso del cuerpo. Ejemplo: 'Este medicamento inhibe el apetito.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "control",
+        "academic"
+      ],
+      "collocations": [
+        "suppress a protest",
+        "suppress evidence",
+        "suppress a yawn",
+        "suppress emotions",
+        "immune-suppressed"
+      ],
+      "examples": [
+        "The lawyer argued that the police had suppressed key evidence.",
+        "He couldn't suppress his anger any longer."
+      ],
+      "examples_es": [
+        "El abogado argumentó que la policía había ocultado pruebas clave.",
+        "Ya no pudo contener su rabia."
+      ],
+      "variants": [
+        "suppress",
+        "suppresses",
+        "suppressed",
+        "suppressing",
+        "suppression"
+      ],
+      "usage_note": "Stronger than 'hide': it implies pressure or force.",
+      "common_error": "No es 'suprimir' en el sentido de eliminar una parte de un texto (eso es 'delete' o 'remove')."
+    },
+    {
+      "id": "v_c1_rectify",
+      "word": "rectify",
+      "pos": "verb",
+      "register": "formal",
+      "origin": "Latin 'rectificare', from 'rectus' (straight, right) + 'facere' (to make).",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To correct something that is wrong. Example: 'We will rectify the error immediately.'",
+          "definition_es": "Corregir o enmendar algo que está mal. Ejemplo: 'Corregiremos el error de inmediato.'"
+        },
+        {
+          "context": "technical",
+          "definition_en": "(electricity) To convert alternating current into direct current. Example: 'A diode rectifies the current.'",
+          "definition_es": "(electricidad) Rectificar: convertir corriente alterna en continua. Ejemplo: 'Un diodo rectifica la corriente.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "correction",
+        "formal"
+      ],
+      "collocations": [
+        "rectify a mistake",
+        "rectify the situation",
+        "rectify a problem",
+        "take steps to rectify"
+      ],
+      "examples": [
+        "The reviewer asked the authors to rectify several inconsistencies in the data.",
+        "The company apologized and promised to rectify the situation."
+      ],
+      "examples_es": [
+        "El revisor pidió a los autores corregir varias inconsistencias en los datos.",
+        "La empresa pidió disculpas y prometió solucionar la situación."
+      ],
+      "variants": [
+        "rectify",
+        "rectifies",
+        "rectified",
+        "rectifying"
+      ],
+      "usage_note": "Formal: in everyday English say 'fix' or 'correct'.",
+      "common_error": "Es más formal que 'rectificar' en español coloquial; en una conversación casual suena raro: 'I'll fix it'."
+    },
+    {
+      "id": "v_c1_augment",
+      "word": "augment",
+      "pos": "verb",
+      "register": "formal",
+      "origin": "Latin 'augmentare', from 'augere' (to increase).",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To increase the size, value or amount of something by adding to it. Example: 'He augments his income by teaching at night.'",
+          "definition_es": "Aumentar o complementar el tamaño, valor o cantidad de algo agregándole más. Ejemplo: 'Complementa sus ingresos dando clases de noche.'"
+        },
+        {
+          "context": "technology",
+          "definition_en": "To add digital information to the real world, as in 'augmented reality'. Example: 'Augmented reality adds images to what you see.'",
+          "definition_es": "Añadir información digital al mundo real, como en 'realidad aumentada'. Ejemplo: 'La realidad aumentada agrega imágenes a lo que ves.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "technical",
+        "academic"
+      ],
+      "collocations": [
+        "augment income",
+        "augment the team",
+        "augmented reality",
+        "augment existing resources"
+      ],
+      "examples": [
+        "The company hired freelancers to augment its design team.",
+        "Augmented reality glasses show directions on the street."
+      ],
+      "examples_es": [
+        "La empresa contrató freelancers para reforzar su equipo de diseño.",
+        "Las gafas de realidad aumentada muestran indicaciones en la calle."
+      ],
+      "variants": [
+        "augment",
+        "augments",
+        "augmented",
+        "augmenting"
+      ],
+      "usage_note": "Formal: in everyday English 'increase' or 'add to'.",
+      "common_error": "No se usa para personas que crecen: 'my son grew', no 'augmented'."
+    },
+    {
+      "id": "v_c1_alleviate",
+      "word": "alleviate",
+      "pos": "verb",
+      "register": "formal",
+      "origin": "Late Latin 'alleviare', from 'ad-' + 'levis' (light): to make lighter.",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "To make pain, a problem or suffering less severe. Example: 'The medicine alleviated her pain.'",
+          "definition_es": "Aliviar o mitigar un dolor, un problema o un sufrimiento. Ejemplo: 'El medicamento le alivió el dolor.'"
+        },
+        {
+          "context": "policy",
+          "definition_en": "To reduce a social or economic problem. Example: 'The project aims to alleviate poverty.'",
+          "definition_es": "Reducir un problema social o económico. Ejemplo: 'El proyecto busca aliviar la pobreza.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "relief",
+        "academic"
+      ],
+      "collocations": [
+        "alleviate pain",
+        "alleviate poverty",
+        "alleviate symptoms",
+        "help alleviate",
+        "alleviate concerns"
+      ],
+      "examples": [
+        "The proposal seeks funding to alleviate food insecurity in rural areas.",
+        "A short walk can alleviate stress."
+      ],
+      "examples_es": [
+        "La propuesta busca financiación para aliviar la inseguridad alimentaria en zonas rurales.",
+        "Una caminata corta puede aliviar el estrés."
+      ],
+      "variants": [
+        "alleviate",
+        "alleviates",
+        "alleviated",
+        "alleviating",
+        "alleviation"
+      ],
+      "usage_note": "Close to 'mitigate' and 'relieve'; 'alleviate' is mostly for pain, suffering or problems people feel.",
+      "common_error": "Va directo con el problema: 'alleviate the pain', no 'alleviate from the pain'."
     }
   ]
 }
