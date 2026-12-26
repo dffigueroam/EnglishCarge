@@ -10,8 +10,47 @@ function spanishSpeakerCheckRuntime(root) {
   var SUBJ = '(?:I|you|we|they|he|she|my \\w+|your \\w+|his \\w+|her \\w+|our \\w+|their \\w+)';
   var BASE_VERBS = 'have|do|go|want|like|need|live|work|play|study|watch|eat|drink|read|write|speak|know|think|love|make|get|say|see|come|take|look|feel|try|use|teach|run|walk|sleep|cook|drive|swim|travel|listen|visit|call|help|start|finish|open|close|buy|pay|wear|leave|meet|understand|prefer';
 
+  // Verbos irregulares: forma inventada con -ed → pasado y participio correctos
+  var IRREG = {
+    payed: ['paid', 'paid'], leaved: ['left', 'left'], keeped: ['kept', 'kept'], bringed: ['brought', 'brought'], brough: ['brought', 'brought'],
+    thinked: ['thought', 'thought'], buyed: ['bought', 'bought'], teached: ['taught', 'taught'], catched: ['caught', 'caught'],
+    drinked: ['drank', 'drunk'], eated: ['ate', 'eaten'], feeled: ['felt', 'felt'], finded: ['found', 'found'], gived: ['gave', 'given'],
+    goed: ['went', 'gone'], holded: ['held', 'held'], hurted: ['hurt', 'hurt'], knowed: ['knew', 'known'], losed: ['lost', 'lost'],
+    maked: ['made', 'made'], meeted: ['met', 'met'], runned: ['ran', 'run'], sayed: ['said', 'said'], selled: ['sold', 'sold'],
+    sleeped: ['slept', 'slept'], speaked: ['spoke', 'spoken'], stealed: ['stole', 'stolen'], taked: ['took', 'taken'], telled: ['told', 'told'],
+    weared: ['wore', 'worn'], winned: ['won', 'won'], writed: ['wrote', 'written'], cutted: ['cut', 'cut'], hitted: ['hit', 'hit'],
+    letted: ['let', 'let'], comed: ['came', 'come'], becomed: ['became', 'become'], beginned: ['began', 'begun'], breaked: ['broke', 'broken'],
+    drived: ['drove', 'driven'], falled: ['fell', 'fallen'], flinged: ['flung', 'flung'], choosed: ['chose', 'chosen'], forgetted: ['forgot', 'forgotten'],
+    understanded: ['understood', 'understood'], standed: ['stood', 'stood'], sended: ['sent', 'sent'], spended: ['spent', 'spent'], builded: ['built', 'built']
+  };
+  // Pasado usado como participio después de have/has/had
+  var PART = {
+    came: 'come', drank: 'drunk', knew: 'known', wore: 'worn', ate: 'eaten', went: 'gone', saw: 'seen', took: 'taken', spoke: 'spoken',
+    stole: 'stolen', wrote: 'written', gave: 'given', drove: 'driven', broke: 'broken', began: 'begun', became: 'become', ran: 'run',
+    did: 'done', forgot: 'forgotten', chose: 'chosen', fell: 'fallen', flew: 'flown', grew: 'grown', swam: 'swum', sang: 'sung', rode: 'ridden'
+  };
+  var PART_RE = Object.keys(PART).join('|');
+  var SUBJ_ALL = '(?:I|you|we|they|he|she|it)';
+
   // Cada regla: patrón, explicación en español y cómo corregir.
   var RULES = [
+    { id: 'irregular-ed', re: new RegExp('\\b(?:' + Object.keys(IRREG).join('|') + ')\\b', 'gi'),
+      msg: 'Es un verbo irregular: no lleva -ed. Revisa su pasado y su participio.',
+      fix: function (m) { var f = IRREG[m.toLowerCase()]; return f ? f[0] : m; },
+      example: 'I paid the bill. She left early. We kept the change.' },
+    { id: 'have-past', re: new RegExp("(?:\\b(?:have|has|had|'ve|'d)(?: (?:already|just|never|ever|not|n't|always))?|'s (?:already|just|never|ever)) (?:" + PART_RE + ')\\b', 'gi'),
+      msg: 'Después de have/has/had va el participio (3.ª columna), no el pasado.',
+      fix: function (m) { return m.replace(/(\w+)$/, function (v) { return PART[v.toLowerCase()] || v; }); },
+      example: 'I have known her for years. She has worn that dress before.' },
+    { id: 'though-thought', re: new RegExp('\\b(?:' + SUBJ_ALL + "|have|has|had|'ve) though(?=\\s+(?:that|about|of|it|so|you|he|she|they|we|I|the|this|my|your|his|her|our|their)\\b)", 'gi'),
+      msg: '"Though" es "aunque". El pasado de "think" es "thought" (con t al final).',
+      fix: function (m) { return m.replace(/though$/i, 'thought'); }, example: 'I thought that it was easy.' },
+    { id: 'heart-heard', re: new RegExp('\\b(?:' + SUBJ_ALL + "|have|has|had|'ve) heart(?=\\s+(?:that|about|a|an|the|it|you|him|her|them|of|from|nothing|something|anything|some|music|noise)\\b)", 'gi'),
+      msg: '"Heart" es "corazón". El pasado de "hear" es "heard".',
+      fix: function (m) { return m.replace(/heart$/i, 'heard'); }, example: 'I heard a noise.' },
+    { id: 'loss-lost', re: new RegExp('\\b(?:' + SUBJ_ALL + "|have|has|had|'ve) loss\\b", 'gi'),
+      msg: '"Loss" es el sustantivo "pérdida". El verbo en pasado es "lost".',
+      fix: function (m) { return m.replace(/loss$/i, 'lost'); }, example: 'I lost my keys.' },
     { id: 'age-have', re: new RegExp('\\b' + SUBJ + ' (?:have|has|had) ' + NUM + ' years?(?! (?:of|ago|experience|old))\\b', 'gi'),
       msg: 'La edad se dice con "to be", no con "have".', fix: function (m) {
         var subj = m.split(/ (?:have|has|had) /i)[0];
