@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "PV",
-    "total_words": 630,
+    "total_words": 638,
     "generated_by": "scripts/build-complement-data.js",
     "description": "Complemento Phrasal Verbs Mastery: vocabulario de B1 a C2. No editar a mano; se regenera."
   },
@@ -2492,6 +2492,169 @@
       ],
       "usage_note": "Plural 'foremen'. Gender-neutral forms: 'forewoman', 'foreperson', or 'supervisor'.",
       "common_error": "El plural es 'foremen', no 'foremans'. Se pronuncia /ˈfɔːrmən/: FOR-man.",
+      "source_level": "B1"
+    },
+    {
+      "word": "sin",
+      "pos": "Noun",
+      "level": "PV",
+      "origin": "Old English 'synn' (wrongdoing).",
+      "meanings": [
+        {
+          "context": "religion",
+          "definition_en": "An action that breaks a religious or moral law. Example: 'Lying is a sin in many religions.'",
+          "definition_es": "Pecado. Ejemplo: 'Mentir es pecado en muchas religiones.'"
+        },
+        {
+          "context": "informal",
+          "definition_en": "(informal) Something you think is very wrong or a pity. Example: 'It's a sin to waste good food.'",
+          "definition_es": "(informal) Algo que está muy mal o que es una lástima. Ejemplo: 'Es un pecado desperdiciar buena comida.'"
+        },
+        {
+          "context": "culture",
+          "definition_en": "(the seven deadly sins) Pride, greed, lust, envy, gluttony, wrath and sloth. Example: 'The seven deadly sins appear in many books and movies.'",
+          "definition_es": "(los siete pecados capitales) Soberbia, avaricia, lujuria, envidia, gula, ira y pereza. Ejemplo: 'Los siete pecados capitales aparecen en muchos libros y películas.'"
+        }
+      ],
+      "examples": [
+        "Pride is one of the seven deadly sins.",
+        "He confessed his sins."
+      ],
+      "examples_es": [
+        "La soberbia es uno de los siete pecados capitales.",
+        "Confesó sus pecados."
+      ],
+      "collocations": [
+        "commit a sin",
+        "the seven deadly sins",
+        "original sin",
+        "a deadly sin"
+      ],
+      "variants": [
+        "sin",
+        "sins",
+        "sinned",
+        "sinning",
+        "sinner",
+        "seven deadly sins",
+        "deadly sins"
+      ],
+      "usage_note": "'Deadly' here means 'serious, that leads to other sins', not only 'mortal'.",
+      "common_error": "No confundir 'sin' (pecado) con 'sin' en español (without).",
+      "source_level": "B1"
+    },
+    {
+      "word": "pride",
+      "pos": "Noun",
+      "level": "PV",
+      "origin": "Old English 'pryde', from 'prud' (proud).",
+      "meanings": [
+        {
+          "context": "positive",
+          "definition_en": "A good feeling of satisfaction about something you or others did. Example: 'She felt pride in her work.'",
+          "definition_es": "Orgullo (positivo). Ejemplo: 'Sentía orgullo por su trabajo.'"
+        },
+        {
+          "context": "negative",
+          "definition_en": "Thinking you are better than others; one of the seven deadly sins. Example: 'His pride stopped him from saying sorry.'",
+          "definition_es": "Soberbia, arrogancia; uno de los siete pecados capitales. Ejemplo: 'Su soberbia no lo dejó pedir perdón.'"
+        }
+      ],
+      "examples": [
+        "Parents watched with pride as their kids graduated.",
+        "Pride comes before a fall."
+      ],
+      "examples_es": [
+        "Los papás miraban con orgullo cómo se graduaban sus hijos.",
+        "El orgullo precede a la caída."
+      ],
+      "collocations": [
+        "take pride in",
+        "a sense of pride",
+        "swallow your pride",
+        "pride and joy"
+      ],
+      "variants": [
+        "pride",
+        "proud",
+        "proudly"
+      ],
+      "usage_note": "Adjective: 'proud' (orgulloso): 'I'm proud of you'.",
+      "common_error": "'Estar orgulloso DE' es 'be proud OF', no 'proud for'.",
+      "source_level": "B1"
+    },
+    {
+      "word": "envy",
+      "pos": "Noun",
+      "level": "PV",
+      "origin": "Old French 'envie', from Latin 'invidia'.",
+      "meanings": [
+        {
+          "context": "feeling",
+          "definition_en": "The feeling of wanting something that another person has; one of the seven deadly sins. Example: 'She looked at his new car with envy.'",
+          "definition_es": "Envidia; uno de los siete pecados capitales. Ejemplo: 'Miró su carro nuevo con envidia.'"
+        },
+        {
+          "context": "verb",
+          "definition_en": "(verb) To wish you had what someone else has. Example: 'I envy your patience.'",
+          "definition_es": "(verbo) Envidiar. Ejemplo: 'Te envidio la paciencia.'"
+        }
+      ],
+      "examples": [
+        "Her success caused a lot of envy.",
+        "I don't envy him; his job is very stressful."
+      ],
+      "examples_es": [
+        "Su éxito causó mucha envidia.",
+        "No lo envidio; su trabajo es muy estresante."
+      ],
+      "collocations": [
+        "green with envy",
+        "the envy of",
+        "feel envy"
+      ],
+      "variants": [
+        "envy",
+        "envies",
+        "envied",
+        "envying",
+        "envious"
+      ],
+      "usage_note": "'Envy' vs 'jealousy': envy = wanting what someone has; jealousy = fear of losing what you have (a partner).",
+      "common_error": "'Le tengo envidia' es 'I envy him' o 'I'm envious of him', no 'I have envy of him'.",
+      "source_level": "B1"
+    },
+    {
+      "word": "greed",
+      "pos": "Noun",
+      "level": "PV",
+      "origin": "Old English 'grædig' (hungry, greedy).",
+      "meanings": [
+        {
+          "context": "money",
+          "definition_en": "A strong wish for more money, food or power than you need; one of the seven deadly sins. Example: 'Greed caused the bank to fail.'",
+          "definition_es": "Avaricia, codicia; uno de los siete pecados capitales. Ejemplo: 'La codicia hizo quebrar al banco.'"
+        }
+      ],
+      "examples": [
+        "His greed made him lose all his friends.",
+        "Corporate greed is a common topic in the news."
+      ],
+      "examples_es": [
+        "Su avaricia le hizo perder a todos sus amigos.",
+        "La codicia corporativa es un tema común en las noticias."
+      ],
+      "collocations": [
+        "pure greed",
+        "corporate greed",
+        "driven by greed"
+      ],
+      "variants": [
+        "greed",
+        "greedy",
+        "greedily"
+      ],
+      "usage_note": "Adjective: 'greedy' (codicioso; también 'glotón' con la comida: don't be greedy!).",
       "source_level": "B1"
     },
     {
@@ -10242,6 +10405,177 @@
       ],
       "usage_note": "Adjective: 'chivalrous' (caballeroso). Pronounced /ˈʃɪvəlri/: SHIV-ul-ree, with 'sh'.",
       "common_error": "Se escribe 'chivalry' (sin 'a' después de la l). Y empieza con sonido 'sh', no 'ch'.",
+      "source_level": "C1"
+    },
+    {
+      "id": "v_c1_lust",
+      "word": "lust",
+      "pos": "noun",
+      "register": "literary",
+      "origin": "Old English 'lust' (desire, pleasure).",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Strong sexual desire; one of the seven deadly sins. Example: 'The novel is about love and lust.'",
+          "definition_es": "Lujuria, deseo sexual intenso; uno de los siete pecados capitales. Ejemplo: 'La novela trata del amor y la lujuria.'"
+        },
+        {
+          "context": "figurative",
+          "definition_en": "A very strong wish for something, such as power or life. Example: 'He had a lust for power.'",
+          "definition_es": "Ansia o sed intensa de algo (poder, vida). Ejemplo: 'Tenía sed de poder.'"
+        }
+      ],
+      "level": "PV",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "values"
+      ],
+      "collocations": [
+        "lust for power",
+        "lust for life",
+        "wanderlust"
+      ],
+      "examples": [
+        "Her lust for adventure took her around the world.",
+        "Lust and greed destroy the main character."
+      ],
+      "examples_es": [
+        "Sus ansias de aventura la llevaron por todo el mundo.",
+        "La lujuria y la codicia destruyen al protagonista."
+      ],
+      "variants": [
+        "lust",
+        "lusts",
+        "lustful",
+        "wanderlust"
+      ],
+      "usage_note": "'Wanderlust' = ganas de viajar.",
+      "common_error": "No confundir con 'luster/lustre' (brillo).",
+      "source_level": "C1"
+    },
+    {
+      "id": "v_c1_gluttony",
+      "word": "gluttony",
+      "pos": "noun",
+      "register": "literary",
+      "origin": "Old French 'glotonie', from Latin 'gluttire' (to swallow).",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "The habit of eating and drinking too much; one of the seven deadly sins. Example: 'Thanksgiving dinner is a festival of gluttony.'",
+          "definition_es": "Gula, comer y beber en exceso; uno de los siete pecados capitales. Ejemplo: 'La cena de Acción de Gracias es una fiesta de la gula.'"
+        }
+      ],
+      "level": "PV",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "values"
+      ],
+      "collocations": [
+        "sin of gluttony",
+        "pure gluttony"
+      ],
+      "examples": [
+        "In Dante's Inferno, gluttony is punished in the third circle.",
+        "After the buffet, we all felt guilty of gluttony."
+      ],
+      "examples_es": [
+        "En el Infierno de Dante, la gula se castiga en el tercer círculo.",
+        "Después del bufé, todos nos sentimos culpables de gula."
+      ],
+      "variants": [
+        "gluttony",
+        "glutton",
+        "gluttonous"
+      ],
+      "usage_note": "A person: 'glutton' (glotón). 'A glutton for punishment' = alguien a quien le gustan las cosas difíciles.",
+      "source_level": "C1"
+    },
+    {
+      "id": "v_c1_sloth",
+      "word": "sloth",
+      "pos": "noun",
+      "register": "literary",
+      "origin": "Middle English 'slowthe', from 'slow'.",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Laziness, not wanting to work or make an effort; one of the seven deadly sins. Example: 'Sloth kept him on the sofa all day.'",
+          "definition_es": "Pereza; uno de los siete pecados capitales. Ejemplo: 'La pereza lo tuvo en el sofá todo el día.'"
+        },
+        {
+          "context": "animal",
+          "definition_en": "A slow animal from Central and South America that lives in trees. Example: 'We saw a sloth in the Amazon.'",
+          "definition_es": "Perezoso (el animal). Ejemplo: 'Vimos un perezoso en el Amazonas.'"
+        }
+      ],
+      "level": "PV",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "values"
+      ],
+      "collocations": [
+        "the sin of sloth",
+        "three-toed sloth"
+      ],
+      "examples": [
+        "Sloth is the sin of doing nothing.",
+        "The sloth moves very slowly through the trees."
+      ],
+      "examples_es": [
+        "La pereza es el pecado de no hacer nada.",
+        "El perezoso se mueve muy despacio entre los árboles."
+      ],
+      "variants": [
+        "sloth",
+        "sloths",
+        "slothful"
+      ],
+      "usage_note": "Pronounced /slɔːθ/ or /sloʊθ/ (US); rhymes with 'both' for many Americans.",
+      "common_error": "En el día a día se dice 'laziness'; 'sloth' es literario o religioso, o el animal.",
+      "source_level": "C1"
+    },
+    {
+      "id": "v_c1_wrath",
+      "word": "wrath",
+      "pos": "noun",
+      "register": "literary",
+      "origin": "Old English 'wræþþu', from 'wrāþ' (angry).",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Extreme anger; one of the seven deadly sins. Example: 'The king's wrath was terrible.'",
+          "definition_es": "Ira, cólera; uno de los siete pecados capitales. Ejemplo: 'La ira del rey era terrible.'"
+        }
+      ],
+      "level": "PV",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "values"
+      ],
+      "collocations": [
+        "incur someone's wrath",
+        "the wrath of God",
+        "face the wrath"
+      ],
+      "examples": [
+        "He feared his father's wrath.",
+        "The Grapes of Wrath is a famous American novel."
+      ],
+      "examples_es": [
+        "Le temía a la ira de su papá.",
+        "Las uvas de la ira es una novela estadounidense famosa."
+      ],
+      "variants": [
+        "wrath",
+        "wrathful"
+      ],
+      "usage_note": "Formal or literary; in conversation say 'anger' or 'rage'.",
+      "common_error": "Se pronuncia /ræθ/ (US): la 'w' no suena.",
       "source_level": "C1"
     },
     {
