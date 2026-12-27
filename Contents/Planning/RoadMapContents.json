@@ -1181,6 +1181,9 @@
       "phrasal_focus": false,
       "vocab_count": 39,
       "phrasal_count": 6,
+      "key_vocabulary": [
+        "housewarming"
+      ],
       "source": {
         "type": "movie",
         "title": "Mrs. Doubtfire",
@@ -1504,6 +1507,9 @@
       "phrasal_focus": false,
       "vocab_count": 39,
       "phrasal_count": 6,
+      "key_vocabulary": [
+        "treadmill"
+      ],
       "source": {
         "type": "movie",
         "title": "Remember the Titans",

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "A2",
-    "total_words": 171,
+    "total_words": 173,
     "language": "English",
     "definitions": [
       "English",
@@ -2413,6 +2413,85 @@
       ],
       "usage_note": "'Blistering' (adjective) also means extremely hot or very fast/strong: 'blistering heat', 'a blistering pace'.",
       "common_error": "En Colombia el empaque se dice 'blíster', igual que en inglés; pero en inglés 'blister' sola es primero la ampolla de la piel."
+    },
+    {
+      "word": "treadmill",
+      "pos": "Noun",
+      "level": "A2",
+      "origin": "'Tread' (to walk, step) + 'mill': originally a wheel turned by people or animals walking on it.",
+      "meanings": [
+        {
+          "context": "gym",
+          "definition_en": "An exercise machine with a moving belt that you walk or run on. Example: 'I run on the treadmill for 20 minutes.'",
+          "definition_es": "Caminadora o trotadora, la máquina del gimnasio. Ejemplo: 'Corro en la caminadora 20 minutos.'"
+        },
+        {
+          "context": "figurative",
+          "definition_en": "A boring routine or job where you work hard but don't make progress. Example: 'He wanted to get off the corporate treadmill.'",
+          "definition_es": "Rutina agotadora que no avanza, como una rueda de hámster. Ejemplo: 'Quería salirse de la rutina agotadora de la empresa.'"
+        }
+      ],
+      "examples": [
+        "The gym has ten treadmills and five bikes.",
+        "I walk on the treadmill when it rains."
+      ],
+      "examples_es": [
+        "El gimnasio tiene diez caminadoras y cinco bicicletas.",
+        "Camino en la trotadora cuando llueve."
+      ],
+      "collocations": [
+        "run on a treadmill",
+        "walk on a treadmill",
+        "treadmill desk",
+        "get off the treadmill"
+      ],
+      "variants": [
+        "treadmill",
+        "treadmills"
+      ],
+      "usage_note": "You run ON a treadmill, not 'in' it.",
+      "common_error": "Se dice 'on the treadmill', no 'in the treadmill'. Y no es 'walking machine'."
+    },
+    {
+      "word": "housewarming",
+      "pos": "Noun",
+      "level": "A2",
+      "variety": "US",
+      "origin": "'House' + 'warming': the old custom of 'warming' a new home with fire, food and friends.",
+      "meanings": [
+        {
+          "context": "celebration",
+          "definition_en": "(housewarming party) A party you give when you move into a new home. Example: 'We're having a housewarming on Saturday.'",
+          "definition_es": "Fiesta de inauguración de una casa nueva ('estrenar casa'). Ejemplo: 'Vamos a hacer la inauguración del apartamento el sábado.'"
+        },
+        {
+          "context": "gift",
+          "definition_en": "(housewarming gift) A present you bring to someone's new home. Example: 'We brought a plant as a housewarming gift.'",
+          "definition_es": "(housewarming gift) Regalo para la casa nueva. Ejemplo: 'Llevamos una planta como regalo para la casa nueva.'"
+        }
+      ],
+      "examples": [
+        "They invited all their neighbors to the housewarming party.",
+        "What should I bring to a housewarming?"
+      ],
+      "examples_es": [
+        "Invitaron a todos los vecinos a la fiesta de la casa nueva.",
+        "¿Qué debería llevar a una inauguración de casa?"
+      ],
+      "collocations": [
+        "housewarming party",
+        "housewarming gift",
+        "have a housewarming",
+        "throw a housewarming"
+      ],
+      "variants": [
+        "housewarming",
+        "housewarming party",
+        "housewarming gift",
+        "housewarmings"
+      ],
+      "usage_note": "In the US it's common to bring a small gift: a plant, a bottle of wine, candles or something for the kitchen.",
+      "common_error": "Se escribe 'housewarming' (de 'warm', calentar), no 'housewarning' (de 'warning', advertencia)."
     }
   ]
 }
