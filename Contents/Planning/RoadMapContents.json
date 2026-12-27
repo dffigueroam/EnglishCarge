@@ -2949,6 +2949,9 @@
       "phrasal_focus": false,
       "vocab_count": 42,
       "phrasal_count": 14,
+      "key_vocabulary": [
+        "without further ado"
+      ],
       "source": {
         "type": "movie",
         "title": "Steve Jobs",
