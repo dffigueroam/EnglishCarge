@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-C1",
-    "total_words": 171,
+    "total_words": 175,
     "language": "English",
     "definitions": [
       "English",
@@ -5226,6 +5226,173 @@
       ],
       "usage_note": "Adjective: 'chivalrous' (caballeroso). Pronounced /ˈʃɪvəlri/: SHIV-ul-ree, with 'sh'.",
       "common_error": "Se escribe 'chivalry' (sin 'a' después de la l). Y empieza con sonido 'sh', no 'ch'."
+    },
+    {
+      "id": "v_c1_lust",
+      "word": "lust",
+      "pos": "noun",
+      "register": "literary",
+      "origin": "Old English 'lust' (desire, pleasure).",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Strong sexual desire; one of the seven deadly sins. Example: 'The novel is about love and lust.'",
+          "definition_es": "Lujuria, deseo sexual intenso; uno de los siete pecados capitales. Ejemplo: 'La novela trata del amor y la lujuria.'"
+        },
+        {
+          "context": "figurative",
+          "definition_en": "A very strong wish for something, such as power or life. Example: 'He had a lust for power.'",
+          "definition_es": "Ansia o sed intensa de algo (poder, vida). Ejemplo: 'Tenía sed de poder.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "values"
+      ],
+      "collocations": [
+        "lust for power",
+        "lust for life",
+        "wanderlust"
+      ],
+      "examples": [
+        "Her lust for adventure took her around the world.",
+        "Lust and greed destroy the main character."
+      ],
+      "examples_es": [
+        "Sus ansias de aventura la llevaron por todo el mundo.",
+        "La lujuria y la codicia destruyen al protagonista."
+      ],
+      "variants": [
+        "lust",
+        "lusts",
+        "lustful",
+        "wanderlust"
+      ],
+      "usage_note": "'Wanderlust' = ganas de viajar.",
+      "common_error": "No confundir con 'luster/lustre' (brillo)."
+    },
+    {
+      "id": "v_c1_gluttony",
+      "word": "gluttony",
+      "pos": "noun",
+      "register": "literary",
+      "origin": "Old French 'glotonie', from Latin 'gluttire' (to swallow).",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "The habit of eating and drinking too much; one of the seven deadly sins. Example: 'Thanksgiving dinner is a festival of gluttony.'",
+          "definition_es": "Gula, comer y beber en exceso; uno de los siete pecados capitales. Ejemplo: 'La cena de Acción de Gracias es una fiesta de la gula.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "values"
+      ],
+      "collocations": [
+        "sin of gluttony",
+        "pure gluttony"
+      ],
+      "examples": [
+        "In Dante's Inferno, gluttony is punished in the third circle.",
+        "After the buffet, we all felt guilty of gluttony."
+      ],
+      "examples_es": [
+        "En el Infierno de Dante, la gula se castiga en el tercer círculo.",
+        "Después del bufé, todos nos sentimos culpables de gula."
+      ],
+      "variants": [
+        "gluttony",
+        "glutton",
+        "gluttonous"
+      ],
+      "usage_note": "A person: 'glutton' (glotón). 'A glutton for punishment' = alguien a quien le gustan las cosas difíciles."
+    },
+    {
+      "id": "v_c1_sloth",
+      "word": "sloth",
+      "pos": "noun",
+      "register": "literary",
+      "origin": "Middle English 'slowthe', from 'slow'.",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Laziness, not wanting to work or make an effort; one of the seven deadly sins. Example: 'Sloth kept him on the sofa all day.'",
+          "definition_es": "Pereza; uno de los siete pecados capitales. Ejemplo: 'La pereza lo tuvo en el sofá todo el día.'"
+        },
+        {
+          "context": "animal",
+          "definition_en": "A slow animal from Central and South America that lives in trees. Example: 'We saw a sloth in the Amazon.'",
+          "definition_es": "Perezoso (el animal). Ejemplo: 'Vimos un perezoso en el Amazonas.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "values"
+      ],
+      "collocations": [
+        "the sin of sloth",
+        "three-toed sloth"
+      ],
+      "examples": [
+        "Sloth is the sin of doing nothing.",
+        "The sloth moves very slowly through the trees."
+      ],
+      "examples_es": [
+        "La pereza es el pecado de no hacer nada.",
+        "El perezoso se mueve muy despacio entre los árboles."
+      ],
+      "variants": [
+        "sloth",
+        "sloths",
+        "slothful"
+      ],
+      "usage_note": "Pronounced /slɔːθ/ or /sloʊθ/ (US); rhymes with 'both' for many Americans.",
+      "common_error": "En el día a día se dice 'laziness'; 'sloth' es literario o religioso, o el animal."
+    },
+    {
+      "id": "v_c1_wrath",
+      "word": "wrath",
+      "pos": "noun",
+      "register": "literary",
+      "origin": "Old English 'wræþþu', from 'wrāþ' (angry).",
+      "meanings": [
+        {
+          "context": "literary",
+          "definition_en": "Extreme anger; one of the seven deadly sins. Example: 'The king's wrath was terrible.'",
+          "definition_es": "Ira, cólera; uno de los siete pecados capitales. Ejemplo: 'La ira del rey era terrible.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 3,
+      "categories": [
+        "literary",
+        "values"
+      ],
+      "collocations": [
+        "incur someone's wrath",
+        "the wrath of God",
+        "face the wrath"
+      ],
+      "examples": [
+        "He feared his father's wrath.",
+        "The Grapes of Wrath is a famous American novel."
+      ],
+      "examples_es": [
+        "Le temía a la ira de su papá.",
+        "Las uvas de la ira es una novela estadounidense famosa."
+      ],
+      "variants": [
+        "wrath",
+        "wrathful"
+      ],
+      "usage_note": "Formal or literary; in conversation say 'anger' or 'rage'.",
+      "common_error": "Se pronuncia /ræθ/ (US): la 'w' no suena."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-B1",
-    "total_entries": 62,
+    "total_entries": 64,
     "structure": "Professional scalable architecture",
     "optimized_for": [
       "Web tokenization",
@@ -1776,6 +1776,71 @@
       "frequency": 3,
       "token_key": "check_in_on",
       "variety": "US"
+    },
+    {
+      "base": "get by",
+      "variants": [
+        "get by",
+        "gets by",
+        "got by",
+        "gotten by",
+        "getting by"
+      ],
+      "definition": "To manage to live or do something with only the money, knowledge or things you have. Example: 'Even with little sleep, he manages to get by.'",
+      "definition_es": "Arreglárselas, defenderse con lo poco que se tiene. Ej: 'Aunque duerme poco, logra arreglárselas.'",
+      "examples": [
+        "Even with little sleep, he manages to get by.",
+        "I can get by in French, but I'm not fluent.",
+        "It's hard to get by on minimum wage."
+      ],
+      "category": {
+        "primary": "daily_life",
+        "secondary": [
+          "money",
+          "ability"
+        ]
+      },
+      "level": "B1",
+      "separable": false,
+      "transitivity": "intransitive",
+      "frequency": 4,
+      "token_key": "get_by",
+      "origin": "'Get' + 'by' (past, through): to get past a difficulty.",
+      "grammar_note": "Often with 'on' + amount (get by on $500 a month) or 'with' (get by with a little help).",
+      "common_error": "No es 'pasar por' un lugar (eso es 'go by' o 'stop by'): 'get by' es arreglárselas."
+    },
+    {
+      "base": "get into",
+      "variants": [
+        "get into",
+        "gets into",
+        "got into",
+        "gotten into",
+        "getting into"
+      ],
+      "definition": "To become interested in an activity; to enter a car, a place or a situation; to be accepted at a school. Example: 'She got into yoga last year.'",
+      "definition_es": "Interesarse o engancharse con algo; entrar o subirse (a un carro, un lugar); meterse en un problema; ser admitido en una universidad. Ej: 'Se interesó por el yoga el año pasado.'",
+      "examples": [
+        "She got into yoga last year.",
+        "Get into the car, we're late.",
+        "He got into trouble at school.",
+        "She got into Harvard."
+      ],
+      "category": {
+        "primary": "daily_life",
+        "secondary": [
+          "interests",
+          "movement"
+        ]
+      },
+      "level": "B1",
+      "separable": false,
+      "transitivity": "transitive",
+      "frequency": 4,
+      "token_key": "get_into",
+      "origin": "'Get' + 'into' (movement inside).",
+      "grammar_note": "Car and taxi: 'get into / get in'. Bus, train, plane: 'get on'. Out: 'get out of the car' / 'get off the bus'.",
+      "common_error": "Para el bus se dice 'get on the bus', no 'get into the bus'; 'get into' es para carro o taxi."
     }
   ]
 }

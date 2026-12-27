@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "PE",
-    "total_words": 816,
+    "total_words": 820,
     "from_comparisons": 377,
     "generated_by": "scripts/build-complement-data.js",
     "description": "Complemento Palabras exactas: palabras de data/palabras-exactas.json más vocabulario de A2 a B2. No editar a mano; se regenera."
@@ -10021,6 +10021,169 @@
       ],
       "usage_note": "Plural 'foremen'. Gender-neutral forms: 'forewoman', 'foreperson', or 'supervisor'.",
       "common_error": "El plural es 'foremen', no 'foremans'. Se pronuncia /ˈfɔːrmən/: FOR-man.",
+      "source_level": "B1"
+    },
+    {
+      "word": "sin",
+      "pos": "Noun",
+      "level": "PE",
+      "origin": "Old English 'synn' (wrongdoing).",
+      "meanings": [
+        {
+          "context": "religion",
+          "definition_en": "An action that breaks a religious or moral law. Example: 'Lying is a sin in many religions.'",
+          "definition_es": "Pecado. Ejemplo: 'Mentir es pecado en muchas religiones.'"
+        },
+        {
+          "context": "informal",
+          "definition_en": "(informal) Something you think is very wrong or a pity. Example: 'It's a sin to waste good food.'",
+          "definition_es": "(informal) Algo que está muy mal o que es una lástima. Ejemplo: 'Es un pecado desperdiciar buena comida.'"
+        },
+        {
+          "context": "culture",
+          "definition_en": "(the seven deadly sins) Pride, greed, lust, envy, gluttony, wrath and sloth. Example: 'The seven deadly sins appear in many books and movies.'",
+          "definition_es": "(los siete pecados capitales) Soberbia, avaricia, lujuria, envidia, gula, ira y pereza. Ejemplo: 'Los siete pecados capitales aparecen en muchos libros y películas.'"
+        }
+      ],
+      "examples": [
+        "Pride is one of the seven deadly sins.",
+        "He confessed his sins."
+      ],
+      "examples_es": [
+        "La soberbia es uno de los siete pecados capitales.",
+        "Confesó sus pecados."
+      ],
+      "collocations": [
+        "commit a sin",
+        "the seven deadly sins",
+        "original sin",
+        "a deadly sin"
+      ],
+      "variants": [
+        "sin",
+        "sins",
+        "sinned",
+        "sinning",
+        "sinner",
+        "seven deadly sins",
+        "deadly sins"
+      ],
+      "usage_note": "'Deadly' here means 'serious, that leads to other sins', not only 'mortal'.",
+      "common_error": "No confundir 'sin' (pecado) con 'sin' en español (without).",
+      "source_level": "B1"
+    },
+    {
+      "word": "pride",
+      "pos": "Noun",
+      "level": "PE",
+      "origin": "Old English 'pryde', from 'prud' (proud).",
+      "meanings": [
+        {
+          "context": "positive",
+          "definition_en": "A good feeling of satisfaction about something you or others did. Example: 'She felt pride in her work.'",
+          "definition_es": "Orgullo (positivo). Ejemplo: 'Sentía orgullo por su trabajo.'"
+        },
+        {
+          "context": "negative",
+          "definition_en": "Thinking you are better than others; one of the seven deadly sins. Example: 'His pride stopped him from saying sorry.'",
+          "definition_es": "Soberbia, arrogancia; uno de los siete pecados capitales. Ejemplo: 'Su soberbia no lo dejó pedir perdón.'"
+        }
+      ],
+      "examples": [
+        "Parents watched with pride as their kids graduated.",
+        "Pride comes before a fall."
+      ],
+      "examples_es": [
+        "Los papás miraban con orgullo cómo se graduaban sus hijos.",
+        "El orgullo precede a la caída."
+      ],
+      "collocations": [
+        "take pride in",
+        "a sense of pride",
+        "swallow your pride",
+        "pride and joy"
+      ],
+      "variants": [
+        "pride",
+        "proud",
+        "proudly"
+      ],
+      "usage_note": "Adjective: 'proud' (orgulloso): 'I'm proud of you'.",
+      "common_error": "'Estar orgulloso DE' es 'be proud OF', no 'proud for'.",
+      "source_level": "B1"
+    },
+    {
+      "word": "envy",
+      "pos": "Noun",
+      "level": "PE",
+      "origin": "Old French 'envie', from Latin 'invidia'.",
+      "meanings": [
+        {
+          "context": "feeling",
+          "definition_en": "The feeling of wanting something that another person has; one of the seven deadly sins. Example: 'She looked at his new car with envy.'",
+          "definition_es": "Envidia; uno de los siete pecados capitales. Ejemplo: 'Miró su carro nuevo con envidia.'"
+        },
+        {
+          "context": "verb",
+          "definition_en": "(verb) To wish you had what someone else has. Example: 'I envy your patience.'",
+          "definition_es": "(verbo) Envidiar. Ejemplo: 'Te envidio la paciencia.'"
+        }
+      ],
+      "examples": [
+        "Her success caused a lot of envy.",
+        "I don't envy him; his job is very stressful."
+      ],
+      "examples_es": [
+        "Su éxito causó mucha envidia.",
+        "No lo envidio; su trabajo es muy estresante."
+      ],
+      "collocations": [
+        "green with envy",
+        "the envy of",
+        "feel envy"
+      ],
+      "variants": [
+        "envy",
+        "envies",
+        "envied",
+        "envying",
+        "envious"
+      ],
+      "usage_note": "'Envy' vs 'jealousy': envy = wanting what someone has; jealousy = fear of losing what you have (a partner).",
+      "common_error": "'Le tengo envidia' es 'I envy him' o 'I'm envious of him', no 'I have envy of him'.",
+      "source_level": "B1"
+    },
+    {
+      "word": "greed",
+      "pos": "Noun",
+      "level": "PE",
+      "origin": "Old English 'grædig' (hungry, greedy).",
+      "meanings": [
+        {
+          "context": "money",
+          "definition_en": "A strong wish for more money, food or power than you need; one of the seven deadly sins. Example: 'Greed caused the bank to fail.'",
+          "definition_es": "Avaricia, codicia; uno de los siete pecados capitales. Ejemplo: 'La codicia hizo quebrar al banco.'"
+        }
+      ],
+      "examples": [
+        "His greed made him lose all his friends.",
+        "Corporate greed is a common topic in the news."
+      ],
+      "examples_es": [
+        "Su avaricia le hizo perder a todos sus amigos.",
+        "La codicia corporativa es un tema común en las noticias."
+      ],
+      "collocations": [
+        "pure greed",
+        "corporate greed",
+        "driven by greed"
+      ],
+      "variants": [
+        "greed",
+        "greedy",
+        "greedily"
+      ],
+      "usage_note": "Adjective: 'greedy' (codicioso; también 'glotón' con la comida: don't be greedy!).",
       "source_level": "B1"
     },
     {

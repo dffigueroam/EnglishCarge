@@ -1378,6 +1378,18 @@
       "phrasal_focus": false,
       "vocab_count": 39,
       "phrasal_count": 6,
+      "key_vocabulary": [
+        "make a decision",
+        "make a mistake",
+        "do homework",
+        "do your best",
+        "take a break",
+        "take part",
+        "get ready",
+        "get lost",
+        "have a good time",
+        "give advice"
+      ],
       "source": {
         "type": "movie",
         "title": "School of Rock",
@@ -1778,7 +1790,11 @@
       "vocab_count": 47,
       "phrasal_count": 8,
       "key_vocabulary": [
-        "bond"
+        "bond",
+        "sin",
+        "pride",
+        "envy",
+        "greed"
       ],
       "source": {
         "type": "movie",
@@ -2252,6 +2268,10 @@
       "phrasal_focus": false,
       "vocab_count": 36,
       "phrasal_count": 13,
+      "key_vocabulary": [
+        "get by",
+        "get into"
+      ],
       "source": {
         "type": "movie",
         "title": "Brooklyn",
@@ -3618,7 +3638,11 @@
         "heart turns over",
         "sink back on your heels",
         "left to itself",
-        "chivalry"
+        "chivalry",
+        "lust",
+        "gluttony",
+        "sloth",
+        "wrath"
       ],
       "source": {
         "type": "book",

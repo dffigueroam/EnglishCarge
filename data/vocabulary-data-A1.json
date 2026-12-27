@@ -313,7 +313,17 @@
           "definition_en": "Used to form questions and negatives. Example: 'Do you like pizza?' 'I don't know'",
           "definition_es": "Usado para formar preguntas y negativas. Ejemplo: '¿Te gusta la pizza?' 'No sé'"
         }
-      ]
+      ],
+      "collocations": [
+        "do homework",
+        "do business",
+        "do exercise",
+        "do the dishes",
+        "do your best",
+        "do research"
+      ],
+      "usage_note": "DO = tasks, jobs and activities (do homework, do the dishes). MAKE = create or produce (make a cake, make a plan).",
+      "common_error": "'Hacer un error' es 'make a mistake', no 'do a mistake'."
     },
     {
       "word": "coming",
@@ -5434,7 +5444,16 @@
           "definition_es": "Ofrecer algo como regalo. Ejemplo: 'Quiero darle flores.'"
         }
       ],
-      "origin": "Old Norse 'gefa' (to grant, bestow). Base form."
+      "origin": "Old Norse 'gefa' (to grant, bestow). Base form.",
+      "collocations": [
+        "give advice",
+        "give permission",
+        "give support",
+        "give an answer",
+        "give a chance"
+      ],
+      "usage_note": "Advice and permission are uncountable: 'give advice', not 'give an advice'.",
+      "common_error": "No se dice 'give an advice': 'give (some) advice' o 'give a piece of advice'."
     },
     {
       "word": "standing",
@@ -5489,7 +5508,17 @@
           "definition_en": "To become a certain state. Example: 'It's getting cold outside.'",
           "definition_es": "Volverse cierto estado. Ejemplo: 'Está haciendo frío afuera.'"
         }
-      ]
+      ],
+      "collocations": [
+        "get ready",
+        "get better",
+        "get married",
+        "get a job",
+        "get tired",
+        "get lost"
+      ],
+      "usage_note": "GET + adjective = change of state (become): get tired (cansarse), get better (mejorar), get married (casarse), get lost (perderse).",
+      "common_error": "'Casarse con alguien' es 'get married TO someone', no 'with'."
     },
     {
       "word": "flew",
@@ -6010,7 +6039,17 @@
           "definition_en": "To cause someone to feel or do something. Example: 'That music makes me happy.'",
           "definition_es": "Causar que alguien sienta o haga algo. Ejemplo: 'Esa música me pone feliz.'"
         }
-      ]
+      ],
+      "collocations": [
+        "make a decision",
+        "make a mistake",
+        "make a plan",
+        "make progress",
+        "make money",
+        "make an effort"
+      ],
+      "usage_note": "MAKE = create or produce something new (a plan, money, a decision). Compare: DO = activities, tasks and work (do homework).",
+      "common_error": "'Hacer una pregunta' es 'ask a question', no 'make a question'; 'hacer la tarea' es 'do homework', no 'make homework'."
     },
     {
       "word": "choosing",
@@ -7475,7 +7514,17 @@
           "definition_en": "To travel by a specific type of transport. Example: 'Take the bus to the city center.'",
           "definition_es": "Viajar en un transporte específico. Ejemplo: 'Toma el bus al centro de la ciudad.'"
         }
-      ]
+      ],
+      "collocations": [
+        "take a break",
+        "take a risk",
+        "take responsibility",
+        "take action",
+        "take notes",
+        "take part"
+      ],
+      "usage_note": "Many Spanish 'tomar/hacer' expressions use TAKE in English: take a break (tomar un descanso), take part (participar), take notes (tomar apuntes).",
+      "common_error": "'Tomar una decisión' es 'make a decision' en inglés americano (en británico también 'take a decision')."
     },
     {
       "word": "happen",
@@ -8913,7 +8962,17 @@
           "definition_en": "To experience or go through something. Example: 'Let's have lunch together at the new restaurant'",
           "definition_es": "Experimentar o pasar por algo. Ejemplo: 'Tengamos almuerzo juntos en el restaurante nuevo'"
         }
-      ]
+      ],
+      "collocations": [
+        "have a meeting",
+        "have a problem",
+        "have a good time",
+        "have lunch",
+        "have an idea",
+        "have a conversation"
+      ],
+      "usage_note": "HAVE is used for experiences and events, not only possession: have lunch (almorzar), have a good time (pasarla bien), have a meeting.",
+      "common_error": "'Tener un buen rato' es 'have a good time', no 'pass a good time'."
     },
     {
       "word": "buys",
