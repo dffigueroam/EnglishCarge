@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "PE",
-    "total_words": 823,
+    "total_words": 824,
     "from_comparisons": 377,
     "generated_by": "scripts/build-complement-data.js",
     "description": "Complemento Palabras exactas: palabras de data/palabras-exactas.json más vocabulario de A2 a B2. No editar a mano; se regenera."
@@ -7822,6 +7822,47 @@
       ],
       "usage_note": "In the US it's common to bring a small gift: a plant, a bottle of wine, candles or something for the kitchen.",
       "common_error": "Se escribe 'housewarming' (de 'warm', calentar), no 'housewarning' (de 'warning', advertencia).",
+      "source_level": "A2"
+    },
+    {
+      "word": "privacy",
+      "pos": "Noun",
+      "level": "PE",
+      "origin": "From 'private', Latin 'privatus' (set apart, belonging to oneself).",
+      "meanings": [
+        {
+          "context": "personal",
+          "definition_en": "The state of being alone or having your personal life and information kept away from others. Example: 'I need some privacy to make this call.'",
+          "definition_es": "Privacidad, intimidad. Ejemplo: 'Necesito un poco de privacidad para hacer esta llamada.'"
+        },
+        {
+          "context": "technology",
+          "definition_en": "Control over who can see your personal data online. Example: 'Check your privacy settings on the app.'",
+          "definition_es": "Privacidad de los datos en internet. Ejemplo: 'Revisa la configuración de privacidad de la app.'"
+        }
+      ],
+      "examples": [
+        "Celebrities often complain about their lack of privacy.",
+        "This app respects your privacy."
+      ],
+      "examples_es": [
+        "Los famosos a menudo se quejan de su falta de privacidad.",
+        "Esta app respeta tu privacidad."
+      ],
+      "collocations": [
+        "privacy settings",
+        "privacy policy",
+        "invasion of privacy",
+        "respect someone's privacy",
+        "in the privacy of your home"
+      ],
+      "variants": [
+        "privacy",
+        "private",
+        "privately"
+      ],
+      "usage_note": "US pronunciation: /ˈpraɪvəsi/ (PRAI-vuh-see). UK: /ˈprɪvəsi/ (PRIV-uh-see). Adjective: 'private'.",
+      "common_error": "Es incontable: 'some privacy', no 'a privacy' ni 'privacies'.",
       "source_level": "A2"
     },
     {

@@ -8590,7 +8590,9 @@
           "definition_en": "To prevent something from continuing. Example: 'This medicine helps stop the headache quickly'",
           "definition_es": "Evitar que algo continúe. Ejemplo: 'Este medicamento ayuda a detener el dolor de cabeza rápidamente'"
         }
-      ]
+      ],
+      "usage_note": "STOP + -ing = dejar de hacer algo: 'I stopped smoking', 'Stop being so anal'. STOP + to + verb = detenerse PARA hacer otra cosa: 'I stopped to buy coffee'.",
+      "common_error": "'Dejar de fumar' es 'stop smoking', no 'stop to smoke' (eso significa detenerse para fumar)."
     },
     {
       "word": "fell",

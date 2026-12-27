@@ -1529,6 +1529,9 @@
       "phrasal_focus": false,
       "vocab_count": 39,
       "phrasal_count": 6,
+      "key_vocabulary": [
+        "privacy"
+      ],
       "source": {
         "type": "movie",
         "title": "Big Hero 6",
@@ -3467,7 +3470,8 @@
       "vocab_count": 45,
       "phrasal_count": 18,
       "key_vocabulary": [
-        "crappy"
+        "crappy",
+        "anal"
       ],
       "source": {
         "type": "movie",
