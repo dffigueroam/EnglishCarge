@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "PV",
-    "total_words": 638,
+    "total_words": 639,
     "generated_by": "scripts/build-complement-data.js",
     "description": "Complemento Phrasal Verbs Mastery: vocabulario de B1 a C2. No editar a mano; se regenera."
   },
@@ -5263,6 +5263,47 @@
       ],
       "usage_note": "'Naked' = no clothes at all (neutral, everyday). 'Nude' = mostly in art or photography (a nude painting) and the color 'nude'. 'Bare' = a part of the body or an object without cover: bare feet, bare walls, bare hands.",
       "common_error": "Se dice 'bare feet' (descalzo) y 'bare hands' (a mano limpia), no 'naked feet' ni 'naked hands'. Y se pronuncia /ˈneɪkɪd/: dos sílabas, NAY-kid.",
+      "source_level": "B2"
+    },
+    {
+      "word": "without further ado",
+      "pos": "Expression",
+      "level": "PV",
+      "origin": "'Ado' is an old word for 'fuss, trouble' (from Middle English 'at do', to do). Shakespeare's comedy 'Much Ado About Nothing' uses the same word.",
+      "meanings": [
+        {
+          "context": "presentations",
+          "definition_en": "Used to start something immediately, without more talking or delay, especially to introduce a speaker or a performance. Example: 'Without further ado, let me introduce our guest.'",
+          "definition_es": "Sin más preámbulos, sin más rodeos; se usa para pasar ya a lo importante, sobre todo al presentar a alguien. Ejemplo: 'Sin más preámbulos, les presento a nuestra invitada.'"
+        },
+        {
+          "context": "action",
+          "definition_en": "Immediately, without wasting more time. Example: 'He signed the contract without further ado.'",
+          "definition_es": "De inmediato, sin más demora. Ejemplo: 'Firmó el contrato sin más demora.'"
+        }
+      ],
+      "examples": [
+        "And now, without further ado, here's the band!",
+        "Without further ado, let's begin the meeting."
+      ],
+      "examples_es": [
+        "Y ahora, sin más preámbulos, ¡con ustedes la banda!",
+        "Sin más rodeos, empecemos la reunión."
+      ],
+      "collocations": [
+        "without further ado",
+        "without more ado",
+        "much ado about nothing"
+      ],
+      "variants": [
+        "without further ado",
+        "without more ado",
+        "further ado",
+        "ado"
+      ],
+      "register": "formal",
+      "usage_note": "Very common at the end of an introduction in speeches, events and videos. 'Much ado about nothing' = mucho ruido y pocas nueces. Pronounced /əˈduː/: uh-DOO.",
+      "common_error": "Se escribe 'further' (no 'furher' ni 'farther') y 'ado' (no 'adieu', que es 'adiós' en francés: 'without further adieu' es un error muy común incluso entre nativos).",
       "source_level": "B2"
     },
     {
