@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "2.1-C1",
-    "total_words": 176,
+    "total_words": 181,
     "language": "English",
     "definitions": [
       "English",
@@ -5441,6 +5441,196 @@
       ],
       "usage_note": "Very common among friends in the US, and not sexual in this sense. Still, avoid it in formal or work writing: say 'perfectionist', 'meticulous' or 'very particular about'.",
       "common_error": "A los hispanohablantes les sorprende porque piensan en el sentido anatómico, pero en una conversación informal 'so anal' casi siempre significa 'tan obsesivo o maniático'."
+    },
+    {
+      "id": "v_c1_awareness",
+      "word": "awareness",
+      "pos": "noun",
+      "register": "formal",
+      "origin": "'Aware' (consciente) + '-ness'.",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "Knowledge or understanding that something exists or is important. Example: 'The campaign raised awareness of mental health.'",
+          "definition_es": "Conciencia, sensibilización sobre algo. Ejemplo: 'La campaña creó conciencia sobre la salud mental.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "word formation",
+        "academic"
+      ],
+      "collocations": [
+        "raise awareness",
+        "public awareness",
+        "self-awareness"
+      ],
+      "examples": [
+        "There is growing awareness of climate change."
+      ],
+      "examples_es": [
+        "Hay una conciencia cada vez mayor sobre el cambio climático."
+      ],
+      "variants": [
+        "awareness",
+        "aware",
+        "unaware"
+      ],
+      "usage_note": "Suffix -NESS: adjective → noun (a quality or state): happy → happiness, kind → kindness, dark → darkness. If the adjective ends in -y, change y to i: happy → happiness.",
+      "common_error": "'Raise awareness' es 'concientizar' o 'sensibilizar', no 'raise consciousness' en la mayoría de contextos."
+    },
+    {
+      "id": "v_c1_intensify",
+      "word": "intensify",
+      "pos": "verb",
+      "register": "formal",
+      "origin": "'Intense' + '-ify'.",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "To become or make something stronger or more extreme. Example: 'The storm intensified overnight.'",
+          "definition_es": "Intensificar(se). Ejemplo: 'La tormenta se intensificó durante la noche.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "word formation",
+        "academic"
+      ],
+      "collocations": [
+        "intensify efforts",
+        "intensify the search"
+      ],
+      "examples": [
+        "Competition between the companies has intensified."
+      ],
+      "examples_es": [
+        "La competencia entre las empresas se ha intensificado."
+      ],
+      "variants": [
+        "intensify",
+        "intensifies",
+        "intensified",
+        "intensifying",
+        "intensification"
+      ],
+      "usage_note": "Suffix -IFY / -FY: adjective or noun → verb (to make something so): simple → simplify, clear → clarify, beauty → beautify. Forms: -ify, -ifies, -ified, -ifying; noun -ification (simplification)."
+    },
+    {
+      "id": "v_c1_justify",
+      "word": "justify",
+      "pos": "verb",
+      "register": "formal",
+      "origin": "Latin 'iustus' (just, fair) + '-ify'.",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "To give a good reason for something. Example: 'How can you justify the cost?'",
+          "definition_es": "Justificar. Ejemplo: '¿Cómo puedes justificar el costo?'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "word formation",
+        "academic"
+      ],
+      "collocations": [
+        "justify a decision",
+        "fully justified",
+        "justify the means"
+      ],
+      "examples": [
+        "The results justify the investment."
+      ],
+      "examples_es": [
+        "Los resultados justifican la inversión."
+      ],
+      "variants": [
+        "justify",
+        "justifies",
+        "justified",
+        "justifying",
+        "justification"
+      ],
+      "usage_note": "Suffix -IFY / -FY: adjective or noun → verb (to make something so): simple → simplify, clear → clarify, beauty → beautify. Forms: -ify, -ifies, -ified, -ifying; noun -ification (simplification).",
+      "common_error": "'Justify' + -ing o + sustantivo: 'justify spending', no 'justify to spend'."
+    },
+    {
+      "id": "v_c1_implementation",
+      "word": "implementation",
+      "pos": "noun",
+      "register": "formal",
+      "origin": "'Implement' + '-ation'.",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "The process of putting a plan or decision into action. Example: 'The implementation of the new system took a year.'",
+          "definition_es": "Implementación, puesta en marcha. Ejemplo: 'La implementación del nuevo sistema tomó un año.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "word formation",
+        "academic"
+      ],
+      "collocations": [
+        "implementation plan",
+        "full implementation",
+        "successful implementation"
+      ],
+      "examples": [
+        "Successful implementation requires good planning."
+      ],
+      "examples_es": [
+        "Una implementación exitosa requiere buena planeación."
+      ],
+      "variants": [
+        "implementation",
+        "implement",
+        "implemented"
+      ],
+      "usage_note": "Suffix -TION / -SION: verb → noun (the action or its result): educate → education, decide → decision, inform → information. Verbs in -ate → -ation; verbs in -de → -sion (decide → decision)."
+    },
+    {
+      "id": "v_c1_exemplify",
+      "word": "exemplify",
+      "pos": "verb",
+      "register": "formal",
+      "origin": "Latin 'exemplum' (example) + '-ify'.",
+      "meanings": [
+        {
+          "context": "academic",
+          "definition_en": "To be a typical example of something; to give an example. Example: 'This painting exemplifies his style.'",
+          "definition_es": "Ejemplificar, ser un ejemplo típico de algo. Ejemplo: 'Esta pintura ejemplifica su estilo.'"
+        }
+      ],
+      "level": "C1",
+      "frequency": 4,
+      "categories": [
+        "word formation",
+        "academic"
+      ],
+      "collocations": [
+        "exemplify the problem",
+        "best exemplified by"
+      ],
+      "examples": [
+        "The case exemplifies the risks of poor planning."
+      ],
+      "examples_es": [
+        "El caso ejemplifica los riesgos de una mala planeación."
+      ],
+      "variants": [
+        "exemplify",
+        "exemplifies",
+        "exemplified",
+        "exemplifying"
+      ],
+      "usage_note": "Suffix -IFY / -FY: adjective or noun → verb (to make something so): simple → simplify, clear → clarify, beauty → beautify. Forms: -ify, -ifies, -ified, -ifying; noun -ification (simplification)."
     }
   ]
 }
