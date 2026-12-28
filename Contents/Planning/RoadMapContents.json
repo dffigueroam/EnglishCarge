@@ -1343,6 +1343,9 @@
       "phrasal_focus": false,
       "vocab_count": 30,
       "phrasal_count": 10,
+      "key_vocabulary": [
+        "debone"
+      ],
       "source": {
         "type": "movie",
         "title": "Chef",
@@ -1803,7 +1806,9 @@
         "sin",
         "pride",
         "envy",
-        "greed"
+        "greed",
+        "shame",
+        "honor"
       ],
       "source": {
         "type": "movie",
@@ -3157,7 +3162,10 @@
       "phrasal_count": 9,
       "key_vocabulary": [
         "fling",
-        "naked"
+        "naked",
+        "shameful",
+        "disgraceful",
+        "dishonorable"
       ],
       "source": {
         "type": "book",
