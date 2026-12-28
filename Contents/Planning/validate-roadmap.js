@@ -46,10 +46,13 @@ deliveries.forEach((d, i) => {
   const base = rules.base_by_level[d.level];
   const mult = rules.multiplier_by_type[d.delivery_type];
   if (base && mult) {
+    // Lección fusionada (dos temas en una): x merged_factor
+    const f = d.merged ? (rules.merged_factor || 1) : 1;
     const expected = OVERRIDES[id] || {
-      vocab: Math.max(Math.round(base.vocab * mult.vocab), 8),
-      phrasal: Math.max(Math.round(base.phrasal * (d.phrasal_focus ? rules.phrasal_focus_multiplier : mult.phrasal)), 2),
+      vocab: Math.max(Math.round(base.vocab * mult.vocab * f), 8),
+      phrasal: Math.max(Math.round(base.phrasal * (d.phrasal_focus ? rules.phrasal_focus_multiplier : mult.phrasal) * f), 2),
     };
+    if (d.merged && (!Array.isArray(d.merged_topics) || d.merged_topics.length < 2)) err(id, 'merged: true necesita merged_topics con los dos temas');
     if (d.vocab_count !== expected.vocab) err(id, `vocab_count ${d.vocab_count}, la regla da ${expected.vocab}`);
     if (d.phrasal_count !== expected.phrasal) err(id, `phrasal_count ${d.phrasal_count}, la regla da ${expected.phrasal}`);
   }
