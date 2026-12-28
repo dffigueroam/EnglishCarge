@@ -3,7 +3,7 @@
   "version": 5,
   "currency": "COP",
   "bundle_discount_percentage": 20,
-  "total_deliveries": 255,
+  "total_deliveries": 256,
   "levels": {
     "A1": {
       "label": "A1 – Principiante",
@@ -24,55 +24,55 @@
     "B1": {
       "label": "B1 – Intermedio",
       "first_id": 77,
-      "last_id": 122,
-      "deliveries": 46,
+      "last_id": 123,
+      "deliveries": 47,
       "price_cop": 20000,
       "track": "general"
     },
     "B2": {
       "label": "B2 – Intermedio alto",
-      "first_id": 123,
-      "last_id": 158,
+      "first_id": 124,
+      "last_id": 159,
       "deliveries": 36,
       "price_cop": 28000,
       "track": "general"
     },
     "C1": {
       "label": "C1 – Avanzado",
-      "first_id": 159,
-      "last_id": 188,
+      "first_id": 160,
+      "last_id": 189,
       "deliveries": 30,
       "price_cop": 38000,
       "track": "general"
     },
     "C2": {
       "label": "C2 – Maestría",
-      "first_id": 189,
-      "last_id": 208,
+      "first_id": 190,
+      "last_id": 209,
       "deliveries": 20,
       "price_cop": 50000,
       "track": "general"
     },
     "C3": {
       "label": "Ruta profesional (especialización, requiere C1+)",
-      "first_id": 209,
-      "last_id": 221,
+      "first_id": 210,
+      "last_id": 222,
       "deliveries": 13,
       "price_cop": 75000,
       "track": "specialization"
     },
     "PV": {
       "label": "Complemento: Phrasal Verbs Mastery (requiere B1+)",
-      "first_id": 222,
-      "last_id": 245,
+      "first_id": 223,
+      "last_id": 246,
       "deliveries": 24,
       "price_cop": 38000,
       "track": "complement"
     },
     "PE": {
       "label": "Complemento: Palabras exactas, una palabra en español y varias en inglés (requiere A2+)",
-      "first_id": 246,
-      "last_id": 255,
+      "first_id": 247,
+      "last_id": 256,
       "deliveries": 10,
       "price_cop": 20000,
       "track": "complement"
@@ -2527,6 +2527,36 @@
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
+      "thematic_scope": "Suffixes that change words: -ness, -ify, -tion",
+      "thematic_scope_es": "Sufijos para cambiar palabras: -ness, -ify, -tion",
+      "delivery_type": "vocabulary",
+      "phrasal_focus": false,
+      "vocab_count": 47,
+      "phrasal_count": 8,
+      "key_vocabulary": [
+        "happiness",
+        "kindness",
+        "darkness",
+        "simplify",
+        "clarify",
+        "beautify",
+        "education",
+        "decision",
+        "information"
+      ],
+      "source": {
+        "type": "book",
+        "title": "The Phantom Tollbooth",
+        "year": 1961,
+        "author_or_director": "Norton Juster",
+        "justification": "A trip to Dictionopolis, where words are made, bought and changed."
+      }
+    },
+    {
+      "delivery_id": 123,
+      "level": "B1",
+      "track": "general",
+      "price_cop": 20000,
       "thematic_scope": "B1 final project",
       "thematic_scope_es": "Proyecto final B1",
       "delivery_type": "project",
@@ -2542,7 +2572,7 @@
       }
     },
     {
-      "delivery_id": 123,
+      "delivery_id": 124,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2561,7 +2591,7 @@
       }
     },
     {
-      "delivery_id": 124,
+      "delivery_id": 125,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2580,7 +2610,7 @@
       }
     },
     {
-      "delivery_id": 125,
+      "delivery_id": 126,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2599,7 +2629,7 @@
       }
     },
     {
-      "delivery_id": 126,
+      "delivery_id": 127,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2618,7 +2648,7 @@
       }
     },
     {
-      "delivery_id": 127,
+      "delivery_id": 128,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2637,7 +2667,7 @@
       }
     },
     {
-      "delivery_id": 128,
+      "delivery_id": 129,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2656,7 +2686,7 @@
       }
     },
     {
-      "delivery_id": 129,
+      "delivery_id": 130,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2675,7 +2705,7 @@
       }
     },
     {
-      "delivery_id": 130,
+      "delivery_id": 131,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2694,7 +2724,7 @@
       }
     },
     {
-      "delivery_id": 131,
+      "delivery_id": 132,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2713,7 +2743,7 @@
       }
     },
     {
-      "delivery_id": 132,
+      "delivery_id": 133,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2732,7 +2762,7 @@
       }
     },
     {
-      "delivery_id": 133,
+      "delivery_id": 134,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2751,7 +2781,7 @@
       }
     },
     {
-      "delivery_id": 134,
+      "delivery_id": 135,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2770,7 +2800,7 @@
       }
     },
     {
-      "delivery_id": 135,
+      "delivery_id": 136,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2789,7 +2819,7 @@
       }
     },
     {
-      "delivery_id": 136,
+      "delivery_id": 137,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2808,7 +2838,7 @@
       }
     },
     {
-      "delivery_id": 137,
+      "delivery_id": 138,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2827,7 +2857,7 @@
       }
     },
     {
-      "delivery_id": 138,
+      "delivery_id": 139,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2846,7 +2876,7 @@
       }
     },
     {
-      "delivery_id": 139,
+      "delivery_id": 140,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2865,7 +2895,7 @@
       }
     },
     {
-      "delivery_id": 140,
+      "delivery_id": 141,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2884,7 +2914,7 @@
       }
     },
     {
-      "delivery_id": 141,
+      "delivery_id": 142,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2906,7 +2936,7 @@
       }
     },
     {
-      "delivery_id": 142,
+      "delivery_id": 143,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2928,7 +2958,7 @@
       }
     },
     {
-      "delivery_id": 143,
+      "delivery_id": 144,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2947,7 +2977,7 @@
       }
     },
     {
-      "delivery_id": 144,
+      "delivery_id": 145,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2969,7 +2999,7 @@
       }
     },
     {
-      "delivery_id": 145,
+      "delivery_id": 146,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2991,7 +3021,7 @@
       }
     },
     {
-      "delivery_id": 146,
+      "delivery_id": 147,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3013,7 +3043,7 @@
       }
     },
     {
-      "delivery_id": 147,
+      "delivery_id": 148,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3032,7 +3062,7 @@
       }
     },
     {
-      "delivery_id": 148,
+      "delivery_id": 149,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3051,7 +3081,7 @@
       }
     },
     {
-      "delivery_id": 149,
+      "delivery_id": 150,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3070,7 +3100,7 @@
       }
     },
     {
-      "delivery_id": 150,
+      "delivery_id": 151,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3089,7 +3119,7 @@
       }
     },
     {
-      "delivery_id": 151,
+      "delivery_id": 152,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3108,7 +3138,7 @@
       }
     },
     {
-      "delivery_id": 152,
+      "delivery_id": 153,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3131,7 +3161,7 @@
       }
     },
     {
-      "delivery_id": 153,
+      "delivery_id": 154,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3150,7 +3180,7 @@
       }
     },
     {
-      "delivery_id": 154,
+      "delivery_id": 155,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3176,7 +3206,7 @@
       }
     },
     {
-      "delivery_id": 155,
+      "delivery_id": 156,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3195,7 +3225,7 @@
       }
     },
     {
-      "delivery_id": 156,
+      "delivery_id": 157,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3214,7 +3244,7 @@
       }
     },
     {
-      "delivery_id": 157,
+      "delivery_id": 158,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3233,7 +3263,7 @@
       }
     },
     {
-      "delivery_id": 158,
+      "delivery_id": 159,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3252,7 +3282,7 @@
       }
     },
     {
-      "delivery_id": 159,
+      "delivery_id": 160,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3274,7 +3304,7 @@
       }
     },
     {
-      "delivery_id": 160,
+      "delivery_id": 161,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3293,7 +3323,7 @@
       }
     },
     {
-      "delivery_id": 161,
+      "delivery_id": 162,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3312,7 +3342,7 @@
       }
     },
     {
-      "delivery_id": 162,
+      "delivery_id": 163,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3331,7 +3361,7 @@
       }
     },
     {
-      "delivery_id": 163,
+      "delivery_id": 164,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3350,7 +3380,7 @@
       }
     },
     {
-      "delivery_id": 164,
+      "delivery_id": 165,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3369,7 +3399,7 @@
       }
     },
     {
-      "delivery_id": 165,
+      "delivery_id": 166,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3388,7 +3418,7 @@
       }
     },
     {
-      "delivery_id": 166,
+      "delivery_id": 167,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3407,7 +3437,7 @@
       }
     },
     {
-      "delivery_id": 167,
+      "delivery_id": 168,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3426,7 +3456,7 @@
       }
     },
     {
-      "delivery_id": 168,
+      "delivery_id": 169,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3445,7 +3475,7 @@
       }
     },
     {
-      "delivery_id": 169,
+      "delivery_id": 170,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3467,7 +3497,7 @@
       }
     },
     {
-      "delivery_id": 170,
+      "delivery_id": 171,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3490,7 +3520,7 @@
       }
     },
     {
-      "delivery_id": 171,
+      "delivery_id": 172,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3514,7 +3544,7 @@
       }
     },
     {
-      "delivery_id": 172,
+      "delivery_id": 173,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3536,7 +3566,7 @@
       }
     },
     {
-      "delivery_id": 173,
+      "delivery_id": 174,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3552,10 +3582,17 @@
         "year": 1990,
         "author_or_director": "Bill Bryson",
         "justification": "Entertaining history of how English words are formed."
-      }
+      },
+      "key_vocabulary": [
+        "awareness",
+        "intensify",
+        "justify",
+        "implementation",
+        "exemplify"
+      ]
     },
     {
-      "delivery_id": 174,
+      "delivery_id": 175,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3577,7 +3614,7 @@
       }
     },
     {
-      "delivery_id": 175,
+      "delivery_id": 176,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3596,7 +3633,7 @@
       }
     },
     {
-      "delivery_id": 176,
+      "delivery_id": 177,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3618,7 +3655,7 @@
       }
     },
     {
-      "delivery_id": 177,
+      "delivery_id": 178,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3640,7 +3677,7 @@
       }
     },
     {
-      "delivery_id": 178,
+      "delivery_id": 179,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3674,7 +3711,7 @@
       }
     },
     {
-      "delivery_id": 179,
+      "delivery_id": 180,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3693,7 +3730,7 @@
       }
     },
     {
-      "delivery_id": 180,
+      "delivery_id": 181,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3715,7 +3752,7 @@
       }
     },
     {
-      "delivery_id": 181,
+      "delivery_id": 182,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3734,7 +3771,7 @@
       }
     },
     {
-      "delivery_id": 182,
+      "delivery_id": 183,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3753,7 +3790,7 @@
       }
     },
     {
-      "delivery_id": 183,
+      "delivery_id": 184,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3772,7 +3809,7 @@
       }
     },
     {
-      "delivery_id": 184,
+      "delivery_id": 185,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3794,7 +3831,7 @@
       }
     },
     {
-      "delivery_id": 185,
+      "delivery_id": 186,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3813,7 +3850,7 @@
       }
     },
     {
-      "delivery_id": 186,
+      "delivery_id": 187,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3832,7 +3869,7 @@
       }
     },
     {
-      "delivery_id": 187,
+      "delivery_id": 188,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3851,7 +3888,7 @@
       }
     },
     {
-      "delivery_id": 188,
+      "delivery_id": 189,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3870,7 +3907,7 @@
       }
     },
     {
-      "delivery_id": 189,
+      "delivery_id": 190,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -3889,7 +3926,7 @@
       }
     },
     {
-      "delivery_id": 190,
+      "delivery_id": 191,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -3908,7 +3945,7 @@
       }
     },
     {
-      "delivery_id": 191,
+      "delivery_id": 192,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -3927,7 +3964,7 @@
       }
     },
     {
-      "delivery_id": 192,
+      "delivery_id": 193,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -3946,7 +3983,7 @@
       }
     },
     {
-      "delivery_id": 193,
+      "delivery_id": 194,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -3965,7 +4002,7 @@
       }
     },
     {
-      "delivery_id": 194,
+      "delivery_id": 195,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -3984,7 +4021,7 @@
       }
     },
     {
-      "delivery_id": 195,
+      "delivery_id": 196,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4003,7 +4040,7 @@
       }
     },
     {
-      "delivery_id": 196,
+      "delivery_id": 197,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4022,7 +4059,7 @@
       }
     },
     {
-      "delivery_id": 197,
+      "delivery_id": 198,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4041,7 +4078,7 @@
       }
     },
     {
-      "delivery_id": 198,
+      "delivery_id": 199,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4060,7 +4097,7 @@
       }
     },
     {
-      "delivery_id": 199,
+      "delivery_id": 200,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4079,7 +4116,7 @@
       }
     },
     {
-      "delivery_id": 200,
+      "delivery_id": 201,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4098,7 +4135,7 @@
       }
     },
     {
-      "delivery_id": 201,
+      "delivery_id": 202,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4117,7 +4154,7 @@
       }
     },
     {
-      "delivery_id": 202,
+      "delivery_id": 203,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4136,7 +4173,7 @@
       }
     },
     {
-      "delivery_id": 203,
+      "delivery_id": 204,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4155,7 +4192,7 @@
       }
     },
     {
-      "delivery_id": 204,
+      "delivery_id": 205,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4174,7 +4211,7 @@
       }
     },
     {
-      "delivery_id": 205,
+      "delivery_id": 206,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4193,7 +4230,7 @@
       }
     },
     {
-      "delivery_id": 206,
+      "delivery_id": 207,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4212,7 +4249,7 @@
       }
     },
     {
-      "delivery_id": 207,
+      "delivery_id": 208,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4231,7 +4268,7 @@
       }
     },
     {
-      "delivery_id": 208,
+      "delivery_id": 209,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4250,7 +4287,7 @@
       }
     },
     {
-      "delivery_id": 209,
+      "delivery_id": 210,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4269,7 +4306,7 @@
       }
     },
     {
-      "delivery_id": 210,
+      "delivery_id": 211,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4288,7 +4325,7 @@
       }
     },
     {
-      "delivery_id": 211,
+      "delivery_id": 212,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4307,7 +4344,7 @@
       }
     },
     {
-      "delivery_id": 212,
+      "delivery_id": 213,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4326,7 +4363,7 @@
       }
     },
     {
-      "delivery_id": 213,
+      "delivery_id": 214,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4345,7 +4382,7 @@
       }
     },
     {
-      "delivery_id": 214,
+      "delivery_id": 215,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4364,7 +4401,7 @@
       }
     },
     {
-      "delivery_id": 215,
+      "delivery_id": 216,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4383,7 +4420,7 @@
       }
     },
     {
-      "delivery_id": 216,
+      "delivery_id": 217,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4402,7 +4439,7 @@
       }
     },
     {
-      "delivery_id": 217,
+      "delivery_id": 218,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4421,7 +4458,7 @@
       }
     },
     {
-      "delivery_id": 218,
+      "delivery_id": 219,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4440,7 +4477,7 @@
       }
     },
     {
-      "delivery_id": 219,
+      "delivery_id": 220,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4459,7 +4496,7 @@
       }
     },
     {
-      "delivery_id": 220,
+      "delivery_id": 221,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4478,7 +4515,7 @@
       }
     },
     {
-      "delivery_id": 221,
+      "delivery_id": 222,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4497,7 +4534,7 @@
       }
     },
     {
-      "delivery_id": 222,
+      "delivery_id": 223,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4516,7 +4553,7 @@
       }
     },
     {
-      "delivery_id": 223,
+      "delivery_id": 224,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4535,7 +4572,7 @@
       }
     },
     {
-      "delivery_id": 224,
+      "delivery_id": 225,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4554,7 +4591,7 @@
       }
     },
     {
-      "delivery_id": 225,
+      "delivery_id": 226,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4573,7 +4610,7 @@
       }
     },
     {
-      "delivery_id": 226,
+      "delivery_id": 227,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4592,7 +4629,7 @@
       }
     },
     {
-      "delivery_id": 227,
+      "delivery_id": 228,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4611,7 +4648,7 @@
       }
     },
     {
-      "delivery_id": 228,
+      "delivery_id": 229,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4630,7 +4667,7 @@
       }
     },
     {
-      "delivery_id": 229,
+      "delivery_id": 230,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4649,7 +4686,7 @@
       }
     },
     {
-      "delivery_id": 230,
+      "delivery_id": 231,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4668,7 +4705,7 @@
       }
     },
     {
-      "delivery_id": 231,
+      "delivery_id": 232,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4687,7 +4724,7 @@
       }
     },
     {
-      "delivery_id": 232,
+      "delivery_id": 233,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4706,7 +4743,7 @@
       }
     },
     {
-      "delivery_id": 233,
+      "delivery_id": 234,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4725,7 +4762,7 @@
       }
     },
     {
-      "delivery_id": 234,
+      "delivery_id": 235,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4744,7 +4781,7 @@
       }
     },
     {
-      "delivery_id": 235,
+      "delivery_id": 236,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4763,7 +4800,7 @@
       }
     },
     {
-      "delivery_id": 236,
+      "delivery_id": 237,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4782,7 +4819,7 @@
       }
     },
     {
-      "delivery_id": 237,
+      "delivery_id": 238,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4801,7 +4838,7 @@
       }
     },
     {
-      "delivery_id": 238,
+      "delivery_id": 239,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4820,7 +4857,7 @@
       }
     },
     {
-      "delivery_id": 239,
+      "delivery_id": 240,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4839,7 +4876,7 @@
       }
     },
     {
-      "delivery_id": 240,
+      "delivery_id": 241,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4858,7 +4895,7 @@
       }
     },
     {
-      "delivery_id": 241,
+      "delivery_id": 242,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4877,7 +4914,7 @@
       }
     },
     {
-      "delivery_id": 242,
+      "delivery_id": 243,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4896,7 +4933,7 @@
       }
     },
     {
-      "delivery_id": 243,
+      "delivery_id": 244,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4915,7 +4952,7 @@
       }
     },
     {
-      "delivery_id": 244,
+      "delivery_id": 245,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4934,7 +4971,7 @@
       }
     },
     {
-      "delivery_id": 245,
+      "delivery_id": 246,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4953,7 +4990,7 @@
       }
     },
     {
-      "delivery_id": 246,
+      "delivery_id": 247,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -4972,7 +5009,7 @@
       }
     },
     {
-      "delivery_id": 247,
+      "delivery_id": 248,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -4991,7 +5028,7 @@
       }
     },
     {
-      "delivery_id": 248,
+      "delivery_id": 249,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5010,7 +5047,7 @@
       }
     },
     {
-      "delivery_id": 249,
+      "delivery_id": 250,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5029,7 +5066,7 @@
       }
     },
     {
-      "delivery_id": 250,
+      "delivery_id": 251,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5048,7 +5085,7 @@
       }
     },
     {
-      "delivery_id": 251,
+      "delivery_id": 252,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5067,7 +5104,7 @@
       }
     },
     {
-      "delivery_id": 252,
+      "delivery_id": 253,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5086,7 +5123,7 @@
       }
     },
     {
-      "delivery_id": 253,
+      "delivery_id": 254,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5105,7 +5142,7 @@
       }
     },
     {
-      "delivery_id": 254,
+      "delivery_id": 255,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5124,7 +5161,7 @@
       }
     },
     {
-      "delivery_id": 255,
+      "delivery_id": 256,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,

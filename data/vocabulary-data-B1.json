@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "B1",
-    "total_words": 158,
+    "total_words": 167,
     "language": "English",
     "definitions": [
       "English",
@@ -2602,6 +2602,288 @@
       ],
       "usage_note": "US spelling 'honor'; UK 'honour'. The 'h' is silent: ON-er. So we say 'AN honor', not 'a honor'.",
       "common_error": "Se dice 'an honor' (la h no suena), no 'a honor'."
+    },
+    {
+      "word": "happiness",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "'Happy' + '-ness'.",
+      "meanings": [
+        {
+          "context": "feeling",
+          "definition_en": "The feeling of being happy. Example: 'Money doesn't buy happiness.'",
+          "definition_es": "Felicidad. Ejemplo: 'El dinero no compra la felicidad.'"
+        }
+      ],
+      "examples": [
+        "Her happiness was obvious when she got the job."
+      ],
+      "examples_es": [
+        "Su felicidad era evidente cuando consiguió el trabajo."
+      ],
+      "collocations": [
+        "true happiness",
+        "find happiness",
+        "pursuit of happiness"
+      ],
+      "variants": [
+        "happiness",
+        "happy",
+        "happily",
+        "unhappiness"
+      ],
+      "usage_note": "Suffix -NESS: adjective → noun (a quality or state): happy → happiness, kind → kindness, dark → darkness. If the adjective ends in -y, change y to i: happy → happiness.",
+      "common_error": "No es 'happyness': la y cambia a i."
+    },
+    {
+      "word": "kindness",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "'Kind' (amable) + '-ness'.",
+      "meanings": [
+        {
+          "context": "behavior",
+          "definition_en": "The quality of being friendly, generous and caring. Example: 'Thank you for your kindness.'",
+          "definition_es": "Amabilidad, bondad. Ejemplo: 'Gracias por tu amabilidad.'"
+        }
+      ],
+      "examples": [
+        "A small act of kindness can change someone's day."
+      ],
+      "examples_es": [
+        "Un pequeño acto de bondad puede cambiarle el día a alguien."
+      ],
+      "collocations": [
+        "act of kindness",
+        "show kindness",
+        "random acts of kindness"
+      ],
+      "variants": [
+        "kindness",
+        "kind",
+        "kindly"
+      ],
+      "usage_note": "Suffix -NESS: adjective → noun (a quality or state): happy → happiness, kind → kindness, dark → darkness. If the adjective ends in -y, change y to i: happy → happiness.",
+      "common_error": "'Kind' como adjetivo es amable; 'kind of' es 'algo así' (otra cosa)."
+    },
+    {
+      "word": "darkness",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "'Dark' + '-ness'.",
+      "meanings": [
+        {
+          "context": "light",
+          "definition_en": "The state of having no light. Example: 'The room was in complete darkness.'",
+          "definition_es": "Oscuridad. Ejemplo: 'El cuarto estaba en completa oscuridad.'"
+        }
+      ],
+      "examples": [
+        "Some children are afraid of the darkness."
+      ],
+      "examples_es": [
+        "Algunos niños le tienen miedo a la oscuridad."
+      ],
+      "collocations": [
+        "in the darkness",
+        "complete darkness"
+      ],
+      "variants": [
+        "darkness",
+        "dark",
+        "darken"
+      ],
+      "usage_note": "Suffix -NESS: adjective → noun (a quality or state): happy → happiness, kind → kindness, dark → darkness. If the adjective ends in -y, change y to i: happy → happiness."
+    },
+    {
+      "word": "simplify",
+      "pos": "Verb",
+      "level": "B1",
+      "origin": "'Simple' + '-ify' (from Latin 'facere', to make).",
+      "meanings": [
+        {
+          "context": "change",
+          "definition_en": "To make something easier to understand or do. Example: 'Can you simplify the instructions?'",
+          "definition_es": "Simplificar. Ejemplo: '¿Puedes simplificar las instrucciones?'"
+        }
+      ],
+      "examples": [
+        "The new app simplifies online payments."
+      ],
+      "examples_es": [
+        "La nueva app simplifica los pagos en línea."
+      ],
+      "collocations": [
+        "simplify the process",
+        "greatly simplify",
+        "simplified version"
+      ],
+      "variants": [
+        "simplify",
+        "simplifies",
+        "simplified",
+        "simplifying",
+        "simplification"
+      ],
+      "usage_note": "Suffix -IFY / -FY: adjective or noun → verb (to make something so): simple → simplify, clear → clarify, beauty → beautify. Forms: -ify, -ifies, -ified, -ifying; noun -ification (simplification).",
+      "common_error": "No es 'simplificate': el verbo es 'simplify'."
+    },
+    {
+      "word": "clarify",
+      "pos": "Verb",
+      "level": "B1",
+      "origin": "Latin 'clarus' (clear) + '-ify'.",
+      "meanings": [
+        {
+          "context": "communication",
+          "definition_en": "To make something clearer or easier to understand. Example: 'Let me clarify what I meant.'",
+          "definition_es": "Aclarar, precisar. Ejemplo: 'Déjame aclarar lo que quise decir.'"
+        }
+      ],
+      "examples": [
+        "Could you clarify the deadline, please?"
+      ],
+      "examples_es": [
+        "¿Podrías aclarar la fecha límite, por favor?"
+      ],
+      "collocations": [
+        "clarify a point",
+        "clarify the situation",
+        "let me clarify"
+      ],
+      "variants": [
+        "clarify",
+        "clarifies",
+        "clarified",
+        "clarifying",
+        "clarification"
+      ],
+      "usage_note": "Suffix -IFY / -FY: adjective or noun → verb (to make something so): simple → simplify, clear → clarify, beauty → beautify. Forms: -ify, -ifies, -ified, -ifying; noun -ification (simplification).",
+      "common_error": "'Clarify' es aclarar una idea; aclarar el pelo o un color es 'lighten'."
+    },
+    {
+      "word": "beautify",
+      "pos": "Verb",
+      "level": "B1",
+      "origin": "'Beauty' + '-ify' (the y becomes i).",
+      "meanings": [
+        {
+          "context": "change",
+          "definition_en": "To make something more beautiful. Example: 'The city planted trees to beautify the park.'",
+          "definition_es": "Embellecer. Ejemplo: 'La ciudad sembró árboles para embellecer el parque.'"
+        }
+      ],
+      "examples": [
+        "Volunteers beautified the school with murals."
+      ],
+      "examples_es": [
+        "Voluntarios embellecieron el colegio con murales."
+      ],
+      "collocations": [
+        "beautify the city",
+        "beautify your home"
+      ],
+      "variants": [
+        "beautify",
+        "beautifies",
+        "beautified",
+        "beautifying"
+      ],
+      "usage_note": "Suffix -IFY / -FY: adjective or noun → verb (to make something so): simple → simplify, clear → clarify, beauty → beautify. Forms: -ify, -ifies, -ified, -ifying; noun -ification (simplification)."
+    },
+    {
+      "word": "education",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "'Educate' + '-tion' (Latin 'educare', to bring up).",
+      "meanings": [
+        {
+          "context": "school",
+          "definition_en": "The process of teaching and learning, especially at school or university. Example: 'Education is the key to a better future.'",
+          "definition_es": "Educación (formación académica). Ejemplo: 'La educación es la clave de un mejor futuro.'"
+        }
+      ],
+      "examples": [
+        "She works in education as a teacher."
+      ],
+      "examples_es": [
+        "Trabaja en educación como profesora."
+      ],
+      "collocations": [
+        "higher education",
+        "get an education",
+        "online education"
+      ],
+      "variants": [
+        "education",
+        "educate",
+        "educational",
+        "educated"
+      ],
+      "usage_note": "Suffix -TION / -SION: verb → noun (the action or its result): educate → education, decide → decision, inform → information. Verbs in -ate → -ation; verbs in -de → -sion (decide → decision).",
+      "common_error": "'Educación' en el sentido de buenos modales es 'manners' o 'politeness', no 'education'."
+    },
+    {
+      "word": "decision",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "'Decide' + '-sion' (de → sion).",
+      "meanings": [
+        {
+          "context": "choice",
+          "definition_en": "A choice that you make after thinking. Example: 'It was a difficult decision.'",
+          "definition_es": "Decisión. Ejemplo: 'Fue una decisión difícil.'"
+        }
+      ],
+      "examples": [
+        "We need to make a decision today."
+      ],
+      "examples_es": [
+        "Tenemos que tomar una decisión hoy."
+      ],
+      "collocations": [
+        "make a decision",
+        "a tough decision",
+        "final decision"
+      ],
+      "variants": [
+        "decision",
+        "decide",
+        "decisive"
+      ],
+      "usage_note": "Suffix -TION / -SION: verb → noun (the action or its result): educate → education, decide → decision, inform → information. Verbs in -ate → -ation; verbs in -de → -sion (decide → decision).",
+      "common_error": "Se dice 'make a decision', no 'take a decision' (en EE. UU.)."
+    },
+    {
+      "word": "information",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "'Inform' + '-ation'.",
+      "meanings": [
+        {
+          "context": "facts",
+          "definition_en": "Facts or details about something. Example: 'I need more information about the course.'",
+          "definition_es": "Información. Ejemplo: 'Necesito más información sobre el curso.'"
+        }
+      ],
+      "examples": [
+        "Thanks for the information."
+      ],
+      "examples_es": [
+        "Gracias por la información."
+      ],
+      "collocations": [
+        "more information",
+        "useful information",
+        "a piece of information"
+      ],
+      "variants": [
+        "information",
+        "inform",
+        "informative"
+      ],
+      "usage_note": "Suffix -TION / -SION: verb → noun (the action or its result): educate → education, decide → decision, inform → information. Verbs in -ate → -ation; verbs in -de → -sion (decide → decision).",
+      "common_error": "Es incontable: 'some information', 'a piece of information', no 'an information' ni 'informations'."
     }
   ]
 }
