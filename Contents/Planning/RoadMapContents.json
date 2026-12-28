@@ -3,76 +3,76 @@
   "version": 5,
   "currency": "COP",
   "bundle_discount_percentage": 20,
-  "total_deliveries": 256,
+  "total_deliveries": 229,
   "levels": {
     "A1": {
       "label": "A1 – Principiante",
       "first_id": 1,
-      "last_id": 36,
-      "deliveries": 36,
+      "last_id": 32,
+      "deliveries": 32,
       "price_cop": 12000,
       "track": "general"
     },
     "A2": {
       "label": "A2 – Básico",
-      "first_id": 37,
-      "last_id": 76,
-      "deliveries": 40,
+      "first_id": 33,
+      "last_id": 66,
+      "deliveries": 34,
       "price_cop": 15000,
       "track": "general"
     },
     "B1": {
       "label": "B1 – Intermedio",
-      "first_id": 77,
-      "last_id": 123,
-      "deliveries": 47,
+      "first_id": 67,
+      "last_id": 105,
+      "deliveries": 39,
       "price_cop": 20000,
       "track": "general"
     },
     "B2": {
       "label": "B2 – Intermedio alto",
-      "first_id": 124,
-      "last_id": 159,
-      "deliveries": 36,
+      "first_id": 106,
+      "last_id": 136,
+      "deliveries": 31,
       "price_cop": 28000,
       "track": "general"
     },
     "C1": {
       "label": "C1 – Avanzado",
-      "first_id": 160,
-      "last_id": 189,
-      "deliveries": 30,
+      "first_id": 137,
+      "last_id": 163,
+      "deliveries": 27,
       "price_cop": 38000,
       "track": "general"
     },
     "C2": {
       "label": "C2 – Maestría",
-      "first_id": 190,
-      "last_id": 209,
-      "deliveries": 20,
+      "first_id": 164,
+      "last_id": 182,
+      "deliveries": 19,
       "price_cop": 50000,
       "track": "general"
     },
     "C3": {
       "label": "Ruta profesional (especialización, requiere C1+)",
-      "first_id": 210,
-      "last_id": 222,
+      "first_id": 183,
+      "last_id": 195,
       "deliveries": 13,
       "price_cop": 75000,
       "track": "specialization"
     },
     "PV": {
       "label": "Complemento: Phrasal Verbs Mastery (requiere B1+)",
-      "first_id": 223,
-      "last_id": 246,
+      "first_id": 196,
+      "last_id": 219,
       "deliveries": 24,
       "price_cop": 38000,
       "track": "complement"
     },
     "PE": {
       "label": "Complemento: Palabras exactas, una palabra en español y varias en inglés (requiere A2+)",
-      "first_id": 247,
-      "last_id": 256,
+      "first_id": 220,
+      "last_id": 229,
       "deliveries": 10,
       "price_cop": 20000,
       "track": "complement"
@@ -148,7 +148,9 @@
         "phrasal": 0.5
       }
     },
-    "phrasal_focus_multiplier": 2.5
+    "phrasal_focus_multiplier": 2.5,
+    "merged_factor": 1.5,
+    "_comment_merged": "Deliveries con merged: true juntan dos temas; vocab y phrasal = regla normal x merged_factor (redondeado). Mismo precio del nivel. Fusionadas el 28 dic 2026."
   },
   "deliveries": [
     {
@@ -194,41 +196,31 @@
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Personal pronouns and verb to be: affirmative",
-      "thematic_scope_es": "Pronombres personales y verbo to be: afirmativo",
+      "thematic_scope": "Verb to be: affirmative, negatives and questions",
+      "thematic_scope_es": "Verbo to be: afirmativo, negativo y preguntas",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 19,
-      "phrasal_count": 3,
+      "vocab_count": 28,
+      "phrasal_count": 5,
       "source": {
         "type": "book",
         "title": "Brown Bear, Brown Bear, What Do You See?",
         "year": 1967,
         "author_or_director": "Bill Martin Jr.",
         "justification": "Repetitive I am / you are / it is patterns."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Personal pronouns and verb to be: affirmative",
+        "Verb to be: negatives and questions"
+      ],
+      "merged_topics_es": [
+        "Pronombres personales y verbo to be: afirmativo",
+        "Verbo to be: negaciones y preguntas"
+      ]
     },
     {
       "delivery_id": 4,
-      "level": "A1",
-      "track": "general",
-      "price_cop": 12000,
-      "thematic_scope": "Verb to be: negatives and questions",
-      "thematic_scope_es": "Verbo to be: negaciones y preguntas",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 19,
-      "phrasal_count": 3,
-      "source": {
-        "type": "book",
-        "title": "Are You My Mother?",
-        "year": 1960,
-        "author_or_director": "P. D. Eastman",
-        "justification": "The whole story is a chain of 'Are you…?' questions and 'No, I am not' answers."
-      }
-    },
-    {
-      "delivery_id": 5,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -247,7 +239,7 @@
       }
     },
     {
-      "delivery_id": 6,
+      "delivery_id": 5,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -266,45 +258,35 @@
       }
     },
     {
-      "delivery_id": 7,
+      "delivery_id": 6,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Articles: a, an, the",
-      "thematic_scope_es": "Artículos: a, an, the",
+      "thematic_scope": "Articles, plural nouns and this, that, these, those",
+      "thematic_scope_es": "Artículos, plurales y this, that, these, those",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 19,
-      "phrasal_count": 3,
+      "vocab_count": 28,
+      "phrasal_count": 5,
       "source": {
         "type": "book",
         "title": "Goodnight Moon",
         "year": 1947,
         "author_or_director": "Margaret Wise Brown",
         "justification": "Lists everyday objects with a and the."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Articles: a, an, the",
+        "Plural nouns and this, that, these, those"
+      ],
+      "merged_topics_es": [
+        "Artículos: a, an, the",
+        "Sustantivos en plural y this, that, these, those"
+      ]
     },
     {
-      "delivery_id": 8,
-      "level": "A1",
-      "track": "general",
-      "price_cop": 12000,
-      "thematic_scope": "Plural nouns and this, that, these, those",
-      "thematic_scope_es": "Sustantivos en plural y this, that, these, those",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 19,
-      "phrasal_count": 3,
-      "source": {
-        "type": "book",
-        "title": "Green Eggs and Ham",
-        "year": 1960,
-        "author_or_director": "Dr. Seuss",
-        "justification": "Short, repetitive sentences that point at things."
-      }
-    },
-    {
-      "delivery_id": 9,
+      "delivery_id": 7,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -323,7 +305,7 @@
       }
     },
     {
-      "delivery_id": 10,
+      "delivery_id": 8,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -342,7 +324,7 @@
       }
     },
     {
-      "delivery_id": 11,
+      "delivery_id": 9,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -361,7 +343,7 @@
       }
     },
     {
-      "delivery_id": 12,
+      "delivery_id": 10,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -380,7 +362,7 @@
       }
     },
     {
-      "delivery_id": 13,
+      "delivery_id": 11,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -399,7 +381,7 @@
       }
     },
     {
-      "delivery_id": 14,
+      "delivery_id": 12,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -421,7 +403,7 @@
       }
     },
     {
-      "delivery_id": 15,
+      "delivery_id": 13,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -440,7 +422,7 @@
       }
     },
     {
-      "delivery_id": 16,
+      "delivery_id": 14,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -459,45 +441,35 @@
       }
     },
     {
-      "delivery_id": 17,
+      "delivery_id": 15,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Present simple: affirmative",
-      "thematic_scope_es": "Presente simple: afirmativo",
+      "thematic_scope": "Present simple: affirmative, negatives and questions with do / does",
+      "thematic_scope_es": "Presente simple: afirmativo, negativo y preguntas con do / does",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 19,
-      "phrasal_count": 3,
+      "vocab_count": 28,
+      "phrasal_count": 5,
       "source": {
         "type": "book",
         "title": "Frog and Toad Are Friends",
         "year": 1970,
         "author_or_director": "Arnold Lobel",
         "justification": "Gentle stories about what two friends do."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Present simple: affirmative",
+        "Present simple: negatives and questions with do / does"
+      ],
+      "merged_topics_es": [
+        "Presente simple: afirmativo",
+        "Presente simple: negaciones y preguntas con do / does"
+      ]
     },
     {
-      "delivery_id": 18,
-      "level": "A1",
-      "track": "general",
-      "price_cop": 12000,
-      "thematic_scope": "Present simple: negatives and questions with do / does",
-      "thematic_scope_es": "Presente simple: negaciones y preguntas con do / does",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 19,
-      "phrasal_count": 3,
-      "source": {
-        "type": "movie",
-        "title": "Monsters, Inc.",
-        "year": 2001,
-        "author_or_director": "Pete Docter",
-        "justification": "Work routines with simple questions and answers."
-      }
-    },
-    {
-      "delivery_id": 19,
+      "delivery_id": 16,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -516,7 +488,7 @@
       }
     },
     {
-      "delivery_id": 20,
+      "delivery_id": 17,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -535,7 +507,7 @@
       }
     },
     {
-      "delivery_id": 21,
+      "delivery_id": 18,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -554,7 +526,7 @@
       }
     },
     {
-      "delivery_id": 22,
+      "delivery_id": 19,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -573,7 +545,7 @@
       }
     },
     {
-      "delivery_id": 23,
+      "delivery_id": 20,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -592,7 +564,7 @@
       }
     },
     {
-      "delivery_id": 24,
+      "delivery_id": 21,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -611,7 +583,7 @@
       }
     },
     {
-      "delivery_id": 25,
+      "delivery_id": 22,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -630,7 +602,7 @@
       }
     },
     {
-      "delivery_id": 26,
+      "delivery_id": 23,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -649,7 +621,7 @@
       }
     },
     {
-      "delivery_id": 27,
+      "delivery_id": 24,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -668,7 +640,7 @@
       }
     },
     {
-      "delivery_id": 28,
+      "delivery_id": 25,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -687,7 +659,7 @@
       }
     },
     {
-      "delivery_id": 29,
+      "delivery_id": 26,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -706,7 +678,7 @@
       }
     },
     {
-      "delivery_id": 30,
+      "delivery_id": 27,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -725,7 +697,7 @@
       }
     },
     {
-      "delivery_id": 31,
+      "delivery_id": 28,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -744,7 +716,7 @@
       }
     },
     {
-      "delivery_id": 32,
+      "delivery_id": 29,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -763,7 +735,7 @@
       }
     },
     {
-      "delivery_id": 33,
+      "delivery_id": 30,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -782,45 +754,35 @@
       }
     },
     {
-      "delivery_id": 34,
+      "delivery_id": 31,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
-      "thematic_scope": "Reading and listening integration",
-      "thematic_scope_es": "Integración de lectura y escucha",
+      "thematic_scope": "Integration: reading, listening and dialogue practice",
+      "thematic_scope_es": "Integración: lectura, escucha y práctica de diálogos",
       "delivery_type": "integration",
       "phrasal_focus": false,
-      "vocab_count": 16,
-      "phrasal_count": 4,
+      "vocab_count": 24,
+      "phrasal_count": 6,
       "source": {
         "type": "book",
         "title": "Where the Wild Things Are",
         "year": 1963,
         "author_or_director": "Maurice Sendak",
         "justification": "A short story to read and retell aloud."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Reading and listening integration",
+        "Dialogue practice: meeting people and daily life"
+      ],
+      "merged_topics_es": [
+        "Integración de lectura y escucha",
+        "Práctica de diálogo: conocer personas y la vida diaria"
+      ]
     },
     {
-      "delivery_id": 35,
-      "level": "A1",
-      "track": "general",
-      "price_cop": 12000,
-      "thematic_scope": "Dialogue practice: meeting people and daily life",
-      "thematic_scope_es": "Práctica de diálogo: conocer personas y la vida diaria",
-      "delivery_type": "integration",
-      "phrasal_focus": false,
-      "vocab_count": 16,
-      "phrasal_count": 4,
-      "source": {
-        "type": "movie",
-        "title": "The Lion King",
-        "year": 1994,
-        "author_or_director": "Roger Allers and Rob Minkoff",
-        "justification": "Clear, emotional dialogues between characters."
-      }
-    },
-    {
-      "delivery_id": 36,
+      "delivery_id": 32,
       "level": "A1",
       "track": "general",
       "price_cop": 12000,
@@ -839,7 +801,7 @@
       }
     },
     {
-      "delivery_id": 37,
+      "delivery_id": 33,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -858,48 +820,38 @@
       }
     },
     {
-      "delivery_id": 38,
+      "delivery_id": 34,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Past simple: regular verbs",
-      "thematic_scope_es": "Pasado simple: verbos regulares",
+      "thematic_scope": "Past simple: regular and irregular verbs",
+      "thematic_scope_es": "Pasado simple: verbos regulares e irregulares",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 21,
-      "phrasal_count": 4,
+      "vocab_count": 32,
+      "phrasal_count": 5,
       "source": {
         "type": "book",
         "title": "Charlotte's Web",
         "year": 1952,
         "author_or_director": "E. B. White",
         "justification": "Clear narrative with many regular past forms."
-      }
-    },
-    {
-      "delivery_id": 39,
-      "level": "A2",
-      "track": "general",
-      "price_cop": 15000,
-      "thematic_scope": "Past simple: irregular verbs",
-      "thematic_scope_es": "Pasado simple: verbos irregulares",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 21,
-      "phrasal_count": 4,
+      },
+      "merged": true,
+      "merged_topics": [
+        "Past simple: regular verbs",
+        "Past simple: irregular verbs"
+      ],
+      "merged_topics_es": [
+        "Pasado simple: verbos regulares",
+        "Pasado simple: verbos irregulares"
+      ],
       "key_vocabulary": [
         "steal"
-      ],
-      "source": {
-        "type": "book",
-        "title": "Harry Potter and the Philosopher's Stone",
-        "year": 1997,
-        "author_or_director": "J. K. Rowling",
-        "justification": "A narrative full of common irregular verbs."
-      }
+      ]
     },
     {
-      "delivery_id": 40,
+      "delivery_id": 35,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -918,7 +870,7 @@
       }
     },
     {
-      "delivery_id": 41,
+      "delivery_id": 36,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -937,7 +889,7 @@
       }
     },
     {
-      "delivery_id": 42,
+      "delivery_id": 37,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -956,45 +908,35 @@
       }
     },
     {
-      "delivery_id": 43,
+      "delivery_id": 38,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Object pronouns",
-      "thematic_scope_es": "Pronombres de objeto",
+      "thematic_scope": "Object and possessive pronouns: me, mine, whose",
+      "thematic_scope_es": "Pronombres objeto y posesivos: me, mine, whose",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 21,
-      "phrasal_count": 4,
+      "vocab_count": 32,
+      "phrasal_count": 5,
       "source": {
         "type": "movie",
         "title": "Babe",
         "year": 1995,
         "author_or_director": "Chris Noonan",
         "justification": "Simple farm dialogues with me, him, her, them."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Object pronouns",
+        "Possessive pronouns: mine, yours, whose"
+      ],
+      "merged_topics_es": [
+        "Pronombres de objeto",
+        "Pronombres posesivos: mine, yours, whose"
+      ]
     },
     {
-      "delivery_id": 44,
-      "level": "A2",
-      "track": "general",
-      "price_cop": 15000,
-      "thematic_scope": "Possessive pronouns: mine, yours, whose",
-      "thematic_scope_es": "Pronombres posesivos: mine, yours, whose",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 21,
-      "phrasal_count": 4,
-      "source": {
-        "type": "book",
-        "title": "The Borrowers",
-        "year": 1952,
-        "author_or_director": "Mary Norton",
-        "justification": "Tiny people who 'borrow' things: whose is it?"
-      }
-    },
-    {
-      "delivery_id": 45,
+      "delivery_id": 39,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1013,45 +955,35 @@
       }
     },
     {
-      "delivery_id": 46,
+      "delivery_id": 40,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Countable and uncountable nouns: some, any, much, many",
-      "thematic_scope_es": "Sustantivos contables e incontables: some, any, much, many",
+      "thematic_scope": "Countable and uncountable nouns and quantifiers: some, any, much, many, a few, a little",
+      "thematic_scope_es": "Sustantivos contables e incontables y cuantificadores: some, any, much, many, a few, a little",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 21,
-      "phrasal_count": 4,
+      "vocab_count": 32,
+      "phrasal_count": 5,
       "source": {
         "type": "movie",
         "title": "Cloudy with a Chance of Meatballs",
         "year": 2009,
         "author_or_director": "Phil Lord and Christopher Miller",
         "justification": "Food falling from the sky: how much, how many."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Countable and uncountable nouns: some, any, much, many",
+        "Quantifiers: a few, a little, a lot of, too much"
+      ],
+      "merged_topics_es": [
+        "Sustantivos contables e incontables: some, any, much, many",
+        "Cuantificadores: a few, a little, a lot of, too much"
+      ]
     },
     {
-      "delivery_id": 47,
-      "level": "A2",
-      "track": "general",
-      "price_cop": 15000,
-      "thematic_scope": "Quantifiers: a few, a little, a lot of, too much",
-      "thematic_scope_es": "Cuantificadores: a few, a little, a lot of, too much",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 21,
-      "phrasal_count": 4,
-      "source": {
-        "type": "book",
-        "title": "James and the Giant Peach",
-        "year": 1961,
-        "author_or_director": "Roald Dahl",
-        "justification": "Amounts and sizes on an unusual journey."
-      }
-    },
-    {
-      "delivery_id": 48,
+      "delivery_id": 41,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1070,7 +1002,7 @@
       }
     },
     {
-      "delivery_id": 49,
+      "delivery_id": 42,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1089,7 +1021,7 @@
       }
     },
     {
-      "delivery_id": 50,
+      "delivery_id": 43,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1111,7 +1043,7 @@
       }
     },
     {
-      "delivery_id": 51,
+      "delivery_id": 44,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1133,45 +1065,35 @@
       }
     },
     {
-      "delivery_id": 52,
+      "delivery_id": 45,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Comparative adjectives",
-      "thematic_scope_es": "Adjetivos comparativos",
+      "thematic_scope": "Comparative and superlative adjectives",
+      "thematic_scope_es": "Adjetivos comparativos y superlativos",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 21,
-      "phrasal_count": 4,
+      "vocab_count": 32,
+      "phrasal_count": 5,
       "source": {
         "type": "book",
         "title": "Stuart Little",
         "year": 1945,
         "author_or_director": "E. B. White",
         "justification": "A tiny mouse compared with a big world."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Comparative adjectives",
+        "Superlative adjectives"
+      ],
+      "merged_topics_es": [
+        "Adjetivos comparativos",
+        "Adjetivos superlativos"
+      ]
     },
     {
-      "delivery_id": 53,
-      "level": "A2",
-      "track": "general",
-      "price_cop": 15000,
-      "thematic_scope": "Superlative adjectives",
-      "thematic_scope_es": "Adjetivos superlativos",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 21,
-      "phrasal_count": 4,
-      "source": {
-        "type": "movie",
-        "title": "The Greatest Showman",
-        "year": 2017,
-        "author_or_director": "Michael Gracey",
-        "justification": "The biggest, the best and the most amazing show."
-      }
-    },
-    {
-      "delivery_id": 54,
+      "delivery_id": 46,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1193,7 +1115,7 @@
       }
     },
     {
-      "delivery_id": 55,
+      "delivery_id": 47,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1212,7 +1134,7 @@
       }
     },
     {
-      "delivery_id": 56,
+      "delivery_id": 48,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1234,7 +1156,7 @@
       }
     },
     {
-      "delivery_id": 57,
+      "delivery_id": 49,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1253,7 +1175,7 @@
       }
     },
     {
-      "delivery_id": 58,
+      "delivery_id": 50,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1272,7 +1194,7 @@
       }
     },
     {
-      "delivery_id": 59,
+      "delivery_id": 51,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1295,7 +1217,7 @@
       }
     },
     {
-      "delivery_id": 60,
+      "delivery_id": 52,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1314,7 +1236,7 @@
       }
     },
     {
-      "delivery_id": 61,
+      "delivery_id": 53,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1333,7 +1255,7 @@
       }
     },
     {
-      "delivery_id": 62,
+      "delivery_id": 54,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1355,7 +1277,7 @@
       }
     },
     {
-      "delivery_id": 63,
+      "delivery_id": 55,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1374,7 +1296,7 @@
       }
     },
     {
-      "delivery_id": 64,
+      "delivery_id": 56,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1405,83 +1327,63 @@
       }
     },
     {
-      "delivery_id": 65,
+      "delivery_id": 57,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "Past continuous",
-      "thematic_scope_es": "Pasado continuo",
+      "thematic_scope": "Past continuous with when and while",
+      "thematic_scope_es": "Pasado continuo con when y while",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 21,
-      "phrasal_count": 4,
+      "vocab_count": 32,
+      "phrasal_count": 5,
       "source": {
         "type": "movie",
         "title": "Jumanji",
         "year": 1995,
         "author_or_director": "Joe Johnston",
         "justification": "What everyone was doing when the game started."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Past continuous",
+        "When and while with past actions"
+      ],
+      "merged_topics_es": [
+        "Pasado continuo",
+        "When y while con acciones en pasado"
+      ]
     },
     {
-      "delivery_id": 66,
+      "delivery_id": 58,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
-      "thematic_scope": "When and while with past actions",
-      "thematic_scope_es": "When y while con acciones en pasado",
+      "thematic_scope": "Present perfect: introduction, ever and never",
+      "thematic_scope_es": "Presente perfecto: introducción, ever y never",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 21,
-      "phrasal_count": 4,
-      "source": {
-        "type": "book",
-        "title": "The Adventures of Tom Sawyer",
-        "year": 1876,
-        "author_or_director": "Mark Twain",
-        "justification": "Adventures interrupted by unexpected events."
-      }
-    },
-    {
-      "delivery_id": 67,
-      "level": "A2",
-      "track": "general",
-      "price_cop": 15000,
-      "thematic_scope": "Present perfect: introduction",
-      "thematic_scope_es": "Presente perfecto: introducción",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 21,
-      "phrasal_count": 4,
+      "vocab_count": 32,
+      "phrasal_count": 5,
       "source": {
         "type": "movie",
         "title": "Coco",
         "year": 2017,
         "author_or_director": "Lee Unkrich",
         "justification": "Family memories and what has changed."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Present perfect: introduction",
+        "Ever and never: life experiences"
+      ],
+      "merged_topics_es": [
+        "Presente perfecto: introducción",
+        "Ever y never: experiencias de vida"
+      ]
     },
     {
-      "delivery_id": 68,
-      "level": "A2",
-      "track": "general",
-      "price_cop": 15000,
-      "thematic_scope": "Ever and never: life experiences",
-      "thematic_scope_es": "Ever y never: experiencias de vida",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 21,
-      "phrasal_count": 4,
-      "source": {
-        "type": "movie",
-        "title": "The Bucket List",
-        "year": 2007,
-        "author_or_director": "Rob Reiner",
-        "justification": "Two men list what they have never done."
-      }
-    },
-    {
-      "delivery_id": 69,
+      "delivery_id": 59,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1500,7 +1402,7 @@
       }
     },
     {
-      "delivery_id": 70,
+      "delivery_id": 60,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1522,7 +1424,7 @@
       }
     },
     {
-      "delivery_id": 71,
+      "delivery_id": 61,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1544,7 +1446,7 @@
       }
     },
     {
-      "delivery_id": 72,
+      "delivery_id": 62,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1563,7 +1465,7 @@
       }
     },
     {
-      "delivery_id": 73,
+      "delivery_id": 63,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1582,7 +1484,7 @@
       }
     },
     {
-      "delivery_id": 74,
+      "delivery_id": 64,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1601,7 +1503,7 @@
       }
     },
     {
-      "delivery_id": 75,
+      "delivery_id": 65,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1620,7 +1522,7 @@
       }
     },
     {
-      "delivery_id": 76,
+      "delivery_id": 66,
       "level": "A2",
       "track": "general",
       "price_cop": 15000,
@@ -1639,7 +1541,7 @@
       }
     },
     {
-      "delivery_id": 77,
+      "delivery_id": 67,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -1658,7 +1560,7 @@
       }
     },
     {
-      "delivery_id": 78,
+      "delivery_id": 68,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -1677,7 +1579,7 @@
       }
     },
     {
-      "delivery_id": 79,
+      "delivery_id": 69,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -1696,7 +1598,7 @@
       }
     },
     {
-      "delivery_id": 80,
+      "delivery_id": 70,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -1715,7 +1617,7 @@
       }
     },
     {
-      "delivery_id": 81,
+      "delivery_id": 71,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -1734,7 +1636,7 @@
       }
     },
     {
-      "delivery_id": 82,
+      "delivery_id": 72,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -1753,45 +1655,35 @@
       }
     },
     {
-      "delivery_id": 83,
+      "delivery_id": 73,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Zero and first conditional",
-      "thematic_scope_es": "Condicional cero y primer condicional",
+      "thematic_scope": "Zero, first and second conditionals",
+      "thematic_scope_es": "Condicionales cero, primero y segundo",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 5,
+      "vocab_count": 38,
+      "phrasal_count": 7,
       "source": {
         "type": "book",
         "title": "The Hunger Games",
         "year": 2008,
         "author_or_director": "Suzanne Collins",
         "justification": "Rules and consequences: if you do this, that will happen."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Zero and first conditional",
+        "Second conditional"
+      ],
+      "merged_topics_es": [
+        "Condicional cero y primer condicional",
+        "Segundo condicional (situaciones hipotéticas)"
+      ]
     },
     {
-      "delivery_id": 84,
-      "level": "B1",
-      "track": "general",
-      "price_cop": 20000,
-      "thematic_scope": "Second conditional",
-      "thematic_scope_es": "Segundo condicional (situaciones hipotéticas)",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 5,
-      "source": {
-        "type": "movie",
-        "title": "Big",
-        "year": 1988,
-        "author_or_director": "Penny Marshall",
-        "justification": "A boy imagines what he would do if he were big."
-      }
-    },
-    {
-      "delivery_id": 85,
+      "delivery_id": 74,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -1819,7 +1711,7 @@
       }
     },
     {
-      "delivery_id": 86,
+      "delivery_id": 75,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -1845,7 +1737,7 @@
       }
     },
     {
-      "delivery_id": 87,
+      "delivery_id": 76,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -1864,45 +1756,35 @@
       }
     },
     {
-      "delivery_id": 88,
+      "delivery_id": 77,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Modals of possibility: might, could, may",
-      "thematic_scope_es": "Modales de posibilidad: might, could, may",
+      "thematic_scope": "Modals of possibility and deduction: might, could, may, must, can't",
+      "thematic_scope_es": "Modales de posibilidad y deducción: might, could, may, must, can't",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 5,
+      "vocab_count": 38,
+      "phrasal_count": 7,
       "source": {
         "type": "movie",
         "title": "Jurassic Park",
         "year": 1993,
         "author_or_director": "Steven Spielberg",
         "justification": "Scientists guessing what might happen next."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Modals of possibility: might, could, may",
+        "Modals of deduction: must, might, can't"
+      ],
+      "merged_topics_es": [
+        "Modales de posibilidad: might, could, may",
+        "Modales de deducción: must, might, can't"
+      ]
     },
     {
-      "delivery_id": 89,
-      "level": "B1",
-      "track": "general",
-      "price_cop": 20000,
-      "thematic_scope": "Modals of deduction: must, might, can't",
-      "thematic_scope_es": "Modales de deducción: must, might, can't",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 5,
-      "source": {
-        "type": "book",
-        "title": "The Adventures of Sherlock Holmes",
-        "year": 1892,
-        "author_or_director": "Arthur Conan Doyle",
-        "justification": "Holmes deduces what must have happened."
-      }
-    },
-    {
-      "delivery_id": 90,
+      "delivery_id": 78,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -1921,7 +1803,7 @@
       }
     },
     {
-      "delivery_id": 91,
+      "delivery_id": 79,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -1940,7 +1822,7 @@
       }
     },
     {
-      "delivery_id": 92,
+      "delivery_id": 80,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -1959,45 +1841,35 @@
       }
     },
     {
-      "delivery_id": 93,
+      "delivery_id": 81,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Relative pronouns: who, which, that, where",
-      "thematic_scope_es": "Pronombres relativos: who, which, that, where",
+      "thematic_scope": "Relative clauses: who, which, that, where; defining and non-defining",
+      "thematic_scope_es": "Oraciones de relativo: who, which, that, where; especificativas y explicativas",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 5,
+      "vocab_count": 38,
+      "phrasal_count": 7,
       "source": {
         "type": "book",
         "title": "The Giver",
         "year": 1993,
         "author_or_director": "Lois Lowry",
         "justification": "Describing people, places and rules in a strange community."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Relative pronouns: who, which, that, where",
+        "Defining vs. non-defining relative clauses"
+      ],
+      "merged_topics_es": [
+        "Pronombres relativos: who, which, that, where",
+        "Oraciones relativas especificativas y explicativas"
+      ]
     },
     {
-      "delivery_id": 94,
-      "level": "B1",
-      "track": "general",
-      "price_cop": 20000,
-      "thematic_scope": "Defining vs. non-defining relative clauses",
-      "thematic_scope_es": "Oraciones relativas especificativas y explicativas",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 5,
-      "source": {
-        "type": "book",
-        "title": "To Kill a Mockingbird",
-        "year": 1960,
-        "author_or_director": "Harper Lee",
-        "justification": "Rich descriptions of a town and its people."
-      }
-    },
-    {
-      "delivery_id": 95,
+      "delivery_id": 82,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2019,45 +1891,35 @@
       }
     },
     {
-      "delivery_id": 96,
+      "delivery_id": 83,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Reported speech: statements",
-      "thematic_scope_es": "Estilo indirecto: afirmaciones",
+      "thematic_scope": "Reported speech: statements, questions and requests",
+      "thematic_scope_es": "Estilo indirecto: afirmaciones, preguntas y peticiones",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 5,
+      "vocab_count": 38,
+      "phrasal_count": 7,
       "source": {
         "type": "movie",
         "title": "Mean Girls",
         "year": 2004,
         "author_or_director": "Mark Waters",
         "justification": "High-school gossip about what people said."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Reported speech: statements",
+        "Reported speech: questions and requests"
+      ],
+      "merged_topics_es": [
+        "Estilo indirecto: afirmaciones",
+        "Estilo indirecto: preguntas y peticiones"
+      ]
     },
     {
-      "delivery_id": 97,
-      "level": "B1",
-      "track": "general",
-      "price_cop": 20000,
-      "thematic_scope": "Reported speech: questions and requests",
-      "thematic_scope_es": "Estilo indirecto: preguntas y peticiones",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 5,
-      "source": {
-        "type": "movie",
-        "title": "12 Angry Men",
-        "year": 1957,
-        "author_or_director": "Sidney Lumet",
-        "justification": "Jurors repeating and questioning testimonies."
-      }
-    },
-    {
-      "delivery_id": 98,
+      "delivery_id": 84,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2079,45 +1941,35 @@
       }
     },
     {
-      "delivery_id": 99,
+      "delivery_id": 85,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Gerunds and infinitives: verb patterns",
-      "thematic_scope_es": "Gerundios e infinitivos: patrones verbales",
+      "thematic_scope": "Gerunds and infinitives: verb patterns and gerunds after prepositions",
+      "thematic_scope_es": "Gerundios e infinitivos: patrones verbales y gerundio después de preposiciones",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 5,
+      "vocab_count": 38,
+      "phrasal_count": 7,
       "source": {
         "type": "book",
         "title": "The Curious Incident of the Dog in the Night-Time",
         "year": 2003,
         "author_or_director": "Mark Haddon",
         "justification": "A narrator who likes, hates and tries doing things."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Gerunds and infinitives: verb patterns",
+        "Gerunds after prepositions: in, about, without, before"
+      ],
+      "merged_topics_es": [
+        "Gerundios e infinitivos: patrones verbales",
+        "Gerundios después de preposiciones: in, about, without, before"
+      ]
     },
     {
-      "delivery_id": 100,
-      "level": "B1",
-      "track": "general",
-      "price_cop": 20000,
-      "thematic_scope": "Gerunds after prepositions: in, about, without, before",
-      "thematic_scope_es": "Gerundios después de preposiciones: in, about, without, before",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 5,
-      "source": {
-        "type": "movie",
-        "title": "Julie & Julia",
-        "year": 2009,
-        "author_or_director": "Nora Ephron",
-        "justification": "Talking about cooking, writing and learning."
-      }
-    },
-    {
-      "delivery_id": 101,
+      "delivery_id": 86,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2136,7 +1988,7 @@
       }
     },
     {
-      "delivery_id": 102,
+      "delivery_id": 87,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2155,7 +2007,7 @@
       }
     },
     {
-      "delivery_id": 103,
+      "delivery_id": 88,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2177,45 +2029,35 @@
       }
     },
     {
-      "delivery_id": 104,
+      "delivery_id": 89,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Connecting ideas: although, though, however, despite",
-      "thematic_scope_es": "Conectar ideas: although, though (aunque, igual), however, despite",
+      "thematic_scope": "Linkers: although, though, however, despite, therefore, moreover, whereas",
+      "thematic_scope_es": "Conectores: although, though, however, despite, therefore, moreover, whereas",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 5,
+      "vocab_count": 38,
+      "phrasal_count": 7,
       "source": {
         "type": "book",
         "title": "Pride and Prejudice",
         "year": 1813,
         "author_or_director": "Jane Austen",
         "justification": "Contrasts between first impressions and reality."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Connecting ideas: although, though, however, despite",
+        "Advanced linkers: therefore, moreover, whereas"
+      ],
+      "merged_topics_es": [
+        "Conectar ideas: although, though (aunque, igual), however, despite",
+        "Conectores avanzados: therefore, moreover, whereas"
+      ]
     },
     {
-      "delivery_id": 105,
-      "level": "B1",
-      "track": "general",
-      "price_cop": 20000,
-      "thematic_scope": "Advanced linkers: therefore, moreover, whereas",
-      "thematic_scope_es": "Conectores avanzados: therefore, moreover, whereas",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 5,
-      "source": {
-        "type": "book",
-        "title": "Animal Farm",
-        "year": 1945,
-        "author_or_director": "George Orwell",
-        "justification": "Arguments, rules and their consequences."
-      }
-    },
-    {
-      "delivery_id": 106,
+      "delivery_id": 90,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2234,7 +2076,7 @@
       }
     },
     {
-      "delivery_id": 107,
+      "delivery_id": 91,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2253,7 +2095,7 @@
       }
     },
     {
-      "delivery_id": 108,
+      "delivery_id": 92,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2272,7 +2114,7 @@
       }
     },
     {
-      "delivery_id": 109,
+      "delivery_id": 93,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2295,7 +2137,7 @@
       }
     },
     {
-      "delivery_id": 110,
+      "delivery_id": 94,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2314,7 +2156,7 @@
       }
     },
     {
-      "delivery_id": 111,
+      "delivery_id": 95,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2333,7 +2175,7 @@
       }
     },
     {
-      "delivery_id": 112,
+      "delivery_id": 96,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2352,45 +2194,35 @@
       }
     },
     {
-      "delivery_id": 113,
+      "delivery_id": 97,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Expressing opinions and arguments",
-      "thematic_scope_es": "Expresar opiniones y argumentos",
+      "thematic_scope": "Expressing opinions, agreeing and disagreeing politely",
+      "thematic_scope_es": "Dar opiniones y estar de acuerdo o en desacuerdo con cortesía",
       "delivery_type": "expressions",
       "phrasal_focus": false,
-      "vocab_count": 36,
-      "phrasal_count": 13,
+      "vocab_count": 54,
+      "phrasal_count": 19,
       "source": {
         "type": "movie",
         "title": "Thank You for Smoking",
         "year": 2005,
         "author_or_director": "Jason Reitman",
         "justification": "A professional arguer defending his opinions."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Expressing opinions and arguments",
+        "Agreeing and disagreeing politely"
+      ],
+      "merged_topics_es": [
+        "Expresar opiniones y argumentos",
+        "Estar de acuerdo y en desacuerdo con cortesía"
+      ]
     },
     {
-      "delivery_id": 114,
-      "level": "B1",
-      "track": "general",
-      "price_cop": 20000,
-      "thematic_scope": "Agreeing and disagreeing politely",
-      "thematic_scope_es": "Estar de acuerdo y en desacuerdo con cortesía",
-      "delivery_type": "expressions",
-      "phrasal_focus": false,
-      "vocab_count": 36,
-      "phrasal_count": 13,
-      "source": {
-        "type": "movie",
-        "title": "Sense and Sensibility",
-        "year": 1995,
-        "author_or_director": "Ang Lee",
-        "justification": "Polite disagreement in elegant conversation."
-      }
-    },
-    {
-      "delivery_id": 115,
+      "delivery_id": 98,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2409,7 +2241,7 @@
       }
     },
     {
-      "delivery_id": 116,
+      "delivery_id": 99,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2428,7 +2260,7 @@
       }
     },
     {
-      "delivery_id": 117,
+      "delivery_id": 100,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2447,7 +2279,7 @@
       }
     },
     {
-      "delivery_id": 118,
+      "delivery_id": 101,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2466,7 +2298,7 @@
       }
     },
     {
-      "delivery_id": 119,
+      "delivery_id": 102,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2485,45 +2317,35 @@
       }
     },
     {
-      "delivery_id": 120,
+      "delivery_id": 103,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
-      "thematic_scope": "Telling stories with complex narratives",
-      "thematic_scope_es": "Contar historias con narraciones complejas",
+      "thematic_scope": "Complex narratives and integrated skills practice",
+      "thematic_scope_es": "Narraciones complejas y práctica integrada",
       "delivery_type": "integration",
       "phrasal_focus": false,
-      "vocab_count": 22,
-      "phrasal_count": 6,
+      "vocab_count": 32,
+      "phrasal_count": 10,
       "source": {
         "type": "book",
         "title": "Life of Pi",
         "year": 2001,
         "author_or_director": "Yann Martel",
         "justification": "A story within a story with several timelines."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Telling stories with complex narratives",
+        "Integrated skills practice"
+      ],
+      "merged_topics_es": [
+        "Contar historias con narraciones complejas",
+        "Práctica de habilidades integradas"
+      ]
     },
     {
-      "delivery_id": 121,
-      "level": "B1",
-      "track": "general",
-      "price_cop": 20000,
-      "thematic_scope": "Integrated skills practice",
-      "thematic_scope_es": "Práctica de habilidades integradas",
-      "delivery_type": "integration",
-      "phrasal_focus": false,
-      "vocab_count": 22,
-      "phrasal_count": 6,
-      "source": {
-        "type": "book",
-        "title": "The Hobbit",
-        "year": 1937,
-        "author_or_director": "J. R. R. Tolkien",
-        "justification": "A journey that combines narration, dialogue and description."
-      }
-    },
-    {
-      "delivery_id": 122,
+      "delivery_id": 104,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2553,7 +2375,7 @@
       }
     },
     {
-      "delivery_id": 123,
+      "delivery_id": 105,
       "level": "B1",
       "track": "general",
       "price_cop": 20000,
@@ -2572,7 +2394,7 @@
       }
     },
     {
-      "delivery_id": 124,
+      "delivery_id": 106,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2591,7 +2413,7 @@
       }
     },
     {
-      "delivery_id": 125,
+      "delivery_id": 107,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2610,7 +2432,7 @@
       }
     },
     {
-      "delivery_id": 126,
+      "delivery_id": 108,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2629,83 +2451,63 @@
       }
     },
     {
-      "delivery_id": 127,
+      "delivery_id": 109,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Third conditional",
-      "thematic_scope_es": "Tercer condicional (lo que habría pasado)",
+      "thematic_scope": "Third and mixed conditionals",
+      "thematic_scope_es": "Tercer condicional y condicionales mixtos",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 29,
-      "phrasal_count": 5,
+      "vocab_count": 44,
+      "phrasal_count": 8,
       "source": {
         "type": "movie",
         "title": "Sliding Doors",
         "year": 1998,
         "author_or_director": "Peter Howitt",
         "justification": "One missed train and two possible lives."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Third conditional",
+        "Mixed conditionals"
+      ],
+      "merged_topics_es": [
+        "Tercer condicional (lo que habría pasado)",
+        "Condicionales mixtos"
+      ]
     },
     {
-      "delivery_id": 128,
+      "delivery_id": 110,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Mixed conditionals",
-      "thematic_scope_es": "Condicionales mixtos",
+      "thematic_scope": "Wish, if only and the subjunctive were",
+      "thematic_scope_es": "Wish, if only y el subjuntivo were",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 29,
-      "phrasal_count": 5,
-      "source": {
-        "type": "movie",
-        "title": "It's a Wonderful Life",
-        "year": 1946,
-        "author_or_director": "Frank Capra",
-        "justification": "How the present would be if the past had been different."
-      }
-    },
-    {
-      "delivery_id": 129,
-      "level": "B2",
-      "track": "general",
-      "price_cop": 28000,
-      "thematic_scope": "Wish and if only",
-      "thematic_scope_es": "Wish e if only (deseos y arrepentimientos)",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 29,
-      "phrasal_count": 5,
+      "vocab_count": 44,
+      "phrasal_count": 8,
       "source": {
         "type": "book",
         "title": "The Great Gatsby",
         "year": 1925,
         "author_or_director": "F. Scott Fitzgerald",
         "justification": "Regret and longing for the past."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Wish and if only",
+        "Subjunctive were: if I were, were I to, as if"
+      ],
+      "merged_topics_es": [
+        "Wish e if only (deseos y arrepentimientos)",
+        "Subjuntivo were: if I were, were I to, as if"
+      ]
     },
     {
-      "delivery_id": 130,
-      "level": "B2",
-      "track": "general",
-      "price_cop": 28000,
-      "thematic_scope": "Subjunctive were: if I were, were I to, as if",
-      "thematic_scope_es": "Subjuntivo were: if I were, were I to, as if",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 29,
-      "phrasal_count": 5,
-      "source": {
-        "type": "movie",
-        "title": "Fiddler on the Roof",
-        "year": 1971,
-        "author_or_director": "Norman Jewison",
-        "justification": "Imagining a different life: if I were rich."
-      }
-    },
-    {
-      "delivery_id": 131,
+      "delivery_id": 111,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2724,7 +2526,7 @@
       }
     },
     {
-      "delivery_id": 132,
+      "delivery_id": 112,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2743,7 +2545,7 @@
       }
     },
     {
-      "delivery_id": 133,
+      "delivery_id": 113,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2762,7 +2564,7 @@
       }
     },
     {
-      "delivery_id": 134,
+      "delivery_id": 114,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2781,45 +2583,35 @@
       }
     },
     {
-      "delivery_id": 135,
+      "delivery_id": 115,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Reported speech: reporting verbs",
-      "thematic_scope_es": "Estilo indirecto: verbos para reportar",
+      "thematic_scope": "Reported speech: reporting verbs and advanced structures",
+      "thematic_scope_es": "Estilo indirecto: verbos para reportar y estructuras avanzadas",
       "delivery_type": "grammar",
       "phrasal_focus": false,
-      "vocab_count": 29,
-      "phrasal_count": 5,
+      "vocab_count": 44,
+      "phrasal_count": 8,
       "source": {
         "type": "movie",
         "title": "Frost/Nixon",
         "year": 2008,
         "author_or_director": "Ron Howard",
         "justification": "Interviews where every word is reported and analysed."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Reported speech: reporting verbs",
+        "Reported speech: advanced structures"
+      ],
+      "merged_topics_es": [
+        "Estilo indirecto: verbos para reportar",
+        "Estilo indirecto: estructuras avanzadas"
+      ]
     },
     {
-      "delivery_id": 136,
-      "level": "B2",
-      "track": "general",
-      "price_cop": 28000,
-      "thematic_scope": "Reported speech: advanced structures",
-      "thematic_scope_es": "Estilo indirecto: estructuras avanzadas",
-      "delivery_type": "grammar",
-      "phrasal_focus": false,
-      "vocab_count": 29,
-      "phrasal_count": 5,
-      "source": {
-        "type": "movie",
-        "title": "Doubt",
-        "year": 2008,
-        "author_or_director": "John Patrick Shanley",
-        "justification": "Accusations, denials and suspicions."
-      }
-    },
-    {
-      "delivery_id": 137,
+      "delivery_id": 116,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2838,7 +2630,7 @@
       }
     },
     {
-      "delivery_id": 138,
+      "delivery_id": 117,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2857,7 +2649,7 @@
       }
     },
     {
-      "delivery_id": 139,
+      "delivery_id": 118,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2876,7 +2668,7 @@
       }
     },
     {
-      "delivery_id": 140,
+      "delivery_id": 119,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2895,7 +2687,7 @@
       }
     },
     {
-      "delivery_id": 141,
+      "delivery_id": 120,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2914,7 +2706,7 @@
       }
     },
     {
-      "delivery_id": 142,
+      "delivery_id": 121,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2936,7 +2728,7 @@
       }
     },
     {
-      "delivery_id": 143,
+      "delivery_id": 122,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2958,7 +2750,7 @@
       }
     },
     {
-      "delivery_id": 144,
+      "delivery_id": 123,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2977,7 +2769,7 @@
       }
     },
     {
-      "delivery_id": 145,
+      "delivery_id": 124,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -2999,7 +2791,7 @@
       }
     },
     {
-      "delivery_id": 146,
+      "delivery_id": 125,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3021,7 +2813,7 @@
       }
     },
     {
-      "delivery_id": 147,
+      "delivery_id": 126,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3043,45 +2835,35 @@
       }
     },
     {
-      "delivery_id": 148,
+      "delivery_id": 127,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Essay structure",
-      "thematic_scope_es": "Estructura del ensayo",
+      "thematic_scope": "Essay structure, thesis and argument development",
+      "thematic_scope_es": "Estructura del ensayo, tesis y desarrollo de argumentos",
       "delivery_type": "standard",
       "phrasal_focus": false,
-      "vocab_count": 42,
-      "phrasal_count": 9,
+      "vocab_count": 63,
+      "phrasal_count": 14,
       "source": {
         "type": "book",
         "title": "On Writing Well",
         "year": 1976,
         "author_or_director": "William Zinsser",
         "justification": "Clear, practical advice on structuring non-fiction."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Essay structure",
+        "Thesis and argument development"
+      ],
+      "merged_topics_es": [
+        "Estructura del ensayo",
+        "Tesis y desarrollo del argumento"
+      ]
     },
     {
-      "delivery_id": 149,
-      "level": "B2",
-      "track": "general",
-      "price_cop": 28000,
-      "thematic_scope": "Thesis and argument development",
-      "thematic_scope_es": "Tesis y desarrollo del argumento",
-      "delivery_type": "standard",
-      "phrasal_focus": false,
-      "vocab_count": 42,
-      "phrasal_count": 9,
-      "source": {
-        "type": "book",
-        "title": "Thinking, Fast and Slow",
-        "year": 2011,
-        "author_or_director": "Daniel Kahneman",
-        "justification": "Well-built arguments supported by evidence."
-      }
-    },
-    {
-      "delivery_id": 150,
+      "delivery_id": 128,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3100,7 +2882,7 @@
       }
     },
     {
-      "delivery_id": 151,
+      "delivery_id": 129,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3119,7 +2901,7 @@
       }
     },
     {
-      "delivery_id": 152,
+      "delivery_id": 130,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3138,7 +2920,7 @@
       }
     },
     {
-      "delivery_id": 153,
+      "delivery_id": 131,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3161,7 +2943,7 @@
       }
     },
     {
-      "delivery_id": 154,
+      "delivery_id": 132,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3180,7 +2962,7 @@
       }
     },
     {
-      "delivery_id": 155,
+      "delivery_id": 133,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3206,7 +2988,7 @@
       }
     },
     {
-      "delivery_id": 156,
+      "delivery_id": 134,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3225,45 +3007,35 @@
       }
     },
     {
-      "delivery_id": 157,
+      "delivery_id": 135,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
-      "thematic_scope": "Lectures and talks: advanced listening",
-      "thematic_scope_es": "Conferencias y charlas: escucha avanzada",
+      "thematic_scope": "Advanced listening and integrated project work",
+      "thematic_scope_es": "Escucha avanzada y proyecto integrado",
       "delivery_type": "integration",
       "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 7,
+      "vocab_count": 38,
+      "phrasal_count": 11,
       "source": {
         "type": "book",
         "title": "The Last Lecture",
         "year": 2008,
         "author_or_director": "Randy Pausch",
         "justification": "Built around a real university lecture."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Lectures and talks: advanced listening",
+        "Integrated project work"
+      ],
+      "merged_topics_es": [
+        "Conferencias y charlas: escucha avanzada",
+        "Trabajo integrado por proyectos"
+      ]
     },
     {
-      "delivery_id": 158,
-      "level": "B2",
-      "track": "general",
-      "price_cop": 28000,
-      "thematic_scope": "Integrated project work",
-      "thematic_scope_es": "Trabajo integrado por proyectos",
-      "delivery_type": "integration",
-      "phrasal_focus": false,
-      "vocab_count": 25,
-      "phrasal_count": 7,
-      "source": {
-        "type": "movie",
-        "title": "The Imitation Game",
-        "year": 2014,
-        "author_or_director": "Morten Tyldum",
-        "justification": "Teamwork, problem solving and persuasion."
-      }
-    },
-    {
-      "delivery_id": 159,
+      "delivery_id": 136,
       "level": "B2",
       "track": "general",
       "price_cop": 28000,
@@ -3282,7 +3054,7 @@
       }
     },
     {
-      "delivery_id": 160,
+      "delivery_id": 137,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3304,7 +3076,7 @@
       }
     },
     {
-      "delivery_id": 161,
+      "delivery_id": 138,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3323,7 +3095,7 @@
       }
     },
     {
-      "delivery_id": 162,
+      "delivery_id": 139,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3342,7 +3114,7 @@
       }
     },
     {
-      "delivery_id": 163,
+      "delivery_id": 140,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3361,7 +3133,7 @@
       }
     },
     {
-      "delivery_id": 164,
+      "delivery_id": 141,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3380,7 +3152,7 @@
       }
     },
     {
-      "delivery_id": 165,
+      "delivery_id": 142,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3399,7 +3171,7 @@
       }
     },
     {
-      "delivery_id": 166,
+      "delivery_id": 143,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3418,7 +3190,7 @@
       }
     },
     {
-      "delivery_id": 167,
+      "delivery_id": 144,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3437,45 +3209,35 @@
       }
     },
     {
-      "delivery_id": 168,
+      "delivery_id": 145,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Hedging and cautious language",
-      "thematic_scope_es": "Lenguaje prudente y atenuado",
+      "thematic_scope": "Hedging and boosting: cautious and intensifying language",
+      "thematic_scope_es": "Hedging y boosting: lenguaje prudente y lenguaje enfático",
       "delivery_type": "expressions",
       "phrasal_focus": false,
-      "vocab_count": 45,
-      "phrasal_count": 18,
+      "vocab_count": 68,
+      "phrasal_count": 26,
       "source": {
         "type": "movie",
         "title": "Contagion",
         "year": 2011,
         "author_or_director": "Steven Soderbergh",
         "justification": "Scientists speaking carefully under uncertainty."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Hedging and cautious language",
+        "Boosting and intensifying language"
+      ],
+      "merged_topics_es": [
+        "Lenguaje prudente y atenuado",
+        "Lenguaje para reforzar e intensificar"
+      ]
     },
     {
-      "delivery_id": 169,
-      "level": "C1",
-      "track": "general",
-      "price_cop": 38000,
-      "thematic_scope": "Boosting and intensifying language",
-      "thematic_scope_es": "Lenguaje para reforzar e intensificar",
-      "delivery_type": "expressions",
-      "phrasal_focus": false,
-      "vocab_count": 45,
-      "phrasal_count": 18,
-      "source": {
-        "type": "movie",
-        "title": "The Wolf of Wall Street",
-        "year": 2013,
-        "author_or_director": "Martin Scorsese",
-        "justification": "Exaggerated, high-pressure sales language."
-      }
-    },
-    {
-      "delivery_id": 170,
+      "delivery_id": 146,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3497,7 +3259,7 @@
       }
     },
     {
-      "delivery_id": 171,
+      "delivery_id": 147,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3520,7 +3282,7 @@
       }
     },
     {
-      "delivery_id": 172,
+      "delivery_id": 148,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3544,7 +3306,7 @@
       }
     },
     {
-      "delivery_id": 173,
+      "delivery_id": 149,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3566,7 +3328,7 @@
       }
     },
     {
-      "delivery_id": 174,
+      "delivery_id": 150,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3592,16 +3354,16 @@
       ]
     },
     {
-      "delivery_id": 175,
+      "delivery_id": 151,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Academic writing: research papers",
-      "thematic_scope_es": "Escritura académica: artículos de investigación",
+      "thematic_scope": "Academic writing: research papers, abstracts and summaries",
+      "thematic_scope_es": "Escritura académica: artículos de investigación, abstracts y resúmenes",
       "delivery_type": "standard",
       "phrasal_focus": false,
-      "vocab_count": 45,
-      "phrasal_count": 11,
+      "vocab_count": 68,
+      "phrasal_count": 17,
       "key_vocabulary": [
         "induce"
       ],
@@ -3611,29 +3373,19 @@
         "year": 1968,
         "author_or_director": "James D. Watson",
         "justification": "The story behind a famous scientific paper."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Academic writing: research papers",
+        "Abstracts and summaries"
+      ],
+      "merged_topics_es": [
+        "Escritura académica: artículos de investigación",
+        "Resúmenes y abstracts"
+      ]
     },
     {
-      "delivery_id": 176,
-      "level": "C1",
-      "track": "general",
-      "price_cop": 38000,
-      "thematic_scope": "Abstracts and summaries",
-      "thematic_scope_es": "Resúmenes y abstracts",
-      "delivery_type": "standard",
-      "phrasal_focus": false,
-      "vocab_count": 45,
-      "phrasal_count": 11,
-      "source": {
-        "type": "book",
-        "title": "The Selfish Gene",
-        "year": 1976,
-        "author_or_director": "Richard Dawkins",
-        "justification": "Complex science condensed into clear ideas."
-      }
-    },
-    {
-      "delivery_id": 177,
+      "delivery_id": 152,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3655,7 +3407,7 @@
       }
     },
     {
-      "delivery_id": 178,
+      "delivery_id": 153,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3677,7 +3429,7 @@
       }
     },
     {
-      "delivery_id": 179,
+      "delivery_id": 154,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3711,7 +3463,7 @@
       }
     },
     {
-      "delivery_id": 180,
+      "delivery_id": 155,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3730,7 +3482,7 @@
       }
     },
     {
-      "delivery_id": 181,
+      "delivery_id": 156,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3752,7 +3504,7 @@
       }
     },
     {
-      "delivery_id": 182,
+      "delivery_id": 157,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3771,7 +3523,7 @@
       }
     },
     {
-      "delivery_id": 183,
+      "delivery_id": 158,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3790,7 +3542,7 @@
       }
     },
     {
-      "delivery_id": 184,
+      "delivery_id": 159,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3809,7 +3561,7 @@
       }
     },
     {
-      "delivery_id": 185,
+      "delivery_id": 160,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3831,7 +3583,7 @@
       }
     },
     {
-      "delivery_id": 186,
+      "delivery_id": 161,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3850,45 +3602,35 @@
       }
     },
     {
-      "delivery_id": 187,
+      "delivery_id": 162,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
-      "thematic_scope": "Authentic lectures and podcasts",
-      "thematic_scope_es": "Conferencias y pódcasts auténticos",
+      "thematic_scope": "Authentic lectures, podcasts and a C1 case study",
+      "thematic_scope_es": "Conferencias y podcasts auténticos y caso de estudio C1",
       "delivery_type": "integration",
       "phrasal_focus": false,
-      "vocab_count": 27,
-      "phrasal_count": 9,
+      "vocab_count": 41,
+      "phrasal_count": 13,
       "source": {
         "type": "movie",
         "title": "The Theory of Everything",
         "year": 2014,
         "author_or_director": "James Marsh",
         "justification": "Academic talks and scientific conversation."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Authentic lectures and podcasts",
+        "Integrated skills: C1 case study"
+      ],
+      "merged_topics_es": [
+        "Conferencias y pódcasts auténticos",
+        "Habilidades integradas: estudio de caso C1"
+      ]
     },
     {
-      "delivery_id": 188,
-      "level": "C1",
-      "track": "general",
-      "price_cop": 38000,
-      "thematic_scope": "Integrated skills: C1 case study",
-      "thematic_scope_es": "Habilidades integradas: estudio de caso C1",
-      "delivery_type": "integration",
-      "phrasal_focus": false,
-      "vocab_count": 27,
-      "phrasal_count": 9,
-      "source": {
-        "type": "movie",
-        "title": "Margin Call",
-        "year": 2011,
-        "author_or_director": "J. C. Chandor",
-        "justification": "A crisis analysed through meetings and decisions."
-      }
-    },
-    {
-      "delivery_id": 189,
+      "delivery_id": 163,
       "level": "C1",
       "track": "general",
       "price_cop": 38000,
@@ -3907,7 +3649,7 @@
       }
     },
     {
-      "delivery_id": 190,
+      "delivery_id": 164,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -3926,7 +3668,7 @@
       }
     },
     {
-      "delivery_id": 191,
+      "delivery_id": 165,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -3945,7 +3687,7 @@
       }
     },
     {
-      "delivery_id": 192,
+      "delivery_id": 166,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -3964,7 +3706,7 @@
       }
     },
     {
-      "delivery_id": 193,
+      "delivery_id": 167,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -3983,7 +3725,7 @@
       }
     },
     {
-      "delivery_id": 194,
+      "delivery_id": 168,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4002,7 +3744,7 @@
       }
     },
     {
-      "delivery_id": 195,
+      "delivery_id": 169,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4021,7 +3763,7 @@
       }
     },
     {
-      "delivery_id": 196,
+      "delivery_id": 170,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4040,7 +3782,7 @@
       }
     },
     {
-      "delivery_id": 197,
+      "delivery_id": 171,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4059,7 +3801,7 @@
       }
     },
     {
-      "delivery_id": 198,
+      "delivery_id": 172,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4078,7 +3820,7 @@
       }
     },
     {
-      "delivery_id": 199,
+      "delivery_id": 173,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4097,7 +3839,7 @@
       }
     },
     {
-      "delivery_id": 200,
+      "delivery_id": 174,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4116,7 +3858,7 @@
       }
     },
     {
-      "delivery_id": 201,
+      "delivery_id": 175,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4135,7 +3877,7 @@
       }
     },
     {
-      "delivery_id": 202,
+      "delivery_id": 176,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4154,7 +3896,7 @@
       }
     },
     {
-      "delivery_id": 203,
+      "delivery_id": 177,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4173,7 +3915,7 @@
       }
     },
     {
-      "delivery_id": 204,
+      "delivery_id": 178,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4192,7 +3934,7 @@
       }
     },
     {
-      "delivery_id": 205,
+      "delivery_id": 179,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4211,7 +3953,7 @@
       }
     },
     {
-      "delivery_id": 206,
+      "delivery_id": 180,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4230,45 +3972,35 @@
       }
     },
     {
-      "delivery_id": 207,
+      "delivery_id": 181,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
-      "thematic_scope": "Authentic media: unscripted speech",
-      "thematic_scope_es": "Medios auténticos: habla espontánea",
+      "thematic_scope": "Authentic media and C2 review",
+      "thematic_scope_es": "Medios auténticos y repaso C2",
       "delivery_type": "integration",
       "phrasal_focus": false,
-      "vocab_count": 29,
-      "phrasal_count": 10,
+      "vocab_count": 43,
+      "phrasal_count": 14,
       "source": {
         "type": "movie",
         "title": "Hoop Dreams",
         "year": 1994,
         "author_or_director": "Steve James",
         "justification": "A documentary with real, unscripted English."
-      }
+      },
+      "merged": true,
+      "merged_topics": [
+        "Authentic media: unscripted speech",
+        "C2 review and consolidation"
+      ],
+      "merged_topics_es": [
+        "Medios auténticos: habla espontánea",
+        "Repaso y consolidación C2"
+      ]
     },
     {
-      "delivery_id": 208,
-      "level": "C2",
-      "track": "general",
-      "price_cop": 50000,
-      "thematic_scope": "C2 review and consolidation",
-      "thematic_scope_es": "Repaso y consolidación C2",
-      "delivery_type": "integration",
-      "phrasal_focus": false,
-      "vocab_count": 29,
-      "phrasal_count": 10,
-      "source": {
-        "type": "book",
-        "title": "Infinite Jest",
-        "year": 1996,
-        "author_or_director": "David Foster Wallace",
-        "justification": "Demanding prose for full-range review."
-      }
-    },
-    {
-      "delivery_id": 209,
+      "delivery_id": 182,
       "level": "C2",
       "track": "general",
       "price_cop": 50000,
@@ -4287,7 +4019,7 @@
       }
     },
     {
-      "delivery_id": 210,
+      "delivery_id": 183,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4306,7 +4038,7 @@
       }
     },
     {
-      "delivery_id": 211,
+      "delivery_id": 184,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4325,7 +4057,7 @@
       }
     },
     {
-      "delivery_id": 212,
+      "delivery_id": 185,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4344,7 +4076,7 @@
       }
     },
     {
-      "delivery_id": 213,
+      "delivery_id": 186,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4363,7 +4095,7 @@
       }
     },
     {
-      "delivery_id": 214,
+      "delivery_id": 187,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4382,7 +4114,7 @@
       }
     },
     {
-      "delivery_id": 215,
+      "delivery_id": 188,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4401,7 +4133,7 @@
       }
     },
     {
-      "delivery_id": 216,
+      "delivery_id": 189,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4420,7 +4152,7 @@
       }
     },
     {
-      "delivery_id": 217,
+      "delivery_id": 190,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4439,7 +4171,7 @@
       }
     },
     {
-      "delivery_id": 218,
+      "delivery_id": 191,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4458,7 +4190,7 @@
       }
     },
     {
-      "delivery_id": 219,
+      "delivery_id": 192,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4477,7 +4209,7 @@
       }
     },
     {
-      "delivery_id": 220,
+      "delivery_id": 193,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4496,7 +4228,7 @@
       }
     },
     {
-      "delivery_id": 221,
+      "delivery_id": 194,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4515,7 +4247,7 @@
       }
     },
     {
-      "delivery_id": 222,
+      "delivery_id": 195,
       "level": "C3",
       "track": "specialization",
       "price_cop": 75000,
@@ -4534,7 +4266,7 @@
       }
     },
     {
-      "delivery_id": 223,
+      "delivery_id": 196,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4553,7 +4285,7 @@
       }
     },
     {
-      "delivery_id": 224,
+      "delivery_id": 197,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4572,7 +4304,7 @@
       }
     },
     {
-      "delivery_id": 225,
+      "delivery_id": 198,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4591,7 +4323,7 @@
       }
     },
     {
-      "delivery_id": 226,
+      "delivery_id": 199,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4610,7 +4342,7 @@
       }
     },
     {
-      "delivery_id": 227,
+      "delivery_id": 200,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4629,7 +4361,7 @@
       }
     },
     {
-      "delivery_id": 228,
+      "delivery_id": 201,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4648,7 +4380,7 @@
       }
     },
     {
-      "delivery_id": 229,
+      "delivery_id": 202,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4667,7 +4399,7 @@
       }
     },
     {
-      "delivery_id": 230,
+      "delivery_id": 203,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4686,7 +4418,7 @@
       }
     },
     {
-      "delivery_id": 231,
+      "delivery_id": 204,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4705,7 +4437,7 @@
       }
     },
     {
-      "delivery_id": 232,
+      "delivery_id": 205,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4724,7 +4456,7 @@
       }
     },
     {
-      "delivery_id": 233,
+      "delivery_id": 206,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4743,7 +4475,7 @@
       }
     },
     {
-      "delivery_id": 234,
+      "delivery_id": 207,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4762,7 +4494,7 @@
       }
     },
     {
-      "delivery_id": 235,
+      "delivery_id": 208,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4781,7 +4513,7 @@
       }
     },
     {
-      "delivery_id": 236,
+      "delivery_id": 209,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4800,7 +4532,7 @@
       }
     },
     {
-      "delivery_id": 237,
+      "delivery_id": 210,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4819,7 +4551,7 @@
       }
     },
     {
-      "delivery_id": 238,
+      "delivery_id": 211,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4838,7 +4570,7 @@
       }
     },
     {
-      "delivery_id": 239,
+      "delivery_id": 212,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4857,7 +4589,7 @@
       }
     },
     {
-      "delivery_id": 240,
+      "delivery_id": 213,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4876,7 +4608,7 @@
       }
     },
     {
-      "delivery_id": 241,
+      "delivery_id": 214,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4895,7 +4627,7 @@
       }
     },
     {
-      "delivery_id": 242,
+      "delivery_id": 215,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4914,7 +4646,7 @@
       }
     },
     {
-      "delivery_id": 243,
+      "delivery_id": 216,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4933,7 +4665,7 @@
       }
     },
     {
-      "delivery_id": 244,
+      "delivery_id": 217,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4952,7 +4684,7 @@
       }
     },
     {
-      "delivery_id": 245,
+      "delivery_id": 218,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4971,7 +4703,7 @@
       }
     },
     {
-      "delivery_id": 246,
+      "delivery_id": 219,
       "level": "PV",
       "track": "complement",
       "price_cop": 38000,
@@ -4990,7 +4722,7 @@
       }
     },
     {
-      "delivery_id": 247,
+      "delivery_id": 220,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5009,7 +4741,7 @@
       }
     },
     {
-      "delivery_id": 248,
+      "delivery_id": 221,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5028,7 +4760,7 @@
       }
     },
     {
-      "delivery_id": 249,
+      "delivery_id": 222,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5047,7 +4779,7 @@
       }
     },
     {
-      "delivery_id": 250,
+      "delivery_id": 223,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5066,7 +4798,7 @@
       }
     },
     {
-      "delivery_id": 251,
+      "delivery_id": 224,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5085,7 +4817,7 @@
       }
     },
     {
-      "delivery_id": 252,
+      "delivery_id": 225,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5104,7 +4836,7 @@
       }
     },
     {
-      "delivery_id": 253,
+      "delivery_id": 226,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5123,7 +4855,7 @@
       }
     },
     {
-      "delivery_id": 254,
+      "delivery_id": 227,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5142,7 +4874,7 @@
       }
     },
     {
-      "delivery_id": 255,
+      "delivery_id": 228,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,
@@ -5161,7 +4893,7 @@
       }
     },
     {
-      "delivery_id": 256,
+      "delivery_id": 229,
       "level": "PE",
       "track": "complement",
       "price_cop": 20000,

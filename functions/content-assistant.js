@@ -124,6 +124,17 @@
     return Array.isArray(d && d.key_vocabulary) ? d.key_vocabulary.map((w) => String(w || '').trim()).filter(Boolean) : [];
   }
 
+  // Lección fusionada: gramática, modales, tiempos y largo del texto x1.5
+  const MERGED_FACTOR = 1.5;
+  function scaled(min, max, f) { return [Math.round(min * f), Math.round(max * f)]; }
+  function mergedRanges() {
+    const g = scaled(SECTIONS.grammar.min, SECTIONS.grammar.max, MERGED_FACTOR);
+    const m = scaled(SECTIONS.modal_verbs.min, SECTIONS.modal_verbs.max, MERGED_FACTOR);
+    const t = scaled(SECTIONS.verb_tenses.min, SECTIONS.verb_tenses.max, MERGED_FACTOR);
+    const l = scaled(8, 12, MERGED_FACTOR);
+    return { grammar: g.join('–'), modal_verbs: m.join('–'), verb_tenses: t.join('–'), lines: l.join('–'), g, m, t, l };
+  }
+
   function buildPrompt(d) {
     const data = [
       'delivery_id          : ' + d.delivery_id,
@@ -141,7 +152,11 @@
       'source_author        : ' + d.source.author_or_director,
       'source_justification : ' + d.source.justification,
       'price_cop            : ' + d.price_cop
-    ].join('\n');
+    ].concat(d.merged ? [
+      'merged               : true (lección fusionada: dos temas en una)',
+      'merged_topics        : ' + (d.merged_topics || []).join(' | '),
+      'merged_topics_es     : ' + (d.merged_topics_es || []).join(' | ')
+    ] : []).join('\n');
 
     let text = promptTemplate.replace(/\r\n/g, '\n');
     // Quitar el encabezado para humanos (antes de la instrucción base)
@@ -161,6 +176,14 @@
     }
     if (used.phrasal.length) {
       text += '\n## Phrasal verbs ya usados en otros deliveries de ' + d.level + ' (no los repitas)\n' + used.phrasal.join(', ') + '\n';
+    }
+    if (d.merged) {
+      const r = mergedRanges();
+      text += '\n\n## Lección fusionada (dos temas en una)\n' +
+        'Cubre los dos temas por igual y conéctalos entre sí, sin saturar: ' + (d.merged_topics || []).join(' + ') + '.\n' +
+        'Usa estas cantidades en lugar de las normales: gramática ' + r.grammar + ' estructuras (la mitad de cada tema), modales ' + r.modal_verbs +
+        ', tiempos verbales ' + r.verb_tenses + ', fragmento de ' + r.lines + ' oraciones y conversación de ' + r.lines + ' líneas. ' +
+        'vocab_count y phrasal_count ya vienen aumentados.\n';
     }
     const key = keyVocabulary(d);
     if (key.length) {
@@ -308,6 +331,9 @@
       if (key === 'vocabulary') { min = d.vocab_count - 1; max = d.vocab_count + 1; }
       if (key === 'phrasal_verbs') { min = Math.max(d.phrasal_count - 1, 0); max = d.phrasal_count + 1; }
       if (key === 'roots') { const rc = ROOTS_BY_LEVEL[d.level] || [3, 4]; min = rc[0]; max = rc[0] + 1; }
+      if (d.merged && (key === 'grammar' || key === 'modal_verbs' || key === 'verb_tenses')) {
+        const mr = mergedRanges(); [min, max] = key === 'grammar' ? mr.g : key === 'modal_verbs' ? mr.m : mr.t;
+      }
       const n = list.length;
       const target = key === 'vocabulary' ? d.vocab_count : key === 'phrasal_verbs' ? d.phrasal_count : (min + '–' + max);
       if (n < min || n > max) {
@@ -348,23 +374,24 @@
       });
     });
 
-    // Largo del fragmento (8–12 oraciones) y de la conversación (8–12 líneas)
+    // Largo del fragmento y de la conversación: 8–12 (x1.5 en lecciones fusionadas)
+    const [lmin, lmax] = d.merged ? mergedRanges().l : [8, 12];
     (Array.isArray(json.paragraph) ? json.paragraph : []).forEach((p) => {
       const text = String((p && p.text) || '').trim();
       if (!text) return;
       const sentences = (text.match(/[^.!?]+[.!?]+/g) || [text]).filter((s) => s.trim().length > 1).length;
-      if (sentences < 8 || sentences > 12) {
-        warnings.push('Fragmento «' + esc(p.title || '') + '»: tiene ' + sentences + ' oraciones, se piden 8 a 12.');
-        fixes.push('El fragmento "' + (p.title || '') + '" debe tener 8 a 12 oraciones y tiene ' + sentences + '.');
+      if (sentences < lmin || sentences > lmax) {
+        warnings.push('Fragmento «' + esc(p.title || '') + '»: tiene ' + sentences + ' oraciones, se piden ' + lmin + ' a ' + lmax + '.');
+        fixes.push('El fragmento "' + (p.title || '') + '" debe tener ' + lmin + ' a ' + lmax + ' oraciones y tiene ' + sentences + '.');
       }
     });
     (Array.isArray(json.conversation) ? json.conversation : []).forEach((c) => {
       const text = String((c && c.text) || '').trim();
       if (!text) return;
       const lines = text.split(/\n+/).filter((l) => l.trim()).length;
-      if (lines < 8 || lines > 12) {
-        warnings.push('Conversación «' + esc(c.title || '') + '»: tiene ' + lines + ' líneas, se piden 8 a 12 (una por turno).');
-        fixes.push('La conversación "' + (c.title || '') + '" debe tener 8 a 12 líneas, una por turno, y tiene ' + lines + '.');
+      if (lines < lmin || lines > lmax) {
+        warnings.push('Conversación «' + esc(c.title || '') + '»: tiene ' + lines + ' líneas, se piden ' + lmin + ' a ' + lmax + ' (una por turno).');
+        fixes.push('La conversación "' + (c.title || '') + '" debe tener ' + lmin + ' a ' + lmax + ' líneas, una por turno, y tiene ' + lines + '.');
       }
     });
 
