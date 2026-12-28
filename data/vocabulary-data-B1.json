@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "B1",
-    "total_words": 156,
+    "total_words": 158,
     "language": "English",
     "definitions": [
       "English",
@@ -2518,6 +2518,90 @@
         "greedily"
       ],
       "usage_note": "Adjective: 'greedy' (codicioso; también 'glotón' con la comida: don't be greedy!)."
+    },
+    {
+      "word": "shame",
+      "pos": "Noun",
+      "level": "B1",
+      "origin": "Old English 'scamu' (feeling of guilt or disgrace).",
+      "meanings": [
+        {
+          "context": "feeling",
+          "definition_en": "The bad feeling you have when you know you did something wrong or embarrassing. Example: 'He felt shame after lying to his mother.'",
+          "definition_es": "Vergüenza, sentimiento de culpa por algo mal hecho. Ejemplo: 'Sintió vergüenza después de mentirle a su mamá.'"
+        },
+        {
+          "context": "pity",
+          "definition_en": "(a shame) A pity; something sad or disappointing. Example: 'It's a shame you can't come.'",
+          "definition_es": "(a shame) Una lástima, una pena. Ejemplo: 'Qué lástima que no puedas venir.'"
+        }
+      ],
+      "examples": [
+        "What a shame! The concert was canceled.",
+        "There's no shame in asking for help."
+      ],
+      "examples_es": [
+        "¡Qué lástima! Cancelaron el concierto.",
+        "No hay nada de vergonzoso en pedir ayuda."
+      ],
+      "collocations": [
+        "what a shame",
+        "it's a shame",
+        "feel shame",
+        "shame on you"
+      ],
+      "variants": [
+        "shame",
+        "shameful",
+        "shameless",
+        "ashamed"
+      ],
+      "usage_note": "'What a shame!' = ¡qué lástima! (not 'qué vergüenza'). Adjectives: 'ashamed' (avergonzado: I'm ashamed), 'shameful' (vergonzoso: a shameful act), 'shameless' (sinvergüenza).",
+      "common_error": "'Qué vergüenza' (pena, timidez) es 'how embarrassing' o 'I'm embarrassed', no 'what a shame'."
+    },
+    {
+      "word": "honor",
+      "pos": "Noun",
+      "level": "B1",
+      "variety": "US",
+      "uk_equivalent": "honour",
+      "origin": "Old French 'honor', from Latin 'honor' (respect, dignity).",
+      "meanings": [
+        {
+          "context": "values",
+          "definition_en": "Respect and good reputation; acting in an honest and correct way. Example: 'He is a man of honor.'",
+          "definition_es": "Honor, dignidad, buena reputación. Ejemplo: 'Es un hombre de honor.'"
+        },
+        {
+          "context": "privilege",
+          "definition_en": "Something that makes you feel proud and respected. Example: 'It's an honor to meet you.'",
+          "definition_es": "Un honor, un privilegio. Ejemplo: 'Es un honor conocerlo.'"
+        }
+      ],
+      "examples": [
+        "She received an award in honor of her work.",
+        "Thank you, it was an honor to work with you."
+      ],
+      "examples_es": [
+        "Recibió un premio en honor a su trabajo.",
+        "Gracias, fue un honor trabajar contigo."
+      ],
+      "collocations": [
+        "it's an honor",
+        "in honor of",
+        "word of honor",
+        "honor roll"
+      ],
+      "variants": [
+        "honor",
+        "honors",
+        "honored",
+        "honorable",
+        "dishonor",
+        "dishonorable"
+      ],
+      "usage_note": "US spelling 'honor'; UK 'honour'. The 'h' is silent: ON-er. So we say 'AN honor', not 'a honor'.",
+      "common_error": "Se dice 'an honor' (la h no suena), no 'a honor'."
     }
   ]
 }

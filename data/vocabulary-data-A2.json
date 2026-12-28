@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "A2",
-    "total_words": 174,
+    "total_words": 175,
     "language": "English",
     "definitions": [
       "English",
@@ -2532,6 +2532,40 @@
       ],
       "usage_note": "US pronunciation: /ˈpraɪvəsi/ (PRAI-vuh-see). UK: /ˈprɪvəsi/ (PRIV-uh-see). Adjective: 'private'.",
       "common_error": "Es incontable: 'some privacy', no 'a privacy' ni 'privacies'."
+    },
+    {
+      "word": "debone",
+      "pos": "Verb",
+      "level": "A2",
+      "origin": "'De-' (remove) + 'bone' (hueso). 20th century, cooking.",
+      "meanings": [
+        {
+          "context": "cooking",
+          "definition_en": "To remove the bones from meat, chicken or fish before cooking or serving it. Example: 'The butcher can debone the chicken for you.'",
+          "definition_es": "Deshuesar; quitarle los huesos a la carne o el pollo, o las espinas al pescado. Ejemplo: 'El carnicero te puede deshuesar el pollo.'"
+        }
+      ],
+      "examples": [
+        "I'd like a deboned chicken breast, please.",
+        "Ask the waiter if the fish is deboned."
+      ],
+      "examples_es": [
+        "Quisiera una pechuga de pollo deshuesada, por favor.",
+        "Pregúntale al mesero si el pescado viene sin espinas."
+      ],
+      "collocations": [
+        "deboned chicken",
+        "debone a fish",
+        "boneless"
+      ],
+      "variants": [
+        "debone",
+        "debones",
+        "deboned",
+        "deboning"
+      ],
+      "usage_note": "Pronounced /diːˈboʊn/: dee-BOWN. On menus you also see 'boneless' (sin hueso): boneless wings.",
+      "common_error": "Para el pescado también se usa 'debone' (quitar espinas); 'fillet' es cortarlo en filetes."
     }
   ]
 }

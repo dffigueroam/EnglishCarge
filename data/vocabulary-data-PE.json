@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "PE",
-    "total_words": 824,
+    "total_words": 830,
     "from_comparisons": 377,
     "generated_by": "scripts/build-complement-data.js",
     "description": "Complemento Palabras exactas: palabras de data/palabras-exactas.json más vocabulario de A2 a B2. No editar a mano; se regenera."
@@ -7866,6 +7866,41 @@
       "source_level": "A2"
     },
     {
+      "word": "debone",
+      "pos": "Verb",
+      "level": "PE",
+      "origin": "'De-' (remove) + 'bone' (hueso). 20th century, cooking.",
+      "meanings": [
+        {
+          "context": "cooking",
+          "definition_en": "To remove the bones from meat, chicken or fish before cooking or serving it. Example: 'The butcher can debone the chicken for you.'",
+          "definition_es": "Deshuesar; quitarle los huesos a la carne o el pollo, o las espinas al pescado. Ejemplo: 'El carnicero te puede deshuesar el pollo.'"
+        }
+      ],
+      "examples": [
+        "I'd like a deboned chicken breast, please.",
+        "Ask the waiter if the fish is deboned."
+      ],
+      "examples_es": [
+        "Quisiera una pechuga de pollo deshuesada, por favor.",
+        "Pregúntale al mesero si el pescado viene sin espinas."
+      ],
+      "collocations": [
+        "deboned chicken",
+        "debone a fish",
+        "boneless"
+      ],
+      "variants": [
+        "debone",
+        "debones",
+        "deboned",
+        "deboning"
+      ],
+      "usage_note": "Pronounced /diːˈboʊn/: dee-BOWN. On menus you also see 'boneless' (sin hueso): boneless wings.",
+      "common_error": "Para el pescado también se usa 'debone' (quitar espinas); 'fillet' es cortarlo en filetes.",
+      "source_level": "A2"
+    },
+    {
       "word": "announce",
       "pos": "Verb",
       "level": "PE",
@@ -10306,6 +10341,92 @@
         "greedily"
       ],
       "usage_note": "Adjective: 'greedy' (codicioso; también 'glotón' con la comida: don't be greedy!).",
+      "source_level": "B1"
+    },
+    {
+      "word": "shame",
+      "pos": "Noun",
+      "level": "PE",
+      "origin": "Old English 'scamu' (feeling of guilt or disgrace).",
+      "meanings": [
+        {
+          "context": "feeling",
+          "definition_en": "The bad feeling you have when you know you did something wrong or embarrassing. Example: 'He felt shame after lying to his mother.'",
+          "definition_es": "Vergüenza, sentimiento de culpa por algo mal hecho. Ejemplo: 'Sintió vergüenza después de mentirle a su mamá.'"
+        },
+        {
+          "context": "pity",
+          "definition_en": "(a shame) A pity; something sad or disappointing. Example: 'It's a shame you can't come.'",
+          "definition_es": "(a shame) Una lástima, una pena. Ejemplo: 'Qué lástima que no puedas venir.'"
+        }
+      ],
+      "examples": [
+        "What a shame! The concert was canceled.",
+        "There's no shame in asking for help."
+      ],
+      "examples_es": [
+        "¡Qué lástima! Cancelaron el concierto.",
+        "No hay nada de vergonzoso en pedir ayuda."
+      ],
+      "collocations": [
+        "what a shame",
+        "it's a shame",
+        "feel shame",
+        "shame on you"
+      ],
+      "variants": [
+        "shame",
+        "shameful",
+        "shameless",
+        "ashamed"
+      ],
+      "usage_note": "'What a shame!' = ¡qué lástima! (not 'qué vergüenza'). Adjectives: 'ashamed' (avergonzado: I'm ashamed), 'shameful' (vergonzoso: a shameful act), 'shameless' (sinvergüenza).",
+      "common_error": "'Qué vergüenza' (pena, timidez) es 'how embarrassing' o 'I'm embarrassed', no 'what a shame'.",
+      "source_level": "B1"
+    },
+    {
+      "word": "honor",
+      "pos": "Noun",
+      "level": "PE",
+      "variety": "US",
+      "uk_equivalent": "honour",
+      "origin": "Old French 'honor', from Latin 'honor' (respect, dignity).",
+      "meanings": [
+        {
+          "context": "values",
+          "definition_en": "Respect and good reputation; acting in an honest and correct way. Example: 'He is a man of honor.'",
+          "definition_es": "Honor, dignidad, buena reputación. Ejemplo: 'Es un hombre de honor.'"
+        },
+        {
+          "context": "privilege",
+          "definition_en": "Something that makes you feel proud and respected. Example: 'It's an honor to meet you.'",
+          "definition_es": "Un honor, un privilegio. Ejemplo: 'Es un honor conocerlo.'"
+        }
+      ],
+      "examples": [
+        "She received an award in honor of her work.",
+        "Thank you, it was an honor to work with you."
+      ],
+      "examples_es": [
+        "Recibió un premio en honor a su trabajo.",
+        "Gracias, fue un honor trabajar contigo."
+      ],
+      "collocations": [
+        "it's an honor",
+        "in honor of",
+        "word of honor",
+        "honor roll"
+      ],
+      "variants": [
+        "honor",
+        "honors",
+        "honored",
+        "honorable",
+        "dishonor",
+        "dishonorable"
+      ],
+      "usage_note": "US spelling 'honor'; UK 'honour'. The 'h' is silent: ON-er. So we say 'AN honor', not 'a honor'.",
+      "common_error": "Se dice 'an honor' (la h no suena), no 'a honor'.",
       "source_level": "B1"
     },
     {
@@ -12855,6 +12976,109 @@
       "register": "formal",
       "usage_note": "Very common at the end of an introduction in speeches, events and videos. 'Much ado about nothing' = mucho ruido y pocas nueces. Pronounced /əˈduː/: uh-DOO.",
       "common_error": "Se escribe 'further' (no 'furher' ni 'farther') y 'ado' (no 'adieu', que es 'adiós' en francés: 'without further adieu' es un error muy común incluso entre nativos).",
+      "source_level": "B2"
+    },
+    {
+      "word": "dishonorable",
+      "pos": "Adjective",
+      "level": "PE",
+      "origin": "'Dis-' (not) + 'honor' + '-able'.",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Not honest or fair; bringing shame because it breaks rules of honor or duty. Example: 'That was a dishonorable act.'",
+          "definition_es": "Deshonroso, indigno: que rompe un código de honor o un deber. Ejemplo: 'Eso fue un acto deshonroso.'"
+        }
+      ],
+      "examples": [
+        "He received a dishonorable discharge from the army.",
+        "It would be dishonorable to break your promise."
+      ],
+      "examples_es": [
+        "Lo expulsaron del ejército con baja deshonrosa.",
+        "Sería deshonroso romper tu promesa."
+      ],
+      "collocations": [
+        "dishonorable discharge",
+        "a dishonorable act",
+        "dishonorable conduct"
+      ],
+      "variants": [
+        "dishonorable",
+        "dishonorably",
+        "dishonor"
+      ],
+      "usage_note": "Compare: 'shameful' = makes someone feel guilty (personal, moral); 'disgraceful' = makes others angry, a public scandal (strong criticism); 'dishonorable' = breaks a code of honor or duty (formal: soldiers, officials, business). Pronounced dis-ON-er-uh-bul (the h is silent).",
+      "common_error": "Se escribe 'dishonorable' en EE. UU. y 'dishonourable' en Reino Unido; la h no suena.",
+      "variety": "US",
+      "uk_equivalent": "dishonourable",
+      "source_level": "B2"
+    },
+    {
+      "word": "shameful",
+      "pos": "Adjective",
+      "level": "PE",
+      "origin": "'Shame' + '-ful'.",
+      "meanings": [
+        {
+          "context": "moral",
+          "definition_en": "So bad or wrong that people should feel ashamed of it. Example: 'It's shameful how they treated the workers.'",
+          "definition_es": "Vergonzoso: tan malo o injusto que debería dar vergüenza. Ejemplo: 'Es vergonzoso cómo trataron a los trabajadores.'"
+        }
+      ],
+      "examples": [
+        "Lying to your friends is shameful.",
+        "The country has a shameful past it doesn't talk about."
+      ],
+      "examples_es": [
+        "Mentirle a tus amigos es vergonzoso.",
+        "El país tiene un pasado vergonzoso del que no habla."
+      ],
+      "collocations": [
+        "a shameful secret",
+        "shameful behavior",
+        "it's shameful that"
+      ],
+      "variants": [
+        "shameful",
+        "shamefully"
+      ],
+      "usage_note": "Compare: 'shameful' = makes someone feel guilty (personal, moral); 'disgraceful' = makes others angry, a public scandal (strong criticism); 'dishonorable' = breaks a code of honor or duty (formal: soldiers, officials, business).",
+      "common_error": "'Shameful' describe el acto (a shameful act); la persona que siente vergüenza está 'ashamed' (I'm ashamed), no 'shameful'.",
+      "source_level": "B2"
+    },
+    {
+      "word": "disgraceful",
+      "pos": "Adjective",
+      "level": "PE",
+      "origin": "'Dis-' + 'grace' (favor, respect) + '-ful'.",
+      "meanings": [
+        {
+          "context": "criticism",
+          "definition_en": "Very bad and unacceptable, so that people are shocked or angry. Example: 'The service at that hotel was disgraceful.'",
+          "definition_es": "Vergonzoso, indignante: tan malo que escandaliza. Ejemplo: 'El servicio de ese hotel fue una vergüenza.'"
+        }
+      ],
+      "examples": [
+        "The fans' behavior was absolutely disgraceful.",
+        "It's disgraceful that the hospital has no water."
+      ],
+      "examples_es": [
+        "El comportamiento de los hinchas fue absolutamente vergonzoso.",
+        "Es indignante que el hospital no tenga agua."
+      ],
+      "collocations": [
+        "absolutely disgraceful",
+        "a disgraceful decision",
+        "disgraceful behavior"
+      ],
+      "variants": [
+        "disgraceful",
+        "disgracefully",
+        "disgrace"
+      ],
+      "usage_note": "Compare: 'shameful' = makes someone feel guilty (personal, moral); 'disgraceful' = makes others angry, a public scandal (strong criticism); 'dishonorable' = breaks a code of honor or duty (formal: soldiers, officials, business). Noun: 'disgrace' (a disgrace = una vergüenza: 'This is a disgrace!').",
+      "common_error": "No es 'desgraciado' (unfortunate, o un insulto): 'disgraceful' es vergonzoso o indignante.",
       "source_level": "B2"
     }
   ]

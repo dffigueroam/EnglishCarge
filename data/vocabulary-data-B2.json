@@ -1,7 +1,7 @@
 {
   "metadata": {
     "level": "B2",
-    "total_words": 157,
+    "total_words": 160,
     "language": "English",
     "definitions": [
       "English",
@@ -2516,6 +2516,106 @@
       "register": "formal",
       "usage_note": "Very common at the end of an introduction in speeches, events and videos. 'Much ado about nothing' = mucho ruido y pocas nueces. Pronounced /əˈduː/: uh-DOO.",
       "common_error": "Se escribe 'further' (no 'furher' ni 'farther') y 'ado' (no 'adieu', que es 'adiós' en francés: 'without further adieu' es un error muy común incluso entre nativos)."
+    },
+    {
+      "word": "dishonorable",
+      "pos": "Adjective",
+      "level": "B2",
+      "origin": "'Dis-' (not) + 'honor' + '-able'.",
+      "meanings": [
+        {
+          "context": "formal",
+          "definition_en": "Not honest or fair; bringing shame because it breaks rules of honor or duty. Example: 'That was a dishonorable act.'",
+          "definition_es": "Deshonroso, indigno: que rompe un código de honor o un deber. Ejemplo: 'Eso fue un acto deshonroso.'"
+        }
+      ],
+      "examples": [
+        "He received a dishonorable discharge from the army.",
+        "It would be dishonorable to break your promise."
+      ],
+      "examples_es": [
+        "Lo expulsaron del ejército con baja deshonrosa.",
+        "Sería deshonroso romper tu promesa."
+      ],
+      "collocations": [
+        "dishonorable discharge",
+        "a dishonorable act",
+        "dishonorable conduct"
+      ],
+      "variants": [
+        "dishonorable",
+        "dishonorably",
+        "dishonor"
+      ],
+      "usage_note": "Compare: 'shameful' = makes someone feel guilty (personal, moral); 'disgraceful' = makes others angry, a public scandal (strong criticism); 'dishonorable' = breaks a code of honor or duty (formal: soldiers, officials, business). Pronounced dis-ON-er-uh-bul (the h is silent).",
+      "common_error": "Se escribe 'dishonorable' en EE. UU. y 'dishonourable' en Reino Unido; la h no suena.",
+      "variety": "US",
+      "uk_equivalent": "dishonourable"
+    },
+    {
+      "word": "shameful",
+      "pos": "Adjective",
+      "level": "B2",
+      "origin": "'Shame' + '-ful'.",
+      "meanings": [
+        {
+          "context": "moral",
+          "definition_en": "So bad or wrong that people should feel ashamed of it. Example: 'It's shameful how they treated the workers.'",
+          "definition_es": "Vergonzoso: tan malo o injusto que debería dar vergüenza. Ejemplo: 'Es vergonzoso cómo trataron a los trabajadores.'"
+        }
+      ],
+      "examples": [
+        "Lying to your friends is shameful.",
+        "The country has a shameful past it doesn't talk about."
+      ],
+      "examples_es": [
+        "Mentirle a tus amigos es vergonzoso.",
+        "El país tiene un pasado vergonzoso del que no habla."
+      ],
+      "collocations": [
+        "a shameful secret",
+        "shameful behavior",
+        "it's shameful that"
+      ],
+      "variants": [
+        "shameful",
+        "shamefully"
+      ],
+      "usage_note": "Compare: 'shameful' = makes someone feel guilty (personal, moral); 'disgraceful' = makes others angry, a public scandal (strong criticism); 'dishonorable' = breaks a code of honor or duty (formal: soldiers, officials, business).",
+      "common_error": "'Shameful' describe el acto (a shameful act); la persona que siente vergüenza está 'ashamed' (I'm ashamed), no 'shameful'."
+    },
+    {
+      "word": "disgraceful",
+      "pos": "Adjective",
+      "level": "B2",
+      "origin": "'Dis-' + 'grace' (favor, respect) + '-ful'.",
+      "meanings": [
+        {
+          "context": "criticism",
+          "definition_en": "Very bad and unacceptable, so that people are shocked or angry. Example: 'The service at that hotel was disgraceful.'",
+          "definition_es": "Vergonzoso, indignante: tan malo que escandaliza. Ejemplo: 'El servicio de ese hotel fue una vergüenza.'"
+        }
+      ],
+      "examples": [
+        "The fans' behavior was absolutely disgraceful.",
+        "It's disgraceful that the hospital has no water."
+      ],
+      "examples_es": [
+        "El comportamiento de los hinchas fue absolutamente vergonzoso.",
+        "Es indignante que el hospital no tenga agua."
+      ],
+      "collocations": [
+        "absolutely disgraceful",
+        "a disgraceful decision",
+        "disgraceful behavior"
+      ],
+      "variants": [
+        "disgraceful",
+        "disgracefully",
+        "disgrace"
+      ],
+      "usage_note": "Compare: 'shameful' = makes someone feel guilty (personal, moral); 'disgraceful' = makes others angry, a public scandal (strong criticism); 'dishonorable' = breaks a code of honor or duty (formal: soldiers, officials, business). Noun: 'disgrace' (a disgrace = una vergüenza: 'This is a disgrace!').",
+      "common_error": "No es 'desgraciado' (unfortunate, o un insulto): 'disgraceful' es vergonzoso o indignante."
     }
   ]
 }
