@@ -6132,10 +6132,28 @@ if (typeof require !== 'undefined') {
     <div class="spinner"></div>
     <h2>Preparando contenido seguro...</h2>
     <p>El archivo se encuentra encriptado en reposo y se está desencriptando de forma local.</p>
+    <div style="margin:16px auto 6px;max-width:320px;height:12px;border-radius:6px;background:rgba(226,232,240,0.18);overflow:hidden;">
+      <div id="clProgressBar" style="height:100%;width:0%;background:#38bdf8;transition:width .2s;"></div>
+    </div>
+    <p id="clProgressText" style="font-size:1.4em;font-weight:700;margin:4px 0;">0%</p>
+    <p id="clProgressStage" style="opacity:0.85;margin:0;">Iniciando…</p>
     <p style="opacity:0.85;">Destinatario: <code>${safeRecipient}</code></p>
     <p style="opacity:0.75;font-size:0.9em;margin-top:18px;">¿Se queda en esta pantalla? Abre el archivo con un navegador: en Android, Chrome (Abrir con → Chrome); en iPhone, una app de archivos que tenga navegador. La vista previa de WhatsApp o de Archivos no puede abrir la lección.</p>
   </div>
 
+  <script>
+    window.clSetProgress = function (pct, stage) {
+      var b = document.getElementById('clProgressBar'), t = document.getElementById('clProgressText'), g = document.getElementById('clProgressStage');
+      if (b) b.style.width = pct + '%';
+      if (t) t.textContent = pct + '%';
+      if (g && stage) g.textContent = stage;
+    };
+    window.onerror = function (msg) {
+      var g = document.getElementById('clProgressStage');
+      if (g) g.innerHTML = 'Error: <code>' + String(msg).replace(/</g, '&lt;') + '</code>';
+    };
+    window.clSetProgress(1, 'Leyendo el archivo…');
+  </script>
   <script>
     ${(window.chargeLearnFallbackDecrypt || function chargeLearnFallbackDecrypt() { throw new Error('WebCrypto no disponible'); }).toString()}
   </script>
@@ -6179,9 +6197,12 @@ if (typeof require !== 'undefined') {
         if (!subtle) {
           // Celular: el archivo abierto desde WhatsApp o Archivos (content://) no es una página
           // "segura" y el navegador no ofrece crypto.subtle. Se descifra en JavaScript puro.
+          window.clSetProgress(2, 'Desencriptando en el celular…');
           await new Promise((r) => setTimeout(r, 30));
-          return chargeLearnFallbackDecrypt(secret, b64ToU8(saltB64), b64ToU8(ivB64), b64ToU8(encryptedPayload), 150000);
+          return chargeLearnFallbackDecrypt(secret, b64ToU8(saltB64), b64ToU8(ivB64), b64ToU8(encryptedPayload), 150000,
+            (pct) => window.clSetProgress(Math.max(2, Math.min(95, pct)), pct >= 95 ? 'Abriendo la lección…' : 'Desencriptando en el celular…'));
         }
+        window.clSetProgress(30, 'Desencriptando…');
 
         const encoder = new TextEncoder();
         const keyMaterial = await subtle.importKey(
@@ -6218,6 +6239,10 @@ if (typeof require !== 'undefined') {
       }
 
       decryptPayload()
+        .then((html) => {
+          window.clSetProgress(100, 'Abriendo la lección…');
+          return new Promise((r) => setTimeout(() => r(html), 30));
+        })
         .then((html) => {
           document.open();
           document.write(html);

@@ -8,8 +8,22 @@
 // No verifica la etiqueta GCM (los últimos 16 bytes): solo descifra.
 //
 // exporter.js la inyecta en el archivo con toString(); no depende de nada externo.
-function chargeLearnFallbackDecrypt(secretText, saltBytes, ivBytes, dataBytes, iterations) {
+function chargeLearnFallbackDecrypt(secretText, saltBytes, ivBytes, dataBytes, iterations, onProgress) {
   'use strict';
+  // Si se pasa onProgress(pct), trabaja por tramos, devuelve una Promise y avisa el avance (0–100).
+  // Sin onProgress es síncrona y devuelve el texto (así la prueban los scripts).
+  function utf8Encode(str) {
+    if (typeof TextEncoder !== 'undefined') return new TextEncoder().encode(str);
+    var bin = unescape(encodeURIComponent(str)), out = new Uint8Array(bin.length);
+    for (var q = 0; q < bin.length; q++) out[q] = bin.charCodeAt(q);
+    return out;
+  }
+  function utf8Decode(bytes) {
+    if (typeof TextDecoder !== 'undefined') return new TextDecoder().decode(bytes);
+    var bin = '', CH = 0x8000;
+    for (var q = 0; q < bytes.length; q += CH) bin += String.fromCharCode.apply(null, bytes.subarray(q, q + CH));
+    return decodeURIComponent(escape(bin));
+  }
   // ── SHA-256 ──────────────────────────────────────────────
   var K = new Uint32Array([
     0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
@@ -66,7 +80,7 @@ function chargeLearnFallbackDecrypt(secretText, saltBytes, ivBytes, dataBytes, i
   function sha256(msg) { return finish(IV0.slice(), msg, 0); }
 
   // ── PBKDF2-HMAC-SHA256, 32 bytes (un solo bloque) ───────
-  var pw = new TextEncoder().encode(secretText);
+  var pw = utf8Encode(secretText);
   if (pw.length > 64) pw = sha256(pw);
   var kpad = new Uint8Array(64); kpad.set(pw);
   var ipad = new Uint8Array(64), opad = new Uint8Array(64);
@@ -79,10 +93,37 @@ function chargeLearnFallbackDecrypt(secretText, saltBytes, ivBytes, dataBytes, i
   first.set(saltBytes); first[first.length - 1] = 1;
   var u = hmac(first);
   var key = u.slice();
-  for (var it = 1; it < iterations; it++) {
-    u = hmac(u);
-    for (var j = 0; j < 32; j++) key[j] ^= u[j];
+  var it = 1;
+  function pbkdfSteps(n) {
+    var stop = Math.min(iterations, it + n);
+    for (; it < stop; it++) {
+      u = hmac(u);
+      for (var j = 0; j < 32; j++) key[j] ^= u[j];
+    }
+    return it >= iterations;
   }
+
+  if (typeof onProgress === 'function') {
+    return new Promise(function (resolve, reject) {
+      var CHUNK = 2500;
+      function step() {
+        try {
+          var done = pbkdfSteps(CHUNK);
+          onProgress(Math.min(95, Math.floor((it / iterations) * 95)));
+          if (!done) { setTimeout(step, 0); return; }
+          var text = decryptWithKey();
+          onProgress(100);
+          resolve(text);
+        } catch (err) { reject(err); }
+      }
+      onProgress(0);
+      setTimeout(step, 0);
+    });
+  }
+  pbkdfSteps(iterations);
+  return decryptWithKey();
+
+  function decryptWithKey() {
 
   // ── AES-256 ──────────────────────────────────────────────
   var SBOX = new Uint8Array(256);
@@ -145,7 +186,8 @@ function chargeLearnFallbackDecrypt(secretText, saltBytes, ivBytes, dataBytes, i
     for (var k = 0; k < end; k++) plain[pos + k] = dataBytes[pos + k] ^ ks[k];
     counter = (counter + 1) >>> 0;
   }
-  return new TextDecoder().decode(plain);
+  return utf8Decode(plain);
+  }
 }
 
 if (typeof module !== 'undefined') module.exports = chargeLearnFallbackDecrypt;
