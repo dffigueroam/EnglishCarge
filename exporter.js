@@ -2773,6 +2773,17 @@ if (typeof require !== 'undefined') {
       z-index: 100;
       transform: translateY(calc(35% + 30px));
     }
+    /* Celular: el botón deja de tapar el tema y el nivel del encabezado */
+    @media (max-width: 640px) {
+      #themeModeToggle {
+        position: static;
+        display: block;
+        margin: 8px 10px 8px auto;
+        transform: none;
+        padding: 6px 12px !important;
+        font-size: 0.8rem !important;
+      }
+    }
 
     .ticker-wrap {
       background: rgba(255,255,255,0.9);
@@ -6122,8 +6133,12 @@ if (typeof require !== 'undefined') {
     <h2>Preparando contenido seguro...</h2>
     <p>El archivo se encuentra encriptado en reposo y se está desencriptando de forma local.</p>
     <p style="opacity:0.85;">Destinatario: <code>${safeRecipient}</code></p>
+    <p style="opacity:0.75;font-size:0.9em;margin-top:18px;">¿Se queda en esta pantalla? Abre el archivo con un navegador: en Android, Chrome (Abrir con → Chrome); en iPhone, una app de archivos que tenga navegador. La vista previa de WhatsApp o de Archivos no puede abrir la lección.</p>
   </div>
 
+  <script>
+    ${(window.chargeLearnFallbackDecrypt || function chargeLearnFallbackDecrypt() { throw new Error('WebCrypto no disponible'); }).toString()}
+  </script>
   <script>
     (function () {
       'use strict';
@@ -6147,9 +6162,25 @@ if (typeof require !== 'undefined') {
         return out;
       }
 
+      // Sin almacenamiento (algunas formas de abrir el archivo en el celular): uno en memoria
+      try { const t = '__chl'; window.localStorage.setItem(t, '1'); window.localStorage.removeItem(t); }
+      catch (e) {
+        const mem = {};
+        const store = {
+          getItem: (k) => (Object.prototype.hasOwnProperty.call(mem, k) ? mem[k] : null),
+          setItem: (k, v) => { mem[k] = String(v); }, removeItem: (k) => { delete mem[k]; },
+          clear: () => { Object.keys(mem).forEach((k) => delete mem[k]); },
+          key: (i) => Object.keys(mem)[i] || null, get length() { return Object.keys(mem).length; }
+        };
+        try { Object.defineProperty(window, 'localStorage', { value: store, configurable: true }); } catch (e2) { /* sin cambios */ }
+      }
+
       async function decryptPayload() {
         if (!subtle) {
-          throw new Error('WebCrypto no disponible');
+          // Celular: el archivo abierto desde WhatsApp o Archivos (content://) no es una página
+          // "segura" y el navegador no ofrece crypto.subtle. Se descifra en JavaScript puro.
+          await new Promise((r) => setTimeout(r, 30));
+          return chargeLearnFallbackDecrypt(secret, b64ToU8(saltB64), b64ToU8(ivB64), b64ToU8(encryptedPayload), 150000);
         }
 
         const encoder = new TextEncoder();
