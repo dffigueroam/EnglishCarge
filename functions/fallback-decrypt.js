@@ -105,19 +105,24 @@ function chargeLearnFallbackDecrypt(secretText, saltBytes, ivBytes, dataBytes, i
 
   if (typeof onProgress === 'function') {
     return new Promise(function (resolve, reject) {
-      var CHUNK = 2500;
+      // Tramos de ~40 ms y una pausa de 20 ms entre ellos, para que la pantalla alcance a pintarse
+      var chunk = 50;
       function step() {
         try {
-          var done = pbkdfSteps(CHUNK);
+          var t0 = Date.now();
+          var done = pbkdfSteps(chunk);
+          var spent = Date.now() - t0;
+          if (spent < 20) chunk = Math.min(chunk * 2, 20000);
+          else if (spent > 60) chunk = Math.max(10, Math.floor(chunk / 2));
           onProgress(Math.min(95, Math.floor((it / iterations) * 95)));
-          if (!done) { setTimeout(step, 0); return; }
+          if (!done) { setTimeout(step, 20); return; }
           var text = decryptWithKey();
           onProgress(100);
           resolve(text);
         } catch (err) { reject(err); }
       }
       onProgress(0);
-      setTimeout(step, 0);
+      setTimeout(step, 20);
     });
   }
   pbkdfSteps(iterations);

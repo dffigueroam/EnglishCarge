@@ -6024,6 +6024,10 @@ if (typeof require !== 'undefined') {
     return svgHTML;
   }
 
+  // La clave viaja dentro del mismo archivo, así que muchas vueltas de PBKDF2 no protegen más:
+  // solo hacen lento el celular cuando no hay WebCrypto. 2.000 basta.
+  const EXPORT_PBKDF2_ITERATIONS = 2000;
+
   async function buildEncryptedExportShell(rawHtml, recipientEmail) {
     const safeRecipient = String(recipientEmail || "").replace(/'/g, "\\'");
     const subtle = window.crypto && window.crypto.subtle;
@@ -6048,7 +6052,7 @@ if (typeof require !== 'undefined') {
       {
         name: "PBKDF2",
         salt,
-        iterations: 150000,
+        iterations: EXPORT_PBKDF2_ITERATIONS,
         hash: "SHA-256"
       },
       keyMaterial,
@@ -6136,7 +6140,8 @@ if (typeof require !== 'undefined') {
       <div id="clProgressBar" style="height:100%;width:0%;background:#38bdf8;transition:width .2s;"></div>
     </div>
     <p id="clProgressText" style="font-size:1.4em;font-weight:700;margin:4px 0;">0%</p>
-    <p id="clProgressStage" style="opacity:0.85;margin:0;">Iniciando…</p>
+    <p id="clProgressStage" style="opacity:0.85;margin:0;">Si se queda en 0 %, este visor no ejecuta la lección: ábrela con Chrome.</p>
+    <p id="clProgressTime" style="opacity:0.6;font-size:0.85em;margin:4px 0 0;"></p>
     <p style="opacity:0.85;">Destinatario: <code>${safeRecipient}</code></p>
     <p style="opacity:0.75;font-size:0.9em;margin-top:18px;">¿Se queda en esta pantalla? Abre el archivo con un navegador: en Android, Chrome (Abrir con → Chrome); en iPhone, una app de archivos que tenga navegador. La vista previa de WhatsApp o de Archivos no puede abrir la lección.</p>
   </div>
@@ -6153,6 +6158,13 @@ if (typeof require !== 'undefined') {
       if (g) g.innerHTML = 'Error: <code>' + String(msg).replace(/</g, '&lt;') + '</code>';
     };
     window.clSetProgress(1, 'Leyendo el archivo…');
+    (function () {
+      var start = Date.now();
+      window.clTimer = setInterval(function () {
+        var el = document.getElementById('clProgressTime');
+        if (el) el.textContent = Math.round((Date.now() - start) / 1000) + ' s';
+      }, 1000);
+    })();
   </script>
   <script>
     ${(window.chargeLearnFallbackDecrypt || function chargeLearnFallbackDecrypt() { throw new Error('WebCrypto no disponible'); }).toString()}
@@ -6169,6 +6181,7 @@ if (typeof require !== 'undefined') {
       const secret = atob(decodeToken('${secretToken}'));
       const saltB64 = decodeToken('${saltToken}');
       const ivB64 = decodeToken('${ivToken}');
+      const ITERATIONS = ${EXPORT_PBKDF2_ITERATIONS};
       const subtle = window.crypto && window.crypto.subtle;
 
       function b64ToU8(b64) {
@@ -6199,7 +6212,7 @@ if (typeof require !== 'undefined') {
           // "segura" y el navegador no ofrece crypto.subtle. Se descifra en JavaScript puro.
           window.clSetProgress(2, 'Desencriptando en el celular…');
           await new Promise((r) => setTimeout(r, 30));
-          return chargeLearnFallbackDecrypt(secret, b64ToU8(saltB64), b64ToU8(ivB64), b64ToU8(encryptedPayload), 150000,
+          return chargeLearnFallbackDecrypt(secret, b64ToU8(saltB64), b64ToU8(ivB64), b64ToU8(encryptedPayload), ITERATIONS,
             (pct) => window.clSetProgress(Math.max(2, Math.min(95, pct)), pct >= 95 ? 'Abriendo la lección…' : 'Desencriptando en el celular…'));
         }
         window.clSetProgress(30, 'Desencriptando…');
@@ -6217,7 +6230,7 @@ if (typeof require !== 'undefined') {
           {
             name: 'PBKDF2',
             salt: b64ToU8(saltB64),
-            iterations: 150000,
+            iterations: ITERATIONS,
             hash: 'SHA-256'
           },
           keyMaterial,
